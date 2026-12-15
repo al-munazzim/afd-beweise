@@ -6,6 +6,7 @@ import unittest
 
 from jsonschema import Draft202012Validator
 from scripts.audit_review_batches import audit_batch
+from scripts.merge_reviewed_batches import merge
 from scripts.prepare_review_batches import prepare
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,6 +24,24 @@ class ReviewWorkflowTests(unittest.TestCase):
         self.assertEqual(len(set(pages)), 8)
         self.assertNotIn(50, pages)
         self.assertEqual(prepare(candidates, {'entries': [{'page_refs': [50]}]}, 2, 4), batches)
+
+    def test_merge_two_citations_of_same_quote_without_double_counting_source(self):
+        template = json.loads((ROOT / 'data/evidence.json').read_text())['entries'][0]
+        entries = []
+        for page, beleg in [(68, '139'), (227, '139')]:
+            entry = json.loads(json.dumps(template))
+            entry['id'] = f'filing-p{page:03}-b{beleg}'
+            entry['page_refs'] = [page]
+            entry['filing_citations'][0]['viewer_page'] = page
+            entry['filing_citations'][0]['beleg_number'] = beleg
+            entry['quote'] = 'Dasselbe Zitat.'
+            entry['sources'][0]['id'] = f'source-p{page:03}-b{beleg}'
+            entries.append({'entry': entry})
+        result, new_entries, sources = merge({'schema_version': 2, 'entries': []}, entries,
+                                              {x['entry']['id'] for x in entries})
+        self.assertEqual((new_entries, sources), (1, 1))
+        self.assertEqual(result['entries'][0]['page_refs'], [68, 227])
+        self.assertEqual(len(result['entries'][0]['filing_citations']), 2)
 
     def test_audit_checks_image_identity_and_exact_beleg(self):
         schema = json.loads((ROOT / 'data/evidence.schema.json').read_text())
