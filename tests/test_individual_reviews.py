@@ -95,6 +95,15 @@ class IndividualReviewAuditTests(unittest.TestCase):
             record['observed_quote_start']='Falscher Anfang'
             errors = audit(*args,expected_count=1)['decisions'][0]['problems']
             self.assertIn('quote_boundary_mismatch',errors)
+            record['observed_quote_start']='Alter Wein'
+            record['quote_start_page']=2
+            record['quote_pages_checked']=[2]
+            entry['page_refs']=[2]
+            errors = audit(*args,expected_count=1)['decisions'][0]['problems']
+            self.assertIn('prior_page_check_required',errors)
+            record['neighbor_pages_checked']=[1]
+            errors = audit(*args,expected_count=1)['decisions'][0]['problems']
+            self.assertNotIn('prior_page_check_required',errors)
 
 
 if __name__ == '__main__':

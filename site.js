@@ -48,7 +48,7 @@
       a.rel = 'noopener noreferrer';
       li.append(a);
       if (hasProgress) {
-        li.append(element('small', `OCR-Anker: ${row.ocr_anchor_count ?? 0} · OCR-Hinweise indexiert: ${row.indexed_ocr_count ?? 0} · Auszüge am Bild geprüft: ${row.image_checked_count ?? 0}`));
+        li.append(element('small', `OCR-Anker: ${row.ocr_anchor_count ?? 0} · OCR-Hinweise indexiert: ${row.indexed_ocr_count ?? 0} · Fundstellen am Bild geprüft: ${row.image_checked_count ?? 0}`));
         li.append(element('small', row.full_review_status === 'complete' ? 'Gesamte Seite: vollständig geprüft' : 'Gesamte Seite: nicht vollständig geprüft'));
       } else {
         li.append(element('small', 'Seitenprüfung: noch nicht dokumentiert'));
@@ -78,18 +78,23 @@
     }
   }
 
+  // SQLite's built-in lower() only folds ASCII; preserve German case-insensitive search.
+  function germanLower(column) {
+    return `lower(replace(replace(replace(replace(${column}, 'Ä', 'ä'), 'Ö', 'ö'), 'Ü', 'ü'), 'ẞ', 'ß'))`;
+  }
+
   function filters() {
     const where = [];
     const args = [];
     const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
     if (needle) {
-      where.push(`(instr(lower(e.quote),?)>0 OR instr(lower(e.claim_in_filing),?)>0
+      where.push(`(instr(${germanLower('e.quote')},?)>0 OR instr(${germanLower('e.claim_in_filing')},?)>0
         OR EXISTS(SELECT 1 FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id
-          WHERE ea.evidence_id=e.id AND instr(lower(a.name),?)>0)
+          WHERE ea.evidence_id=e.id AND instr(${germanLower('a.name')},?)>0)
         OR EXISTS(SELECT 1 FROM evidence_actors ea JOIN actor_aliases aa ON aa.actor_id=ea.actor_id
-          WHERE ea.evidence_id=e.id AND instr(lower(aa.alias),?)>0)
+          WHERE ea.evidence_id=e.id AND instr(${germanLower('aa.alias')},?)>0)
         OR EXISTS(SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
-          WHERE es.evidence_id=e.id AND instr(lower(s.title),?)>0))`);
+          WHERE es.evidence_id=e.id AND instr(${germanLower('s.title')},?)>0))`);
       args.push(needle, needle, needle, needle, needle);
     }
     if ($('actor').value) {
@@ -139,7 +144,7 @@
     if (!hasCandidates || $('review-status').value === 'image_reviewed' || ['actor', 'source-type', 'platform', 'publisher', 'topic', 'from-year', 'to-year'].some(id => $(id).value)) return null;
     const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
     return needle
-      ? {sql: '(instr(lower(c.ocr_excerpt),?)>0 OR CAST(c.viewer_page AS TEXT)=?)', args: [needle, needle]}
+      ? {sql: `(instr(${germanLower('c.ocr_excerpt')},?)>0 OR CAST(c.viewer_page AS TEXT)=?)`, args: [needle, needle]}
       : {sql: '1=1', args: []};
   }
 
@@ -214,13 +219,12 @@
     $('entries').replaceChildren();
     for (const row of rows) {
       const li = document.createElement('li');
-      li.append(element('span', 'Am Seitenbild geprüfter Auszug · Primärquelle nicht automatisch geprüft', 'badge'));
+      li.append(element('span', 'Am Seitenbild geprüfte Fundstelle · Primärquelle nicht automatisch geprüft', 'badge'));
       li.append(document.createElement('br'));
       const actors = query('SELECT a.name, ea.role FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id WHERE ea.evidence_id=? ORDER BY a.name', [row.id]);
       const roles = {speaker: 'Sprecher/in', attributed_author: 'zugeschriebene/r Urheber/in', mentioned: 'erwähnt', publisher: 'Herausgeber'};
       li.append(element('strong', actors.map(a => `${a.name} (${roles[a.role] || a.role})`).join(', ') || 'Ohne Akteur'));
-      const isExcerpt = row.notes?.includes('Ausschnitt aus längerem im Schriftsatz abgedrucktem Belegzitat');
-      li.append(element('p', `${isExcerpt ? 'Auszug (nicht vollständiger Belegwortlaut)' : 'Zitat'} laut Schriftsatz: „${row.quote}“`));
+      li.append(element('p', `Zitat laut Schriftsatz: „${row.quote}“`));
       li.append(element('p', `Einordnung im Schriftsatz: ${row.claim_in_filing}`));
       if (row.editorial_assessment) li.append(element('p', `Eigene Einordnung: ${row.editorial_assessment}`));
       const sourceRows = query(`SELECT s.*, a.name AS publisher FROM evidence_sources es JOIN sources s ON s.id=es.source_id
@@ -269,7 +273,7 @@
     }
     const displayed = rows.length + candidates.length;
     $('entry-status').textContent = total
-      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · Am Bild geprüfte Auszüge: ${reviewedTotal} · OCR-Verweise ohne freigegebenes Zitat: ${candidateTotal}.`
+      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · Am Bild geprüfte Fundstellen: ${reviewedTotal} · OCR-Verweise ohne freigegebenes Zitat: ${candidateTotal}.`
       : 'Keine Fundstellen zu dieser Suche.';
     $('entry-page-status').textContent = total ? `Seite ${Math.floor(entryOffset / entryBatch) + 1} von ${Math.ceil(total / entryBatch)}` : 'Keine Treffer';
     $('entry-prev').disabled = entryOffset === 0;
@@ -295,7 +299,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=daeec5a83bfb').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=ea33d2859004').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;

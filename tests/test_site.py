@@ -43,7 +43,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn('SELECT COUNT(*) AS n FROM page_progress WHERE full_review_status', js)
         self.assertIn('SELECT COUNT(*) AS n FROM ocr_candidates', js)
         self.assertIn('counts.image_reviewed', js)
-        self.assertIn('Auszug (nicht vollständiger Belegwortlaut)', js)
+        self.assertNotIn('Auszug (nicht vollständiger Belegwortlaut)', js)
+        self.assertIn('Zitat laut Schriftsatz', js)
+
+    def test_umlaut_search_uses_explicit_sqlite_casefold(self):
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        self.assertIn("'Ü', 'ü'", js)
+        self.assertIn("instr(${germanLower('e.quote')},?)", js)
+        self.assertIn("instr(${germanLower('c.ocr_excerpt')},?)", js)
 
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')

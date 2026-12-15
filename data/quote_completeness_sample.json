@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "scope": "Fixed-seed uniform sample of twelve entries with one page_ref at selection; visually checked at the filing WebP with adjacent-page context. Not a complete audit of the other single-page entries or of original posts/videos.",
+  "selection": "random.Random(108).sample(single_page_entries, 12), then sorted by page",
+  "population_at_selection": 87,
+  "sample_size": 12,
+  "entries": [
+    {
+      "id": "christopher-droessler-telegram-video-2025-09-05",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        63
+      ],
+      "quote_sha256": "714a5dc5d5644af1af2a1f56e7604f65d36058cb6c298ca390ceae8ada53322a",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "katrin-ebner-steiner-tweet-2026-01-02",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        119
+      ],
+      "quote_sha256": "7fe3dc9e13d2c6a43f1a11752ebc792afc5ae93d2c2709e299f48bb243f14fd5",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "maximilian-krah-sezession-multiethnischer-staat-2025-06-18",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        129
+      ],
+      "quote_sha256": "2f439b1dc3d6df9a332def2955be2364560dbb1a51ade3749239b3d398bc7f24",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "markus-frohnmaier-tweet-2026-01-01",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        131
+      ],
+      "quote_sha256": "f69b04499461199efa206208c372582b2ab5d5219c977c083b9eca5f1455a065",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "filing-p134-b123",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        134
+      ],
+      "quote_sha256": "d0af4bf39a2000967f2401124cea78f4dcbba40d2329d94c9cb0f011486f8190",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "filing-p160-b130",
+      "initial_classification": "full",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        160
+      ],
+      "quote_sha256": "d0bf54f6c2cc236552005666c44a6ab5f266624998b0d7bd967a2de331b5b503",
+      "additional_quote_ids": [
+        "filing-p160-b130-graphic"
+      ],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "bjoern-hoecke-creuzburg-2025-02-01",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        176
+      ],
+      "quote_sha256": "921a92c8fa8388b34edba5daaf939ad69ec408f403ef70c932b992ba4a20ebf3",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "filing-p198-b107",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        198
+      ],
+      "quote_sha256": "0095a6249dda981355401b3f518f3127e287abd61352e7a2fdae11c72f4bc736",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "filing-p215-b339",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        215
+      ],
+      "quote_sha256": "b6b6ba16f4d0357a4afc271b16bff3afca7ba36a85ae7cbf0671c3c3d22bc7cb",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "filing-p216-b22",
+      "initial_classification": "uncertain",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        216
+      ],
+      "quote_sha256": "0bf76dc927bedaba64b99a16fea21e3c865ffdbfabd976305909fb3eef4bc467",
+      "additional_quote_ids": [
+        "filing-p216-b22-second-phrase"
+      ],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "filing-p294-b206",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        294
+      ],
+      "quote_sha256": "eccee5069c3efd0f4b0d7304c723bd9cf22acd2810cb3e5021d3dce939cde5f3",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    },
+    {
+      "id": "afd-facebook-2026-06-23-schulen",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        416
+      ],
+      "quote_sha256": "ba01a705564d56b5accfd56dedb31fb74727fcc0f88e8e7d587fdf59af71b4fe",
+      "additional_quote_ids": [],
+      "review_method": "filing_webp_and_independent_image_qc"
+    }
+  ]
+}

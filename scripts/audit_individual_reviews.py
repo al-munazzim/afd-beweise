@@ -5,12 +5,19 @@ from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
+import re
 
 from jsonschema import Draft202012Validator
 from scripts.audit_review_batches import audit_batch
 
 ROOT = Path(__file__).resolve().parents[1]
 VALID = {'evidence_ready', 'citation_only', 'unclear', 'reject', 'needs_adjudication'}
+
+
+def citation_near_page_start(text, beleg_number):
+    """Conservative OCR hint: a leading citation may close a quote on the previous image."""
+    match = re.search(r'Beleg\s+(?:Nr\.?|Nummer)\s*' + re.escape(str(beleg_number)) + r'\b', text, re.I)
+    return match is None or match.start() <= len(text) / 4
 
 
 def audit(worklist, result, public, manifest, validator, images, ocr, expected_count=10):
@@ -105,6 +112,21 @@ def audit(worklist, result, public, manifest, validator, images, ocr, expected_c
                     if (not quote.startswith(' '.join(first.split()))
                         or not quote.endswith(' '.join(last.split()))):
                         errors.append('quote_boundary_mismatch')
+                if item and item['viewer_page'] > 1:
+                    text_path = ocr / f'page-{item["viewer_page"]:03}.txt'
+                    text = text_path.read_text() if text_path.is_file() else ''
+                    if citation_near_page_start(text, item['beleg_number']):
+                        previous = item['viewer_page'] - 1
+                        inspected = record.get('neighbor_pages_checked', [])
+                        if previous not in (pages if isinstance(pages, list) else []) and (
+                            not isinstance(inspected, list) or previous not in inspected):
+                            errors.append('prior_page_check_required')
+                        else:
+                            prior_image = images / f'page-{previous:03}.webp'
+                            metadata = image_meta.get(previous, {})
+                            if (not prior_image.is_file() or
+                                hashlib.sha256(prior_image.read_bytes()).hexdigest() != metadata.get('sha256')):
+                                errors.append('prior_page_image_hash_mismatch')
         elif record.get('entry') is not None:
             errors.append('entry_on_nonready_decision')
         if record.get('decision') == 'citation_only' and record.get('image_citation_verified') is not True:

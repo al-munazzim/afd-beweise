@@ -1,12 +1,43 @@
 import hashlib
+import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
+from scripts import select_review_worklist as selector
 from scripts.select_review_worklist import select
 
 
 class ReviewSelectorTests(unittest.TestCase):
+    def test_new_worklists_require_full_quote_boundary_protocol(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp); data = root/'data'; reviews = root/'reviews'
+            images = root/'images'; ocr = root/'ocr'
+            for path in (data, reviews, images, ocr):
+                path.mkdir()
+            content = b'fixture image'
+            digest = hashlib.sha256(content).hexdigest()
+            (images/'page-001.webp').write_bytes(content)
+            (ocr/'page-001.txt').write_text('Beleg Nr. 7')
+            (data/'pages.json').write_text(json.dumps({'pages':[{'page':1,'sha256':digest}]}))
+            (data/'ocr_inventory.json').write_text(json.dumps({'pages':[{'page':1,'image_sha256':digest}]}))
+            (data/'ocr_candidates.json').write_text(json.dumps({'entries':[
+                {'id':'page-001-ref-7-01','viewer_page':1,'beleg_number':'7',
+                 'ocr_excerpt':'Beleg Nr. 7','image_sha256':digest,'status':'ocr_unverified'}]}))
+            (data/'process_runs.json').write_text(json.dumps({'runs':[]}))
+            args = ['select_review_worklist','--batch-id','ocr-batch-005-fixture',
+                    '--count','1','--part-size','1','--reviews',str(reviews),
+                    '--images',str(images),'--ocr',str(ocr)]
+            with patch.object(selector, 'ROOT', root), patch.object(sys, 'argv', args):
+                selector.main()
+            for name in ('ocr-batch-005-fixture.worklist.json',
+                         'ocr-batch-005-fixture.part-1.worklist.json'):
+                saved = json.loads((reviews/name).read_text())
+                self.assertEqual(saved['required_decision_schema_version'], 2)
+                self.assertEqual([x['candidate_id'] for x in saved['entries']], ['page-001-ref-7-01'])
+
     def test_selects_distinct_unreviewed_ids_and_validates_actual_images(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -12,7 +12,12 @@
         "146"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        57
+      ],
+      "quote_sha256": "60b9b1cb7928da89934c3e0ed15c0c1f4f4cc5fcf067d37be4add56a8c2acd5b",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "afd-fraktion-bw-facebook-2024-08-31",
@@ -24,7 +29,12 @@
         "35"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        60
+      ],
+      "quote_sha256": "5bee5365c4aa084f3f76edbee195d7c6cc6a98fb517b2e89e8afafa3045bf88c",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p070-b8",
@@ -36,7 +46,12 @@
         "8"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        70
+      ],
+      "quote_sha256": "885f36bd6410efcf757328e1a35305119f7416df4ec0e311028c2041e447b528",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p074-b16",
@@ -60,7 +75,12 @@
         "17"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_confirmed_after_recheck",
+      "quote_pages": [
+        76
+      ],
+      "quote_sha256": "c4a8d392bc2a90acf5a027a9338b1ef4b9de41532a62e140a976b9b30682eb03",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "save-europe-act-website-beleg25",
@@ -96,7 +116,13 @@
         "113"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        105,
+        106
+      ],
+      "quote_sha256": "9e02402672a56d202be6b5acf34038e25fdf249abdff054e9c414f4199d1d1de",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "hannes-gnauck-eberswalde-winterfest-2025-01-18",
@@ -108,7 +134,12 @@
         "115"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        121
+      ],
+      "quote_sha256": "5a98707a6a734fa6a9a84e9b5a12e16e020525b32ffc1c851f101a17a7645da1",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "maximilian-krah-spiegel-2025-06-18-begriffe",
@@ -132,7 +163,12 @@
         "124"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        134
+      ],
+      "quote_sha256": "c1cf32499a423a5729b15fd39c988dc953f9f735fd4b7ca8da990d4618699240",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p142-b125",
@@ -144,7 +180,13 @@
         "125"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        141,
+        142
+      ],
+      "quote_sha256": "f2303d203ab2019c808f22efb1ded1bd147037d3be9b9ac33511976ee7b086cc",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p157-b1",
@@ -156,7 +198,12 @@
         "1"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        156
+      ],
+      "quote_sha256": "6e7505b650b3fd59164479bf5e71e65258aa66301dd8001cd016a5df84a1f7ec",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p171-b100",
@@ -168,7 +215,12 @@
         "100"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        171
+      ],
+      "quote_sha256": "953cc8672fcc67b5a01eab52750d356636f033471912ea21859a640d96e0cc98",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "bjoern-hoecke-sommerinterview-2025-08-21-homogenitaet",
@@ -180,7 +232,12 @@
         "20"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        179
+      ],
+      "quote_sha256": "0148b227b139daf2275f7a8a2cf40dcae26c104f6593199d32e38fc063b33abb",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "bjoern-hoecke-arnstadt-2025-09-05",
@@ -192,7 +249,13 @@
         "25"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        179,
+        180
+      ],
+      "quote_sha256": "73b13eece81429f725b9cee2944b791b5d2f0105892b8b14c46e234b197ec54e",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p184-b174",
@@ -205,7 +268,14 @@
         "174"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        182,
+        183,
+        184
+      ],
+      "quote_sha256": "0072697cd41d7411c63c1466e2eb0baaef7a24a5ed390d285b69070d82d519ba",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p186-b139",
@@ -217,7 +287,13 @@
         "139"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        185,
+        186
+      ],
+      "quote_sha256": "a2249747670321f81c1a1537333dc3736d283af25ad5caa2b6b3f899980f87a4",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p192-b650",
@@ -229,7 +305,13 @@
         "650"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        191,
+        192
+      ],
+      "quote_sha256": "d34e64c52bff7dc12fe4f273e00cc2b5898afae660dc4bcb52c766f41733bb61",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p194-b43",
@@ -241,7 +323,13 @@
         "43"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        193,
+        194
+      ],
+      "quote_sha256": "5e20390f03c46b6fab066df48c9eacfd2dda55bca909e1572f9b9470e29f0742",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p195-b33",
@@ -253,7 +341,12 @@
         "33"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        195
+      ],
+      "quote_sha256": "5c9f11ca1e4ce7d9a4eabe87b1812e0df37ea0b6a2f25cee7556cf6a4e7699b2",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p196-b141",
@@ -265,7 +358,13 @@
         "141"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        195,
+        196
+      ],
+      "quote_sha256": "bd243d37bda353baef90f9424f826792a0baa5c74bf3abdf17c5f3468fd865ae",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p196-197-b35",
@@ -277,7 +376,13 @@
         "35"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        196,
+        197
+      ],
+      "quote_sha256": "4749db47dae29237fc4d114dbd1ab15c493ab764b8aad7d6a54129a30f1afb4e",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p208-b114",
@@ -289,7 +394,13 @@
         "114"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        207,
+        208
+      ],
+      "quote_sha256": "a149486dfdec1ac9a39979fb23cfa0964b67b893e3bb16472bc737497517efce",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p214-b59",
@@ -301,7 +412,12 @@
         "59"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        214
+      ],
+      "quote_sha256": "bb842e8b5226f27e74333700852f275b00cba62572104e8b28646a3d83ff94e3",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p217-b39",
@@ -313,7 +429,12 @@
         "39"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        217
+      ],
+      "quote_sha256": "6ee7a26547d7e3d0b01922c2f7258e75b1ffb1d190c0bae08bfe798358bf8a53",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "tobias-teich-x-2026-02-02",
@@ -337,7 +458,13 @@
         "147"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        241,
+        242
+      ],
+      "quote_sha256": "6c7b3eb103b2a52cf5a9fc24414f2247dd9c6bb319cca8a192cf171db70f4eb5",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p248-b160",
@@ -349,7 +476,13 @@
         "160"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        248,
+        249
+      ],
+      "quote_sha256": "59d9614180f082cf4cda040ab675617d44a8c4727a3a69ec09db837337f96f98",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p251-b165",
@@ -361,7 +494,12 @@
         "165"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        250
+      ],
+      "quote_sha256": "686223743781bd5eae7e6858ce168f94ffe00b7202530d4ffe8addbcb7dcd3e9",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p252-b168",
@@ -373,7 +511,12 @@
         "168"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        251
+      ],
+      "quote_sha256": "dc81fb419fd465c0a5d63bf509d045126637c16f0d7d5d6d5d6be8d438c36ef9",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p259-b180",
@@ -385,7 +528,13 @@
         "180"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        258,
+        259
+      ],
+      "quote_sha256": "80b96472ad601c367bf5b8faa2349a66206db2b9ca8828791b2f5b58b3dc7055",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p265-b190",
@@ -397,7 +546,12 @@
         "190"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        265
+      ],
+      "quote_sha256": "4ebd5471c09fa7e6aeabd618f0f3b82ec88acef01bf97c8682a773ad495ee7f2",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p268-b401",
@@ -409,7 +563,12 @@
         "401"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        268
+      ],
+      "quote_sha256": "f02ab5132229b4e2ceb1f50db370a40e2509d8813ec73f2f2bda30458380024f",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p280-b199",
@@ -421,7 +580,12 @@
         "199"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        279
+      ],
+      "quote_sha256": "587e8ba1eaccd3640217416bd52dd824045e188b8903adc4c15b43f4b3fb1848",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p284-b35",
@@ -433,7 +597,12 @@
         "35"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        284
+      ],
+      "quote_sha256": "a29faa81dc61367ec44169c80fe2a219ec320b05bd8acd0b9a6a5ba1c9ddb8f9",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p296-b400",
@@ -445,7 +614,13 @@
         "400"
       ],
       "original_classification": "unmarked_truncation",
-      "disposition": "excerpt_labeled"
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        295,
+        296
+      ],
+      "quote_sha256": "c2a09dc7ad0875c91608e1447a8445ef0f8d8e97ea43c55d1ec952386d0e01a1",
+      "review_method": "filing_webp_transcription_and_independent_image_qc"
     },
     {
       "id": "filing-p303-b220",
