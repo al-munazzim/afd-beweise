@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the public read-only faceted SQLite artifact from reviewed records only."""
+"""Build the public SQLite index from reviewed evidence and labeled OCR anchors."""
 
 import argparse
 from datetime import date

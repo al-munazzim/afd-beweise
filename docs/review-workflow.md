@@ -1,5 +1,7 @@
 # Reproduzierbare Quellenprüfung (Arbeitsstand)
 
+**Einordnung:** Diese Anleitung beschreibt den älteren, lokalen **Bildprüfungs-/Unteragentenpfad**. Sie ist nicht der schnelle OCR-Indexlauf und markiert keine vollständigen Seiten automatisch als erledigt. Das übergeordnete Datenfluss- und Seitenmodell mit Mermaid-Diagrammen steht unter [Architektur und Prozessmodell](process-model.md).
+
 ## Datenfluss
 
 1. `make download manifest ocr candidates` erzeugt lokale Seitenbilder/OCR und `local/candidates.jsonl`. Die Bilddateien sind durch `data/pages.json` mit Viewer-Seite und SHA-256 verankert. Ein OCR-Treffer ist **keine** Fundstelle.

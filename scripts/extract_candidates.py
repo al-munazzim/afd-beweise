@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find OCR citation anchors for manual review; never publish this output unreviewed."""
+"""Find local OCR citation anchors; publishing a selected labeled subset is separate."""
 
 import argparse
 import json

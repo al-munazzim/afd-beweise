@@ -2,6 +2,8 @@
 
 Ein öffentliches, **vorläufiges** Arbeitsprojekt zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25). NIUS stellt [682 Seiten als Bilder](https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd) bereit und beschreibt sie [hier](https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem). Dies ist **keine** amtliche Veröffentlichung und keine Bewertung der Einstufung der AfD.
 
+**Einstieg in die Architektur:** [Datenfluss, Mermaid-Diagramme, Status und Git/Lokal-Grenze](docs/process-model.md). `evidence.json` ist die redaktionelle Eingabe für bildgeprüfte Einträge; `ocr_candidates.json` ist das getrennte Ledger ungeprüfter Suchhinweise; `afd.sqlite` ist die aus beiden erzeugte öffentliche Suchdatenbank.
+
 ## Was hier bereits vorliegt
 
 - `data/pages.json`: seitenweise Quell-URLs und SHA-256-Prüfsummen der am 15.12.2026 heruntergeladenen NIUS-Seitenbilder. Der Hash belegt *Dateiidentität*, nicht Echtheit oder Vollständigkeit des zugrunde liegenden Schriftsatzes.
