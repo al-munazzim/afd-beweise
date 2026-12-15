@@ -43,7 +43,7 @@
       "beleg_number": "146",
       "image_sha256": "778285b38838e50108879549297de9b4605d25d3a330e3bb3986b96708bd32c6",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 146: Hohm, Jean-Pascal: Redebei- trag vom 13.02.2026; veröffentlicht in: www.youtube.com am 26.02.2026, Kanal: „hessencam“, abgerufen am 27.04.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -61,7 +61,7 @@
       "beleg_number": "291",
       "image_sha256": "3304b1c70bb12c00e8b2dde11232863385bf711b830fdbcbb1a15dff19aeabc2",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 291: Weiß, Thorsten: Tweet vom 15.08.2025, abgerufen am 18.08.2025 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -70,7 +70,7 @@
       "beleg_number": "56",
       "image_sha256": "4f4cbcdf90959d25ff45d4020ac0fead2cbc44572f267a98e4419721b6a5b141",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 56: Grimm, Christoph: Facebook- Eintrag vom 30.01.2026, abgerufen am 09.02.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -79,7 +79,7 @@
       "beleg_number": "35",
       "image_sha256": "e205bc783961544cae85595d76e91519c26f6d97a84407302d97a177f7c98818",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 35: AfD-Fraktion im Landtag Ba- den-Württemberg: Facebook-Eintrag vom 31.08.2024, abgerufen am 25.03.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -97,7 +97,7 @@
       "beleg_number": "303",
       "image_sha256": "7837849d067d5d887663be9e9d0f73badc1952e542ebc2212def9f86baa90a01",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 303: Drößler, Christopher: Aussa- gen in einem Videobeitrag; veröffentlicht in: Telegram-Beitrag vom 05.09.2025, Kanal: „Christopher Drößler“, abgerufen am 05.09.2025 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -106,7 +106,7 @@
       "beleg_number": "290",
       "image_sha256": "63fdab1012c16f46d203c9d2079e251776f8d96b74fd7c5837fa47bf9a40754c",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 290: Teske, Robert: Telegram-Bei- trag vom 06.08.2025 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -124,7 +124,7 @@
       "beleg_number": "126",
       "image_sha256": "fddf7f2508456596d2d5b3b86d346e87a317ca3f30e5fa489a6e69a9337f3b8c",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 126: Küble, Fabian: Tweet vom 28.12.2025, abgerufen am 20.04.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {

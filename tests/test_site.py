@@ -32,5 +32,13 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(match.group(1), digest[:12])
 
 
+    def test_database_urls_are_content_versioned(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        digest = hashlib.sha256((ROOT / 'data/afd.sqlite').read_bytes()).hexdigest()[:12]
+        self.assertIn(f"fetch('data/afd.sqlite?v={digest}')", js)
+        self.assertIn(f'href="data/afd.sqlite?v={digest}"', html)
+
+
 if __name__ == '__main__':
     unittest.main()

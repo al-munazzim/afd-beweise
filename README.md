@@ -7,9 +7,9 @@ Ein öffentliches, **vorläufiges** Arbeitsprojekt zur Klageerwiderung vom 4. De
 ## Was hier bereits vorliegt
 
 - `data/pages.json`: seitenweise Quell-URLs und SHA-256-Prüfsummen der am 15.12.2026 heruntergeladenen NIUS-Seitenbilder. Der Hash belegt *Dateiidentität*, nicht Echtheit oder Vollständigkeit des zugrunde liegenden Schriftsatzes.
-- `data/afd.sqlite`: öffentlich herunterladbare SQLite-Datenbank mit 682 Seitenreferenzen, **14 am Schriftsatzbild geprüften Fundstellen** und **50 davon getrennt geführten, ungeprüften OCR-Verweisankern auf 50 Seiten**. Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft. Kein OCR-Volltext enthalten.
+- `data/afd.sqlite`: öffentlich herunterladbare SQLite-Datenbank mit 682 Seitenreferenzen, **21 am Schriftsatzbild geprüften Fundstellen** und **43 weiterhin ungeprüften OCR-Verweisankern** aus einem ursprünglich 50 Anker umfassenden Pilot. Sieben der 50 Anker wurden nach individuellem Bildabgleich zu strukturierten Fundstellen befördert; zwei sind nur Belegstellen, einer bedarf weiterer Zuordnung (im Ledger noch nicht befördert). Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft. Kein OCR-Volltext enthalten.
 - `index.html`, `site.js`, `vendor/sql.js/`: statische Seitennavigation, die SQLite im Browser mit sql.js/WASM abfragt; die Bibliothek ist MIT-lizenziert (Lizenz im Vendor-Verzeichnis). Keine Seitenbilder werden hier gehostet.
-- `data/evidence.json` und `data/evidence.schema.json`: versionierte Struktur für 14 Fundstellen mit getrennten Akteuren, Quellen, Provenienz und Belegverweisen. `reviewed` bestätigt nur den Abgleich am Schriftsatzbild, nicht die Primärquelle.
+- `data/evidence.json` und `data/evidence.schema.json`: versionierte Struktur für 21 Fundstellen mit getrennten Akteuren, Quellen, Provenienz und Belegverweisen. `reviewed` bestätigt nur den Abgleich am Schriftsatzbild, nicht die Primärquelle.
 - `scripts/download_report.py`: lädt 682 WebP-Seitenbilder mit Wiederaufnahme/Validierung und erzeugt daraus eine **bildbasierte Rekonstruktion** als PDF (nicht das Original-PDF).
 - `scripts/ocr_report.py`: führt lokales Tesseract-OCR (`deu+eng`) je Bildseite aus; schreibt seitenweise TXT-Dateien, einen Volltext mit Seitenmarkern und eine Zeichenzahl-Kontrolle.
 - `scripts/extract_candidates.py`: findet OCR-Belegverweise mit Seitenanker, Bild-Hash und Kontext; schreibt **nur lokal** `local/candidates.jsonl` und macht daraus keine Behauptungen.
@@ -18,7 +18,7 @@ Ein öffentliches, **vorläufiges** Arbeitsprojekt zur Klageerwiderung vom 4. De
 - `scripts/build_manifest.py`: reproduziert den Seitenindex aus dem Viewer-Bundle und lokal gespeicherten Bildern, ohne das Dokument mitzuveröffentlichen.
 - `Makefile` und `requirements.txt`: versionieren die Schritte und Python-Abhängigkeiten; die Viewer-Bundle- und Sprachmodell-Downloads werden anhand fixer SHA-256-Werte geprüft.
 
-**Nicht im öffentlichen Repository:** Seitenbilder, rekonstruierte PDF, vollständiger OCR-Text und aus OCR abgeleitete Personen-/Rollen-Facetten. **Öffentlich sind kurze, klar als ungeprüft gekennzeichnete OCR-Belegzeilen der 50 ausgewählten Anker; diese können Namen enthalten.** Die Rechte an Drittinhalten und mögliche personenbezogene Angaben sind nicht abschließend geprüft. OCR und KI-Zuordnungen sind kein Ersatz für einen Abgleich von Zitaten, Namen, Kontext und Seitenbezug mit dem Bild. Dieses Repository lizenziert keine Inhalte Dritter.
+**Nicht im öffentlichen Repository:** Seitenbilder, rekonstruierte PDF, vollständiger OCR-Text und aus OCR abgeleitete Personen-/Rollen-Facetten. **Öffentlich sind kurze OCR-Belegzeilen im Ledger der ursprünglich 50 ausgewählten Anker; 43 erscheinen weiterhin als ungeprüfte Suchhinweise, sieben wurden bildgeprüft und separat strukturiert erfasst.** Die Rechte an Drittinhalten und mögliche personenbezogene Angaben sind nicht abschließend geprüft. OCR und KI-Zuordnungen sind kein Ersatz für einen Abgleich von Zitaten, Namen, Kontext und Seitenbezug mit dem Bild. Dieses Repository lizenziert keine Inhalte Dritter.
 
 ## Geplanter Ablauf
 

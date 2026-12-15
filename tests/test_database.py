@@ -16,16 +16,17 @@ class DatabaseTests(unittest.TestCase):
         with sqlite3.connect(uri, uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('SELECT COUNT(*) FROM pages').fetchone()[0], 682)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 14)
-            self.assertEqual(db.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status='ocr_unverified'").fetchone()[0], 50)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 21)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status='ocr_unverified'").fetchone()[0], 43)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status='image_reviewed'").fetchone()[0], 7)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_progress').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0], 1117)
-            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 50)
-            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 14)
+            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 43)
+            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 23)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 14)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 14)
-            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 14)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 21)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 21)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 21)
             self.assertEqual(db.execute("SELECT id FROM evidence WHERE id='stendal-facebook-2025-06-04'").fetchone()[0], 'stendal-facebook-2025-06-04')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
             self.assertEqual([x[0] for x in db.execute('SELECT page FROM pages ORDER BY page')], list(range(1, 683)))
@@ -33,6 +34,23 @@ class DatabaseTests(unittest.TestCase):
                              (MANIFEST['pages'][260]['url'], MANIFEST['pages'][260]['sha256']))
             self.assertEqual(db.execute("SELECT value FROM metadata WHERE key='publication_policy'").fetchone()[0],
                              'reviewed_evidence_and_labeled_ocr_anchors')
+
+    def test_individual_review_measurement_matches_published_statuses(self):
+        data = json.loads((ROOT / 'data/process_runs.json').read_text(encoding='utf-8'))
+        run = next(x for x in data['runs'] if x['batch_id'] == 'ocr-individual-10')
+        decisions = run['decisions']
+        self.assertEqual(len(decisions), 10)
+        self.assertEqual(len({x['candidate_id'] for x in decisions}), 10)
+        self.assertEqual(sum(x['decision'] == 'evidence_ready' for x in decisions), 7)
+        self.assertEqual(sum(x['decision'] == 'citation_only' for x in decisions), 2)
+        self.assertEqual(sum(x['decision'] == 'needs_adjudication' for x in decisions), 1)
+        self.assertAlmostEqual(sum(x['elapsed_seconds'] for x in decisions), run['review_seconds_reported'], places=2)
+        with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
+            for row in decisions:
+                status = db.execute('SELECT status FROM ocr_candidates WHERE id=?', (row['candidate_id'],)).fetchone()
+                self.assertIsNotNone(status, row['candidate_id'])
+                expected = 'image_reviewed' if row['decision'] == 'evidence_ready' else 'ocr_unverified'
+                self.assertEqual(status[0], expected, row['candidate_id'])
 
     def test_reviewed_entry_relations_and_draft_rejection(self):
         entry = {
@@ -92,11 +110,11 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
                 SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
                 WHERE es.evidence_id=e.id AND s.platform='Facebook' AND s.type='social-post'
-                AND s.published_on >= '2024-01-01')""").fetchone()[0], 4)
+                AND s.published_on >= '2024-01-01')""").fetchone()[0], 6)
             self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
                 SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
-                WHERE es.evidence_id=e.id AND s.published_on >= '2024-01-01')""").fetchone()[0], 13)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence WHERE occurred_start IS NULL').fetchone()[0], 4)
+                WHERE es.evidence_id=e.id AND s.published_on >= '2024-01-01')""").fetchone()[0], 20)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence WHERE occurred_start IS NULL').fetchone()[0], 5)
 
     def test_timeline_distribution_for_both_date_meanings(self):
         uri = f'file:{ROOT / "data/afd.sqlite"}?mode=ro'
@@ -106,10 +124,10 @@ class DatabaseTests(unittest.TestCase):
             source_rows = db.execute(f'SELECT {source_year} AS year, COUNT(*) FROM evidence e GROUP BY year').fetchall()
             event_rows = db.execute("""SELECT substr(e.occurred_start, 1, 4) AS year, COUNT(*)
                 FROM evidence e GROUP BY year""").fetchall()
-            self.assertEqual(dict(source_rows), {'2023': 1, '2025': 6, '2026': 7})
-            self.assertEqual(dict(event_rows), {None: 4, '2025': 4, '2026': 6})
-            self.assertEqual(sum(count for _, count in source_rows), 14)
-            self.assertEqual(sum(count for _, count in event_rows), 14)
+            self.assertEqual(dict(source_rows), {'2023': 1, '2024': 1, '2025': 10, '2026': 9})
+            self.assertEqual(dict(event_rows), {None: 5, '2024': 1, '2025': 7, '2026': 8})
+            self.assertEqual(sum(count for _, count in source_rows), 21)
+            self.assertEqual(sum(count for _, count in event_rows), 21)
 
     def test_candidate_anchor_is_not_an_attributed_evidence_claim(self):
         page = MANIFEST['pages'][51]

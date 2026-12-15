@@ -288,7 +288,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=12a509af163f').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
@@ -303,7 +303,7 @@
       const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
         COALESCE(SUM(ocr_anchor_count),0) AS anchors, COALESCE(SUM(indexed_ocr_count),0) AS indexed,
         COALESCE(SUM(image_checked_count),0) AS checked FROM page_progress`)[0];
-      $('coverage-status').textContent = `${totalPages} Dokumentseiten · ${progress.documented} mit Fortschrittsdaten · ${progress.fully} vollständig geprüft · ${progress.anchors} OCR-Anker · ${progress.indexed} indexierte OCR-Hinweise · ${progress.checked} am Bild geprüfte Auszüge`;
+      $('coverage-status').textContent = `${totalPages} Dokumentseiten · ${progress.documented} mit Fortschrittsdaten · ${progress.fully} vollständig geprüft · ${progress.anchors} OCR-Anker · ${progress.indexed} indexierte OCR-Hinweise · ${progress.checked} Bezüge bildgeprüfter Fundstellen zu Seiten`;
     } else {
       $('coverage-status').textContent = `${totalPages} Dokumentseiten · Seitenweiser Prüfstand noch nicht dokumentiert`;
     }

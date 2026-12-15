@@ -10,7 +10,18 @@
       "primary_source_checks_for_batch": 0,
       "selection_benchmark": {
         "method": "Ten fresh in-memory selections from local/candidates.jsonl, including reading inputs, validating the inventory and serializing both JSON artifacts; no disk writes, image checks, or source verification. The 50 stable IDs matched the persisted batch. Excerpt punctuation was subsequently normalized with explicit ellipses.",
-        "samples_seconds": [0.1323, 0.1011, 0.0883, 0.0929, 0.1010, 0.0825, 0.0949, 0.0975, 0.0871, 0.0879],
+        "samples_seconds": [
+          0.1323,
+          0.1011,
+          0.0883,
+          0.0929,
+          0.101,
+          0.0825,
+          0.0949,
+          0.0975,
+          0.0871,
+          0.0879
+        ],
         "median_seconds": 0.0939,
         "minimum_seconds": 0.0825,
         "maximum_seconds": 0.1323
@@ -18,6 +29,97 @@
       "database_build_and_test_seconds": 2.6247,
       "tests_passed": 17,
       "caveat": "Benchmark of automated indexing, not the total design, UI, deployment, full-document review, or legal-source verification time."
+    },
+    {
+      "batch_id": "ocr-individual-10",
+      "started_at_utc": "2026-12-15T13:55:50Z",
+      "ended_at_utc": "2026-12-15T13:59:22Z",
+      "method": "Sequential individual inspection of ten local WebP filing pages, with OCR only as navigation; one reviewer created local decisions and drafts. Coordinator independently inspected all ten pages and the adjacent pages for two across-page excerpts, acknowledged the single OCR-only quote warning, then promoted seven schema-v2 evidence entries. No original posts/videos checked.",
+      "selection_rule": "First ten published OCR candidates on pages not previously covered by local review drafts; pages 54,55,57,59,60,61,62,63,64,66. This is not a random sample.",
+      "candidates_inspected": 10,
+      "evidence_promoted": 7,
+      "citation_only": 2,
+      "needs_adjudication": 1,
+      "primary_sources_checked": 0,
+      "review_seconds_reported": 212.092,
+      "sum_rounded_item_seconds": 212.093,
+      "mean_seconds_per_anchor": 21.2093,
+      "median_seconds_per_anchor": 20.0045,
+      "minimum_seconds": 12.262,
+      "maximum_seconds": 39.378,
+      "decisions": [
+        {
+          "candidate_id": "page-054-ref-1-03",
+          "viewer_page": 54,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 15.774,
+          "reason": "Beleg Nr. 1 gehört zum kurzen zustimmenden Tweet „So sieht’s aus.“ von Gottschalk, nicht zum vorigen Videobeitrag/Beleg 42. Dieselbe Person, Plattform und Veröffentlichungsdatum wie bestehende Quellen-ID kay-gottschalk-x-2025-11-21, jedoch offenbar anderer Beitrag; eigene stabile Quellen-ID und Beziehung bedürfen Klärung."
+        },
+        {
+          "candidate_id": "page-055-ref-42-01",
+          "viewer_page": 55,
+          "decision": "citation_only",
+          "elapsed_seconds": 12.262,
+          "reason": "Der AfD-Kreisverband Herne verbreitete lediglich das auf Seite 54 Kay Gottschalk zugeschriebene Video auf Facebook weiter. Kein eigenständiger zitierter Wortlaut des Kreisverbands; Belegnummer 42 erscheint auf dieser Seite auch für Aachen, jedoch nicht als dessen Urheberschaft."
+        },
+        {
+          "candidate_id": "page-057-ref-146-01",
+          "viewer_page": 57,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 27.732,
+          "reason": "Zitat auf Seite 57 und ausdrückliche Zuordnung zu Jean-Pascal Hohm auf Seite 56 bildgeprüft; Beleg 146 bezeichnet die Rede, Beleg 154 eine weitere Videoquelle."
+        },
+        {
+          "candidate_id": "page-059-ref-291-01",
+          "viewer_page": 59,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.686,
+          "reason": "Weiß wird ausdrücklich im Einleitungssatz genannt; Wortlaut unmittelbar vor Beleg 291 bildgeprüft, nicht mit Beleg 368 vermischt."
+        },
+        {
+          "candidate_id": "page-060-ref-56-01",
+          "viewer_page": 60,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 21.463,
+          "reason": "Eindeutige Zuschreibung Christoph Grimm und unmittelbar folgender Beleg 56; nicht mit der darunter beginnenden AfD-Fraktion-BW-Passage zu verwechseln."
+        },
+        {
+          "candidate_id": "page-061-ref-35-01",
+          "viewer_page": 61,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 21.748,
+          "reason": "Die erste Beleg-35-Zeile auf Bildseite 61 schließt das auf Bildseite 60 zitierte Facebook-Posting ab; der zweite Beleg 35 bezeichnet einen anderen Instagram-Post mit gleichem Text und anderem Bild."
+        },
+        {
+          "candidate_id": "page-062-ref-3-01",
+          "viewer_page": 62,
+          "decision": "citation_only",
+          "elapsed_seconds": 14.324,
+          "reason": "Beleg 3 verweist auf eine Informationsseite der Bayerischen Informationsstelle gegen Extremismus als Referenz für Erläuterungen zur Handgeste; kein ihr zugeschriebenes wörtliches Zitat oder eigener AfD-Ausspruch. 09.11.2026 ist Abrufdatum, nicht Publikationsdatum."
+        },
+        {
+          "candidate_id": "page-063-ref-303-02",
+          "viewer_page": 63,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 20.323,
+          "reason": "Der Absatz nennt ausdrücklich Christopher Drößler als Sprecher des Videobeitrags; Zitat und Beleg 303 unmittelbar darunter auf Bildseite 63."
+        },
+        {
+          "candidate_id": "page-064-ref-290-02",
+          "viewer_page": 64,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.403,
+          "reason": "Eindeutig Robert Teske zugeschriebenes kurzes Zitat unmittelbar vor Beleg 290; kein Abrufdatum angegeben."
+        },
+        {
+          "candidate_id": "page-066-ref-126-01",
+          "viewer_page": 66,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 39.378,
+          "reason": "Fabian Küble im Einleitungssatz ausdrücklich benannt; Schluss des wörtlichen Zitats und Beleg 126 bildgeprüft, von Gottschalks vorherigem Absatz getrennt."
+        }
+      ],
+      "caveat": "Timing includes the sequential per-anchor image inspection and local draft writing, not coordinator audit, conflict resolution, database rebuild, publishing or complete-page checks. Two citation-only cases and one ambiguous case remain ocr_unverified in the public ledger because that status model lacks a citation-checked/adjudication subtype. This early-page nonrandom sample cannot justify a whole-document completion date."
     }
   ]
 }

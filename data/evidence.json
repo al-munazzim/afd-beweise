@@ -772,6 +772,385 @@
       "verification_status": "reviewed",
       "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
       "notes": "Wortlaut, Seitenzahl, Akteursrolle und Belegangabe am Seitenbild geprüft. Der Schriftsatz nennt Abruf über archive.today am 05.05.2025 und dortiges Datum 02.05.2025; der archivierte Tweet selbst wurde nicht unabhängig geprüft."
+    },
+    {
+      "id": "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger",
+      "page_refs": [
+        56,
+        57
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "146",
+          "viewer_page": 57
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "kind": "person",
+          "name": "Jean-Pascal Hohm",
+          "role": "speaker"
+        },
+        {
+          "id": "hessencam",
+          "kind": "organization",
+          "name": "hessencam",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "hessencam",
+          "title": "Redebeitrag bei Generation Deutschland auf Achse (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-26",
+          "accessed_on": "2026-04-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-13",
+      "occurred_end": "2026-02-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "die ethnokulturelle Identität unseres Volkes erhalten wird",
+      "claim_in_filing": "Der Schriftsatz ordnet die Passage Jean-Pascal Hohms Rede vom 13.02.2026 zu (Materialsammlung 21.05.2026, Beleg Nr. 146).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Einführung und Attribution auf Bildseite 56, wörtlicher Auszug und Beleg 146 auf Bildseite 57 geprüft. Daneben Beleg 154 (Joachim Paul, Facebook) als weitere Quelle derselben Passage; keine Zuschreibung des Zitats an Paul. Originalvideo nicht unabhängig geprüft; Veröffentlichungsdatum des YouTube-Videos ist nicht Rededatum."
+    },
+    {
+      "id": "thorsten-weiss-x-2025-08-15",
+      "page_refs": [
+        59
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "291",
+          "viewer_page": 59
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "thorsten-weiss-x-2025-08-15",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Tweet über Messerangriffe und Remigrationspolitik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-15",
+          "accessed_on": "2025-08-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-08-15",
+      "occurred_end": "2025-08-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nur durch eine konsequente Remigrationspolitik lassen sich die Angriffe stoppen. Nicht die Messer sind das Problem.",
+      "claim_in_filing": "Der Schriftsatz schreibt diese Äußerung Thorsten Weiß in einem Tweet vom 15.08.2025 zu (Materialsammlung 21.05.2026, Beleg Nr. 291).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Zitat und unmittelbar folgende Belegzeile auf Bildseite 59 geprüft; getrennt vom nachfolgenden Tweet vom 16.02.2026 (Beleg 368), der bereits öffentlich erfasst ist. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "christoph-grimm-facebook-2026-01-30",
+      "page_refs": [
+        60
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "56",
+          "viewer_page": 60
+        }
+      ],
+      "actors": [
+        {
+          "id": "christoph-grimm",
+          "kind": "person",
+          "name": "Christoph Grimm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "christoph-grimm-facebook-2026-01-30",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "christoph-grimm",
+          "title": "Facebook-Eintrag von Christoph Grimm vom 30.01.2026 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-30",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-30",
+      "occurred_end": "2026-01-30",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "GRENZEN DICHT und MILLIONENFACHE REMIGRATION.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Forderung Christoph Grimm in einem Facebook-Eintrag vom 30.01.2026 zu (Materialsammlung 13.02.2026, Beleg Nr. 56).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Einleitung, Wortlaut und zugehörige Belegzeile auf Bildseite 60 geprüft; Auszug aus längerem zweiteiligem Zitat. Original-Facebook-Eintrag nicht unabhängig eingesehen."
+    },
+    {
+      "id": "afd-fraktion-bw-facebook-2024-08-31",
+      "page_refs": [
+        60,
+        61
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "35",
+          "viewer_page": 61
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-fraktion-baden-wuerttemberg",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Landtag Baden-Württemberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-fraktion-bw-facebook-2024-08-31",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-fraktion-baden-wuerttemberg",
+          "title": "Facebook-Eintrag der AfD-Fraktion Baden-Württemberg vom 31.08.2024 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-08-31",
+          "accessed_on": "2026-03-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-08-31",
+      "occurred_end": "2024-08-31",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kinder wollen kein Maoam. Sie wollen Remigration […]",
+      "claim_in_filing": "Der Schriftsatz ordnet den Text der AfD-Fraktion im Landtag Baden-Württemberg in einem Facebook-Eintrag vom 31.08.2024 zu (Materialsammlung 21.05.2026, Beleg Nr. 35).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Text und ausdrückliche Zuordnung auf Bildseite 60, nachfolgende Facebook-Belegzeile auf Bildseite 61 geprüft. Der weitere Beleg 35 auf Seite 61 nennt gesonderten Instagram-Eintrag vom 01.09.2024 mit gleichem Text und anderem Bild; dessen im Schriftsatz genanntes Abrufdatum 02.04.2024 liegt vor dem Veröffentlichungsdatum und wird nicht auf Facebook übertragen. Originalposts nicht unabhängig geprüft."
+    },
+    {
+      "id": "christopher-droessler-telegram-video-2025-09-05",
+      "page_refs": [
+        63
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "303",
+          "viewer_page": 63
+        }
+      ],
+      "actors": [
+        {
+          "id": "christopher-droessler",
+          "kind": "person",
+          "name": "Christopher Drößler",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "christopher-droessler-telegram-video-2025-09-05",
+          "type": "video",
+          "platform": "Telegram",
+          "publisher_actor_id": "christopher-droessler",
+          "title": "Videobeitrag auf dem Telegram-Kanal „Christopher Drößler“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-05",
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "wir brauchen Remigration und zwar millionenfache Remigration, denn das ist das Einzige, das uns hier schützt, damit unser Land endlich wieder sicher und frei sein kann.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Äußerung Christopher Drößler in einem Videobeitrag zu, der am 05.09.2025 auf Telegram veröffentlicht worden sei (Materialsammlung 21.05.2026, Beleg Nr. 303).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Einleitung, Wortlaut und zugehöriger Beleg 303 auf Bildseite 63 geprüft. Das Datum bezeichnet Veröffentlichung des Telegram-Beitrags, nicht zwingend Aufnahme der Videoäußerung; Originalvideo und Kanalidentität nicht unabhängig geprüft."
+    },
+    {
+      "id": "robert-teske-telegram-2025-08-06",
+      "page_refs": [
+        64
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "290",
+          "viewer_page": 64
+        }
+      ],
+      "actors": [
+        {
+          "id": "robert-teske",
+          "kind": "person",
+          "name": "Robert Teske",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration-wohnraum",
+          "label": "Remigration und Wohnraum"
+        }
+      ],
+      "sources": [
+        {
+          "id": "robert-teske-telegram-2025-08-06",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "robert-teske",
+          "title": "Telegram-Beitrag von Robert Teske vom 06.08.2025 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-06",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-08-06",
+      "occurred_end": "2025-08-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration schafft Wohnraum.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz Robert Teske in einem Telegram-Beitrag vom 06.08.2025 zu (Materialsammlung 21.05.2026, Beleg Nr. 290).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Wortlaut und unmittelbar folgende Belegzeile auf Bildseite 64 geprüft. 06.08.2025 ist laut Schriftsatz Beitragsdatum, kein Abrufdatum genannt. Originaler Telegram-Beitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "fabian-kueble-x-2025-12-28",
+      "page_refs": [
+        66
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "126",
+          "viewer_page": 66
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fabian-kueble-x-2025-12-28",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet über Gesetzesänderungen und Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-28",
+          "accessed_on": "2026-04-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-12-28",
+      "occurred_end": "2025-12-28",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deshalb werden wir das Recht ja ändern. Dann wird die millionenfache Remigration wunderbar.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Äußerung zu Gesetzesänderungen Fabian Küble in einem Tweet vom 28.12.2025 zu (Materialsammlung 21.05.2026, Beleg Nr. 126).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Einleitung, Wortlaut und zugehöriger Beleg 126 auf Bildseite 66 geprüft; der vorangehende Absatz bezieht sich auf Gottschalk, nicht auf den zitierten Tweet. Originaltweet nicht unabhängig geprüft."
     }
   ]
 }
