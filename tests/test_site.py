@@ -34,7 +34,8 @@ class SiteTests(unittest.TestCase):
                       'stat-pages-anchor-reviewed', 'stat-pages-with-evidence', 'stat-pages-complete',
                       'stat-anchors-total', 'stat-anchors-not-indexed', 'stat-anchors-indexed',
                       'stat-anchors-reviewed', 'stat-anchors-pending', 'stat-anchors-promoted',
-                      'stat-anchors-citation', 'stat-anchors-open', 'stat-evidence-total'):
+                      'stat-anchors-citation', 'stat-anchors-open', 'stat-anchors-rejected',
+                      'stat-evidence-total'):
             self.assertIn(f'id="{field}"', html)
             self.assertIn(f"setStat('{field}'", js)
         self.assertIn('SELECT COUNT(*) AS n FROM page_progress WHERE ocr_anchor_count > 0', js)

@@ -585,6 +585,740 @@
           "reason": "Der einleitende Satz beginnt auf Seite 170 und das eingerückte Tweet-Zitat sowie Beleg 100 stehen auf Seite 171; Fraktion publiziert, Tillschneider wird zitiert, nicht als Post-Urheber belegt."
         }
       ]
+    },
+    {
+      "batch_id": "ocr-batch-004",
+      "started_at_utc": "2026-12-15T15:34:51+00:00",
+      "ended_at_utc": "2026-12-15T15:38:52.437300+00:00",
+      "method": "100 disjunkte ausgewählte OCR-Anker in zehn parallelen Zehnerteilen; pro Teil WebP-Einzelprüfungen in Reihenfolge. Unabhängige zweite WebP-Gegenprüfung aller 100 Entscheidungen; Koordinator prüfte Konfliktfälle, korrigierte zehn Evidenzentwürfe, auditierte IDs, Hashes, Zeiten, Schema und alle 40 OCR-only-Warnungen. Keine unabhängige Prüfung von Originalposts oder -videos.",
+      "selection_rule": "Erste 100 eligible OCR-Anker im Ledger nach Ausschluss früherer Entscheidungen und lokaler Entwürfe bereits bei Indexierung; alle Bildhashes gegen Manifest und Inventar geprüft. Keine Zufallsstichprobe.",
+      "parallel_parts": 10,
+      "candidates_inspected": 100,
+      "evidence_promoted": 73,
+      "citation_only": 14,
+      "needs_adjudication": 12,
+      "rejected": 1,
+      "primary_sources_checked": 0,
+      "review_seconds_sum_across_parts": 1297.695946,
+      "part_seconds": [
+        105.779,
+        131.974574,
+        177.852,
+        104.468,
+        129.553,
+        123.803372,
+        127.047,
+        117.158,
+        172.677,
+        107.384
+      ],
+      "parallel_review_wall_interval_seconds": 241.4373,
+      "independent_qc_items": 100,
+      "coordinator_corrections": 10,
+      "ocr_only_warnings_acknowledged": 40,
+      "decisions": [
+        {
+          "candidate_id": "page-172-ref-27-02",
+          "viewer_page": 172,
+          "decision": "citation_only",
+          "elapsed_seconds": 8.022,
+          "reason": "Seite 172 nennt lediglich, dass Gabrielle Mailbeck am 11.09.2025 in einer Instagram-Story den Videobeitrag Kevin Dorows teilte; kein ihr zugeordnetes wörtliches Zitat. Vorheriger Wortlaut und Beleg 36 gehören Dorow, anschließender Podcastabsatz zu einem anderen Beleg."
+        },
+        {
+          "candidate_id": "page-173-ref-133-03",
+          "viewer_page": 173,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 9.026,
+          "reason": "Seite 173 zitiert Höckes X-Beitrag mit „Jugend muss durch Jugend geführt werden“; Nr. 133 ist lediglich Berliner-Zeitung-Bericht zum Beitrag, unmittelbar gefolgt von Tagesschau Nr. 134. Derselbe Berliner-Zeitung-Artikel mit identischer URL wird auf Seite 174 als Nr. 135 wiederholt. Ob ein eigener Höcke-X-Quellensatz oder ein gemeinsamer Pressequellensatz zu erfassen ist, bedarf Abgleichs; keine neue Quelle für Nr. 135 anlegen."
+        },
+        {
+          "candidate_id": "page-174-ref-135-01",
+          "viewer_page": 174,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.035,
+          "reason": "Nr. 135 auf Seite 174 wiederholt denselben Berliner-Zeitung-Artikel und dieselbe URL wie Nr. 133 auf Seite 173; die Zeile stützt den vorausgehenden kommentierenden Absatz, enthält keinen neuen eigenständig zugeschriebenen Artikelwortlaut. Folgendes Dorow-Zitat gehört Nr. 136/137, nicht Nr. 135."
+        },
+        {
+          "candidate_id": "page-175-ref-136-01",
+          "viewer_page": 175,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 17.498,
+          "reason": "Die auf Seite 175 erneut gedruckte Nr. 136 folgt dem Dorow-Zitat auf Seite 174, aber Nr. 137 beschreibt dasselbe Video („Gründung der AfD-Jugendorganisation live aus Gießen!“, AfD TV, 29.11.2025) mit anderem Abrufdatum. Die Originalvideoquelle steht zudem im älteren Entwurf batch-01.review.json/page-102-ref-109-02 unter source-p102-b109 (dort Alexander Claus). Dorow ist der Sprecher der Passage, nicht automatisch Herausgeber oder alleiniger Autor des Videos. Kanonische Quell-ID/Mehrfachfundstelle adjudizieren."
+        },
+        {
+          "candidate_id": "page-176-ref-4-01",
+          "viewer_page": 176,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.713,
+          "reason": "Das Redetranskript auf Seite 176 steht unter Björn Höcke und direkt vor Materialsammmlung-Beleg 4 zur Creuzburger Rede. Der Wortlaut ist bildgeprüft; 01.02.2025 ist laut Schriftsatz sowohl Kundgebungs- als auch Videoveröffentlichungsdatum, Originalvideo nicht unabhängig geprüft."
+        },
+        {
+          "candidate_id": "page-177-ref-286-01",
+          "viewer_page": 177,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 11.754,
+          "reason": "Seite 177 enthält zwei verschiedene Quellenzeilen mit derselben Materialsammmlung-Belegnummer 286: zuerst Czuppons Facebook-Eintrag, dann Video der AfD-Fraktion im Thüringer Landtag. Das vorangehende Zitat ist als Höckes Kommentar beschrieben, nicht als eigene Äußerung der Fraktion; zu klären ist die Quelle des konkreten Wortlauts und die doppelte Belegnummer. Video vom 31.07.2025 ist Veröffentlichungsdatum, kein gesichertes Rededatum."
+        },
+        {
+          "candidate_id": "page-178-ref-11-01",
+          "viewer_page": 178,
+          "decision": "citation_only",
+          "elapsed_seconds": 11.252,
+          "reason": "Seite 178 zeigt eine Grafik mit „RESETTLEMENT“ und „Die »Umvolkung«, die man so nicht nennen darf“; Nr. 11 nennt ausdrücklich Thomas Benninghaus als Teiler eines Höcke-Facebook-Eintrags. Die Grafik und anschließende Schriftsatzinterpretation belegen keine eindeutig Benninghaus zuzuschreibende Wortäußerung. Ursprünglicher Grafikautor bleibt offen."
+        },
+        {
+          "candidate_id": "page-179-ref-20-01",
+          "viewer_page": 179,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.875,
+          "reason": "Die Einleitung des Sommerinterviews auf Seite 178 und das Höcke-Zitat mit unmittelbar folgendem Beleg 20 auf Seite 179 sind bildgeprüft. Veröffentlichung 21.08.2025 ist YouTube-Upload; konkreter Interview-/Aufnahmezeitpunkt nicht belegt. Nr. 24 darunter ist ein anderes AUF1-Interview."
+        },
+        {
+          "candidate_id": "page-180-ref-25-01",
+          "viewer_page": 180,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.224,
+          "reason": "Erstentwurf redaktionell korrigiert: Der Arnstädter Redebeitrag beginnt auf Seite 179 und setzt sich auf Seite 180 fort; dort steht Materialsammlung 13.02.2026 Beleg Nr. 25 zum YouTube-Upload vom 05.09.2025 auf dem Kanal AfD-Fraktion im Thüringer Landtag (Abruf 08.09.2025). Der Entwurfswortlaut endet jedoch falsch nach „wollen.“: Im Seitenbild steht „... wollen, denn das steckt hinter dem Begriff transformieren.“ Der Punkt statt Komma verändert die wörtliche Zitatgrenze. Der Folgetext zu Beleg 40 ist eine andere Rede; 05.09.2025 ist zugleich im Einleitungstext als Bürgerdialogdatum angegeben, nicht bloß ein Uploaddatum."
+        },
+        {
+          "candidate_id": "page-181-ref-101-01",
+          "viewer_page": 181,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 10.38,
+          "reason": "Seite 181 führt Höcke nur als zustimmenden Weiterverbreiter eines ausdrücklich Klaus-Rüdiger Mai zugeschriebenen Zitats. Nr. 101 belegt Höckes Facebook-Eintrag, nicht Mais ursprüngliche Publikation oder Höcke als Urheber des zitierten Wortlauts. Für die Zitat- und Quellenidentität ist eine getrennte Erfassung bzw. Entscheidung nötig; OCR „Björn, Höcke“ entspricht der gedruckten inversen Namensform, nicht einem anderen Akteur."
+        },
+        {
+          "candidate_id": "page-184-ref-174-01",
+          "viewer_page": 184,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.165439,
+          "reason": "Höckes längeres Podcast-Zitat beginnt auf S. 183 und endet auf S. 184 unmittelbar vor Beleg 174. Der anschließende Schriftsatzkommentar und die Überschrift Haseloff gehören nicht zum Podcast-Zitat. Kanal ist nicht Sprecher; 29.04.2026 bezeichnet die Videoveröffentlichung, nicht nachgewiesen das Interviewdatum."
+        },
+        {
+          "candidate_id": "page-185-ref-10-01",
+          "viewer_page": 185,
+          "decision": "citation_only",
+          "elapsed_seconds": 11.073786,
+          "reason": "Beleg 10 steht am Anfang von S. 185 direkt nach der Haseloff-Überschrift am Ende von S. 184; dort steht kein zu Beleg 10 gehörendes wörtliches Zitat. Das folgende eingerückte Haseloff-Zitat endet vor Beleg 122 und darf nicht Beleg 10 zugeschrieben werden."
+        },
+        {
+          "candidate_id": "page-186-ref-139-01",
+          "viewer_page": 186,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 15.662853,
+          "reason": "Claus-Zitat (3) beginnt unten auf S. 185 nach Beleg 7 und endet oben auf S. 186 direkt vor Beleg 139. Das folgende Claus-Zitat (4) hat Beleg 140; es ist keine Fortsetzung von 139. Der Tweet ist Claus zugeschrieben, nicht dem erwähnten Statistischen Bundesamt."
+        },
+        {
+          "candidate_id": "page-187-ref-13-01",
+          "viewer_page": 187,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.491893,
+          "reason": "Der Schriftsatz bezeichnet den Text ausdrücklich als Auszug aus Höckes Originalbeitrag vom Vortag, den Braga am 07.07.2025 retweetete. Beleg 13 dokumentiert Bragas Retweet; Höcke ist Urheber des zitierten Wortlauts und Braga Weiterverbreiter, nicht umgekehrt. Der folgende Braga-Retweet (2) hat Beleg 46."
+        },
+        {
+          "candidate_id": "page-188-ref-125-01",
+          "viewer_page": 188,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.924022,
+          "reason": "Die Belegzeile zu Mailbecks Instagram-Story steht oben auf S. 188. S. 187 sagt lediglich, sie habe denselben Text wie Bragas voriger Retweet (Beleg 46) verbreitet; der abgedruckte englische Text und die Übersetzung sind bereits dem vorigen Retweet zugeordnet. Kein eigenständiger, der Story eindeutig zugewiesener Wortlaut wird als neue Fundstelle extrahiert."
+        },
+        {
+          "candidate_id": "page-191-ref-141-03",
+          "viewer_page": 191,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.508697,
+          "reason": "Unter Adam Balten (2) wird der Tweet vom 01.02.2026 nur sinngemäß als Bekenntnis zum Vorwurf eines geplanten Bevölkerungsaustauschs beschrieben, ohne wörtliches Tweet-Zitat. Die Zitate unter (3) und (4) gehören den Belegen 142 und 785; Beleg 141 darf sie nicht erhalten."
+        },
+        {
+          "candidate_id": "page-192-ref-650-01",
+          "viewer_page": 192,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.412685,
+          "reason": "Bamberger wird am Ende von S. 191 als Sprecher eingeführt; sein eingerücktes Facebook-Zitat läuft auf S. 192 weiter und endet unmittelbar vor Beleg 650. Die anschließende Auslegung durch den Schriftsatz und Baum-Abschnitt sind nicht Teil dieses Belegs."
+        },
+        {
+          "candidate_id": "page-194-ref-43-01",
+          "viewer_page": 194,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 20.285017,
+          "reason": "Baum-Zitat (2) beginnt unten auf S. 193, setzt sich oben auf S. 194 fort und endet unmittelbar vor Beleg 43. Das vorherige Interview hat Beleg 20 und das spätere Zitat (3) einen anderen Beleg. Beleg 43 nennt Telegram-Beiträge im Plural; der einzelne zitierte Satz wird nicht auf einen separat identifizierten Beitrag aufgeteilt."
+        },
+        {
+          "candidate_id": "page-195-ref-33-01",
+          "viewer_page": 195,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.831185,
+          "reason": "Die Baum-Passage (3) beginnt auf S. 194 mit einer Darstellung des Vorfalls; oben auf S. 195 folgt ein ausdrücklich als weitere Bemerkung eingerücktes Zitat, direkt danach Beleg 33. Der anschließende Kommentar und das Interview (4) mit Beleg 36 gehören nicht zu 33. Iris Stalzer wird im Post erwähnt, ist nicht dessen Urheberin."
+        },
+        {
+          "candidate_id": "page-196-ref-141-01",
+          "viewer_page": 196,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.618997,
+          "reason": "Baums Telegram-Passage (6) beginnt unten auf S. 195 und endet oben auf S. 196 vor Belegkonvolut 141. Der danach neu beginnende Benninghaus-Abschnitt hat andere Belege. 06.07.2026 ist das angegebene Beitragsdatum, kein unabhängig bewiesenes Ereignisdatum."
+        },
+        {
+          "candidate_id": "page-197-ref-35-01",
+          "viewer_page": 197,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 26.821,
+          "reason": "Bessin-Zitat beginnt auf S. 196 und läuft auf S. 197 in die direkt folgende Belegzeile 35. Berndts Beleg 34 zu einer anderen Vetschauer Rede ist keine identische Originalquelle. Redeereignis 07.07., YouTube-Veröffentlichung 07.07., Abruf 09.07.2025; Kanal ist nicht Sprecherin."
+        },
+        {
+          "candidate_id": "page-198-ref-107-03",
+          "viewer_page": 198,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.854,
+          "reason": "Erstentwurf redaktionell korrigiert: WebP 198 widerlegt die Zitatzuordnung: „Zigeuner fluten unsere deutschen Innenstädte.“ steht unter Boßdorf (1) und gehört zum Videostatement, Materialsammlung 13.02.2026 Beleg 99 (Tweet 16.10.2025, Kanal „IrmhildBoss“), nicht zu Beleg 107. Unter (2) unmittelbar vor Materialsammlung 21.05.2026 Beleg 107 (XProfil vom und abgerufen am 03.11.2025) steht stattdessen „Stoppt den menschengemachten Bevölkerungswandel“. Das Profildatum ist kein nachgewiesenes Veröffentlichungsdatum des Slogans. Der bestehende Entwurf mit Beleg 107 darf nur mit korrigiertem Zitat veröffentlicht werden; Originalprofil nicht unabhängig geprüft."
+        },
+        {
+          "candidate_id": "page-199-ref-24-01",
+          "viewer_page": 199,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.887,
+          "reason": "Abschnitt Cotta (1) enthält ein direkt vor Beleg 24 abgedrucktes Facebook-Zitat; (2) ist gesonderter Beleg 89. Zahlen sind Wortlaut des zitierten Beitrags, nicht eigenständig bestätigt."
+        },
+        {
+          "candidate_id": "page-200-ref-78-01",
+          "viewer_page": 200,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 14.312,
+          "reason": "Czuppon teilte laut Text einen Beitrag des Deutschland-Kuriers mit einem Zitat des Moderators Tucker Carlson. Beleg 78 dokumentiert Czuppons Facebook-Eintrag, nicht ohne Weiteres Carlsons Originalwortlaut oder Urheberschaft Czuppons. Quellen-/Zitatzuordnung vor Schema-v2-Eintrag klären."
+        },
+        {
+          "candidate_id": "page-201-ref-2-02",
+          "viewer_page": 201,
+          "decision": "reject",
+          "elapsed_seconds": 25.239,
+          "reason": "Auf tatsächlicher Bildseite 201 steht nach Zitat (3) Beleg Nr. 33 (Dierkes, Tweet 04.07.2025), nicht Beleg 2; OCR hat die 33 falsch bzw. zerlegt erkannt. Daneben Beleg 3 zum Facebook-Share und auf Nachbarseite 202 Beleg 25. Kein Beleg 2 an diesem Anker."
+        },
+        {
+          "candidate_id": "page-202-ref-138-02",
+          "viewer_page": 202,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.816,
+          "reason": "Abschnitt Dierkes (5) zitiert seinen Tweet unmittelbar vor Beleg 138; Beleg 25 oben betrifft einen anderen Retweet, Beleg 155 danach ein weiteres Zitat."
+        },
+        {
+          "candidate_id": "page-203-ref-143-01",
+          "viewer_page": 203,
+          "decision": "citation_only",
+          "elapsed_seconds": 15.672,
+          "reason": "Abschnitt (8) paraphrasiert Dierkes’ Unterzeichnung und Werbung für „Save Europe Act“, ohne einen abgegrenzten wörtlichen Tweet- oder Charta-Auszug. Beleg 143 nennt zwei unterschiedliche Quellen; die Charta-Website ist bereits als source save-europe-act-website in data/evidence.json zu Beleg 25 erfasst, hier keine neue Quelle erfinden."
+        },
+        {
+          "candidate_id": "page-204-ref-96-02",
+          "viewer_page": 204,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 14.156,
+          "reason": "Frömming teilte laut Schriftsatz einen Beitrag von tichyseinblick.de mit Aussage „Die Regierung will sich ein neues Volk schaffen; das alte stört nur noch...“. Beleg 96 nennt Frömmings Tweet, doch der Wortlaut könnte zum geteilten Beitrag gehören; Urheber-/Quellenidentität für Schema-v2 nicht eindeutig."
+        },
+        {
+          "candidate_id": "page-205-ref-144-01",
+          "viewer_page": 205,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 13.919,
+          "reason": "Der Wortlaut steht unmittelbar vor Beleg 144 und wird Goßner zugeschrieben, aber Fließtext nennt Facebook, während Belegzeile „Tweet“ nennt. Plattform-/Originalquelle widersprüchlich; nicht willkürlich eine festlegen."
+        },
+        {
+          "candidate_id": "page-206-ref-134-02",
+          "viewer_page": 206,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.176,
+          "reason": "Redezitat auf S. 206 stammt laut Überschrift und Fließtext von Matthias Helferich beim Gründungskongress am 17.01.2026. Beleg 134 benennt dagegen Philipp Ueberfelds Videobeitrag im Tweet vom 18.01.2026 und Kanal „Philipp468915“; Ueberfeld ist nicht Redner."
+        },
+        {
+          "candidate_id": "page-208-ref-114-01",
+          "viewer_page": 208,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 29.61,
+          "reason": "Das Bild auf S. 207 nennt Anabel Schunke als Sprecherin des von Kelch zustimmend auf Facebook geteilten Videos; Beleg 114 auf S. 208 nennt Kelch als Eintragenden, nicht als Sprecher. Zitat und Beleggrenze sind bildgeprüft, Originalquelle nicht unabhängig geprüft."
+        },
+        {
+          "candidate_id": "page-209-ref-28-02",
+          "viewer_page": 209,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 9.735,
+          "reason": "Das Bild zeigt ein einziges König-Zitat, darunter aber zwei Beleg-28-Zeilen für Facebook-Einträge vom 03.05.2024 und 21.05.2024. Nicht eindeutig, welcher Einzelpost welchen Wortlaut trägt; keine separate Quellenidentität für den 21.05. erfinden."
+        },
+        {
+          "candidate_id": "page-210-ref-28-02",
+          "viewer_page": 210,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.493,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-211-ref-13-03",
+          "viewer_page": 211,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.191,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-212-ref-103-01",
+          "viewer_page": 212,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.422,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-213-ref-30-01",
+          "viewer_page": 213,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.44,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-214-ref-59-01",
+          "viewer_page": 214,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.739,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-215-ref-339-03",
+          "viewer_page": 215,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.574,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-216-ref-22-02",
+          "viewer_page": 216,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.216,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-217-ref-39-01",
+          "viewer_page": 217,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.048,
+          "reason": "Bildgeprüfter Wortlaut und zugehörige Belegzeile sind eindeutig abgegrenzt; nur Zuschreibung im Schriftsatz, keine unabhängige Originalquellenprüfung."
+        },
+        {
+          "candidate_id": "page-218-ref-128-01",
+          "viewer_page": 218,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.581,
+          "reason": "Unter Tobias Teich (1) steht unmittelbar das kurze Zitat; die anschließende Belegzeile 128 bezeichnet seinen Tweet vom 29.12.2025. Beleg 137 beginnt erst nach dem gesonderten Absatz (2). Bildgleichheit mit Worklist und OCR-Inventar geprüft; keine Originalpostprüfung."
+        },
+        {
+          "candidate_id": "page-219-ref-360-01",
+          "viewer_page": 219,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.516,
+          "reason": "Die Passage (5) und ihr angeführter Satz stehen am Ende von S. 218; S. 219 zeigt den dazugehörigen Tweet-Screenshot direkt vor Beleg 360. Der folgende Facebook-Beleg 763 gehört zu Absatz (6), nicht zu diesem Tweet. Der Filmvergleich ist Kontext des Schriftsatzes, nicht als weitere unabhängige Quelle erfasst."
+        },
+        {
+          "candidate_id": "page-220-ref-146-01",
+          "viewer_page": 220,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.113,
+          "reason": "Absatz (7) führt ausdrücklich Teichs Kommentar vom 26.05.2026 zu Bärbel Bas an; das darunter stehende Zitat wird durch Belegkonvolut Nr. 146 abgeschlossen. Die vorherigen Factchecking-Verweise gehören zum vorigen Absatz."
+        },
+        {
+          "candidate_id": "page-221-ref-32-01",
+          "viewer_page": 221,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 11.596,
+          "reason": "Auf S. 221 steht das Zitat unmittelbar vor Beleg 32, der aber ausdrücklich einen Retweet eines Tweets vom 27.06.2025 nennt. Der ursprüngliche Textautor ist aus der Zeile nicht ersichtlich; Thorsten Weiß ist Retweeter, nicht belegter Verfasser des Wortlauts. Auch die Abgrenzung zum vorangehenden Retweet von René Aust auf S. 220 (Beleg 25) darf nicht verwischt werden. Keine eindeutige kanonische Originalquellen-/Urheberzuordnung für ein schema-v2-Entry."
+        },
+        {
+          "candidate_id": "page-222-ref-337-02",
+          "viewer_page": 222,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.199,
+          "reason": "Absatz (3) schreibt den Satz Wirth zu; der eingerückte Wortlaut steht unmittelbar vor Beleg 337. Die umliegenden Belege 684 und 344 sind getrennte Facebook-Posts."
+        },
+        {
+          "candidate_id": "page-223-ref-65-01",
+          "viewer_page": 223,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 20.459,
+          "reason": "Abschnitt 46 nennt ausdrücklich Zerbins Facebook-Eintrag vom 11.06.2025; sein eingerücktes Zitat folgt und wird von Beleg 65 abgeschlossen. Das Bundestagszitat oberhalb gehört zu Christian Zaum und einer anderen Quelle."
+        },
+        {
+          "candidate_id": "page-225-ref-123-02",
+          "viewer_page": 225,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.139,
+          "reason": "Unter AfD-Kreisverband Anhalt-Bitterfeld wird Marvin Jobs als Schreiber der Instagram-Story genannt; englisches Originalzitat und als solche gekennzeichnete deutsche Übersetzung stehen vor Beleg 123. Belege 4, 8 und 5 sind separate Einträge anderer Akteure. Nur das englische Original als quote erfasst."
+        },
+        {
+          "candidate_id": "page-226-ref-10-02",
+          "viewer_page": 226,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.442,
+          "reason": "Das mit (3) bezeichnete Zitat wird unmittelbar von Beleg 10 für einen Tweet der AfD Berlin-Mitte am 18.05.2023 abgeschlossen; Beleg 6 darüber und die folgenden Gruppenbelege beziehen sich auf andere Aussagen. ‚Deutsche‘ sind Gegenstand der Äußerung, keine zusätzliche Sprecherrolle."
+        },
+        {
+          "candidate_id": "page-227-ref-164-02",
+          "viewer_page": 227,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.913,
+          "reason": "Absatz (2) enthält einen Dialog: zwei ausdrücklich Küble zugeordnete Aussagen und dazwischen ein gesondert gekennzeichneter Nutzerkommentar. Beleg 164 folgt auf den Dialog; als quote ist ausschließlich die eindeutig Küble zugeordnete abschließende Antwort übernommen, nicht der Nutzerkommentar. Beleg 139 darüber ist ein anderer Tweet vom 31.01.2026."
+        },
+        {
+          "candidate_id": "page-228-ref-171-01",
+          "viewer_page": 228,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.595,
+          "reason": "Der Ortsverband kündigt laut Absatz 10 einen Vortrag Martin Sellners an; der Werbetext steht unmittelbar vor Facebook-Beleg 171. Bild und Beleg nennen ‚Ettlingen‘ (nicht OCR-‚Eitlingen‘). Sellner ist Vortragsthema, nicht Urheber des Facebook-Zitats. Der vorangehende GD-Like-Absatz und Beleg 92 danach sind andere Vorgänge."
+        },
+        {
+          "candidate_id": "page-229-ref-21-01",
+          "viewer_page": 229,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.071517,
+          "reason": "Beleg 21 gehört zum am 31.01.2024 geteilten Roger-Beckamp-Eintrag mit Collage, nicht zum späteren Zitat „Wir werden ausgetauscht“ (Beleg 53). Im Schriftsatz steht hier keine eindeutig als wortgetreuer Facebook-Post zuordenbare Textpassage; Collage enthält Fremdmaterial und verschiedene Sprecher. Keine neue strukturierte Zitatquelle."
+        },
+        {
+          "candidate_id": "page-230-ref-12-02",
+          "viewer_page": 230,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.283671,
+          "reason": "Das abgesetzte wörtliche Zitat unter Absatz (2) steht unmittelbar über Beleg 12; nicht mit Beleg 2 zum Heimatkurier-Video verwechselt. AfD Hannover-Stadt als zugeschriebener Facebook-Urheber; 31.05.2023 Veröffentlichungs-, 24.06.2025 Abrufdatum."
+        },
+        {
+          "candidate_id": "page-231-ref-61-03",
+          "viewer_page": 231,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.669477,
+          "reason": "Erstentwurf redaktionell korrigiert: Bildseite 231 benennt Gordon Stotz als Facebook-Verfasser und zeigt genau den gewählten Absatz mit „3,5-mal“ direkt über Materialsammlung 21.05.2026 Beleg 61 (Post 17.05.2025, Abruf 27.08.2025). Der frühere Retweet Bartesch/Sellner ist Beleg 62. Im Bild stehen beim eingebetteten Wort Deutsche jedoch einfache deutsche Anführungen ‚Deutsche‘, während der Entwurf doppelte „Deutsche“ setzt; page_refs [231] und eigenständige Quelle sind richtig."
+        },
+        {
+          "candidate_id": "page-232-ref-58-01",
+          "viewer_page": 232,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.086491,
+          "reason": "Erstentwurf redaktionell korrigiert: Auf Bildseite 232 ist der Absatz „Das Tabu geht in Deutschland so weit, daß ... Austausch des Souveräns des Grundgesetzes.“ Teil des vom AfD-Kreisverband Herne laut eigener Aussage von Björn Höcke übernommenen Textbeitrags. Die darunter gesondert bezeichnete RESETTLEMENT-Bildgrafik gehört zum selben Facebook-Post; Beleg 58 (Materialsammlung 21.05.2026, 27.04.2025, Abruf 16.12.2025) steht nach beidem. Der Entwurf ersetzt die einfachen inneren Anführungen bei ‚Umvolkung‘ und ‚Verfassungsfeindlichkeit‘ durch doppelte und lässt den bildsichtbaren Schlusspunkt weg. Herausgeber Herne und Höcke nur als zugeschriebener Textautor bleiben korrekt."
+        },
+        {
+          "candidate_id": "page-233-ref-147-01",
+          "viewer_page": 233,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.224856,
+          "reason": "Erstentwurf redaktionell korrigiert: Bildseite 233 sagt ausdrücklich, Silvio Große habe am 14.02.2026 ein Sharepic mit einem amerikanischen Ureinwohner geteilt; das ausgewählte Zitat steht unmittelbar darüber bzw. vor Materialsammlung 21.05.2026 Beleg 147 (Große: Facebook-Eintrag, Abruf 23.02.2026) und ist wortgetreu. Das Bild belegt sein Teilen/Publizieren, aber nicht, dass er den Text des Sharepics selbst verfasste. Rolle attributed_author ist daher zu stark; Seite 234 beginnt schon den Michalzik-Retweet, keine weitere Belegseite nötig."
+        },
+        {
+          "candidate_id": "page-234-ref-34-01",
+          "viewer_page": 234,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 15.035137,
+          "reason": "Erstentwurf redaktionell korrigiert: Bildseite 234 schreibt den Satz Sellner zu und beschreibt Michalziks Repost; Beleg 34 gehört zur Materialsammlung 13.02.2026, nennt den Retweet eines Tweets vom 13.10.2025 und einen Abruf am 13.10.2025. Der eigene Michalzik-Tweet darunter ist Beleg 66 der anderen Sammlung 21.05.2026. Das Datum des Originaltweets und das Abrufdatum belegen nicht, wann Michalzik repostete: Für die als Retweet modellierte Quelle und das Repost-Ereignis sind published_on/occurred_start/occurred_end nicht als 13.10.2025 gesichert. Außerdem zeigt das Bild innere einfache Anführungen ‚Vielfalt‘, nicht doppelte. page_refs [234] und getrennte Quellenidentität sind richtig."
+        },
+        {
+          "candidate_id": "page-235-ref-115-03",
+          "viewer_page": 235,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.012365,
+          "reason": "Wörtliches Paderborn-Zitat auf Seite 235 unmittelbar über Beleg 115; Beleg 42 darüber stammt aus anderem, geteiltem Tucker-Carlson-Interview. 10.11.2025 Post- und 17.12.2025 Abrufdatum."
+        },
+        {
+          "candidate_id": "page-236-ref-15-02",
+          "viewer_page": 236,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.943522,
+          "reason": "Absatz (3) auf Seite 236 ist ein eigenes Facebook-Zitat des Kreisverbands Wolfsburg zu Beleg 15; Beleg 7 darüber gehört zu einem anderen Post vom 25.04.2023. 20.08.2023 als Postdatum, kein Abrufdatum in der Belegzeile."
+        },
+        {
+          "candidate_id": "page-237-ref-16-01",
+          "viewer_page": 237,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.479415,
+          "reason": "Absatz (5) auf Seite 237 und Beleg 16 bilden eine eindeutige eigene Zitateinheit; Beleg 17 darunter betrifft einen anderen Facebook-Post vom 06.11.2023. Gleicher Akteur wie Beleg 15, aber anderes Veröffentlichungsdatum und anderer Text, keine identische Originalquelle."
+        },
+        {
+          "candidate_id": "page-238-ref-26-01",
+          "viewer_page": 238,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.996921,
+          "reason": "Absatz (7) auf Seite 238: AfD-Kreisverband Wolfsburg schrieb zu einem Beitrag René Springers; Springer ist Anlass des Kommentars, nicht Urheber des zitierten Wolfsburger Texts. Beleg 26 direkt darunter, Beleg 31 gehört zu Absatz (8). 20.03.2024 Postdatum, kein Abrufdatum genannt."
+        },
+        {
+          "candidate_id": "page-239-ref-112-03",
+          "viewer_page": 239,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 15.743,
+          "reason": "Auf Seite 239 steht in Ziffer (13) die isolierte Wendung „gewollter Bevölkerungsaustausch“ unmittelbar vor Beleg 112. AfD Wolfsburg ist als Facebook-Account bezeichnet; keine unabhängige Postprüfung. Der lange Facebook-Auszug darüber gehört Ziffer (12) und Beleg 50, nicht 112."
+        },
+        {
+          "candidate_id": "page-242-ref-147-01",
+          "viewer_page": 242,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 15.337,
+          "reason": "Das auf Seite 241 beginnende, Märkl ausdrücklich zugeordnete Videobotschaft-Zitat läuft über Seite 242 bis unmittelbar vor Beleg 147. Beleg 146/gerichtliche Ausführungen davor sind getrennt. Abrufdatum ist nicht Video-/Rededatum."
+        },
+        {
+          "candidate_id": "page-243-ref-148-01",
+          "viewer_page": 243,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.378,
+          "reason": "Beleg 148 ist eine Hessenschau-Meldung vom 29.11.2025 für den vorherigen paraphrasierenden Absatz zu Hohms Äußerung; daneben Beleg 149 für denselben Hessenschau-Beitrag als Transkript. Die Wendung „millionenfache Remigration“ wird als GD/JA-Forderung eingeführt; kein eindeutig diesem Beleg allein zugeordnetes wörtliches Hohm-Zitat."
+        },
+        {
+          "candidate_id": "page-244-ref-151-02",
+          "viewer_page": 244,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.972,
+          "reason": "Seite 244 ordnet die zitierten Wendungen ausdrücklich Luca Hofrath zu; unmittelbar danach Beleg 151 für WDR vom 17.01.2026. WDR ist berichtendes Medium, nicht Sprecher. Beleg 170 über Heinz steht davor."
+        },
+        {
+          "candidate_id": "page-245-ref-146-02",
+          "viewer_page": 245,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 12.073,
+          "reason": "Seite 245 enthält Hohms Rede vom 13.02.2026, YouTube hessencam vom 26.02.2026, Beleg 146. Dieselbe Originalquelle und sogar die Wendung „die ethnokulturelle Identität unseres Volkes erhalten wird“ sind bereits im öffentlichen Eintrag jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger für Beleg 146 auf Seite 57 erfasst. Kein zusätzlicher Eintrag ohne Dubletten-/Seitenreferenzentscheidung."
+        },
+        {
+          "candidate_id": "page-246-ref-153-01",
+          "viewer_page": 246,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.059,
+          "reason": "Erstentwurf redaktionell korrigiert: Fehlzuordnung auf Bildseite 246: Das beantragte Zitat „Deutschland muss das Land der Deutschen bleiben“ steht NICHT im Instagram-Video-Block (3) vor Beleg 153, sondern erst im folgenden Block (4) über Hohms Äußerung auf dem zweiten GD-Bundeskongress mit FAZ-Zitation vom 31.08.2026. Im zu Belegkonvolut 27.11.2026, Beleg 153 (Generation Deutschland/Jean-Pascal Hohm, Instagram-Eintrag 24.04.2026, Abruf 28.04.2026) gehörenden Block steht stattdessen „ob Deutschland als Land und Heimat der Deutschen erhalten bleibt“. Die Quelle und Sprecherzuordnung des Instagram-Blocks sind sonst plausibel; der konkrete veröffentlichbare Ausschnitt muss ersetzt und die Notiz berichtigt werden. Postdatum ist nicht Aufnahmedatum."
+        },
+        {
+          "candidate_id": "page-247-ref-154-01",
+          "viewer_page": 247,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 11.726,
+          "reason": "Das Behr-Zitat beginnt bereits unten auf Seite 246 und endet vor Beleg 154 oben auf Seite 247. Der Schriftsatz sagt ausdrücklich, Behr habe einen Facebook-Eintrag Martin Renners kommentiert; Beleg 154 benennt aber Renners Facebook-Eintrag, nicht einen eindeutig identifizierten eigenständigen Behr-Kommentar. Renner darf nicht als Sprecher des Behr-Zitats ausgegeben werden; Quellen-/Kommentaridentität klären."
+        },
+        {
+          "candidate_id": "page-248-ref-157-01",
+          "viewer_page": 248,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 13.613,
+          "reason": "Das Zitat beginnt unten auf Seite 247 in der Patrick-Heinz-Rubrik und endet oben auf Seite 248 direkt vor Beleg 157. Als Beleg ist ein Telegram-Beitrag der Jungen Alternative Nordrhein-Westfalen vom 06.04.2024 genannt, ohne explizite Identifikation von Heinz als Verfasser dieses Posts oder Sprecher des dortigen Wortlauts. Zitatrolle und Originalquelle nicht sicher gleichsetzen."
+        },
+        {
+          "candidate_id": "page-249-ref-160-01",
+          "viewer_page": 249,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.758,
+          "reason": "Das auf Seite 248 eingeleitete Interview mit Patrick Heinz im Deutschland Kurier vom 04.12.2025 läuft auf Seite 249 bis unmittelbar vor Beleg 160. Die Sprecherrolle Heinz und der YouTube-Kanal als Publikationsort sind unterscheidbar; Beleg 161 betrifft eine andere Aussage."
+        },
+        {
+          "candidate_id": "page-250-ref-163-01",
+          "viewer_page": 250,
+          "decision": "citation_only",
+          "elapsed_seconds": 15.388,
+          "reason": "Die Darstellung beginnt unten auf Seite 249 und läuft auf Seite 250 bis Beleg 163: Goes teilte laut Schriftsatz unkommentiert einen Instagram-Beitrag des Magazins Krautzone. „Überfremdung nimmt weiter Fahrt auf“ ist Titel des fremden Posts; keine eigene zitierte Goes-Aussage. Das Datum 27.04.2026 betrifft ihre Story, 19.04.2026 den geteilten Magazinpost."
+        },
+        {
+          "candidate_id": "page-251-ref-165-01",
+          "viewer_page": 251,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.14,
+          "reason": "Zitat und Einleitung der Bewerbungsrede stehen auf Bildseite 250, Beleg 165 unmittelbar anschließend auf 251. Julia Gehrckens ist Sprecherin; AfD TV ist der veröffentlichende YouTube-Kanal. Datum 29.11.2025 ist laut Beleg Veröffentlichung, 01.12.2025 Abruf, 27.11.2026 Konvolutdatum. Dieselbe bezeichnete AfD-TV-Liveübertragung ist bereits als Quelle source-p249-b162 erfasst; keine neue Originalquelle gezählt."
+        },
+        {
+          "candidate_id": "page-252-ref-168-01",
+          "viewer_page": 252,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.641,
+          "reason": "Der letzte Absatz auf Seite 251 nennt Cedric Krippner und zeigt sein Zitat; Beleg 168 steht unmittelbar zu Beginn von Seite 252. Beleg 169 betrifft danach Rahman, nicht Krippner. Gleiches bezeichnetes AfD-TV-Livevideo wie frühere Quelle source-p249-b162; Veröffentlichung und Abruf getrennt."
+        },
+        {
+          "candidate_id": "page-253-ref-171-01",
+          "viewer_page": 253,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.015,
+          "reason": "Auf Seite 253 steht Straufs Bewerbungsrede mit dem Wortlaut unmittelbar vor Beleg 171; Beleg 170 betrifft den Tweet-Austausch auf Seite 252, 172 das folgende Interview. Derselbe benannte AfD-TV-Livestream wie bei Beleg 162/165/168, nicht das ältere X-Video source-p056-b104."
+        },
+        {
+          "candidate_id": "page-254-ref-173-01",
+          "viewer_page": 254,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.526,
+          "reason": "Seite 254 ordnet das Zitat ausdrücklich Strauf in einem Gespräch mit Simon Thiele zu; unmittelbar nach der Zitatpassage folgt Nr. 173 mit dem YouTube-Kanal Nach Vorn‘. Nr. 172 auf Seite 253 betrifft dagegen das andere Interview mit Gabrielle Mailbeck. Simon Thiele wird nicht zum Sprecher des gewählten Zitats gemacht."
+        },
+        {
+          "candidate_id": "page-255-ref-174-01",
+          "viewer_page": 255,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.706,
+          "reason": "Erstentwurf redaktionell korrigiert: Das ausgewählte wörtliche Satzende „Zentrale Forderung, und das eben zu verhindern, ist Remigration.“ und Beleg 174 stehen beide auf Seite 255; Seite 254 enthält nur den vorigen Abschnitt (4), weder dieses Zitat noch Beleg 174. Abschnitt (5) setzt die Strauf-Darstellung fort. Beleg 174 nennt Nach Vorn‘, den Titel „Zwischen Bewegung und Partei: Generation Deutschland im Gespräch“, Veröffentlichung 23.02.2026 und Abruf 24.02.2026 im Konvolut vom 27.11.2026; Beleg 191 auf Seite 265 weist denselben Titel/Kanal und dieselben Daten für einen anderen Sprecher aus, während Beleg 190 ein anderes Interview bezeichnet. Originalvideo nicht geprüft."
+        },
+        {
+          "candidate_id": "page-257-ref-175-01",
+          "viewer_page": 257,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.019,
+          "reason": "Erstentwurf redaktionell korrigiert: Auf Seite 257 steht die konkrete zitierte Phrase „Wir werden zur Minderheit im eigenen Land.“ im fortgesetzten Strauf-Gespräch; darunter folgt Beleg 175 zum REALTALK-MEDIA-YouTube-Video „AfD Jugend vs. BSW Jugend – Das politische Duell, das viele verhindern wollten“ (Veröffentlichung 15.05.2026, Abruf 18.05.2026) im Konvolut vom 27.11.2026. Seiten 255–256 enthalten Beginn und andere Teile des langen Zitats und belegen den Strauf-Kontext, aber nicht die gewählte Phrase oder den Beleg. 176 und 177 betreffen andere Quellen. Deshalb das audit-rote page_refs [255,256,257] auf [257] reduzieren; REALTALK MEDIA ist Kanal, nicht Sprecher. Originalvideo nicht geprüft."
+        },
+        {
+          "candidate_id": "page-258-ref-178-01",
+          "viewer_page": 258,
+          "decision": "citation_only",
+          "elapsed_seconds": 13.576,
+          "reason": "Auf Seite 258 steht nur die Belegzeile „Aline Pabst: Tweet vom 12.10.2026, abgerufen am 13.10.2026“. Davor auf 257 endet die Darstellung zu Strauf und Beleg 177; der zugehörige Tweetwortlaut ist im geprüften Bild nicht abgedruckt. Der folgende Absatz zu Straufs Kritik macht Pabst nicht zur Sprecherin eines Zitats. 12.10. ist Tweetdatum, 13.10. Abruf."
+        },
+        {
+          "candidate_id": "page-259-ref-180-01",
+          "viewer_page": 259,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.644,
+          "reason": "Tamms Instagram-Eintrag vom 08.12.2025 wird auf Seite 258 ausdrücklich eingeführt, sein Zitat läuft bis zum Beginn von Seite 259, unmittelbar danach folgt Beleg 180. Beleg 179 gehört Niedermeyer, 181 zu einem weiteren Instagram-Video Tamms vom 15.01.2026. Tamm ist hier zugeschriebener Verfasser des Eintrags; das Datum 08.12.2025 wird im Text und Beleg genannt."
+        },
+        {
+          "candidate_id": "page-260-ref-183-01",
+          "viewer_page": 260,
+          "decision": "citation_only",
+          "elapsed_seconds": 12.554,
+          "reason": "Bildseite 259/260 beschreibt eine Instagram-Story der GD Hessen vom 04.05.2026 und weitere „Gefällt mir“-Markierungen an einem Post von Ben Berndt; am Ende steht die bloße Sammelzeile „Beleg Nr. 183“ ohne Quellenangabe oder eigenständiges, diesem Beleg zurechenbares wörtliches Zitat. Nr. 182 belegt die Story, Nr. 184 die nächste Thormann-Aussage. Das Stichwort „Facebook“ aus dem nachfolgenden Teil darf nicht auf 183 übertragen werden."
+        },
+        {
+          "candidate_id": "page-262-ref-186-01",
+          "viewer_page": 262,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.337,
+          "reason": "Seite 262 zeigt die letzte einer Bildfolge mit Facebook-Abbildungen von Tommy Thormann; direkt darunter steht Nr. 186 „Tommy Thormann: Facebook“. Auf Seite 261 stehen nur weitere Abbildungen. Kein sicher lesbares wörtliches Zitat und kein Veröffentlichungs-/Abrufdatum für Nr. 186; der Satz „Wer Deutscher ist, der weiß das auch.“ gehört erst zu Nr. 187 (GD Niedersachsen), nicht Thormann."
+        },
+        {
+          "candidate_id": "page-263-ref-188-01",
+          "viewer_page": 263,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.683,
+          "reason": "Bild-Screenshot des X-Beitrags von GD Niedersachsen trägt den Satz; Nr. 188 steht unmittelbar darunter. Folgende Kritik ist Schriftsatzbewertung, Nr. 388 gehört bereits GD Nordrhein-Westfalen."
+        },
+        {
+          "candidate_id": "page-264-ref-189-01",
+          "viewer_page": 264,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 20.933,
+          "reason": "Hillesheims Gesprächszitat endet auf Seite 264 vor Nr. 189; die Belegzeile benennt dagegen Sellners Tweet als Verbreitungsquelle. Das folgende lange Zitat läuft auf Seite 265 bis Nr. 190 und ist davon getrennt. Sprecher und Tweet-Urheber nicht gleichsetzen."
+        },
+        {
+          "candidate_id": "page-265-ref-190-01",
+          "viewer_page": 265,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.414,
+          "reason": "Der auf Seite 264 beginnende weitere Hillesheim-Auszug setzt sich oben auf 265 fort und endet vor Nr. 190; erst danach beginnt Benjamin Steiners eigener Abschnitt mit Nr. 191. Nr. 190 benennt das YouTube-Interview."
+        },
+        {
+          "candidate_id": "page-266-ref-130-02",
+          "viewer_page": 266,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 21.397,
+          "reason": "Teucherts eigener Instagram-Text steht zwischen seiner Einführung und Beleg 130; Nr. 143 darüber gehört zum GD-SH-Videobeitrag. Martin Sellner erscheint auf dem Bild, ist nicht Autor des Texts."
+        },
+        {
+          "candidate_id": "page-267-ref-192-01",
+          "viewer_page": 267,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.87,
+          "reason": "Bild zeigt eigenes Instagram-Zitat Lichtenhelds unmittelbar vor Nr. 192; Nr. 193 ist ein zweiter Instagram-Eintrag derselben Person, 194/195 betreffen Engelhardt."
+        },
+        {
+          "candidate_id": "page-268-ref-401-01",
+          "viewer_page": 268,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 18.536,
+          "reason": "Einleitung zu Engelhardts Instagram-Auszug steht am Ende von S. 267 nach Nr. 195; das eigentliche Zitat und Nr. 401 folgen am Anfang S. 268. Der anschließende Abschnitt „Resümee“ ist Schriftsatzwertung."
+        },
+        {
+          "candidate_id": "page-278-ref-82-01",
+          "viewer_page": 278,
+          "decision": "citation_only",
+          "elapsed_seconds": 26.47,
+          "reason": "Nr. 82 belegt auf Seite 278 ausschließlich die Weiterverbreitung am 19.08.2025 eines Beitrags des AfD-Bundesverbands; der davor zitierte Post und die Grafik stammen laut Text vom Bundesverband. Kein eigener Wortlaut der AfD Thüringen; Originalbeitrag und Weiterverbreitung nicht zu einer neuen Originalquelle vermengen. Nr. 82 in einer anderen Sammlung (S. 146) betrifft eine andere Quelle."
+        },
+        {
+          "candidate_id": "page-279-ref-198-02",
+          "viewer_page": 279,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 22.029,
+          "reason": "Der unter (15) stehende AfD-Bundesverbands-Beitrag beginnt nach Beleg 197 und endet mit Nr. 198; (16) darunter gehört Nr. 199."
+        },
+        {
+          "candidate_id": "page-280-ref-199-01",
+          "viewer_page": 280,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.418,
+          "reason": "Der unter (16) auf S. 279 wiedergegebene Text zu Syrern endet erst bei Beleg 199 oben auf S. 280; folgende Abschnitte (17)/(18) sind Belege 200/201."
+        },
+        {
+          "candidate_id": "page-281-ref-202-02",
+          "viewer_page": 281,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 15.927,
+          "reason": "Erstentwurf redaktionell korrigiert: S. 281 enthält unter (19) die AfD-Facebook-Passage vom 25.06.2026 mit Belegkonvolut Nr. 202 (Abruf 12.08.2026); Nr. 201 darüber gehört zum Post vom 20.06., Nr. 203 darunter zum 26.06. Der Entwurfswortlaut hat jedoch nach „Rechtsstaates“ einen langen Gedankenstrich (—), während der vergrößerte WebP-Ausschnitt einen Halbgeviertstrich (–) zeigt. Die vorhandene source-p281-b202 für denselben lokalen Entwurf nicht doppelt zählen."
+        },
+        {
+          "candidate_id": "page-282-ref-205-01",
+          "viewer_page": 282,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.285,
+          "reason": "Zitat und direkt nachfolgender Beleg 205 auf S. 282 eindeutig; Alice Weidel wird als Sprecherin, AfD-Bundesverband als Veröffentlichender bezeichnet. Die folgende Keuter-Fundstelle ist getrennt."
+        },
+        {
+          "candidate_id": "page-284-ref-35-01",
+          "viewer_page": 284,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 18.683,
+          "reason": "S. 283 führt Baumanns Facebook-Videobeitrag (3) ein, S. 284 zeigt dessen Zitat und unmittelbar Beleg 35. Danach beginnt getrennt der Fall (4)/Beleg 81."
+        },
+        {
+          "candidate_id": "page-286-ref-76-01",
+          "viewer_page": 286,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.265,
+          "reason": "S. 286 trennt das vorangehende Plenarprotokoll vom Abschnitt (3). Dort spricht Weidel in einem von Frömming verbreiteten Instagram-Video; Beleg 76 steht direkt nach dem Zitat."
+        },
+        {
+          "candidate_id": "page-289-ref-103-02",
+          "viewer_page": 289,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.194,
+          "reason": "S. 289 Abschnitt Gottschalk (1): Facebook-Video, zitiertes Transkript und unmittelbar anschließender Beleg 103. Die nachfolgende LAG-Passage ist Gutachten-Kommentar."
+        },
+        {
+          "candidate_id": "page-291-ref-804-01",
+          "viewer_page": 291,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.981,
+          "reason": "S. 291 Abschnitt Gottschalk (3) zeigt abgeschlossenes Zitat und unmittelbar Beleg 804; vorausgehende Tatdarstellung und nachfolgender Tritschler-Fall sind getrennt."
+        },
+        {
+          "candidate_id": "page-294-ref-206-02",
+          "viewer_page": 294,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.937,
+          "reason": "S. 294 Abschnitt (6) nennt Sellner ausdrücklich als Tweet-Urheber und Hohloch als Retweeter; Beleg 206 folgt direkt. Das gedruckte Abrufdatum lautet tatsächlich 03.03.3035, nicht 2025; daher kein valides Abrufdatum übernommen."
+        },
+        {
+          "candidate_id": "page-296-ref-400-01",
+          "viewer_page": 296,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.033,
+          "reason": "Zitat (9) beginnt auf S. 295 und endet auf S. 296 unmittelbar vor Beleg 400; der folgende Hohloch-Abschnitt (10) gehört zu Beleg 404. Kanal „Björn Banane“ ist Veröffentlichungsort, nicht Sprecher."
+        },
+        {
+          "candidate_id": "page-297-ref-302-01",
+          "viewer_page": 297,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.565,
+          "reason": "S. 297 Abschnitt Jungbluth (1) ordnet Videowortlaut und einleitende Beschreibung demselben Facebook-Beitrag/Beleg 302 zu; Abschnitt (2) hat den eigenen Beleg 315."
+        },
+        {
+          "candidate_id": "page-299-ref-99-01",
+          "viewer_page": 299,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.254,
+          "reason": "S. 299 Abschnitt Reichardt (5) enthält einen eigenen Tweet und direkt danach Beleg 99; die zwei vorangehenden langen Zitate gehören nicht zu diesem Tweet."
+        },
+        {
+          "candidate_id": "page-303-ref-220-01",
+          "viewer_page": 303,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.187,
+          "reason": "S. 302 Abschnitt (3) nennt Rupp als Retweeter und Enxhi Seli-Zacharias als Tweet-Urheberin; der Zitattext und Beleg 220 folgen auf S. 303. Beleg 299 danach ist ein anderer Vorgang."
+        }
+      ],
+      "caveat": "Gemessene Einzelprüfsekunden ohne zweite Gegenprüfung, Koordination, Konfliktlösung, Build, Veröffentlichung, vollständige Seitenprüfung oder Primärquellenprüfung. Parallele Wallclock ist nicht summierter Aufwand; 14 bloße Belegzeilen und 12 offene Zuordnungen haben kein freigegebenes Zitat. Ein OCR-Anker wegen falscher Belegnummer verworfen. Keine Seite vollständig freigegeben."
     }
   ]
 }

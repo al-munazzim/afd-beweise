@@ -7,9 +7,9 @@ Ein öffentliches, **vorläufiges** Arbeitsprojekt zur Klageerwiderung vom 4. De
 ## Was hier bereits vorliegt
 
 - `data/pages.json`: seitenweise Quell-URLs und SHA-256-Prüfsummen der am 15.12.2026 heruntergeladenen NIUS-Seitenbilder. Der Hash belegt *Dateiidentität*, nicht Echtheit oder Vollständigkeit des zugrunde liegenden Schriftsatzes.
-- `data/afd.sqlite`: öffentlich herunterladbare SQLite-Datenbank mit 682 Seitenreferenzen, **52 am Schriftsatzbild geprüften Fundstellen** und **42 OCR-Verweisankern ohne freigegebenes Zitat**. Das Ledger mit 80 ausgewählten Ankern unterscheidet zehn noch nicht einzeln geprüfte, 24 nur als Belegzeile gesehene, acht offene Zuordnungen und 38 zu Fundstellen beförderte Anker. Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft. Kein OCR-Volltext enthalten.
+- `data/afd.sqlite`: öffentlich herunterladbare SQLite-Datenbank mit 682 Seitenreferenzen, **125 am Schriftsatzbild geprüften Fundstellen** und **68 OCR-Verweisankern ohne freigegebenes Zitat**. Das Ledger mit 180 ausgewählten Ankern unterscheidet zehn noch nicht einzeln geprüfte, 38 nur als Belegzeile gesehene, 20 offene Zuordnungen, 111 zu Fundstellen beförderte und einen wegen falscher OCR-Belegnummer verworfenen Anker. Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft. Kein OCR-Volltext enthalten.
 - `index.html`, `site.js`, `vendor/sql.js/`: statische Seitennavigation, die SQLite im Browser mit sql.js/WASM abfragt; die Bibliothek ist MIT-lizenziert (Lizenz im Vendor-Verzeichnis). Keine Seitenbilder werden hier gehostet.
-- `data/evidence.json` und `data/evidence.schema.json`: versionierte Struktur für 52 Fundstellen mit getrennten Akteuren, Quellen, Provenienz und Belegverweisen. `reviewed` bestätigt nur den Abgleich am Schriftsatzbild, nicht die Primärquelle.
+- `data/evidence.json` und `data/evidence.schema.json`: versionierte Struktur für 125 Fundstellen mit getrennten Akteuren, Quellen, Provenienz und Belegverweisen. `reviewed` bestätigt nur den Abgleich am Schriftsatzbild, nicht die Primärquelle.
 - `scripts/download_report.py`: lädt 682 WebP-Seitenbilder mit Wiederaufnahme/Validierung und erzeugt daraus eine **bildbasierte Rekonstruktion** als PDF (nicht das Original-PDF).
 - `scripts/ocr_report.py`: führt lokales Tesseract-OCR (`deu+eng`) je Bildseite aus; schreibt seitenweise TXT-Dateien, einen Volltext mit Seitenmarkern und eine Zeichenzahl-Kontrolle.
 - `scripts/extract_candidates.py`: findet OCR-Belegverweise mit Seitenanker, Bild-Hash und Kontext; schreibt **nur lokal** `local/candidates.jsonl` und macht daraus keine Behauptungen.
@@ -18,7 +18,7 @@ Ein öffentliches, **vorläufiges** Arbeitsprojekt zur Klageerwiderung vom 4. De
 - `scripts/build_manifest.py`: reproduziert den Seitenindex aus dem Viewer-Bundle und lokal gespeicherten Bildern, ohne das Dokument mitzuveröffentlichen.
 - `Makefile` und `requirements.txt`: versionieren die Schritte und Python-Abhängigkeiten; die Viewer-Bundle- und Sprachmodell-Downloads werden anhand fixer SHA-256-Werte geprüft.
 
-**Nicht im öffentlichen Repository:** Seitenbilder, rekonstruierte PDF, vollständiger OCR-Text und aus OCR abgeleitete Personen-/Rollen-Facetten. **Öffentlich sind kurze OCR-Belegzeilen und der differenzierte Prüfstand der 80 ausgewählten Anker; bildgesehene Belegzeilen ohne eigenständiges Zitat bleiben von Fundstellen getrennt.** Die Rechte an Drittinhalten und mögliche personenbezogene Angaben sind nicht abschließend geprüft. OCR und KI-Zuordnungen sind kein Ersatz für einen Abgleich von Zitaten, Namen, Kontext und Seitenbezug mit dem Bild. Dieses Repository lizenziert keine Inhalte Dritter.
+**Nicht im öffentlichen Repository:** Seitenbilder, rekonstruierte PDF, vollständiger OCR-Text und aus OCR abgeleitete Personen-/Rollen-Facetten. **Öffentlich sind kurze OCR-Belegzeilen und der differenzierte Prüfstand der 180 ausgewählten Anker; bildgesehene Belegzeilen ohne eigenständiges Zitat bleiben von Fundstellen getrennt.** Die Rechte an Drittinhalten und mögliche personenbezogene Angaben sind nicht abschließend geprüft. OCR und KI-Zuordnungen sind kein Ersatz für einen Abgleich von Zitaten, Namen, Kontext und Seitenbezug mit dem Bild. Dieses Repository lizenziert keine Inhalte Dritter.
 
 ## Geplanter Ablauf
 
@@ -30,7 +30,7 @@ Ein öffentliches, **vorläufiges** Arbeitsprojekt zur Klageerwiderung vom 4. De
 
 ## Datenschema und Reproduzierbarkeit
 
-`data/evidence.json` enthält `entries` gemäß `data/evidence.schema.json`; das relationale Modell und Beispielabfragen sind in [docs/schema.md](docs/schema.md) erklärt. Für wiederkehrende 30er-Batches sind [Anker-Auswahl](scripts/select_review_worklist.py), [versionierter Einzelprüfauftrag](prompts/review-ocr-candidate-batch-30.md) und [Audit](scripts/audit_individual_reviews.py) vorhanden; der ältere [Prüfablauf](docs/review-workflow.md) betrifft zusätzliche Bildprüfungsentwürfe. Jede veröffentlichte Fundstelle braucht einen stabilen Schlüssel, genaue Seitenangaben, Quelle und Prüfstatus. `reviewed` bedeutet hier **nur Abgleich des Wortlauts und der Zuordnung mit dem veröffentlichten Schriftsatzbild**; eine unabhängige Bestätigung der ursprünglichen Quelle muss separat erfolgen und im Prüfhinweis stehen. `claim_in_filing` dokumentiert ausschließlich die Einordnung im Schriftsatz; `editorial_assessment` ist eine separate Analyse. Ein Name im Dokument ist noch kein Beweis gegen diese Person.
+`data/evidence.json` enthält `entries` gemäß `data/evidence.schema.json`; das relationale Modell und Beispielabfragen sind in [docs/schema.md](docs/schema.md) erklärt. Für den 100er-Batch wurden [Anker-Auswahl](scripts/select_review_worklist.py), [versionierter Einzelprüfauftrag](prompts/review-ocr-candidate-batch-100.md), [unabhängiger Bild-Gegenprüfauftrag](prompts/qc-ocr-candidate-batch-100.md) und [Audit](scripts/audit_individual_reviews.py) verwendet; die ausführlichen Entwürfe und Korrekturen bleiben lokal. Jede veröffentlichte Fundstelle braucht einen stabilen Schlüssel, genaue Seitenangaben, Quelle und Prüfstatus. `reviewed` bedeutet hier **nur Abgleich des Wortlauts und der Zuordnung mit dem veröffentlichten Schriftsatzbild**; eine unabhängige Bestätigung der ursprünglichen Quelle muss separat erfolgen und im Prüfhinweis stehen. `claim_in_filing` dokumentiert ausschließlich die Einordnung im Schriftsatz; `editorial_assessment` ist eine separate Analyse. Ein Name im Dokument ist noch kein Beweis gegen diese Person.
 
 Voraussetzungen: Linux/macOS, `make`, `curl`, `sha256sum`, `uv`, Python 3 und Tesseract 5. Der erste Lauf lädt rund 115 MB Seitenbilder und erzeugt eine PDF von rund 180 MB. Alle generierten Dokumente und OCR-Texte landen im **gitignorierten** `local/`-Verzeichnis. Das Viewer-Bundle und die Sprachmodelle sind durch SHA-256 festgelegt; ändert sich der Upstream, müssen URL und Hash nach Prüfung explizit aktualisiert werden.
 
@@ -41,7 +41,7 @@ make manifest    # data/pages.json mit SHA-256 der Bilder bauen
 make pdf         # local/afd-klageerwiderung-rekonstruktion.pdf (Bild-PDF)
 make ocr         # local/ocr/volltext.txt, local/ocr/pages/*.txt, qualitaet.tsv
 make candidates  # local/candidates.jsonl: OCR-Anker, ungeprüft, nicht publizieren
-make index-candidates COUNT=30 BATCH_ID=ocr-pilot-003  # Beispiel: NEUE Batch-ID für weitere OCR-Hinweise
+.venv/bin/python scripts/index_ocr_candidates.py --count 100 --batch-id NEUE_INDEX_ID --exclude-local-reviews local/reviews  # weitere OCR-Hinweise ohne ältere Entwürfe
 make database    # data/afd.sqlite: getrennte geprüfte Fundstellen und ungeprüfte OCR-Hinweise
 make test        # Daten- und Skriptprüfungen
 make serve       # statische Seite lokal unter http://127.0.0.1:8768/

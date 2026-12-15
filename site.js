@@ -294,7 +294,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=1b75eab054ab').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=8f5caef6ce8f').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
@@ -316,9 +316,10 @@
       setStat('stat-anchors-promoted', counts.image_reviewed || 0);
       setStat('stat-anchors-citation', counts.citation_checked || 0);
       setStat('stat-anchors-open', counts.needs_adjudication || 0);
+      setStat('stat-anchors-rejected', counts.rejected || 0);
       setStat('stat-anchors-pending', counts.ocr_unverified || 0);
-      setStat('stat-anchors-reviewed', (counts.image_reviewed || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0));
-      setStat('stat-pages-anchor-reviewed', query("SELECT COUNT(DISTINCT viewer_page) AS n FROM ocr_candidates WHERE status IN ('image_reviewed','citation_checked','needs_adjudication')")[0].n);
+      setStat('stat-anchors-reviewed', (counts.image_reviewed || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0) + (counts.rejected || 0));
+      setStat('stat-pages-anchor-reviewed', query("SELECT COUNT(DISTINCT viewer_page) AS n FROM ocr_candidates WHERE status IN ('image_reviewed','citation_checked','needs_adjudication','rejected')")[0].n);
     }
     if (hasProgress) {
       const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
