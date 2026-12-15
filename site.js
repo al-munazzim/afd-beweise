@@ -115,17 +115,56 @@
       args.push(...sourceArgs);
     }
     if ($('from-year').value && $('to-year').value && Number($('from-year').value) > Number($('to-year').value)) return null;
-    return {sql: where.length ? 'WHERE ' + where.join(' AND ') : '', args};
+    return {sql: where.length ? 'WHERE ' + where.join(' AND ') : '', args, sourceParts, sourceArgs, dateField: $('date-field').value};
+  }
+
+  function renderTimeline(current, total) {
+    const list = $('timeline');
+    list.replaceChildren();
+    const sourceYear = current.dateField === 'source';
+    const sourceConditions = current.sourceParts.length ? ` AND ${current.sourceParts.join(' AND ')}` : '';
+    const yearExpression = sourceYear
+      ? `substr((SELECT MIN(s.published_on) FROM evidence_sources es JOIN sources s ON s.id=es.source_id
+          WHERE es.evidence_id=e.id${sourceConditions}), 1, 4)`
+      : 'substr(e.occurred_start, 1, 4)';
+    // SELECT placeholders precede WHERE placeholders, hence this parameter order.
+    const params = sourceYear ? [...current.sourceArgs, ...current.args] : current.args;
+    const years = query(`SELECT ${yearExpression} AS year, COUNT(*) AS n FROM evidence e ${current.sql}
+      GROUP BY year ORDER BY year IS NULL, year`, params);
+    const max = Math.max(1, ...years.map(row => row.n));
+    $('timeline-description').textContent = sourceYear
+      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. Fehlende Daten erscheinen gesondert.'
+      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. Fehlende Daten erscheinen gesondert.';
+    if (!total) {
+      list.append(element('li', 'Keine Treffer für den Zeitstrahl.'));
+      return;
+    }
+    for (const row of years) {
+      const year = row.year || 'Ohne Jahr';
+      const item = document.createElement('li');
+      item.setAttribute('aria-label', `${year}: ${row.n} Fundstelle${row.n === 1 ? '' : 'n'}`);
+      item.append(element('span', year));
+      const track = element('span', '', 'timeline-track');
+      const bar = element('span', '', 'timeline-bar');
+      bar.style.width = `${Math.max(2, 100 * row.n / max)}%`;
+      bar.setAttribute('aria-hidden', 'true');
+      track.append(bar);
+      item.append(track, element('strong', String(row.n), 'timeline-count'));
+      list.append(item);
+    }
   }
 
   function renderEntries() {
     const current = filters();
     if (!current) {
       $('entries').replaceChildren();
+      $('timeline').replaceChildren();
+      $('timeline-description').textContent = 'Ungültiger Zeitraum.';
       $('entry-status').textContent = 'Ungültiger Zeitraum. Bitte Jahreszahlen von 1900 bis 2100 in aufsteigender Reihenfolge eingeben.';
       return;
     }
     const total = query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
+    renderTimeline(current, total);
     const rows = query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT 100`, current.args);
     $('entries').replaceChildren();
     for (const row of rows) {

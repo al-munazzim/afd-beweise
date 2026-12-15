@@ -70,6 +70,19 @@ class DatabaseTests(unittest.TestCase):
                 WHERE es.evidence_id=e.id AND s.published_on >= '2024-01-01')""").fetchone()[0], 13)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence WHERE occurred_start IS NULL').fetchone()[0], 4)
 
+    def test_timeline_distribution_for_both_date_meanings(self):
+        uri = f'file:{ROOT / "data/afd.sqlite"}?mode=ro'
+        with sqlite3.connect(uri, uri=True) as db:
+            source_year = """substr((SELECT MIN(s.published_on) FROM evidence_sources es
+                JOIN sources s ON s.id=es.source_id WHERE es.evidence_id=e.id), 1, 4)"""
+            source_rows = db.execute(f'SELECT {source_year} AS year, COUNT(*) FROM evidence e GROUP BY year').fetchall()
+            event_rows = db.execute("""SELECT substr(e.occurred_start, 1, 4) AS year, COUNT(*)
+                FROM evidence e GROUP BY year""").fetchall()
+            self.assertEqual(dict(source_rows), {'2023': 1, '2025': 6, '2026': 7})
+            self.assertEqual(dict(event_rows), {None: 4, '2025': 4, '2026': 6})
+            self.assertEqual(sum(count for _, count in source_rows), 14)
+            self.assertEqual(sum(count for _, count in event_rows), 14)
+
     def test_candidate_anchor_is_not_an_attributed_evidence_claim(self):
         page = MANIFEST['pages'][51]
         text = 'Kontext mit OCR-Fehlern. Beleg Nr. 121: Quelle A. Beleg Nr. 121: siehe oben.'
