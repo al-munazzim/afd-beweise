@@ -81,6 +81,7 @@ stateDiagram-v2
 | `data/ocr_inventory.json` | Ja | Hash und OCR-Ankerzahl für jede der 682 Seiten; keine Vollprüfung. |
 | `data/ocr_candidates.json` | Ja | 180 ausgewählte OCR-Verweise: 111 `image_reviewed`, 38 `citation_checked`, 20 `needs_adjudication`, zehn `ocr_unverified`, einer `rejected`. |
 | `data/evidence.json`, `data/evidence.schema.json` | Ja | 125 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema. |
+| `data/page_break_audit.json` | Ja | 38 am Bild gegengeprüfte mehrseitige Fundstellen: fünf vollständige Blöcke, ein ergänzter Block und 32 explizit gekennzeichnete Ausschnitte. |
 | `data/page_reviews.json` | Ja | Explizite Vollseitenfreigaben; momentan leere Liste. |
 | `data/afd.sqlite` | Ja | Aus diesen Eingaben gebauter vollständiger öffentlicher DB-Download. |
 | `data/process_runs.json` | Ja | Messung der automatischen Auswahl sowie der zehn, zweimal 30 und einmal 100 individuellen Bildprüfungen samt IDs/Entscheidungen; keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |

@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "scope": "All 38 publicly indexed evidence entries with multi-page page_refs at audit start; actual filing WebP images inspected. This is not a full-page or original-source review.",
+  "entries": [
+    {
+      "id": "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger",
+      "page_refs": [
+        56,
+        57
+      ],
+      "beleg_number": [
+        "146"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "afd-fraktion-bw-facebook-2024-08-31",
+      "page_refs": [
+        60,
+        61
+      ],
+      "beleg_number": [
+        "35"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p070-b8",
+      "page_refs": [
+        70,
+        71
+      ],
+      "beleg_number": [
+        "8"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p074-b16",
+      "page_refs": [
+        74,
+        75
+      ],
+      "beleg_number": [
+        "16"
+      ],
+      "original_classification": "full_block",
+      "disposition": "full_block_confirmed"
+    },
+    {
+      "id": "filing-p076-b17",
+      "page_refs": [
+        75,
+        76
+      ],
+      "beleg_number": [
+        "17"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "save-europe-act-website-beleg25",
+      "page_refs": [
+        79,
+        80
+      ],
+      "beleg_number": [
+        "25"
+      ],
+      "original_classification": "full_block",
+      "disposition": "full_block_confirmed"
+    },
+    {
+      "id": "patrick-heinz-westpol-2026-01-18",
+      "page_refs": [
+        101,
+        102
+      ],
+      "beleg_number": [
+        "108"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "full_block_expanded"
+    },
+    {
+      "id": "torben-braga-sezession-verwaltete-jugend-2026-08-14",
+      "page_refs": [
+        105,
+        106
+      ],
+      "beleg_number": [
+        "113"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "hannes-gnauck-eberswalde-winterfest-2025-01-18",
+      "page_refs": [
+        120,
+        121
+      ],
+      "beleg_number": [
+        "115"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "maximilian-krah-spiegel-2025-06-18-begriffe",
+      "page_refs": [
+        129,
+        130
+      ],
+      "beleg_number": [
+        "119"
+      ],
+      "original_classification": "full_block",
+      "disposition": "full_block_confirmed"
+    },
+    {
+      "id": "filing-p135-b124",
+      "page_refs": [
+        134,
+        135
+      ],
+      "beleg_number": [
+        "124"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p142-b125",
+      "page_refs": [
+        141,
+        142
+      ],
+      "beleg_number": [
+        "125"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p157-b1",
+      "page_refs": [
+        156,
+        157
+      ],
+      "beleg_number": [
+        "1"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p171-b100",
+      "page_refs": [
+        170,
+        171
+      ],
+      "beleg_number": [
+        "100"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "bjoern-hoecke-sommerinterview-2025-08-21-homogenitaet",
+      "page_refs": [
+        178,
+        179
+      ],
+      "beleg_number": [
+        "20"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "bjoern-hoecke-arnstadt-2025-09-05",
+      "page_refs": [
+        179,
+        180
+      ],
+      "beleg_number": [
+        "25"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p184-b174",
+      "page_refs": [
+        182,
+        183,
+        184
+      ],
+      "beleg_number": [
+        "174"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p186-b139",
+      "page_refs": [
+        185,
+        186
+      ],
+      "beleg_number": [
+        "139"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p192-b650",
+      "page_refs": [
+        191,
+        192
+      ],
+      "beleg_number": [
+        "650"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p194-b43",
+      "page_refs": [
+        193,
+        194
+      ],
+      "beleg_number": [
+        "43"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p195-b33",
+      "page_refs": [
+        194,
+        195
+      ],
+      "beleg_number": [
+        "33"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p196-b141",
+      "page_refs": [
+        195,
+        196
+      ],
+      "beleg_number": [
+        "141"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p196-197-b35",
+      "page_refs": [
+        196,
+        197
+      ],
+      "beleg_number": [
+        "35"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p208-b114",
+      "page_refs": [
+        207,
+        208
+      ],
+      "beleg_number": [
+        "114"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p214-b59",
+      "page_refs": [
+        213,
+        214
+      ],
+      "beleg_number": [
+        "59"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p217-b39",
+      "page_refs": [
+        216,
+        217
+      ],
+      "beleg_number": [
+        "39"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "tobias-teich-x-2026-02-02",
+      "page_refs": [
+        218,
+        219
+      ],
+      "beleg_number": [
+        "360"
+      ],
+      "original_classification": "full_block",
+      "disposition": "full_block_confirmed"
+    },
+    {
+      "id": "filing-p241-b147",
+      "page_refs": [
+        241,
+        242
+      ],
+      "beleg_number": [
+        "147"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p248-b160",
+      "page_refs": [
+        248,
+        249
+      ],
+      "beleg_number": [
+        "160"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p251-b165",
+      "page_refs": [
+        250,
+        251
+      ],
+      "beleg_number": [
+        "165"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p252-b168",
+      "page_refs": [
+        251,
+        252
+      ],
+      "beleg_number": [
+        "168"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p259-b180",
+      "page_refs": [
+        258,
+        259
+      ],
+      "beleg_number": [
+        "180"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p265-b190",
+      "page_refs": [
+        264,
+        265
+      ],
+      "beleg_number": [
+        "190"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p268-b401",
+      "page_refs": [
+        267,
+        268
+      ],
+      "beleg_number": [
+        "401"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p280-b199",
+      "page_refs": [
+        279,
+        280
+      ],
+      "beleg_number": [
+        "199"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p284-b35",
+      "page_refs": [
+        283,
+        284
+      ],
+      "beleg_number": [
+        "35"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p296-b400",
+      "page_refs": [
+        295,
+        296
+      ],
+      "beleg_number": [
+        "400"
+      ],
+      "original_classification": "unmarked_truncation",
+      "disposition": "excerpt_labeled"
+    },
+    {
+      "id": "filing-p303-b220",
+      "page_refs": [
+        302,
+        303
+      ],
+      "beleg_number": [
+        "220"
+      ],
+      "original_classification": "full_block",
+      "disposition": "full_block_confirmed"
+    }
+  ]
+}

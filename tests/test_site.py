@@ -43,6 +43,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('SELECT COUNT(*) AS n FROM page_progress WHERE full_review_status', js)
         self.assertIn('SELECT COUNT(*) AS n FROM ocr_candidates', js)
         self.assertIn('counts.image_reviewed', js)
+        self.assertIn('Auszug (nicht vollständiger Belegwortlaut)', js)
 
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')

@@ -23,11 +23,11 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_progress').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0], 1117)
             self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 68)
-            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 163)
+            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 164)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 121)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 125)
-            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 141)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 142)
             self.assertEqual(db.execute("SELECT id FROM evidence WHERE id='stendal-facebook-2025-06-04'").fetchone()[0], 'stendal-facebook-2025-06-04')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
             self.assertEqual([x[0] for x in db.execute('SELECT page FROM pages ORDER BY page')], list(range(1, 683)))
@@ -70,7 +70,7 @@ class DatabaseTests(unittest.TestCase):
                                  ('image_reviewed', 'citation_checked', 'needs_adjudication', 'rejected')), 170)
             self.assertEqual(db.execute("""SELECT COUNT(DISTINCT viewer_page) FROM ocr_candidates
                 WHERE status IN ('image_reviewed','citation_checked','needs_adjudication','rejected')""").fetchone()[0], 170)
-            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 141)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 142)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0] - statuses['image_reviewed'], 14)
 
@@ -157,6 +157,36 @@ class DatabaseTests(unittest.TestCase):
                 if expected == 'rejected':
                     self.assertIn('33', candidate[3])
                     self.assertIn('2', candidate[3])
+
+    def test_patrick_heinz_quote_retains_context_across_page_break(self):
+        evidence = json.loads((ROOT / 'data/evidence.json').read_text(encoding='utf-8'))
+        entry = next(x for x in evidence['entries'] if x['id'] == 'patrick-heinz-westpol-2026-01-18')
+        self.assertEqual(entry['page_refs'], [101, 102])
+        self.assertEqual(entry['filing_citations'][0]['beleg_number'], '108')
+        self.assertEqual(entry['filing_citations'][0]['viewer_page'], 102)
+        self.assertTrue(entry['quote'].startswith('Alter Wein in neuen Schläuchen, könnte man fast sagen.'))
+        self.assertIn('Die alte JA hat schon sehr, sehr gute Arbeit geleistet', entry['quote'])
+        self.assertIn('Deutschland wird das genauso weitermachen. [...]. Ich gehe auch davon aus', entry['quote'])
+        self.assertTrue(entry['quote'].endswith('wo wir darüberstehen können.'))
+        self.assertIn('Seiten 101–102', entry['notes'])
+
+    def test_cross_page_excerpts_have_explicit_scope_and_durable_audit(self):
+        evidence = json.loads((ROOT / 'data/evidence.json').read_text(encoding='utf-8'))
+        audit = json.loads((ROOT / 'data/page_break_audit.json').read_text(encoding='utf-8'))
+        entries = {x['id']: x for x in evidence['entries']}
+        rows = audit['entries']
+        self.assertEqual(len(rows), len({x['id'] for x in rows}))
+        self.assertEqual(len(rows), 38)
+        self.assertEqual({x['id'] for x in rows}, {x['id'] for x in entries.values() if len(x['page_refs']) > 1})
+        self.assertEqual({status: sum(x['disposition'] == status for x in rows)
+                          for status in ('full_block_confirmed', 'excerpt_labeled', 'full_block_expanded')},
+                         {'full_block_confirmed': 5, 'excerpt_labeled': 32, 'full_block_expanded': 1})
+        for row in rows:
+            entry = entries[row['id']]
+            self.assertEqual(row['page_refs'], entry['page_refs'])
+            if row['disposition'] == 'excerpt_labeled':
+                self.assertIn('Ausschnitt aus längerem im Schriftsatz abgedrucktem Belegzitat', entry['notes'])
+        self.assertEqual(entries['filing-p184-b174']['page_refs'], [182, 183, 184])
 
     def test_reviewed_entry_relations_and_draft_rejection(self):
         entry = {

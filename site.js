@@ -219,7 +219,8 @@
       const actors = query('SELECT a.name, ea.role FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id WHERE ea.evidence_id=? ORDER BY a.name', [row.id]);
       const roles = {speaker: 'Sprecher/in', attributed_author: 'zugeschriebene/r Urheber/in', mentioned: 'erwähnt', publisher: 'Herausgeber'};
       li.append(element('strong', actors.map(a => `${a.name} (${roles[a.role] || a.role})`).join(', ') || 'Ohne Akteur'));
-      li.append(element('p', `Zitat laut Schriftsatz: „${row.quote}“`));
+      const isExcerpt = row.notes?.includes('Ausschnitt aus längerem im Schriftsatz abgedrucktem Belegzitat');
+      li.append(element('p', `${isExcerpt ? 'Auszug (nicht vollständiger Belegwortlaut)' : 'Zitat'} laut Schriftsatz: „${row.quote}“`));
       li.append(element('p', `Einordnung im Schriftsatz: ${row.claim_in_filing}`));
       if (row.editorial_assessment) li.append(element('p', `Eigene Einordnung: ${row.editorial_assessment}`));
       const sourceRows = query(`SELECT s.*, a.name AS publisher FROM evidence_sources es JOIN sources s ON s.id=es.source_id
@@ -294,7 +295,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=8f5caef6ce8f').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=daeec5a83bfb').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
