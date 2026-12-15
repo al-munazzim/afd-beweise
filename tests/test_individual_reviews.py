@@ -41,6 +41,8 @@ class IndividualReviewAuditTests(unittest.TestCase):
             self.assertEqual(report['global_problems'], [])
             self.assertTrue(all(not r['problems'] for r in report['decisions']))
             self.assertEqual(report['total_elapsed_seconds'], 20)
+            wrong_size = audit(worklist, {'entries': records}, public, manifest, validator, images, images, expected_count=30)
+            self.assertIn('expected_exactly_30', wrong_size['global_problems'])
             records[0]['decision'] = 'evidence_ready'
             bad = audit(worklist, {'entries': records}, public, manifest, validator, images, images)
             self.assertIn('invalid_evidence_schema', bad['decisions'][0]['problems'])

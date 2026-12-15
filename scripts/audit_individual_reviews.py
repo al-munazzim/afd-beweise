@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mechanical audit of the sequential ten-anchor image-review pilot; never approves content."""
+"""Mechanical audit of individually timed image reviews; never approves content."""
 import argparse
 from datetime import datetime
 import hashlib
@@ -13,12 +13,12 @@ ROOT = Path(__file__).resolve().parents[1]
 VALID = {'evidence_ready', 'citation_only', 'unclear', 'reject', 'needs_adjudication'}
 
 
-def audit(worklist, result, public, manifest, validator, images, ocr):
+def audit(worklist, result, public, manifest, validator, images, ocr, expected_count=10):
     expected = worklist['entries']
     records = result['entries']
     problems = []
-    if len(expected) != 10 or len(records) != 10:
-        problems.append('expected_exactly_ten')
+    if len(expected) != expected_count or len(records) != expected_count:
+        problems.append(f'expected_exactly_{expected_count}')
     ids = [r.get('candidate_id') for r in records]
     if ids != [r['candidate_id'] for r in expected]:
         problems.append('missing_duplicate_or_reordered_ids')
@@ -88,7 +88,7 @@ def audit(worklist, result, public, manifest, validator, images, ocr):
         old_reviews = [{'candidate_id': r['candidate_id'], 'entry': r['entry'],
                         'image_sha256': r['image_sha256'], 'image_quote_verified': r['image_quote_verified'],
                         'image_citation_verified': r['image_citation_verified']} for r in ready]
-        for row in audit_batch('individual-10', old_worklist, old_reviews, manifest, validator, images, ocr):
+        for row in audit_batch('individual-review', old_worklist, old_reviews, manifest, validator, images, ocr):
             next(d for d in details if d['candidate_id'] == row['candidate_id'])['problems'].extend(row['problems'])
             next(d for d in details if d['candidate_id'] == row['candidate_id'])['warnings'] = row['warnings']
     return {'global_problems': problems, 'decisions': details,
@@ -102,12 +102,14 @@ def main():
     ap.add_argument('--output', type=Path, default=ROOT/'local/reviews/ocr-individual-10.audit.json')
     ap.add_argument('--images', type=Path, default=Path('/home/ubuntu/downloads/afd-gutachten-2026/pages'))
     ap.add_argument('--ocr', type=Path, default=Path('/home/ubuntu/downloads/afd-gutachten-2026/ocr/pages'))
+    ap.add_argument('--expected-count', type=int, default=10)
     args = ap.parse_args()
     schema = json.loads((ROOT/'data/evidence.schema.json').read_text())
     validator = Draft202012Validator({'$schema': schema['$schema'], '$defs': schema['$defs'], '$ref': '#/$defs/entry'})
     report = audit(json.loads(args.worklist.read_text()), json.loads(args.decisions.read_text()),
                    json.loads((ROOT/'data/ocr_candidates.json').read_text()),
-                   json.loads((ROOT/'data/pages.json').read_text()), validator, args.images, args.ocr)
+                   json.loads((ROOT/'data/pages.json').read_text()), validator, args.images, args.ocr,
+                   expected_count=args.expected_count)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n')
     print('Decisions:', len(report['decisions']), 'ready:', report['ready_count'],
           'errors:', len(report['global_problems'])+sum(len(d['problems']) for d in report['decisions']),
