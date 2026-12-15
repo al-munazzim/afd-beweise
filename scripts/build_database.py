@@ -42,6 +42,16 @@ CREATE TABLE filing_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
                               collection TEXT NOT NULL, collection_date TEXT,
                               beleg_number TEXT NOT NULL, viewer_page INTEGER NOT NULL REFERENCES pages(page),
                               PRIMARY KEY(evidence_id,collection,beleg_number,viewer_page));
+CREATE TABLE ocr_candidates(id TEXT PRIMARY KEY, viewer_page INTEGER NOT NULL REFERENCES pages(page),
+                            beleg_number TEXT NOT NULL, ocr_excerpt TEXT NOT NULL,
+                            status TEXT NOT NULL CHECK(status IN ('ocr_unverified','image_reviewed','rejected')),
+                            batch_id TEXT NOT NULL, rejection_reason TEXT);
+CREATE INDEX ocr_candidates_by_page ON ocr_candidates(viewer_page);
+CREATE TABLE page_progress(page INTEGER PRIMARY KEY REFERENCES pages(page),
+                           ocr_anchor_count INTEGER NOT NULL CHECK(ocr_anchor_count>=0),
+                           indexed_ocr_count INTEGER NOT NULL CHECK(indexed_ocr_count>=0),
+                           image_checked_count INTEGER NOT NULL CHECK(image_checked_count>=0),
+                           full_review_status TEXT NOT NULL CHECK(full_review_status IN ('not_reviewed','complete')));
 CREATE INDEX filing_citations_by_number ON filing_citations(beleg_number);
 CREATE INDEX sources_by_platform ON sources(platform,id);
 CREATE INDEX sources_by_publisher ON sources(publisher_actor_id,id);
@@ -76,16 +86,26 @@ def insert_consistent(conn, table, columns, values, key):
         raise ValueError(f'Conflicting {table} definition for {key}')
 
 
-def populate(conn, manifest, evidence):
+def populate(conn, manifest, evidence, candidates=None, inventory=None, page_reviews=None):
+    candidates = candidates or {'schema_version': 1, 'entries': []}
+    inventory = inventory or {'schema_version': 1, 'pages': [{'page': p['page'], 'image_sha256': p['sha256'], 'ocr_anchor_count': 0} for p in manifest['pages']]}
+    page_reviews = page_reviews or {'schema_version': 1, 'completed_pages': []}
     pages = manifest['pages']
     if len(pages) != 682 or [row['page'] for row in pages] != list(range(1, 683)):
         raise ValueError('Expected exactly 682 ordered pages')
     if evidence['schema_version'] != 2 or manifest['schema_version'] != 1:
         raise ValueError('Unsupported schema version')
+    if candidates['schema_version'] != 1 or inventory['schema_version'] != 1 or page_reviews['schema_version'] != 1:
+        raise ValueError('Unsupported workflow schema version')
+    if len(inventory['pages']) != 682 or [r['page'] for r in inventory['pages']] != list(range(1, 683)):
+        raise ValueError('OCR inventory must cover 682 ordered pages')
+    if any(r['image_sha256'] != pages[i]['sha256'] or not isinstance(r['ocr_anchor_count'], int) or r['ocr_anchor_count'] < 0
+           for i, r in enumerate(inventory['pages'])):
+        raise ValueError('OCR inventory does not match the page manifest')
     conn.executescript(SCHEMA)
     conn.executemany('INSERT INTO metadata VALUES (?, ?)', [
         ('schema_version', '2'), ('source_viewer', manifest['source']),
-        ('publication_policy', 'reviewed_entries_only'),
+        ('publication_policy', 'reviewed_evidence_and_labeled_ocr_anchors'),
         ('filing_date', '2026-12-04'),
     ])
     for row in pages:
@@ -161,6 +181,49 @@ def populate(conn, manifest, evidence):
         for topic in entry['topics']:
             insert_consistent(conn, 'topics', 'id,label', (topic['id'], topic['label']), topic['id'])
             conn.execute('INSERT INTO evidence_topics VALUES (?,?)', (eid, topic['id']))
+    seen_candidate_ids = set()
+    for row in candidates['entries']:
+        candidate_id, number = row['id'], row['viewer_page']
+        match = re.fullmatch(r'page-(\d{3})-ref-(\d+)-(\d{2})', candidate_id)
+        if not match or int(match.group(1)) != number or match.group(2) != row['beleg_number']:
+            raise ValueError(f'Candidate ID/page/Beleg mismatch: {candidate_id}')
+        if candidate_id in seen_candidate_ids or number not in range(1, 683):
+            raise ValueError(f'Duplicate or invalid OCR candidate: {candidate_id}')
+        seen_candidate_ids.add(candidate_id)
+        if row['image_sha256'] != pages[number - 1]['sha256'] or not row['ocr_excerpt'].strip() or not row['batch_id'].strip():
+            raise ValueError(f'Invalid OCR candidate provenance: {candidate_id}')
+        if row['status'] not in {'ocr_unverified', 'image_reviewed', 'rejected'}:
+            raise ValueError(f'Invalid OCR candidate status: {candidate_id}')
+        if row['status'] == 'rejected' and not row.get('rejection_reason', '').strip():
+            raise ValueError(f'Rejected candidate needs a reason: {candidate_id}')
+        if row['status'] != 'rejected' and row.get('rejection_reason'):
+            raise ValueError(f'Non-rejected candidate cannot have a rejection reason: {candidate_id}')
+        checked_citation = conn.execute(
+            'SELECT 1 FROM filing_citations WHERE viewer_page=? AND beleg_number=?',
+            (number, row['beleg_number'])).fetchone()
+        if row['status'] == 'image_reviewed' and not checked_citation:
+            raise ValueError(f'Promoted candidate without matching checked citation: {candidate_id}')
+        if row['status'] == 'ocr_unverified' and checked_citation:
+            raise ValueError(f'OCR candidate already has a checked citation: {candidate_id}')
+        conn.execute('INSERT INTO ocr_candidates VALUES (?,?,?,?,?,?,?)',
+                     (candidate_id, number, row['beleg_number'], row['ocr_excerpt'], row['status'],
+                      row['batch_id'], row.get('rejection_reason')))
+    completed = set()
+    for row in page_reviews['completed_pages']:
+        number = row['page']
+        if number in completed or number not in range(1, 683) or not row['reviewer'].strip() or not row['reviewed_on']:
+            raise ValueError(f'Invalid or duplicate full-page review: {number}')
+        day(row['reviewed_on'])
+        completed.add(number)
+        if conn.execute("SELECT 1 FROM ocr_candidates WHERE viewer_page=? AND status='ocr_unverified'", (number,)).fetchone():
+            raise ValueError(f'Page marked complete despite pending OCR candidate: {number}')
+    conn.executemany('INSERT INTO page_progress VALUES (?,?,?,?,?)', [
+        (row['page'], row['ocr_anchor_count'],
+         conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE viewer_page=? AND status='ocr_unverified'", (row['page'],)).fetchone()[0],
+         conn.execute('SELECT COUNT(*) FROM evidence_pages WHERE page=?', (row['page'],)).fetchone()[0],
+         'complete' if row['page'] in completed else 'not_reviewed')
+        for row in inventory['pages']
+    ])
     conn.commit()
     if conn.execute('PRAGMA integrity_check').fetchone()[0] != 'ok' or conn.execute('PRAGMA foreign_key_check').fetchone():
         raise ValueError('SQLite integrity check failed')
@@ -171,23 +234,31 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manifest', required=True, type=Path)
     parser.add_argument('--evidence', required=True, type=Path)
+    parser.add_argument('--candidates', required=True, type=Path)
+    parser.add_argument('--inventory', required=True, type=Path)
+    parser.add_argument('--page-reviews', required=True, type=Path)
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
     evidence = json.loads(args.evidence.read_text(encoding='utf-8'))
+    candidates = json.loads(args.candidates.read_text(encoding='utf-8'))
+    inventory = json.loads(args.inventory.read_text(encoding='utf-8'))
+    page_reviews = json.loads(args.page_reviews.read_text(encoding='utf-8'))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temp = args.output.with_suffix('.part.sqlite')
     temp.unlink(missing_ok=True)
     try:
         conn = sqlite3.connect(temp)
         try:
-            count = populate(conn, manifest, evidence)
+            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews)
+            active_candidates = conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status='ocr_unverified'").fetchone()[0]
         finally:
             conn.close()
         temp.replace(args.output)
     finally:
         temp.unlink(missing_ok=True)
-    print(f'Public SQLite v2: 682 page references, {count} reviewed entries → {args.output}')
+    print(f'Public SQLite v2: 682 page references, {count} image-reviewed entries, '
+          f'{active_candidates} OCR-unverified anchors → {args.output}')
 
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # Datenschema v2 und Facettensuche
 
-**Ein Datensatz in `evidence` ist eine anhand des Schriftsatzbilds geprüfte Fundstelle, kein automatisch bewiesener Vorwurf.** Dieselbe Fundstelle kann mehrere Akteure, Themen, Quellen und Bildseiten haben. Die öffentliche SQLite-Datei wird aus `data/evidence.json` gebaut; ungeprüfte OCR-Kandidaten bleiben unter `local/`.
+**Ein Datensatz in `evidence` ist eine anhand des Schriftsatzbilds geprüfte Fundstelle, kein automatisch bewiesener Vorwurf.** Dieselbe Fundstelle kann mehrere Akteure, Themen, Quellen und Bildseiten haben. Die öffentliche SQLite-Datei wird aus den versionierten `data/*.json`-Dateien gebaut; ausgewählte ungeprüfte OCR-Anker werden separat als Suchhinweise in `ocr_candidates` geführt. [Prozessmodell und Statusübergänge](process-model.md).
 
 ## Tabellen und Beziehungen
 
@@ -13,6 +13,8 @@
 - `topics` und `evidence_topics`: kontrollierte Themenlabels; keine freie KI-Klassifikation als geprüfte Tatsache.
 - `evidence_pages`: n:m-Verbindung zur Bildseite; die Seiten-URL und der Hash bleiben verknüpft.
 - `metadata`: Schema-Version, Schriftsatzdatum und Herkunft des Viewers.
+- `ocr_candidates(id, viewer_page, beleg_number, ocr_excerpt, status, batch_id, rejection_reason)`: bewusst öffentlich ausgewählte OCR-Verweisanker, **nicht** Bildzitate. `id` ist seiten- und ankergebunden, `status=ocr_unverified`/`image_reviewed`/`rejected`. Nur `ocr_unverified` zählt und erscheint als ungeprüfter Suchhinweis. Ein verworfener Kandidat braucht eine Begründung; für die Übernahme als `image_reviewed` muss eine bildgeprüfte Belegreferenz existieren. Keine Akteurs-, Quellen- oder Jahreszuordnung für ungeprüfte Kandidaten.
+- `page_progress(page, ocr_anchor_count, indexed_ocr_count, image_checked_count, full_review_status)`: Zahlen aus OCR-Inventar, Kandidatenledger, Evidence-Seiten und ausdrücklich abgeschlossenen Seitenprüfungen. `not_reviewed` bedeutet nicht zwangsläufig gar keine geprüften Auszüge, sondern **keine vollständige** Seite. `complete` erfordert einen getrennten datierten Prüfvermerk; aktuell gibt es keinen.
 
 ## Zeitsemantik
 

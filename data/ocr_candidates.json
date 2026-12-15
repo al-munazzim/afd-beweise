@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "page-053-ref-28-01",
+      "viewer_page": 53,
+      "beleg_number": "28",
+      "image_sha256": "8cb7a042e6fbcb21efae8ee252113e3f678fc6969363cec372b036070f455281",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 28: Kotré, Lena: Aussagen auf einer Vortragsveranstaltung in Nürnberg am 12.09.2025, veröffentlicht in: www.y- outube.com am 12.09.2025, Kanal: „Weichreite TV“, abgerufen am 15.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-054-ref-1-03",
+      "viewer_page": 54,
+      "beleg_number": "1",
+      "image_sha256": "862cc033e9526d785c52b9c4333bbc5188e5eca0f453335614453761aa7371ac",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 1: Gottschalk, Kay: Tweet vom 21.11.2025, abgerufen am 24.11.2025.",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-055-ref-42-01",
+      "viewer_page": 55,
+      "beleg_number": "42",
+      "image_sha256": "0b6c76d3334e0148f20b08d72afd0dac7b5cb31fc8f4f7c1d58fe1540b99b3fb",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 42: AfD-Kreisverband Herne, Fa- cebook vom 23.11.2025, abgerufen am 16.12.202 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-056-ref-104-02",
+      "viewer_page": 56,
+      "beleg_number": "104",
+      "image_sha256": "047c9d22a29d85a8462a342027c3fd47b5588fce3c6a8949fe2de5562d6e64f8",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 104: Strauf, Helmut: Videobeitrag, veröffentlicht in: Tweet vom 28.10.2025, abgerufen am 10.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-057-ref-146-01",
+      "viewer_page": 57,
+      "beleg_number": "146",
+      "image_sha256": "778285b38838e50108879549297de9b4605d25d3a330e3bb3986b96708bd32c6",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 146: Hohm, Jean-Pascal: Redebei- trag vom 13.02.2026; veröffentlicht in: www.youtube.com am 26.02.2026, Kanal: „hessencam“, abgerufen am 27.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-058-ref-2-01",
+      "viewer_page": 58,
+      "beleg_number": "2",
+      "image_sha256": "2587f5befd8955a153011a5a2ffaa5693d3b4a258a95148c77dd7025b12f89c1",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 2: Engelhardt, Eric: Tweet vom 10.01.2024, abgerufen am 07.02.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-059-ref-291-01",
+      "viewer_page": 59,
+      "beleg_number": "291",
+      "image_sha256": "3304b1c70bb12c00e8b2dde11232863385bf711b830fdbcbb1a15dff19aeabc2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 291: Weiß, Thorsten: Tweet vom 15.08.2025, abgerufen am 18.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-060-ref-56-01",
+      "viewer_page": 60,
+      "beleg_number": "56",
+      "image_sha256": "4f4cbcdf90959d25ff45d4020ac0fead2cbc44572f267a98e4419721b6a5b141",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 56: Grimm, Christoph: Facebook- Eintrag vom 30.01.2026, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-061-ref-35-01",
+      "viewer_page": 61,
+      "beleg_number": "35",
+      "image_sha256": "e205bc783961544cae85595d76e91519c26f6d97a84407302d97a177f7c98818",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 35: AfD-Fraktion im Landtag Ba- den-Württemberg: Facebook-Eintrag vom 31.08.2024, abgerufen am 25.03.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-062-ref-3-01",
+      "viewer_page": 62,
+      "beleg_number": "3",
+      "image_sha256": "5a0b20a39cabba19801bd76ad23ed98640b7ad70b5092d49cb97956e34d8eb50",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 3: Bayerische Infor- mationsstelle gegen Extremismus: „Rechtsextremistische Zeichen und Symbole“, in: www.bige.bayern.de, abgerufen am 09.11.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-063-ref-303-02",
+      "viewer_page": 63,
+      "beleg_number": "303",
+      "image_sha256": "7837849d067d5d887663be9e9d0f73badc1952e542ebc2212def9f86baa90a01",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 303: Drößler, Christopher: Aussa- gen in einem Videobeitrag; veröffentlicht in: Telegram-Beitrag vom 05.09.2025, Kanal: „Christopher Drößler“, abgerufen am 05.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-064-ref-290-02",
+      "viewer_page": 64,
+      "beleg_number": "290",
+      "image_sha256": "63fdab1012c16f46d203c9d2079e251776f8d96b74fd7c5837fa47bf9a40754c",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 290: Teske, Robert: Telegram-Bei- trag vom 06.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-065-ref-389-01",
+      "viewer_page": 65,
+      "beleg_number": "389",
+      "image_sha256": "5f7dd202d36e81555a5b6661b8a9dad98f87f5b7a259eb799a0bc81118ce99f5",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 389: Gottschalk, Kay: Videobeitrag; veröffentlicht in: Instagram-Eintrag vom 30.03.2026, Kanal: „kay.gott- schalk.mdb.111“, abgerufen am 10.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-066-ref-126-01",
+      "viewer_page": 66,
+      "beleg_number": "126",
+      "image_sha256": "fddf7f2508456596d2d5b3b86d346e87a317ca3f30e5fa489a6e69a9337f3b8c",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 126: Küble, Fabian: Tweet vom 28.12.2025, abgerufen am 20.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-067-ref-5-02",
+      "viewer_page": 67,
+      "beleg_number": "5",
+      "image_sha256": "6fe10710af760a907f61f1c81fea65292a02a1d9d300a8805614135183218a73",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 5: Kotré, Lena: Gesprächsabend mit Martin Sellner; veröffentlicht in: www.youtube.com am 22.01.2026, Kanal: „Björn Banane“, abgerufen am 23.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-068-ref-139-01",
+      "viewer_page": 68,
+      "beleg_number": "139",
+      "image_sha256": "fb74f5ea752be815a22446be8d52368a239bdbd2f9503a6e46734f66c046abd0",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 139: Küble, Fabian: Tweet vom 31.01.2026, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-069-ref-7-01",
+      "viewer_page": 69,
+      "beleg_number": "7",
+      "image_sha256": "e76def261cf4d539bb037b60cfebf9d187699a6f5533ea12a2a1e821b6a06c29",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 7: Remigration Summit: X-Profil, ab- gerufen am 03.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-071-ref-8-01",
+      "viewer_page": 71,
+      "beleg_number": "8",
+      "image_sha256": "c0e231666b546c5bba28800994c07ab33c15f4ebd6bd804b83cc1d75b887d91a",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 8: https://remigrationsummit.com/re- migration, abgerufen am 02.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-072-ref-10-01",
+      "viewer_page": 72,
+      "beleg_number": "10",
+      "image_sha256": "da50cbae07802b8d52d2f384934449a61edbdb79cdb3682d5c69444c4001dd3d",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 10: Deutschland-Kurier: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-073-ref-12-01",
+      "viewer_page": 73,
+      "beleg_number": "12",
+      "image_sha256": "31a88e46f3a610bb968f498589fb5f1026c0738c6201d27119fd5b344a2701af",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 12: Sven Tritschler: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-074-ref-14-01",
+      "viewer_page": 74,
+      "beleg_number": "14",
+      "image_sha256": "ef0ea78463d7308154586e3aae294b164f1f6377a416a61a5e4951ac701e093c",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 14: Deutschland Kurier, X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-075-ref-16-01",
+      "viewer_page": 75,
+      "beleg_number": "16",
+      "image_sha256": "66556d8ae49291d9ddf6362a12a34af09bf48fa8cf78bdca98f7d81a00be76ee",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 16: Lena Kotré, X-Beitrag vom 31.05.2026, abgerufen am 02.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-076-ref-17-01",
+      "viewer_page": 76,
+      "beleg_number": "17",
+      "image_sha256": "3042c1770024d22963566f601eb63704f0e87049261794cc79342e0548b645d8",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 17: Lena Kotré, X-Beitrag vom 31.05.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-077-ref-19-01",
+      "viewer_page": 77,
+      "beleg_number": "19",
+      "image_sha256": "a8569d5e3b910bae90e49b037fbd7705904d73dcca032ddf4ac27c701e74652a",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 19: Kay Gottschalk: X-Beitrag vom …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-078-ref-22-01",
+      "viewer_page": 78,
+      "beleg_number": "22",
+      "image_sha256": "8a12bcc5a3ddb81ad6cc8abfba1b2481e58c587c3d98c8ddabfdb821cc1779e6",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 22: Kay Gottschalk: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-079-ref-23-01",
+      "viewer_page": 79,
+      "beleg_number": "23",
+      "image_sha256": "9a581b088134bcdb2981e94af233a63f750062f41734c10062bf654abf87613f",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 23: Kay Gottschalk: X-Beitrag vom 01.06.2026, abgerufen am 01.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-080-ref-25-01",
+      "viewer_page": 80,
+      "beleg_number": "25",
+      "image_sha256": "957a2d55523b119db7439c29e13b3e88f70d796c36159757b095962cd15127b1",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 25: Website „Save Europe Act“, www.save- europe-act.com, abgerufen am 11.09.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-085-ref-28-01",
+      "viewer_page": 85,
+      "beleg_number": "28",
+      "image_sha256": "4530896e3711aab9aa8b384a0b69821670e93851b28b69b5553760dcdac515ea",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 28: „Gründung der AfD-Jugendorganisation live aus Gießen!“; veröffentlicht in www.youtube.com am 29.11.2025, Kanal: …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-086-ref-29-01",
+      "viewer_page": 86,
+      "beleg_number": "29",
+      "image_sha256": "df93aab3e66a4f3ed22df0f366c9efd83bcd1e8d3e9962f47b566cc0622541ba",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 29: AfD: Bundessatzung vom 29.11.2015, zu- letzt geändert am 05.07.2026, in: www.afd.de …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-087-ref-32-01",
+      "viewer_page": 87,
+      "beleg_number": "32",
+      "image_sha256": "a1a5789fd302cf00ab6632a10ef91d6ae8609ac5d7a54ab7703c44a462d36a98",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 32: RBB24: „Jean-Pascal Hohm ist neuer Vorsitzender der AfD Cottbus“ vom 14.04.2021, in: www.rbb24.de, abgerufen am 13.04.2021 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-088-ref-33-01",
+      "viewer_page": 88,
+      "beleg_number": "33",
+      "image_sha256": "c3439d708a544dcf895699d00a00358a372d4763d51063a46cd95cac5b196ac8",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 33: Junge Alternative Brandenburg: „JA wählt neuen Landesvorstand“ vom 26.03.2017, in: www.ja-brandenburg.de, abgerufen via web-archive.org am 21.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-089-ref-40-01",
+      "viewer_page": 89,
+      "beleg_number": "40",
+      "image_sha256": "7e79674ddc2915200130308603c7e1cb8b3e72920562abcaa8b192df2297b9c3",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 40: Junge Alternative Sachsen: Insta- gram-Eintrag vom 26.10.2024, abgerufen am 28.10.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-090-ref-47-01",
+      "viewer_page": 90,
+      "beleg_number": "47",
+      "image_sha256": "e48f6baadda69eed0b8f0c4c3fe4db48fd95937769f7c58cf1751dbba1d9c233",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 47: AfD Sachsen-Anhalt: Facebook- Eintrag vom 08.12.2019, abgerufen am 09.12.2019 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-091-ref-54-01",
+      "viewer_page": 91,
+      "beleg_number": "54",
+      "image_sha256": "d72d35d53041bc9886a8b8bc19182f7d5893922e54b1674cfd63f8d8aa702984",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 54: Generation Baden-Württemberg: Tweet vom 18.06.2026, abgerufen am 24.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-092-ref-61-01",
+      "viewer_page": 92,
+      "beleg_number": "61",
+      "image_sha256": "3e23b4fa23868626b28cdcfbfff0fd50f698cc62c75aff773cc9a006462ddf13",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 61: AfD-Bezirksverband Lichtenberg: Facebook-Eintrag vom 08.02.2026, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-093-ref-68-01",
+      "viewer_page": 93,
+      "beleg_number": "68",
+      "image_sha256": "2a6ebb9e44062181ef3f0330841dfc47383c900da7c974b940d3d07660f28f9f",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 68: Generation Deutschland Bremen: Instagram-Eintrag vom 01.02.2026, abgerufen am 10.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-094-ref-73-01",
+      "viewer_page": 94,
+      "beleg_number": "73",
+      "image_sha256": "8405c831cccbdfc8ad1e222d21b3b4218adb062b0b07c87eebcb5c6ed4be47f6",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 73: Tschich, Alexander: Facebook-Ein- trag vom 11.01.2026, abgerufen am 12.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-095-ref-79-01",
+      "viewer_page": 95,
+      "beleg_number": "79",
+      "image_sha256": "af1df7eb83fab579a44e00c9670056cf951613a1b5d8aa4045601d4e8d3b6a32",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 79: AfD Bezirksverband Diisseldorf: BND Bezirksnachrichten Diisseldorf Ausgabe 14 vom 01.12.2023, S. 5 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-096-ref-85-01",
+      "viewer_page": 96,
+      "beleg_number": "85",
+      "image_sha256": "f54f12356ea265f08ee3e22456271ae9335565ed8b124f3cbd16769a730144df",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 85: Junge Alternative Rheinland-Pfalz: „Vorstand“, in: https://ja-rlp.de, abgerufen am 14.02.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-097-ref-93-01",
+      "viewer_page": 97,
+      "beleg_number": "93",
+      "image_sha256": "c7ad0a9c5a8f69ffac70742f13243ab459b1ad083ac56cfd423b7070160d4c8c",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 93: JA Südholstein …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-098-ref-96-01",
+      "viewer_page": 98,
+      "beleg_number": "96",
+      "image_sha256": "fad8f7b766c40aab962f25db5513b85f3ae3b5699915f9beaa1f1e49634f4d4e",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 96: Alice Weidel: „Deutschland droht eine Kriegskoalition! Presseerklärung von Alice Weidel & Tino Chrupalla“, veröffentlicht in: www.youtube.com am 03.12.2024, Kanal: „AfD-Fraktion Bundestag“, abgerufen am 05.12 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-099-ref-100-03",
+      "viewer_page": 99,
+      "beleg_number": "100",
+      "image_sha256": "45a92e379467ceb881281157cc8982c010ddb92caff8399b4f2b27098d1629d9",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 100: Junge Alternative NW: Tweet vom 02.02.2025, abgerufen am 03.02.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-100-ref-102-01",
+      "viewer_page": 100,
+      "beleg_number": "102",
+      "image_sha256": "f2df2247ee6163b583ce8beb51b11c6403e1e9421965747bc963a17da400610d",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 102: Jean-Pascal Hohm: „Neue AfD- Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung“, veröffentlicht in www.youtube.com am 29.11.2025, Kanal: „RBB24“, abge- rufen am 22.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-101-ref-106-01",
+      "viewer_page": 101,
+      "beleg_number": "106",
+      "image_sha256": "2017ca6ef3cac72447d65e664aa3a43a5dd4aeefe604bff11e4cc57ddbcb2733",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 106: NDR vom 19.01.2026: „Neumün- ster: AfD gründet neue Jugendorganisation“, https://www.ndr.de/nachrich- ten/schleswig-holstein/neumuenster-afd-gruendet-jugendorganisation,afd- 932.html, abgerufen am 26.11.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-102-ref-108-01",
+      "viewer_page": 102,
+      "beleg_number": "108",
+      "image_sha256": "1aa88c9e7d58b4b3fcf8c613b8cd3424a6792b9139b9932064e29eb39b5b5454",
+      "ocr_excerpt": "Belegkonvolut_27.11.2026 Beleg Nr. 108: ARD Mediathek: Westpol / 18.01.2026, veröffentlicht am 18.01.2026, Kanal: „WDR“, abgerufen am 19.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-104-ref-111-01",
+      "viewer_page": 104,
+      "beleg_number": "111",
+      "image_sha256": "b96ad5be4f367ad4a8b040c3d42009bc9f8832f5e40b29022cb97e1d5c7310b4",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 111: „Generation Deutschland & Wi- dersetzen Gegendemos Schwerin 1.8.26“; veröffentlicht in www.y- outube.com am 01.08.2026, Kanal: „Weichreite TV Uncut“, abgerufen am 09.11.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-106-ref-113-01",
+      "viewer_page": 106,
+      "beleg_number": "113",
+      "image_sha256": "9fa47a3081d61486180dbff2dca649c071c57e0f689ef1e2b6e0696c346e7a61",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 113: Torben Braga: „Verwaltete Ju- gend“, in: „Sezession“ vom 14.08.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-116-ref-37-01",
+      "viewer_page": 116,
+      "beleg_number": "37",
+      "image_sha256": "57c6c6ad6572f82ce546ae858eace1d7a2a9088b4139d9ef12f2542b4207e52d",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 37: AfD-Fraktion im Deutschen Bundestag: „Familiennotstand in Ostdeutschland beenden“ ohne Datum, in: https://afdbundes-tag.de, abgerufen am 22.07.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-117-ref-19-01",
+      "viewer_page": 117,
+      "beleg_number": "19",
+      "image_sha256": "c2ea921d0670365623b23349ec81fb794a5610afec394fc093449c651cc86f17",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 19: Möller, Stefan: Telegram-Bei- …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-119-ref-129-03",
+      "viewer_page": 119,
+      "beleg_number": "129",
+      "image_sha256": "7011c95e51d2fe2227854a430252d5a360dbf4a62b3127612a57926e034cd2fe",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 129: Ebner-Steiner, Katrin: Tweet vom 02.01.2026, abgerufen am 05.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-001"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "batch_id": "ocr-pilot-001",
+      "measured_on_utc": "2026-12-15T13:12:02Z",
+      "new_ocr_anchors": 50,
+      "distinct_viewer_pages": 50,
+      "image_checks_for_batch": 0,
+      "primary_source_checks_for_batch": 0,
+      "selection_benchmark": {
+        "method": "Ten fresh in-memory selections from local/candidates.jsonl, including reading inputs, validating the inventory and serializing both JSON artifacts; no disk writes, image checks, or source verification. The 50 stable IDs matched the persisted batch. Excerpt punctuation was subsequently normalized with explicit ellipses.",
+        "samples_seconds": [0.1323, 0.1011, 0.0883, 0.0929, 0.1010, 0.0825, 0.0949, 0.0975, 0.0871, 0.0879],
+        "median_seconds": 0.0939,
+        "minimum_seconds": 0.0825,
+        "maximum_seconds": 0.1323
+      },
+      "database_build_and_test_seconds": 2.6247,
+      "tests_passed": 17,
+      "caveat": "Benchmark of automated indexing, not the total design, UI, deployment, full-document review, or legal-source verification time."
+    }
+  ]
+}

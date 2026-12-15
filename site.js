@@ -1,10 +1,12 @@
-/* Static SQLite/WASM viewer: public, image-checked filing excerpts only. */
+/* Static SQLite/WASM viewer: reviewed filing excerpts and separately marked OCR hints. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
   let db = null;
   let totalPages = 0;
   let offset = 0;
+  let hasCandidates = false;
+  let hasProgress = false;
   const batch = 24;
   const sourcePattern = /^https:\/\/can-puvg-dfssae-ddlrt\.lovable\.app\/__l5e\/assets-v1\/[a-f0-9-]+\/page-\d{3}\.webp$/;
 
@@ -26,7 +28,11 @@
   };
 
   function renderPages() {
-    const rows = query('SELECT page, source_url AS url, sha256 FROM pages ORDER BY page LIMIT ? OFFSET ?', [batch, offset]);
+    const rows = hasProgress
+      ? query(`SELECT p.page, p.source_url AS url, p.sha256, pr.ocr_anchor_count, pr.indexed_ocr_count,
+          pr.image_checked_count, pr.full_review_status FROM pages p
+          LEFT JOIN page_progress pr ON pr.page=p.page ORDER BY p.page LIMIT ? OFFSET ?`, [batch, offset])
+      : query('SELECT page, source_url AS url, sha256 FROM pages ORDER BY page LIMIT ? OFFSET ?', [batch, offset]);
     const list = $('pages');
     list.replaceChildren();
     for (const row of rows) {
@@ -36,7 +42,14 @@
       a.href = row.url;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
-      li.append(a, element('small', `SHA-256: ${row.sha256.slice(0, 16)}…`));
+      li.append(a);
+      if (hasProgress) {
+        li.append(element('small', `OCR-Anker: ${row.ocr_anchor_count ?? 0} · OCR-Hinweise indexiert: ${row.indexed_ocr_count ?? 0} · Auszüge am Bild geprüft: ${row.image_checked_count ?? 0}`));
+        li.append(element('small', row.full_review_status === 'complete' ? 'Gesamte Seite: vollständig geprüft' : 'Gesamte Seite: nicht vollständig geprüft'));
+      } else {
+        li.append(element('small', 'Seitenprüfung: noch nicht dokumentiert'));
+      }
+      li.append(element('small', `SHA-256: ${row.sha256.slice(0, 16)}…`));
       list.append(li);
     }
     $('status').textContent = `${totalPages} Seiten in SQLite · Anzeige ${offset + 1}–${Math.min(offset + batch, totalPages)}`;
@@ -118,7 +131,15 @@
     return {sql: where.length ? 'WHERE ' + where.join(' AND ') : '', args, sourceParts, sourceArgs, dateField: $('date-field').value};
   }
 
-  function renderTimeline(current, total) {
+  function candidateRows(current) {
+    if (!hasCandidates || $('review-status').value === 'image_reviewed' || ['actor', 'source-type', 'platform', 'publisher', 'topic', 'from-year', 'to-year'].some(id => $(id).value)) return [];
+    const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
+    return needle
+      ? query('SELECT c.* FROM ocr_candidates c WHERE c.status=? AND (instr(lower(c.ocr_excerpt),?)>0 OR CAST(c.viewer_page AS TEXT)=?) ORDER BY c.viewer_page, c.id', ['ocr_unverified', needle, needle])
+      : query('SELECT c.* FROM ocr_candidates c WHERE c.status=? ORDER BY c.viewer_page, c.id', ['ocr_unverified']);
+  }
+
+  function renderTimeline(current, reviewedTotal, candidateTotal) {
     const list = $('timeline');
     list.replaceChildren();
     const sourceYear = current.dateField === 'source';
@@ -129,13 +150,18 @@
       : 'substr(e.occurred_start, 1, 4)';
     // SELECT placeholders precede WHERE placeholders, hence this parameter order.
     const params = sourceYear ? [...current.sourceArgs, ...current.args] : current.args;
-    const years = query(`SELECT ${yearExpression} AS year, COUNT(*) AS n FROM evidence e ${current.sql}
-      GROUP BY year ORDER BY year IS NULL, year`, params);
+    const years = reviewedTotal ? query(`SELECT ${yearExpression} AS year, COUNT(*) AS n FROM evidence e ${current.sql}
+      GROUP BY year ORDER BY year IS NULL, year`, params) : [];
+    if (candidateTotal) {
+      const unknown = years.find(row => !row.year);
+      if (unknown) unknown.n += candidateTotal;
+      else years.push({year: null, n: candidateTotal});
+    }
     const max = Math.max(1, ...years.map(row => row.n));
     $('timeline-description').textContent = sourceYear
-      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. Fehlende Daten erscheinen gesondert.'
-      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. Fehlende Daten erscheinen gesondert.';
-    if (!total) {
+      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise ohne Datierung erscheinen unter „Ohne Jahr“.'
+      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise ohne Datierung erscheinen unter „Ohne Jahr“.';
+    if (!reviewedTotal && !candidateTotal) {
       list.append(element('li', 'Keine Treffer für den Zeitstrahl.'));
       return;
     }
@@ -163,12 +189,16 @@
       $('entry-status').textContent = 'Ungültiger Zeitraum. Bitte Jahreszahlen von 1900 bis 2100 in aufsteigender Reihenfolge eingeben.';
       return;
     }
-    const total = query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
-    renderTimeline(current, total);
-    const rows = query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT 100`, current.args);
+    const reviewedTotal = $('review-status').value === 'ocr_unverified' ? 0
+      : query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
+    const candidates = candidateRows(current);
+    renderTimeline(current, reviewedTotal, candidates.length);
+    const rows = reviewedTotal ? query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT 100`, current.args) : [];
     $('entries').replaceChildren();
     for (const row of rows) {
       const li = document.createElement('li');
+      li.append(element('span', 'Am Seitenbild geprüfter Auszug · Primärquelle nicht automatisch geprüft', 'badge'));
+      li.append(document.createElement('br'));
       const actors = query('SELECT a.name, ea.role FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id WHERE ea.evidence_id=? ORDER BY a.name', [row.id]);
       const roles = {speaker: 'Sprecher/in', attributed_author: 'zugeschriebene/r Urheber/in', mentioned: 'erwähnt', publisher: 'Herausgeber'};
       li.append(element('strong', actors.map(a => `${a.name} (${roles[a.role] || a.role})`).join(', ') || 'Ohne Akteur'));
@@ -201,7 +231,24 @@
       }
       $('entries').append(li);
     }
-    $('entry-status').textContent = total ? `${total} am Seitenbild geprüfte Fundstellen${total > 100 ? ' (erste 100 angezeigt)' : ''}.` : 'Keine Fundstellen zu dieser Suche.';
+    for (const candidate of candidates) {
+      const li = document.createElement('li');
+      li.className = 'candidate';
+      li.append(element('span', 'OCR-Kandidat · ungeprüft', 'badge unverified'));
+      li.append(element('p', `OCR-Ausschnitt (nicht am Seitenbild geprüft; weder Zitat noch Zuschreibung bestätigt): ${candidate.ocr_excerpt || 'Kein Ausschnitt vorhanden'}`));
+      li.append(element('p', `Belegnummer laut OCR-Index: ${candidate.beleg_number || 'unbekannt'} · Dokumentseite: ${candidate.viewer_page}`, 'muted'));
+      const [page] = query('SELECT page, source_url AS url FROM pages WHERE page=?', [candidate.viewer_page]);
+      if (sourceLink(page)) {
+        const a = element('a', `Seitenbild ${page.page} zur eigenen Prüfung öffnen`);
+        a.href = page.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        li.append(a);
+      }
+      $('entries').append(li);
+    }
+    const total = reviewedTotal + candidates.length;
+    $('entry-status').textContent = total
+      ? `Suchtreffer: ${total} · Am Bild geprüfte Auszüge: ${reviewedTotal}${reviewedTotal > 100 ? ' (erste 100 angezeigt)' : ''} · Ungeprüfte OCR-Kandidaten: ${candidates.length}.`
+      : 'Keine Fundstellen zu dieser Suche.';
   }
 
   $('prev').addEventListener('click', () => { offset = Math.max(0, offset - batch); renderPages(); });
@@ -216,7 +263,7 @@
     const url = sourceLink(row);
     if (url) window.open(url, '_blank', 'noopener,noreferrer');
   });
-  for (const id of ['search', 'actor', 'source-type', 'platform', 'publisher', 'topic', 'date-field', 'from-year', 'to-year']) {
+  for (const id of ['search', 'review-status', 'actor', 'source-type', 'platform', 'publisher', 'topic', 'date-field', 'from-year', 'to-year']) {
     $(id).addEventListener(id === 'search' || id.endsWith('year') ? 'input' : 'change', () => { if (db) renderEntries(); });
   }
   Promise.all([
@@ -226,6 +273,20 @@
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
     if (totalPages !== 682 || query('PRAGMA integrity_check')[0].integrity_check !== 'ok') throw Error('Ungültige Datenbank');
+    const tables = query("SELECT name FROM sqlite_master WHERE type='table' AND name IN ('ocr_candidates','page_progress')").map(row => row.name);
+    hasCandidates = tables.includes('ocr_candidates');
+    hasProgress = tables.includes('page_progress');
+    const checked = query('SELECT COUNT(*) AS n FROM evidence')[0].n;
+    const ocr = hasCandidates ? query("SELECT COUNT(*) AS n FROM ocr_candidates WHERE status='ocr_unverified'")[0].n : 0;
+    $('database-summary').textContent = `${checked + ocr} Einträge in der Datenbank, davon ${checked} am Seitenbild geprüfte Fundstellen und ${ocr} ungeprüfte OCR-Verweise.`;
+    if (hasProgress) {
+      const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
+        COALESCE(SUM(ocr_anchor_count),0) AS anchors, COALESCE(SUM(indexed_ocr_count),0) AS indexed,
+        COALESCE(SUM(image_checked_count),0) AS checked FROM page_progress`)[0];
+      $('coverage-status').textContent = `${totalPages} Dokumentseiten · ${progress.documented} mit Fortschrittsdaten · ${progress.fully} vollständig geprüft · ${progress.anchors} OCR-Anker · ${progress.indexed} indexierte OCR-Hinweise · ${progress.checked} am Bild geprüfte Auszüge`;
+    } else {
+      $('coverage-status').textContent = `${totalPages} Dokumentseiten · Seitenweiser Prüfstand noch nicht dokumentiert`;
+    }
     populateFacets();
     renderPages();
     renderEntries();

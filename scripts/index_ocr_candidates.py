@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Index unverified OCR citation anchors without inventing actors, quotations or sources.
+
+The tracked ID ledger makes repeated runs idempotent and prioritizes pages with no
+indexed anchor. An OCR anchor is a navigation aid, not a verified allegation.
+"""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import re
+
+
+def citation_excerpt(row):
+    text = row['ocr_context']
+    number = re.escape(row['cited_beleg_number'])
+    matches = list(re.finditer(r'Beleg\s*(?:Nr\.?|Nummer)\s*' + number + r'\b', text, re.I))
+    if not matches:
+        return None
+    # The OCR context belongs to a single anchor; use the last matching line and its
+    # immediate continuation, not a paragraph presented as an attributed quote.
+    match = matches[-1]
+    line_start = text.rfind('\n', 0, match.start()) + 1
+    snippet = text[line_start:match.end() + 210].split('\n\n', 1)[0]
+    snippet = re.sub(r'\s+', ' ', snippet).strip()
+    if len(snippet) > 320:
+        snippet = snippet[:320].rsplit(' ', 1)[0] + ' …'
+    elif snippet and snippet[-1] not in '.!?…':
+        snippet += ' …'  # OCR extraction contexts may end mid-line; never imply completeness
+    return snippet if len(snippet) >= 20 else None
+
+
+def select(candidates, published, existing, inventory, count, batch_id):
+    if count < 1:
+        raise ValueError('count must be positive')
+    pages = {p['page']: p for p in inventory['pages']}
+    selected_ids = {row['id'] for row in existing['entries']}
+    selected_pages = Counter(row['viewer_page'] for row in existing['entries'])
+    reviewed_refs = {(cite['viewer_page'], cite['beleg_number']) for e in published['entries']
+                     for cite in e['filing_citations']}
+    available = []
+    for row in candidates:
+        page = row['viewer_page']
+        if row['id'] in selected_ids or (page, row['cited_beleg_number']) in reviewed_refs:
+            continue
+        if page not in pages or row['image_sha256'] != pages[page]['image_sha256']:
+            raise ValueError(f'Candidate image identity mismatch on page {page}')
+        snippet = citation_excerpt(row)
+        if not snippet:
+            continue
+        available.append((selected_pages[page] > 0, page, row['id'], row, snippet))
+    available.sort(key=lambda t: (t[0], t[1], t[2]))
+    new = []
+    newly_used_pages = set()
+    for _, page, _, row, snippet in available:
+        if page in newly_used_pages:
+            continue  # spread this pilot over distinct pages
+        new.append({'id': row['id'], 'viewer_page': page,
+                    'beleg_number': row['cited_beleg_number'],
+                    'image_sha256': row['image_sha256'],
+                    'ocr_excerpt': snippet, 'status': 'ocr_unverified',
+                    'batch_id': batch_id})
+        newly_used_pages.add(page)
+        if len(new) == count:
+            break
+    if len(new) != count:
+        raise ValueError(f'Only {len(new)} eligible new pages for requested {count}')
+    return {'schema_version': 1, 'entries': existing['entries'] + new}, new
+
+
+def inventory_from_candidates(manifest, candidates):
+    counts = Counter(row['viewer_page'] for row in candidates)
+    pages = manifest['pages']
+    if len(pages) != 682 or any(p['page'] != i for i, p in enumerate(pages, 1)):
+        raise ValueError('Manifest must cover 682 ordered pages')
+    return {'schema_version': 1, 'pages': [{'page': p['page'], 'image_sha256': p['sha256'],
+                                            'ocr_anchor_count': counts[p['page']]} for p in pages]}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--candidates', type=Path, default=Path('local/candidates.jsonl'))
+    ap.add_argument('--manifest', type=Path, default=Path('data/pages.json'))
+    ap.add_argument('--evidence', type=Path, default=Path('data/evidence.json'))
+    ap.add_argument('--output', type=Path, default=Path('data/ocr_candidates.json'))
+    ap.add_argument('--inventory', type=Path, default=Path('data/ocr_inventory.json'))
+    ap.add_argument('--count', type=int, default=50)
+    ap.add_argument('--batch-id', default='ocr-pilot-001')
+    args = ap.parse_args()
+    if not args.output.resolve().is_relative_to((Path.cwd() / 'data').resolve()):
+        ap.error('Output must be a tracked data/ file so work cannot be forgotten')
+    rows = [json.loads(line) for line in args.candidates.read_text().splitlines()]
+    manifest = json.loads(args.manifest.read_text())
+    published = json.loads(args.evidence.read_text())
+    inventory = inventory_from_candidates(manifest, rows)
+    if args.inventory.is_file():
+        if json.loads(args.inventory.read_text()) != inventory:
+            raise ValueError('OCR inventory differs from tracked baseline; do not silently replace it')
+    existing = json.loads(args.output.read_text()) if args.output.is_file() else {'schema_version': 1, 'entries': []}
+    if existing['schema_version'] != 1 or len({r['id'] for r in existing['entries']}) != len(existing['entries']):
+        raise ValueError('Invalid existing candidate ledger')
+    if any(r['batch_id'] == args.batch_id for r in existing['entries']):
+        raise ValueError(f'Batch id {args.batch_id} already exists; choose an explicit new id for another batch')
+    selected, new = select(rows, published, existing, inventory, args.count, args.batch_id)
+    args.inventory.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + '\n')
+    args.output.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + '\n')
+    print(f'Indexed {len(new)} OCR-unverified anchors on {len({r["viewer_page"] for r in new})} pages; '
+          f'{len(selected["entries"])} total in tracked ledger; '
+          f'inventory={sum(p["ocr_anchor_count"] for p in inventory["pages"])} anchors. '
+          f'No page images or primary sources checked.')
+
+
+if __name__ == '__main__':
+    main()

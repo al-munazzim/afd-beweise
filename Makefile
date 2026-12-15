@@ -1,10 +1,12 @@
 PYTHON := .venv/bin/python
 WORK ?= local
+COUNT ?= 50
+BATCH_ID ?= ocr-pilot-001
 BUNDLE := $(WORK)/PdfDocumentCard-Do1H81TL.js
 BUNDLE_URL := https://can-puvg-dfssae-ddlrt.lovable.app/assets/PdfDocumentCard-Do1H81TL.js
 TESSDATA := $(WORK)/tessdata
 
-.PHONY: deps bundle tessdata download manifest pdf ocr candidates database test serve all
+.PHONY: deps bundle tessdata download manifest pdf ocr candidates index-candidates database test serve all
 
 all: manifest pdf ocr candidates database
 
@@ -49,17 +51,23 @@ ocr: download tessdata
 	tesseract --version
 	$(PYTHON) scripts/ocr_report.py --images "$(WORK)/pages" --output "$(WORK)/ocr" --tessdata "$(TESSDATA)"
 
-# OCR candidates are local review material, never part of the public SQLite artifact.
+# Full OCR stays local; explicitly selected unverified anchors are public with status labels.
 candidates: deps
 	$(PYTHON) scripts/extract_candidates.py --manifest data/pages.json --ocr-pages "$(WORK)/ocr/pages" --output local/candidates.jsonl
 
+index-candidates: deps
+	$(PYTHON) scripts/index_ocr_candidates.py --count $(COUNT) --batch-id $(BATCH_ID)
+
 database: deps
-	$(PYTHON) scripts/build_database.py --manifest data/pages.json --evidence data/evidence.json --output data/afd.sqlite
+	$(PYTHON) scripts/build_database.py --manifest data/pages.json --evidence data/evidence.json --candidates data/ocr_candidates.json --inventory data/ocr_inventory.json --page-reviews data/page_reviews.json --output data/afd.sqlite
 
 test: deps
 	$(PYTHON) -m unittest discover -s tests -v
 	$(PYTHON) -m json.tool data/pages.json >/dev/null
 	$(PYTHON) -m json.tool data/evidence.json >/dev/null
+	$(PYTHON) -m json.tool data/ocr_candidates.json >/dev/null
+	$(PYTHON) -m json.tool data/ocr_inventory.json >/dev/null
+	$(PYTHON) -m json.tool data/page_reviews.json >/dev/null
 
 serve:
 	python3 -m http.server 8768 --bind 127.0.0.1

@@ -11,12 +11,18 @@ MANIFEST = json.loads((ROOT / 'data/pages.json').read_text(encoding='utf-8'))
 
 
 class DatabaseTests(unittest.TestCase):
-    def test_committed_database_matches_source_and_has_no_unreviewed_content(self):
+    def test_committed_database_separates_unverified_ocr_from_reviewed_evidence(self):
         uri = f'file:{ROOT / "data/afd.sqlite"}?mode=ro'
         with sqlite3.connect(uri, uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('SELECT COUNT(*) FROM pages').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 14)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status='ocr_unverified'").fetchone()[0], 50)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM page_progress').fetchone()[0], 682)
+            self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0], 1117)
+            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 50)
+            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 14)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 14)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 14)
             self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 14)
@@ -26,7 +32,7 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute('SELECT source_url, sha256 FROM pages WHERE page=261').fetchone(),
                              (MANIFEST['pages'][260]['url'], MANIFEST['pages'][260]['sha256']))
             self.assertEqual(db.execute("SELECT value FROM metadata WHERE key='publication_policy'").fetchone()[0],
-                             'reviewed_entries_only')
+                             'reviewed_evidence_and_labeled_ocr_anchors')
 
     def test_reviewed_entry_relations_and_draft_rejection(self):
         entry = {
@@ -53,6 +59,28 @@ class DatabaseTests(unittest.TestCase):
         with sqlite3.connect(':memory:') as db:
             with self.assertRaisesRegex(ValueError, 'Unreviewed entry'):
                 populate(db, MANIFEST, {'schema_version': 2, 'entries': [entry]})
+
+    def test_candidate_rejection_and_full_page_review_are_explicit(self):
+        evidence = json.loads((ROOT / 'data/evidence.json').read_text())
+        candidates = json.loads((ROOT / 'data/ocr_candidates.json').read_text())
+        inventory = json.loads((ROOT / 'data/ocr_inventory.json').read_text())
+        first = candidates['entries'][0]
+        first['status'] = 'rejected'
+        first['rejection_reason'] = 'OCR-Fehlzuordnung im Test'
+        reviews = {'schema_version': 1, 'completed_pages': [
+            {'page': 1, 'reviewer': 'Testreviewer', 'reviewed_on': '2026-12-15'}]}
+        with sqlite3.connect(':memory:') as db:
+            populate(db, MANIFEST, evidence, candidates, inventory, reviews)
+            self.assertEqual(db.execute('SELECT indexed_ocr_count FROM page_progress WHERE page=?',
+                                        (first['viewer_page'],)).fetchone()[0], 0)
+            self.assertEqual(db.execute('SELECT full_review_status FROM page_progress WHERE page=1').fetchone()[0], 'complete')
+            self.assertEqual(db.execute('SELECT rejection_reason FROM ocr_candidates WHERE id=?',
+                                        (first['id'],)).fetchone()[0], 'OCR-Fehlzuordnung im Test')
+        first['status'] = 'image_reviewed'
+        first.pop('rejection_reason')
+        with sqlite3.connect(':memory:') as db:
+            with self.assertRaisesRegex(ValueError, 'Promoted candidate without matching checked citation'):
+                populate(db, MANIFEST, evidence, candidates, inventory, reviews)
 
     def test_facets_and_date_semantics(self):
         uri = f'file:{ROOT / "data/afd.sqlite"}?mode=ro'
