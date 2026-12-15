@@ -16,8 +16,12 @@ class DatabaseTests(unittest.TestCase):
         with sqlite3.connect(uri, uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('SELECT COUNT(*) FROM pages').fetchone()[0], 682)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1)
-            self.assertEqual(db.execute('SELECT id FROM evidence').fetchone()[0], 'stendal-facebook-2025-06-04')
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 14)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 14)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 14)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 14)
+            self.assertEqual(db.execute("SELECT id FROM evidence WHERE id='stendal-facebook-2025-06-04'").fetchone()[0], 'stendal-facebook-2025-06-04')
+            self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
             self.assertEqual([x[0] for x in db.execute('SELECT page FROM pages ORDER BY page')], list(range(1, 683)))
             self.assertEqual(db.execute('SELECT source_url, sha256 FROM pages WHERE page=261').fetchone(),
                              (MANIFEST['pages'][260]['url'], MANIFEST['pages'][260]['sha256']))
@@ -26,20 +30,45 @@ class DatabaseTests(unittest.TestCase):
 
     def test_reviewed_entry_relations_and_draft_rejection(self):
         entry = {
-            'id': 'test-entry', 'page_refs': [52, 53], 'people': ['Testperson'],
-            'organizations': ['Testverein'], 'source_type': 'speech',
-            'primary_source_url': None, 'quote': 'Testzitat',
-            'claim_in_filing': 'Der Schriftsatz behauptet dies.', 'editorial_assessment': None,
-            'verification_status': 'reviewed', 'reviewer': 'Test-Review', 'notes': '',
+            'id': 'test-entry', 'page_refs': [52, 53],
+            'filing_citations': [{'collection': 'Testsammlung', 'collection_date': '2024-01-01', 'beleg_number': '7', 'viewer_page': 52}],
+            'actors': [{'id': 'testperson', 'kind': 'person', 'name': 'Testperson', 'aliases': ['T. Person'], 'role': 'speaker'}],
+            'topics': [{'id': 'migration', 'label': 'Migration'}],
+            'sources': [{'id': 'test-source', 'type': 'speech', 'platform': 'YouTube', 'publisher_actor_id': 'testperson',
+                         'title': 'Testrede', 'identifier': 'abc', 'url': None, 'archive_url': None,
+                         'published_on': '2024-06-02', 'accessed_on': '2024-06-04', 'verification': 'filing_only'}],
+            'occurred_start': '2024-06-02', 'occurred_end': '2024-06-02',
+            'date_precision': 'day', 'date_basis': 'attributed_in_filing',
+            'quote': 'Testzitat', 'claim_in_filing': 'Der Schriftsatz behauptet dies.',
+            'editorial_assessment': None, 'verification_status': 'reviewed',
+            'reviewer': 'Test-Review', 'notes': '',
         }
         with sqlite3.connect(':memory:') as db:
-            self.assertEqual(populate(db, MANIFEST, {'schema_version': 1, 'entries': [entry]}), 1)
+            self.assertEqual(populate(db, MANIFEST, {'schema_version': 2, 'entries': [entry]}), 1)
             self.assertEqual(db.execute('SELECT page FROM evidence_pages ORDER BY page').fetchall(), [(52,), (53,)])
-            self.assertEqual(db.execute('SELECT name FROM evidence_people').fetchone()[0], 'Testperson')
+            self.assertEqual(db.execute('SELECT name FROM actors').fetchone()[0], 'Testperson')
+            self.assertEqual(db.execute('SELECT platform FROM sources').fetchone()[0], 'YouTube')
+            self.assertEqual(db.execute('SELECT beleg_number FROM filing_citations').fetchone()[0], '7')
         entry['verification_status'] = 'draft'
         with sqlite3.connect(':memory:') as db:
             with self.assertRaisesRegex(ValueError, 'Unreviewed entry'):
-                populate(db, MANIFEST, {'schema_version': 1, 'entries': [entry]})
+                populate(db, MANIFEST, {'schema_version': 2, 'entries': [entry]})
+
+    def test_facets_and_date_semantics(self):
+        uri = f'file:{ROOT / "data/afd.sqlite"}?mode=ro'
+        with sqlite3.connect(uri, uri=True) as db:
+            self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
+                SELECT 1 FROM evidence_actors ea WHERE ea.evidence_id=e.id AND ea.actor_id='alice-weidel')""").fetchone()[0], 1)
+            self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
+                SELECT 1 FROM evidence_actors ea WHERE ea.evidence_id=e.id AND ea.actor_id='afd-kv-stendal')""").fetchone()[0], 1)
+            self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
+                SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
+                WHERE es.evidence_id=e.id AND s.platform='Facebook' AND s.type='social-post'
+                AND s.published_on >= '2024-01-01')""").fetchone()[0], 4)
+            self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
+                SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
+                WHERE es.evidence_id=e.id AND s.published_on >= '2024-01-01')""").fetchone()[0], 13)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence WHERE occurred_start IS NULL').fetchone()[0], 4)
 
     def test_candidate_anchor_is_not_an_attributed_evidence_claim(self):
         page = MANIFEST['pages'][51]

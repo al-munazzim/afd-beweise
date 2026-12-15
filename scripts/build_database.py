@@ -1,51 +1,92 @@
 #!/usr/bin/env python3
-"""Build the public read-only SQLite artifact from reviewed records only."""
+"""Build the public read-only faceted SQLite artifact from reviewed records only."""
 
 import argparse
+from datetime import date
 import json
 from pathlib import Path
 import re
 import sqlite3
+import unicodedata
 
 PAGE_URL = re.compile(r'^https://can-puvg-dfssae-ddlrt\.lovable\.app/__l5e/assets-v1/[a-f0-9-]+/page-(\d{3})\.webp$')
 HASH = re.compile(r'^[a-f0-9]{64}$')
+TYPES = {'social-post', 'video', 'speech', 'interview', 'press', 'party-document', 'other', 'unknown'}
+ROLES = {'attributed_author', 'speaker', 'mentioned', 'publisher'}
 
 SCHEMA = '''
 PRAGMA foreign_keys=ON;
 CREATE TABLE metadata(key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE pages(page INTEGER PRIMARY KEY, source_url TEXT NOT NULL, sha256 TEXT NOT NULL);
-CREATE TABLE evidence(
-    id TEXT PRIMARY KEY, source_type TEXT NOT NULL, primary_source_url TEXT,
-    quote TEXT NOT NULL, claim_in_filing TEXT NOT NULL, editorial_assessment TEXT,
-    reviewer TEXT NOT NULL, notes TEXT NOT NULL DEFAULT ''
-);
-CREATE TABLE evidence_pages(
-    evidence_id TEXT NOT NULL REFERENCES evidence(id), page INTEGER NOT NULL REFERENCES pages(page),
-    PRIMARY KEY(evidence_id, page)
-);
-CREATE TABLE evidence_people(
-    evidence_id TEXT NOT NULL REFERENCES evidence(id), name TEXT NOT NULL,
-    PRIMARY KEY(evidence_id, name)
-);
-CREATE TABLE evidence_organizations(
-    evidence_id TEXT NOT NULL REFERENCES evidence(id), name TEXT NOT NULL,
-    PRIMARY KEY(evidence_id, name)
-);
-CREATE INDEX evidence_pages_by_page ON evidence_pages(page);
-CREATE INDEX evidence_people_by_name ON evidence_people(name);
+CREATE TABLE actors(id TEXT PRIMARY KEY, kind TEXT NOT NULL CHECK(kind IN ('person','organization')),
+                    name TEXT NOT NULL, search_key TEXT NOT NULL);
+CREATE TABLE actor_aliases(actor_id TEXT NOT NULL REFERENCES actors(id), alias TEXT NOT NULL,
+                           search_key TEXT NOT NULL, PRIMARY KEY(actor_id, alias));
+CREATE TABLE sources(id TEXT PRIMARY KEY, type TEXT NOT NULL, platform TEXT, publisher_actor_id TEXT REFERENCES actors(id),
+                     title TEXT NOT NULL, identifier TEXT, url TEXT, archive_url TEXT,
+                     published_on TEXT, accessed_on TEXT, verification TEXT NOT NULL);
+CREATE TABLE topics(id TEXT PRIMARY KEY, label TEXT NOT NULL);
+CREATE TABLE evidence(id TEXT PRIMARY KEY, quote TEXT NOT NULL, claim_in_filing TEXT NOT NULL,
+                      editorial_assessment TEXT, occurred_start TEXT, occurred_end TEXT, date_precision TEXT NOT NULL,
+                      date_basis TEXT NOT NULL, reviewer TEXT NOT NULL, notes TEXT NOT NULL);
+CREATE TABLE evidence_pages(evidence_id TEXT NOT NULL REFERENCES evidence(id),
+                            page INTEGER NOT NULL REFERENCES pages(page), PRIMARY KEY(evidence_id,page));
+CREATE TABLE evidence_actors(evidence_id TEXT NOT NULL REFERENCES evidence(id),
+                             actor_id TEXT NOT NULL REFERENCES actors(id), role TEXT NOT NULL,
+                             PRIMARY KEY(evidence_id,actor_id,role));
+CREATE TABLE evidence_sources(evidence_id TEXT NOT NULL REFERENCES evidence(id),
+                              source_id TEXT NOT NULL REFERENCES sources(id), PRIMARY KEY(evidence_id,source_id));
+CREATE TABLE evidence_topics(evidence_id TEXT NOT NULL REFERENCES evidence(id),
+                             topic_id TEXT NOT NULL REFERENCES topics(id), PRIMARY KEY(evidence_id,topic_id));
+CREATE TABLE filing_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
+                              collection TEXT NOT NULL, collection_date TEXT,
+                              beleg_number TEXT NOT NULL, viewer_page INTEGER NOT NULL REFERENCES pages(page),
+                              PRIMARY KEY(evidence_id,collection,beleg_number,viewer_page));
+CREATE INDEX filing_citations_by_number ON filing_citations(beleg_number);
+CREATE INDEX sources_by_platform ON sources(platform,id);
+CREATE INDEX sources_by_publisher ON sources(publisher_actor_id,id);
+CREATE INDEX evidence_by_date ON evidence(occurred_start,occurred_end);
+CREATE INDEX evidence_actors_by_actor ON evidence_actors(actor_id,evidence_id);
+CREATE INDEX evidence_sources_by_source ON evidence_sources(source_id,evidence_id);
+CREATE INDEX sources_by_type ON sources(type,id);
+CREATE INDEX actor_aliases_by_key ON actor_aliases(search_key);
+CREATE INDEX evidence_topics_by_topic ON evidence_topics(topic_id,evidence_id);
 '''
+
+
+def search_key(value):
+    value = unicodedata.normalize('NFKD', value.casefold())
+    return ' '.join(''.join(c for c in value if not unicodedata.combining(c)).split())
+
+
+def day(value):
+    if value is not None:
+        if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', value):
+            raise ValueError(f'Invalid ISO date: {value!r}')
+        date.fromisoformat(value)
+    return value
+
+
+def insert_consistent(conn, table, columns, values, key):
+    existing = conn.execute(f'SELECT {columns} FROM {table} WHERE id=?', (key,)).fetchone()
+    if existing is None:
+        placeholders = ','.join('?' for _ in values)
+        conn.execute(f'INSERT INTO {table} VALUES ({placeholders})', values)
+    elif existing != tuple(values):
+        raise ValueError(f'Conflicting {table} definition for {key}')
 
 
 def populate(conn, manifest, evidence):
     pages = manifest['pages']
     if len(pages) != 682 or [row['page'] for row in pages] != list(range(1, 683)):
         raise ValueError('Expected exactly 682 ordered pages')
-    if evidence['schema_version'] != 1 or manifest['schema_version'] != 1:
+    if evidence['schema_version'] != 2 or manifest['schema_version'] != 1:
         raise ValueError('Unsupported schema version')
     conn.executescript(SCHEMA)
     conn.executemany('INSERT INTO metadata VALUES (?, ?)', [
-        ('schema_version', '1'), ('source_viewer', manifest['source']),
+        ('schema_version', '2'), ('source_viewer', manifest['source']),
         ('publication_policy', 'reviewed_entries_only'),
+        ('filing_date', '2026-12-04'),
     ])
     for row in pages:
         match = PAGE_URL.fullmatch(row['url'])
@@ -53,25 +94,75 @@ def populate(conn, manifest, evidence):
             raise ValueError(f'Invalid page metadata: {row["page"]}')
         conn.execute('INSERT INTO pages VALUES (?, ?, ?)', (row['page'], row['url'], row['sha256']))
     for entry in evidence['entries']:
+        eid = entry['id']
         if entry['verification_status'] != 'reviewed':
-            raise ValueError(f'Unreviewed entry must remain in local/, not public evidence.json: {entry["id"]}')
+            raise ValueError(f'Unreviewed entry must remain in local/, not public evidence.json: {eid}')
         if not entry.get('reviewer') or not entry['quote'].strip() or not entry['claim_in_filing'].strip():
-            raise ValueError(f'Reviewed entry missing reviewer, quote or attribution: {entry["id"]}')
+            raise ValueError(f'Reviewed entry missing reviewer, quote or attribution: {eid}')
         refs = entry['page_refs']
         if not refs or len(refs) != len(set(refs)) or any(n not in range(1, 683) for n in refs):
-            raise ValueError(f'Invalid page references: {entry["id"]}')
-        conn.execute('INSERT INTO evidence VALUES (?, ?, ?, ?, ?, ?, ?, ?)', (
-            entry['id'], entry['source_type'], entry['primary_source_url'], entry['quote'],
-            entry['claim_in_filing'], entry.get('editorial_assessment'), entry['reviewer'],
-            entry.get('notes', ''),
+            raise ValueError(f'Invalid page references: {eid}')
+        start, end = day(entry['occurred_start']), day(entry['occurred_end'])
+        precision = entry['date_precision']
+        if (start is None) != (end is None) or (start is not None and end is not None and start > end):
+            raise ValueError(f'Invalid date interval: {eid}')
+        if (precision == 'unknown') != (start is None):
+            raise ValueError(f'Date precision contradicts interval: {eid}')
+        if precision not in {'day', 'month', 'year', 'range', 'unknown'}:
+            raise ValueError(f'Invalid date precision: {eid}')
+        if precision == 'day' and start != end:
+            raise ValueError(f'Day precision must be one day: {eid}')
+        if entry['date_basis'] not in {'attributed_in_filing', 'primary_checked'}:
+            raise ValueError(f'Invalid date provenance: {eid}')
+        conn.execute('INSERT INTO evidence VALUES (?,?,?,?,?,?,?,?,?,?)', (
+            eid, entry['quote'], entry['claim_in_filing'], entry.get('editorial_assessment'),
+            start, end, precision, entry['date_basis'], entry['reviewer'], entry.get('notes', ''),
         ))
-        conn.executemany('INSERT INTO evidence_pages VALUES (?, ?)', [(entry['id'], n) for n in refs])
-        for table, names in [('evidence_people', entry['people']),
-                             ('evidence_organizations', entry.get('organizations', []))]:
-            conn.executemany(f'INSERT INTO {table} VALUES (?, ?)',
-                             [(entry['id'], name) for name in sorted(set(names))])
+        conn.executemany('INSERT INTO evidence_pages VALUES (?,?)', [(eid, n) for n in refs])
+        for citation in entry['filing_citations']:
+            if citation['viewer_page'] not in refs or not citation['collection'].strip() or not citation['beleg_number'].strip():
+                raise ValueError(f'Invalid filing citation: {eid}')
+            conn.execute('INSERT INTO filing_citations VALUES (?,?,?,?,?)', (
+                eid, citation['collection'], day(citation['collection_date']),
+                citation['beleg_number'], citation['viewer_page'],
+            ))
+        for actor in entry['actors']:
+            aid = actor['id']
+            if actor['kind'] not in {'person', 'organization'} or actor['role'] not in ROLES:
+                raise ValueError(f'Invalid actor kind/role: {aid}')
+            insert_consistent(conn, 'actors', 'id,kind,name,search_key',
+                              (aid, actor['kind'], actor['name'], search_key(actor['name'])), aid)
+            conn.execute('INSERT INTO evidence_actors VALUES (?,?,?)', (eid, aid, actor['role']))
+            for alias in actor.get('aliases', []):
+                values = (aid, alias, search_key(alias))
+                prior = conn.execute('SELECT search_key FROM actor_aliases WHERE actor_id=? AND alias=?', (aid, alias)).fetchone()
+                if prior is None:
+                    conn.execute('INSERT INTO actor_aliases VALUES (?,?,?)', values)
+                elif prior[0] != values[2]:
+                    raise ValueError(f'Conflicting actor alias: {aid} / {alias}')
+        if not entry['sources']:
+            raise ValueError(f'Missing source attribution: {eid}')
+        for source in entry['sources']:
+            sid = source['id']
+            if source['type'] not in TYPES or source['verification'] not in {'filing_only', 'primary_checked'}:
+                raise ValueError(f'Invalid source: {sid}')
+            for field in ('url', 'archive_url'):
+                if source[field] is not None and not source[field].startswith('https://'):
+                    raise ValueError(f'Invalid source {field}: {sid}')
+            publisher = source['publisher_actor_id']
+            if publisher is not None and not conn.execute('SELECT 1 FROM actors WHERE id=?', (publisher,)).fetchone():
+                raise ValueError(f'Unknown source publisher: {sid} / {publisher}')
+            values = (sid, source['type'], source['platform'], publisher, source['title'],
+                      source['identifier'], source['url'], source['archive_url'],
+                      day(source['published_on']), day(source['accessed_on']), source['verification'])
+            insert_consistent(conn, 'sources',
+                              'id,type,platform,publisher_actor_id,title,identifier,url,archive_url,published_on,accessed_on,verification', values, sid)
+            conn.execute('INSERT INTO evidence_sources VALUES (?,?)', (eid, sid))
+        for topic in entry['topics']:
+            insert_consistent(conn, 'topics', 'id,label', (topic['id'], topic['label']), topic['id'])
+            conn.execute('INSERT INTO evidence_topics VALUES (?,?)', (eid, topic['id']))
     conn.commit()
-    if conn.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
+    if conn.execute('PRAGMA integrity_check').fetchone()[0] != 'ok' or conn.execute('PRAGMA foreign_key_check').fetchone():
         raise ValueError('SQLite integrity check failed')
     return conn.execute('SELECT COUNT(*) FROM evidence').fetchone()[0]
 
@@ -96,7 +187,7 @@ def main():
         temp.replace(args.output)
     finally:
         temp.unlink(missing_ok=True)
-    print(f'Public SQLite: 682 page references, {count} reviewed entries → {args.output}')
+    print(f'Public SQLite v2: 682 page references, {count} reviewed entries → {args.output}')
 
 
 if __name__ == '__main__':

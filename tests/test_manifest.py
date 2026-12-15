@@ -60,7 +60,7 @@ class ManifestTests(unittest.TestCase):
 
     def test_evidence_has_no_false_reviewed_claims(self):
         data = json.loads((ROOT / 'data/evidence.json').read_text())
-        self.assertEqual(data['schema_version'], 1)
+        self.assertEqual(data['schema_version'], 2)
         ids = [row['id'] for row in data['entries']]
         self.assertEqual(len(ids), len(set(ids)))
         for row in data['entries']:

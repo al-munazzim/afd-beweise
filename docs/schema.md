@@ -1,0 +1,48 @@
+# Datenschema v2 und Facettensuche
+
+**Ein Datensatz in `evidence` ist eine anhand des Schriftsatzbilds geprüfte Fundstelle, kein automatisch bewiesener Vorwurf.** Dieselbe Fundstelle kann mehrere Akteure, Themen, Quellen und Bildseiten haben. Die öffentliche SQLite-Datei wird aus `data/evidence.json` gebaut; ungeprüfte OCR-Kandidaten bleiben unter `local/`.
+
+## Tabellen und Beziehungen
+
+- `pages(page, source_url, sha256)`: Viewer-Bildfolge und Dateihash. Die Nummer ist die **Viewer-Seite**, nicht automatisch die gedruckte Seitenzählung.
+- `evidence(id, quote, claim_in_filing, editorial_assessment, occurred_start, occurred_end, date_precision, date_basis, reviewer, notes)`: Zitat laut Schriftsatz, dessen Einordnung und optional unsere getrennte Einordnung. `date_basis=attributed_in_filing` bedeutet: Ereignisdatum nur nach der Behauptung des Schriftsatzes, nicht unabhängig bestätigt.
+- `actors(id, kind, name, search_key)` mit `actor_aliases`: kanonische Person oder Organisation plus Suchnamen. `evidence_actors(evidence_id, actor_id, role)` legt pro Fundstelle die Rolle fest (`speaker`, `attributed_author`, `mentioned`, `publisher`). Ein bloß genannter Name ist nicht automatisch Urheber.
+- `sources(id, type, platform, publisher_actor_id, title, identifier, url, archive_url, published_on, accessed_on, verification)`: **strukturierte Herkunft**. Typ (z. B. `social-post`), Plattform (z. B. Facebook), Herausgeber, Titel, Quellkennung, Original-/Archiv-URL, Publikations-/Abrufdatum und Stand der Primärquellenprüfung sind getrennte Facetten. Fehlende Angaben sind `NULL`, nicht erfundene Werte. `verification=filing_only` heißt: die Primärquelle wurde nicht selbst gesehen.
+- `evidence_sources`: n:m-Verbindung zwischen Fundstellen und Quellen. Eine Quelle kann mehrere Fundstellen tragen; eine Fundstelle kann mehrere Quellen haben.
+- `filing_citations(evidence_id, collection, collection_date, beleg_number, viewer_page)`: **eigener Nachweisweg innerhalb des Schriftsatzes**. Dessen Sammlungsdatum ist nicht das Ereignis- oder Abrufdatum.
+- `topics` und `evidence_topics`: kontrollierte Themenlabels; keine freie KI-Klassifikation als geprüfte Tatsache.
+- `evidence_pages`: n:m-Verbindung zur Bildseite; die Seiten-URL und der Hash bleiben verknüpft.
+- `metadata`: Schema-Version, Schriftsatzdatum und Herkunft des Viewers.
+
+## Zeitsemantik
+
+„**Nach 2023**“ heißt ab `2024-01-01`. Standardmäßig filtert die Website `sources.published_on` (Quellenveröffentlichung **laut Schriftsatz**); alternativ kann sie das **Vorgangsdatum** (`occurred_start`/`occurred_end`) verwenden. Beides unterscheidet sich vom Datum des Schriftsatzes (04.12.2026), der Materialsammlung und vom Abrufdatum. Bei einem Video ohne gesichertes Aufnahme-/Rededatum ist `occurred_start=NULL`, auch wenn das Veröffentlichungsdatum bekannt ist. Für ein ungenaues Ereignisjahr 2024: `2024-01-01` bis `2024-12-31`, `date_precision=year`. Eine Vorgangs-Bereichssuche nutzt Überlappung (`occurred_end >= :ab` und `occurred_start <= :bis`). Undatierte Quellen fallen bei gesetztem Quellenzeitraum heraus. Unsichere Quellenangaben bleiben `attributed_in_filing`/`filing_only`.
+
+## Beispielabfragen
+
+```sql
+-- Alles, was einem Akteur zugeordnet ist (Rolle bei Bedarf zusätzlich filtern)
+SELECT e.id, e.quote, ea.role, a.name
+FROM evidence e JOIN evidence_actors ea ON ea.evidence_id=e.id
+JOIN actors a ON a.id=ea.actor_id
+WHERE a.id = :actor_id;
+
+-- Nach 2023 veröffentlicht: Facebook-Posts mit Herausgeber als Facette
+SELECT e.id, s.published_on, s.title, p.name AS publisher
+FROM evidence e JOIN evidence_sources es ON es.evidence_id=e.id
+JOIN sources s ON s.id=es.source_id
+LEFT JOIN actors p ON p.id=s.publisher_actor_id
+WHERE s.published_on >= '2024-01-01'
+  AND s.type = 'social-post' AND s.platform = 'Facebook';
+
+-- Quellentyp-Facettenzählung ohne doppelte Fundstellen durch mehrere Quellen
+SELECT s.type, COUNT(DISTINCT es.evidence_id) AS fundstellen
+FROM sources s JOIN evidence_sources es ON es.source_id=s.id
+GROUP BY s.type ORDER BY fundstellen DESC;
+```
+
+Die Website kombiniert Facetten mit **UND**; alle ausgewählten Herkunftsfilter müssen auf **dieselbe Quelle** passen. Suchtext wird über Zitat, Schriftsatzbehauptung, Akteurnamen/Aliase und Quellentitel mit **ODER** kombiniert. SQL-Parameter werden gebunden, nicht in Abfragen hineinkopiert. Im Testsatz liefern die Akteurfilter „Weidel“ und „Kreisverband Stendal“ jeweils eine Fundstelle. Die Quellenveröffentlichung ab 2024 liefert 13 von 14 Fundstellen; Facebook + `social-post` + ab 2024 liefert vier. Bei mehreren Quellen pro Fundstelle wird das Ergebnis nur einmal gezählt. Der Browser lädt die öffentliche DB vollständig herunter; die DB ist lesend, Änderungen erfolgen durch einen neuen versionierten Build.
+
+## Prüfsatz
+
+Die 14 aufgenommenen Fundstellen liegen auf 14 unterschiedlichen Viewer-Seiten: 52, 54, 59, 67, 204, 216, 234, 285, 286, 400, 416, 495, 540 und 557. Zu jeder Fundstelle gibt es genau eine strukturierte Quelle und einen Belegverweis. Der Bildhash verknüpft die Viewer-Seite mit dem lokalen Prüfmaterial; der öffentlich sichtbare Link zeigt auf den NIUS-Viewer. `reviewed` belegt lediglich den Abgleich **mit dem Seitenbild des Schriftsatzes**. Originalposts und -videos wurden nicht unabhängig abgerufen oder authentifiziert; die Einordnung des Schriftsatzes ist keine eigene Bewertung.

@@ -19,7 +19,7 @@
     .muted { color: var(--muted); }
     .controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; margin: 1rem 0; }
     label { display: block; font-weight: 600; }
-    input { font: inherit; border: 1px solid var(--line); border-radius: 5px; padding: .5rem; width: min(100%, 22rem); }
+    input, select { font: inherit; border: 1px solid var(--line); border-radius: 5px; padding: .5rem; width: min(100%, 22rem); background: white; }
     button { font: inherit; cursor: pointer; border: 1px solid var(--accent); border-radius: 5px; color: var(--accent); padding: .48rem .8rem; background: white; }
     button:disabled { opacity: .5; cursor: default; }
     ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .65rem; }
@@ -34,10 +34,10 @@
     <p>Quellenindex zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25).</p>
   </header>
   <main>
-    <p class="note"><strong>Arbeitsstand:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>. Die Bild-Hashes sichern nur die Identität der indexierten Dateien. Der erste Pilotbeleg wurde mit dem Schriftsatzbild abgeglichen; seine ursprüngliche Quelle wurde nicht unabhängig geprüft.</p>
+    <p class="note"><strong>Arbeitsstand:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>. Die Bild-Hashes sichern nur die Identität der indexierten Dateien. Die aufgenommenen Fundstellen wurden mit den Schriftsatzbildern abgeglichen; die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft.</p>
     <section aria-labelledby="pages-title">
       <h2 id="pages-title">Dokumentseiten</h2>
-      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält derzeit nur Seitenindex und geprüfte Belege).</p>
+      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und bildabgeglichene Fundstellen).</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -48,7 +48,18 @@
     </section>
     <section aria-labelledby="entries-title">
       <h2 id="entries-title">Am Seitenbild geprüfte Fundstellen</h2>
-      <div class="controls"><div><label for="search">Name oder Quelle suchen</label><input id="search" type="search" placeholder="z. B. Stendal"></div></div>
+      <div class="controls">
+        <div><label for="search">Freitext (Zitat, Akteur, Quelle)</label><input id="search" type="search" placeholder="z. B. Weidel oder Stendal"></div>
+        <div><label for="actor">Akteur</label><select id="actor"><option value="">Alle</option></select></div>
+        <div><label for="source-type">Quellentyp</label><select id="source-type"><option value="">Alle</option></select></div>
+        <div><label for="platform">Plattform</label><select id="platform"><option value="">Alle</option></select></div>
+        <div><label for="publisher">Quellen-Herausgeber</label><select id="publisher"><option value="">Alle</option></select></div>
+        <div><label for="topic">Thema</label><select id="topic"><option value="">Alle</option></select></div>
+        <div><label for="date-field">Zeitbezug</label><select id="date-field"><option value="source">Quellenveröffentlichung</option><option value="event">Vorgang laut Schriftsatz</option></select></div>
+        <div><label for="from-year">Ab Jahr (inkl.)</label><input id="from-year" type="number" min="1900" max="2100" placeholder="Nach 2023 → 2024"></div>
+        <div><label for="to-year">Bis Jahr (inkl.)</label><input id="to-year" type="number" min="1900" max="2100" placeholder="Optional"></div>
+      </div>
+      <p class="muted">Zeitfilter verwenden standardmäßig das Veröffentlichungsdatum der Quelle laut Schriftsatz; alternativ das angegebene Vorgangsdatum. Das Abruf- und das Schriftsatzdatum sind getrennt. Undatierte Einträge werden bei gesetztem Zeitraum ausgeschlossen.</p>
       <p id="entry-status" role="status">Lade Belege …</p>
       <ul id="entries"></ul>
       <p class="muted">OCR und KI-Vorschläge werden nicht als geprüfte Tatsachen dargestellt. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>

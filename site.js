@@ -1,4 +1,4 @@
-/* Static SQLite/WASM viewer. The public DB contains reviewed entries only. */
+/* Static SQLite/WASM viewer: public, image-checked filing excerpts only. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -17,28 +17,26 @@
       return rows;
     } finally { statement.free(); }
   }
-
-  function sourceLink(row) {
-    return row && sourcePattern.test(row.url) ? row.url : null;
-  }
+  const sourceLink = row => row && sourcePattern.test(row.url) ? row.url : null;
+  const element = (tag, text, className) => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  };
 
   function renderPages() {
     const rows = query('SELECT page, source_url AS url, sha256 FROM pages ORDER BY page LIMIT ? OFFSET ?', [batch, offset]);
     const list = $('pages');
     list.replaceChildren();
     for (const row of rows) {
-      const url = sourceLink(row);
-      if (!url) continue;
+      if (!sourceLink(row)) continue;
       const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.textContent = `Seite ${row.page}`;
-      a.href = url;
+      const a = element('a', `Seite ${row.page}`);
+      a.href = row.url;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
-      li.append(a);
-      const small = document.createElement('small');
-      small.textContent = `SHA-256: ${row.sha256.slice(0, 16)}…`;
-      li.append(small);
+      li.append(a, element('small', `SHA-256: ${row.sha256.slice(0, 16)}…`));
       list.append(li);
     }
     $('status').textContent = `${totalPages} Seiten in SQLite · Anzeige ${offset + 1}–${Math.min(offset + batch, totalPages)}`;
@@ -46,60 +44,125 @@
     $('next').disabled = offset + batch >= totalPages;
   }
 
+  function populateFacets() {
+    const specs = [
+      ['actor', 'SELECT a.id AS value, a.name AS label, COUNT(DISTINCT ea.evidence_id) AS n FROM actors a JOIN evidence_actors ea ON ea.actor_id=a.id GROUP BY a.id ORDER BY a.name'],
+      ['source-type', 'SELECT s.type AS value, s.type AS label, COUNT(DISTINCT es.evidence_id) AS n FROM sources s JOIN evidence_sources es ON es.source_id=s.id GROUP BY s.type ORDER BY s.type'],
+      ['platform', 'SELECT s.platform AS value, s.platform AS label, COUNT(DISTINCT es.evidence_id) AS n FROM sources s JOIN evidence_sources es ON es.source_id=s.id WHERE s.platform IS NOT NULL GROUP BY s.platform ORDER BY s.platform'],
+      ['publisher', 'SELECT a.id AS value, a.name AS label, COUNT(DISTINCT es.evidence_id) AS n FROM sources s JOIN actors a ON a.id=s.publisher_actor_id JOIN evidence_sources es ON es.source_id=s.id GROUP BY a.id ORDER BY a.name'],
+      ['topic', 'SELECT t.id AS value, t.label AS label, COUNT(DISTINCT et.evidence_id) AS n FROM topics t JOIN evidence_topics et ON et.topic_id=t.id GROUP BY t.id ORDER BY t.label']
+    ];
+    for (const [id, sql] of specs) {
+      for (const row of query(sql)) {
+        const option = element('option', `${row.label} (${row.n})`);
+        option.value = row.value;
+        $(id).append(option);
+      }
+    }
+  }
+
+  function filters() {
+    const where = [];
+    const args = [];
+    const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
+    if (needle) {
+      where.push(`(instr(lower(e.quote),?)>0 OR instr(lower(e.claim_in_filing),?)>0
+        OR EXISTS(SELECT 1 FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id
+          WHERE ea.evidence_id=e.id AND instr(lower(a.name),?)>0)
+        OR EXISTS(SELECT 1 FROM evidence_actors ea JOIN actor_aliases aa ON aa.actor_id=ea.actor_id
+          WHERE ea.evidence_id=e.id AND instr(lower(aa.alias),?)>0)
+        OR EXISTS(SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
+          WHERE es.evidence_id=e.id AND instr(lower(s.title),?)>0))`);
+      args.push(needle, needle, needle, needle, needle);
+    }
+    if ($('actor').value) {
+      where.push('EXISTS(SELECT 1 FROM evidence_actors ea WHERE ea.evidence_id=e.id AND ea.actor_id=?)');
+      args.push($('actor').value);
+    }
+    const sourceParts = [];
+    const sourceArgs = [];
+    for (const [control, field] of [['source-type', 'type'], ['platform', 'platform']]) {
+      if ($(control).value) {
+        sourceParts.push(`s.${field}=?`);
+        sourceArgs.push($(control).value);
+      }
+    }
+    if ($('publisher').value) {
+      sourceParts.push('s.publisher_actor_id=?');
+      sourceArgs.push($('publisher').value);
+    }
+    if ($('topic').value) {
+      where.push('EXISTS(SELECT 1 FROM evidence_topics et WHERE et.evidence_id=e.id AND et.topic_id=?)');
+      args.push($('topic').value);
+    }
+    const bounds = [['from-year', '>=', '-01-01'], ['to-year', '<=', '-12-31']];
+    for (const [id, operator, suffix] of bounds) {
+      const raw = $(id).value;
+      if (!raw) continue;
+      const year = Number(raw);
+      if (!Number.isInteger(year) || year < 1900 || year > 2100) return null;
+      if ($('date-field').value === 'source') {
+        sourceParts.push(`s.published_on ${operator} ?`);
+        sourceArgs.push(`${year}${suffix}`);
+      } else {
+        const column = id === 'from-year' ? 'occurred_end' : 'occurred_start';
+        where.push(`e.${column} IS NOT NULL AND e.${column} ${operator} ?`);
+        args.push(`${year}${suffix}`);
+      }
+    }
+    if (sourceParts.length) {
+      where.push(`EXISTS(SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id WHERE es.evidence_id=e.id AND ${sourceParts.join(' AND ')})`);
+      args.push(...sourceArgs);
+    }
+    if ($('from-year').value && $('to-year').value && Number($('from-year').value) > Number($('to-year').value)) return null;
+    return {sql: where.length ? 'WHERE ' + where.join(' AND ') : '', args};
+  }
+
   function renderEntries() {
-    const needle = $('search').value.trim().slice(0, 100);
-    const rows = query(`SELECT e.id, e.source_type, e.quote, e.claim_in_filing,
-      e.editorial_assessment, e.primary_source_url, e.reviewer, e.notes,
-      COALESCE((SELECT group_concat(name, ', ') FROM evidence_people WHERE evidence_id=e.id), '') AS people,
-      COALESCE((SELECT group_concat(name, ', ') FROM evidence_organizations WHERE evidence_id=e.id), '') AS organizations
-      FROM evidence e WHERE ? = '' OR instr(lower(e.quote), lower(?)) > 0
-      OR instr(lower(e.claim_in_filing), lower(?)) > 0
-      OR EXISTS(SELECT 1 FROM evidence_people p WHERE p.evidence_id=e.id AND instr(lower(p.name), lower(?)) > 0)
-      OR EXISTS(SELECT 1 FROM evidence_organizations o WHERE o.evidence_id=e.id AND instr(lower(o.name), lower(?)) > 0)
-      ORDER BY e.id LIMIT 100`, [needle, needle, needle, needle, needle]);
+    const current = filters();
+    if (!current) {
+      $('entries').replaceChildren();
+      $('entry-status').textContent = 'Ungültiger Zeitraum. Bitte Jahreszahlen von 1900 bis 2100 in aufsteigender Reihenfolge eingeben.';
+      return;
+    }
+    const total = query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
+    const rows = query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT 100`, current.args);
     $('entries').replaceChildren();
     for (const row of rows) {
       const li = document.createElement('li');
-      const title = document.createElement('strong');
-      title.textContent = row.people || row.organizations || row.source_type;
-      li.append(title);
-      const quote = document.createElement('p');
-      quote.textContent = `Zitat laut Schriftsatz: „${row.quote}“`;
-      li.append(quote);
-      const claim = document.createElement('p');
-      claim.textContent = `Einordnung im Schriftsatz: ${row.claim_in_filing}`;
-      li.append(claim);
-      if (row.editorial_assessment) {
-        const assessment = document.createElement('p');
-        assessment.textContent = `Eigene Einordnung: ${row.editorial_assessment}`;
-        li.append(assessment);
+      const actors = query('SELECT a.name, ea.role FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id WHERE ea.evidence_id=? ORDER BY a.name', [row.id]);
+      const roles = {speaker: 'Sprecher/in', attributed_author: 'zugeschriebene/r Urheber/in', mentioned: 'erwähnt', publisher: 'Herausgeber'};
+      li.append(element('strong', actors.map(a => `${a.name} (${roles[a.role] || a.role})`).join(', ') || 'Ohne Akteur'));
+      li.append(element('p', `Zitat laut Schriftsatz: „${row.quote}“`));
+      li.append(element('p', `Einordnung im Schriftsatz: ${row.claim_in_filing}`));
+      if (row.editorial_assessment) li.append(element('p', `Eigene Einordnung: ${row.editorial_assessment}`));
+      const sourceRows = query(`SELECT s.*, a.name AS publisher FROM evidence_sources es JOIN sources s ON s.id=es.source_id
+        LEFT JOIN actors a ON a.id=s.publisher_actor_id WHERE es.evidence_id=? ORDER BY s.id`, [row.id]);
+      for (const source of sourceRows) {
+        const date = source.published_on || 'Datum unbekannt';
+        const provenance = `Quelle: ${source.title} · ${source.type} · ${source.platform || 'Plattform unbekannt'} · Herausgeber: ${source.publisher || 'unbekannt'}${source.identifier ? ' · Kennung: ' + source.identifier : ''} · vom ${date} · abgerufen ${source.accessed_on || 'unbekannt'} · ${source.verification === 'primary_checked' ? 'Primärquelle geprüft' : 'nur laut Schriftsatz'}`;
+        li.append(element('p', provenance, 'muted'));
+        if (source.url && /^https:\/\//.test(source.url)) {
+          const a = element('a', 'Primärquelle'); a.href = source.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a, document.createTextNode(' '));
+        }
+        if (source.archive_url && /^https:\/\//.test(source.archive_url)) {
+          const a = element('a', 'Archiv'); a.href = source.archive_url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a, document.createTextNode(' '));
+        }
       }
-      if (row.notes) {
-        const notes = document.createElement('p');
-        notes.className = 'muted';
-        notes.textContent = `Prüfhinweis: ${row.notes}`;
-        li.append(notes);
+      for (const citation of query('SELECT collection,collection_date,beleg_number,viewer_page FROM filing_citations WHERE evidence_id=? ORDER BY viewer_page', [row.id])) {
+        li.append(element('p', `Schriftsatz-Beleg: ${citation.collection} ${citation.collection_date || ''}, Nr. ${citation.beleg_number}`, 'muted'));
       }
-      for (const {page, url} of query('SELECT p.page, p.source_url AS url FROM evidence_pages ep JOIN pages p ON p.page=ep.page WHERE ep.evidence_id=? ORDER BY p.page', [row.id])) {
-        if (!sourceLink({url})) continue;
-        const a = document.createElement('a');
-        a.textContent = `Schriftsatz: Seite ${page}`;
-        a.href = url;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
+      li.append(element('p', `Vorgang: ${row.occurred_start || 'Datum unbekannt'}${row.occurred_end && row.occurred_end !== row.occurred_start ? ' bis ' + row.occurred_end : ''} (${row.date_basis === 'primary_checked' ? 'Primärquelle' : 'laut Schriftsatz'})`, 'muted'));
+      if (row.notes) li.append(element('p', `Prüfhinweis: ${row.notes}`, 'muted'));
+      for (const page of query('SELECT p.page,p.source_url AS url FROM evidence_pages ep JOIN pages p ON p.page=ep.page WHERE ep.evidence_id=? ORDER BY p.page', [row.id])) {
+        if (!sourceLink(page)) continue;
+        const a = element('a', `Schriftsatz: Seite ${page.page}`);
+        a.href = page.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
         li.append(a, document.createTextNode(' '));
-      }
-      if (row.primary_source_url && /^https:\/\//.test(row.primary_source_url)) {
-        const a = document.createElement('a');
-        a.textContent = 'Primärquelle';
-        a.href = row.primary_source_url;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        li.append(a);
       }
       $('entries').append(li);
     }
-    $('entry-status').textContent = rows.length ? `${rows.length} am Seitenbild geprüfte Fundstellen${rows.length === 100 ? ' (max. 100 angezeigt)' : ''}.` : 'Keine Fundstellen zu dieser Suche.';
+    $('entry-status').textContent = total ? `${total} am Seitenbild geprüfte Fundstellen${total > 100 ? ' (erste 100 angezeigt)' : ''}.` : 'Keine Fundstellen zu dieser Suche.';
   }
 
   $('prev').addEventListener('click', () => { offset = Math.max(0, offset - batch); renderPages(); });
@@ -114,8 +177,9 @@
     const url = sourceLink(row);
     if (url) window.open(url, '_blank', 'noopener,noreferrer');
   });
-  $('search').addEventListener('input', () => { if (db) renderEntries(); });
-
+  for (const id of ['search', 'actor', 'source-type', 'platform', 'publisher', 'topic', 'date-field', 'from-year', 'to-year']) {
+    $(id).addEventListener(id === 'search' || id.endsWith('year') ? 'input' : 'change', () => { if (db) renderEntries(); });
+  }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
     fetch('data/afd.sqlite').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
@@ -123,6 +187,7 @@
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
     if (totalPages !== 682 || query('PRAGMA integrity_check')[0].integrity_check !== 'ok') throw Error('Ungültige Datenbank');
+    populateFacets();
     renderPages();
     renderEntries();
   }).catch(error => {

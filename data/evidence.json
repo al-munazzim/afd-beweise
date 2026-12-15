@@ -1,19 +1,777 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "entries": [
     {
+      "id": "fabian-kueble-x-2025-08-16",
+      "page_refs": [
+        52
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "121",
+          "viewer_page": 52
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fabian-kueble-x-2025-08-16",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet zu Remigrationsmaßnahmen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-16",
+          "accessed_on": "2025-08-19",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-08-16",
+      "occurred_end": "2025-08-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Auch sowas sind probate Remigrationsmaßnahmen.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Äußerung Fabian Küble zu (Materialsammlung 2025-10-31, Beleg Nr. 121).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Zitat und Belegzeile direkt auf Seite 52 bildgeprüft. Nur die Reproduktion im Schriftsatz geprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert. Titel beschreibend, nicht Originaltitel."
+    },
+    {
+      "id": "kay-gottschalk-x-2025-11-21",
+      "page_refs": [
+        54
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "42",
+          "viewer_page": 54
+        }
+      ],
+      "actors": [
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "aliases": [],
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kay-gottschalk-x-2025-11-21",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kay-gottschalk",
+          "title": "Videobeitrag zur Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-21",
+          "accessed_on": "2025-11-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ausländer und nicht assimilierte Doppelstaatler werden in ihre Heimatländer human zurückgeführt.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Äußerung Kay Gottschalk zu (Materialsammlung 2026-02-13, Beleg Nr. 42).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Zitat, Rolle und Belegzeile direkt auf Seite 54 bildgeprüft. Video und Original-Tweet nicht unabhängig eingesehen; Titel beschreibend. Das Datum bezeichnet die Videoveröffentlichung, nicht zwingend den Redebeitrag."
+    },
+    {
+      "id": "thorsten-weiss-x-2026-02-16",
+      "page_refs": [
+        59
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "368",
+          "viewer_page": 59
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "thorsten-weiss-x-2026-02-16",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Tweet zu Ausländerkriminalität und Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-16",
+          "accessed_on": "2026-02-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-16",
+      "occurred_end": "2026-02-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Weniger Ausländer = weniger Kriminalität.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Äußerung Thorsten Weiß zu (Materialsammlung 2026-05-21, Beleg Nr. 368).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Zitat und zugehörige Belegzeile direkt auf Seite 59 bildgeprüft. Nur der Schriftsatz, nicht der Originalpost, wurde geprüft; Titel beschreibend."
+    },
+    {
+      "id": "bjoern-hoecke-youtube-2023-12-12",
+      "page_refs": [
+        67
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "4",
+          "viewer_page": 67
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "aliases": [],
+          "role": "speaker"
+        },
+        {
+          "id": "weichreite-tv",
+          "kind": "organization",
+          "name": "Weichreite TV",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bjoern-hoecke-youtube-2023-12-12",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "weichreite-tv",
+          "title": "Redebeitrag in Gera zum Stichwort Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-12-12",
+          "accessed_on": "2024-09-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir werden auch ohne Probleme mit 20, 30 Prozent weniger Menschen in Deutschland leben können.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Äußerung Björn Höcke zu (Belegkonvolut 2026-11-27, Beleg Nr. 4).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Zitat und Belegzeile direkt auf Seite 67 bildgeprüft. Die dort angegebene Video-Veröffentlichung und der Vortrag selbst sind nicht unabhängig geprüft; Kanal-Schreibweise nach Bild, Titel beschreibend. Das Datum bezeichnet die Videoveröffentlichung, nicht zwingend den Redebeitrag."
+    },
+    {
+      "id": "froelich-instagram-2026-01-03",
+      "page_refs": [
+        204
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "131",
+          "viewer_page": 204
+        }
+      ],
+      "actors": [
+        {
+          "id": "tomasz-froelich",
+          "kind": "person",
+          "name": "Tomasz Froelich",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "froelich-instagram-2026-01-03",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "tomasz-froelich",
+          "title": "Instagram-Eintrag von Tomasz Froelich zur Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-03",
+          "accessed_on": "2026-01-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-03",
+      "occurred_end": "2026-01-03",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration bedeutet nicht, dass jeder, der Migrationshintergrund hat, das Land verlassen soll.",
+      "claim_in_filing": "Der Schriftsatz ordnet die zitierte Äußerung einem Instagram-Eintrag von Tomasz Froelich vom 03.01.2026 zu (Materialsammlung 21.05.2026, Beleg Nr. 131).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Zuordnung und Belegzeile auf Seitenbild 204 geprüft; Zeilenumbruch-Trennung im Zitat aufgelöst. Originaler Instagram-Eintrag nicht unabhängig eingesehen; Titel nur beschreibend, URL nicht im Seitenbild genannt. Bild-SHA-256 stimmt mit data/pages.json überein. OCR-Tippfehler im Wort \"bedeutet\" anhand des Bildes korrigiert."
+    },
+    {
+      "id": "schiessl-x-2026-05-11",
+      "page_refs": [
+        216
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "145",
+          "viewer_page": 216
+        }
+      ],
+      "actors": [
+        {
+          "id": "carina-schiessl",
+          "kind": "person",
+          "name": "Carina Schießl",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "schiessl-x-2026-05-11",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "carina-schiessl",
+          "title": "X-Beitrag von Carina Schießl zur Einbürgerung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-11",
+          "accessed_on": "2026-05-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-05-11",
+      "occurred_end": "2026-05-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Schluss mit dem Bevölkerungsaustausch!",
+      "claim_in_filing": "Der Schriftsatz schreibt den Satz Carina Schießl (dort: MdB, BY) in einem Beitrag auf X vom 11.05.2026 zu (Belegkonvolut 27.11.2026, Beleg Nr. 145).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Attribution, Datumsangaben und Belegzeile auf Seitenbild 216 geprüft. Originaler X-Beitrag nicht unabhängig eingesehen; Titel nur beschreibend, URL nicht im Seitenbild genannt. Bild-SHA-256 stimmt mit data/pages.json überein."
+    },
+    {
+      "id": "michalzik-x-2025-06-12",
+      "page_refs": [
+        234
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "66",
+          "viewer_page": 234
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-michalzik",
+          "kind": "person",
+          "name": "Kevin Michalzik",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "michalzik-x-2025-06-12",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kevin-michalzik",
+          "title": "Tweet von Kevin Michalzik zu Einbürgerungen und Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-12",
+          "accessed_on": "2025-06-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-12",
+      "occurred_end": "2025-06-12",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "unsere Forderung nach millionenfacher Remigration behalten. Easy",
+      "claim_in_filing": "Der Schriftsatz zitiert den Satz als Teil eines Tweets von Kevin Michalzik vom 12.06.2025 (Materialsammlung 21.05.2026, Beleg Nr. 66); dies ist nicht der darüber erwähnte Retweet eines Tweets von Martin Sellner.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Attribution und Belegzeile auf Seitenbild 234 geprüft; Zitat ist ein zusammenhängender Ausschnitt aus einem längeren Satz. Originaler Tweet nicht unabhängig eingesehen; Titel nur beschreibend, URL nicht im Seitenbild genannt. Bild-SHA-256 stimmt mit data/pages.json überein."
+    },
+    {
+      "id": "baumann-facebook-video-2025-12-31",
+      "page_refs": [
+        285
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "112",
+          "viewer_page": 285
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernd-baumann",
+          "kind": "person",
+          "name": "Bernd Baumann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baumann-facebook-video-2025-12-31",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "bernd-baumann",
+          "title": "Videobeitrag auf dem Facebook-Kanal „Dr. Bernd Baumann“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-31",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die jetzige Brutalität, das völlige Aus-dem-Ruder-Laufen, ist ein importiertes Problem.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Äußerung einem Videobeitrag von Bernd Baumann zu, veröffentlicht in einem Facebook-Eintrag vom 31.12.2025 auf dem Kanal „Dr. Bernd Baumann“ (Materialsammlung 13.02.2026, Beleg Nr. 112).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut und Belegzeile auf Seitenbild 285 geprüft; das Seitenbild belegt den Veröffentlichungstag des Facebook-Eintrags, nicht eigenständig das Aufnahmedatum des Videos. Video und Originaleintrag nicht unabhängig eingesehen; Titel nur beschreibend, URL nicht im Seitenbild genannt. Bild-SHA-256 stimmt mit data/pages.json überein. Ereignis-/Aufnahmedatum unbekannt; 31.12.2025 ist der Veröffentlichungstag des Facebook-Eintrags laut Schriftsatz."
+    },
+    {
+      "id": "weidel-afdtv-2026-03-19",
+      "page_refs": [
+        286
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "385",
+          "viewer_page": 286
+        }
+      ],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "aliases": [
+            "Weidel"
+          ],
+          "role": "speaker"
+        },
+        {
+          "id": "afd-tv",
+          "kind": "organization",
+          "name": "AfD TV",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "weidel-afdtv-2026-03-19",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-tv",
+          "title": "Akte Altparteien: Der Ausverkauf unserer Kultur und Werte!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-19",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir sehen hier eine Landnahme unseres Landes.",
+      "claim_in_filing": "Der Schriftsatz schreibt diese Äußerung Alice Weidel in einem Video auf dem Kanal AfD TV zu (Materialsammlung 21.05.2026, Beleg Nr. 385).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Nazim – Bildabgleich 15.12.2026",
+      "notes": "Wortlaut und Quellenzeile auf Seite 286 bildgeprüft. Videoveröffentlichung am 19.03.2026 laut Schriftsatz, Aufnahme-/Äußerungsdatum unbekannt; Originalvideo nicht unabhängig geprüft."
+    },
+    {
       "id": "stendal-facebook-2025-06-04",
-      "page_refs": [400],
-      "people": [],
-      "organizations": ["AfD-Kreisverband Stendal (ST)"],
-      "source_type": "social-post",
-      "primary_source_url": null,
+      "page_refs": [
+        400
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "264",
+          "viewer_page": 400
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kv-stendal",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Stendal (ST)",
+          "aliases": [
+            "Kreisverband Stendal"
+          ],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "stendal-facebook-2025-06-04",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-stendal",
+          "title": "Facebook-Eintrag des AfD-Kreisverbands Stendal laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-04",
+          "accessed_on": "2025-06-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-04",
+      "occurred_end": "2025-06-04",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
       "quote": "Remigration rettet Leben... das ist ein Fakt, der nicht zu leugnen ist.",
       "claim_in_filing": "Der Schriftsatz schreibt diesen Satz einem Facebook-Eintrag des AfD-Kreisverbands Stendal vom 04.06.2025 zu (Materialsammlung 21.05.2026, Beleg Nr. 264).",
       "editorial_assessment": null,
       "verification_status": "reviewed",
       "reviewer": "Nazim – Abgleich mit Seitenbild am 15.12.2026",
       "notes": "Wortlaut und Zuordnung im Schriftsatz gegen das Seitenbild geprüft. Der originale Facebook-Eintrag wurde nicht unabhängig eingesehen; die Attribution ist damit nicht unabhängig bestätigt."
+    },
+    {
+      "id": "afd-facebook-2026-06-23-schulen",
+      "page_refs": [
+        416
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "227",
+          "viewer_page": 416
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author",
+          "aliases": [
+            "AfD"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-bildung",
+          "label": "Islam und Bildungseinrichtungen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-facebook-2026-06-23-schulen",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag der AfD vom 23.06.2026 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-23",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-06-23",
+      "occurred_end": "2026-06-23",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir dürfen die schleichende Islamisierung unserer Bildungseinrichtungen nicht länger tatenlos hinnehmen.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz einem Facebook-Eintrag der AfD vom 23.06.2026 zu (Belegkonvolut 27.11.2026, Beleg Nr. 227).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Seitenzahl und Belegangabe am Seitenbild geprüft; Zeilenumbruch-Trennstrich in 'tatenlos' aufgelöst. Die Zuordnung zur AfD stammt nur aus dem Schriftsatz. Der originale Facebook-Beitrag wurde nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-facebook-2026-01-06-pressefreiheit",
+      "page_refs": [
+        495
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "263",
+          "viewer_page": 495
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author",
+          "aliases": [
+            "AfD"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "pressefreiheit",
+          "label": "Pressefreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-facebook-2026-01-06-pressefreiheit",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag der AfD vom 06.01.2026 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-06",
+          "accessed_on": "2026-01-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-06",
+      "occurred_end": "2026-01-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Staat, der seine Journalisten durchsuchen lässt, weil ihm deren Meinung nicht passt, ist kein freier Staat mehr.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz einem Facebook-Eintrag des AfD-Bundesverbands vom 06.01.2026 zu (Materialsammlung 13.02.2026, Beleg Nr. 263).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Seitenzahl und Belegangabe am Seitenbild geprüft. Der originale Facebook-Beitrag wurde nicht unabhängig geprüft; Veröffentlichungs- und Abrufdatum sind Angaben des Schriftsatzes."
+    },
+    {
+      "id": "blex-facebook-2026-07-15-stasi",
+      "page_refs": [
+        540
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "244",
+          "viewer_page": 540
+        }
+      ],
+      "actors": [
+        {
+          "id": "christian-blex",
+          "kind": "person",
+          "name": "Christian Blex",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "verfassungsschutz",
+          "label": "Verfassungsschutz"
+        }
+      ],
+      "sources": [
+        {
+          "id": "blex-facebook-2026-07-15-stasi",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "christian-blex",
+          "title": "Facebook-Eintrag von Christian Blex vom 15.07.2026 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-07-15",
+          "accessed_on": "2026-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-07-15",
+      "occurred_end": "2026-07-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir brauchen schließlich keine gesamtdeutsche Stasi.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz Christian Blex (dort: MdL NW) in einem Facebook-Eintrag vom 15.07.2026 zu (Belegkonvolut 27.11.2026, Beleg Nr. 244).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Seitenzahl, Akteursrolle und Belegangabe am Seitenbild geprüft. Der Schriftsatz bezeichnet Blex als ehemaligen Schatzmeister der AfD NW bis zum Entzug seiner Mitgliedsrechte im September 2026; dies ist nicht unabhängig überprüft. Der Facebook-Beitrag wurde nicht unabhängig geprüft."
+    },
+    {
+      "id": "hoecke-tweet-2025-05-02-verfassungsschutz",
+      "page_refs": [
+        557
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "228",
+          "viewer_page": 557
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "verfassungsschutz-personal",
+          "label": "Verfassungsschutzpersonal"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hoecke-tweet-2025-05-02-verfassungsschutz",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Tweet von Björn Höcke vom 02.05.2025 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-02",
+          "accessed_on": "2025-05-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-02",
+      "occurred_end": "2025-05-02",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Am Ende wird es wie immer in der Geschichte heißen: Mitgehangen — mitgefangen.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz Björn Höcke (dort: Co-Sprecher der AfD Thüringen, Co-Fraktionsvorsitzender und MdL TH) in einem Tweet vom 02.05.2025 zu (Materialsammlung 31.10.2025, Beleg Nr. 228).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich und OCR-/Hash-Audit, 15.12.2026",
+      "notes": "Wortlaut, Seitenzahl, Akteursrolle und Belegangabe am Seitenbild geprüft. Der Schriftsatz nennt Abruf über archive.today am 05.05.2025 und dortiges Datum 02.05.2025; der archivierte Tweet selbst wurde nicht unabhängig geprüft."
     }
   ]
 }
