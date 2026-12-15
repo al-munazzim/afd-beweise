@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nachvollziehbarer Quellenindex zur Klageerwiderung vom 4. Dezember 2026 – mit Seitenverweisen und Prüfstatus.">
+  <title>AfD-Beweise – Quellenindex</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; line-height: 1.55; --ink: #17212b; --muted: #526170; --line: #cbd5df; --accent: #064e83; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #f5f8fa; }
+    header, main, footer { max-width: 960px; margin: auto; padding: 1.5rem; }
+    header { padding-top: 3rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
+    h2 { margin: 2rem 0 .75rem; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #d28500; outline-offset: 2px; }
+    .note { background: #e6f0f7; border-left: 4px solid var(--accent); padding: 1rem; }
+    .muted { color: var(--muted); }
+    .controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; margin: 1rem 0; }
+    label { display: block; font-weight: 600; }
+    input { font: inherit; border: 1px solid var(--line); border-radius: 5px; padding: .5rem; width: min(100%, 22rem); }
+    button { font: inherit; cursor: pointer; border: 1px solid var(--accent); border-radius: 5px; color: var(--accent); padding: .48rem .8rem; background: white; }
+    button:disabled { opacity: .5; cursor: default; }
+    ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .65rem; }
+    li { background: white; border: 1px solid var(--line); border-radius: 6px; padding: .65rem .85rem; }
+    li small { display: block; overflow-wrap: anywhere; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AfD-Beweise</h1>
+    <p>Quellenindex zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25).</p>
+  </header>
+  <main>
+    <p class="note"><strong>Arbeitsstand:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Die nachfolgenden Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>. Die Bild-Hashes sichern nur die Identität der indexierten Dateien. Ein geprüfter Belegindex ist noch nicht veröffentlicht.</p>
+    <section aria-labelledby="pages-title">
+      <h2 id="pages-title">Dokumentseiten</h2>
+      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert.</p>
+      <div class="controls">
+        <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
+        <button id="open" type="button">Quellseite öffnen</button>
+      </div>
+      <p id="status" role="status">Lade Seitenindex …</p>
+      <ul id="pages"></ul>
+      <div class="controls"><button id="prev" type="button">Zurück</button><button id="next" type="button">Weiter</button></div>
+    </section>
+    <section aria-labelledby="entries-title">
+      <h2 id="entries-title">Geprüfte Belege</h2>
+      <div class="controls"><div><label for="search">Name oder Quelle suchen</label><input id="search" type="search" placeholder="Noch keine geprüften Einträge"></div></div>
+      <p id="entry-status" role="status">Lade Belege …</p>
+      <ul id="entries"></ul>
+      <p class="muted">OCR und KI-Vorschläge werden nicht als geprüfte Tatsachen dargestellt. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
+    </section>
+  </main>
+  <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
+  <script src="site.js" defer></script>
+</body>
+</html>

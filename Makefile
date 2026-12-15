@@ -1,0 +1,58 @@
+PYTHON := .venv/bin/python
+WORK ?= local
+BUNDLE := $(WORK)/PdfDocumentCard-Do1H81TL.js
+BUNDLE_URL := https://can-puvg-dfssae-ddlrt.lovable.app/assets/PdfDocumentCard-Do1H81TL.js
+TESSDATA := $(WORK)/tessdata
+
+.PHONY: deps bundle tessdata download manifest pdf ocr test serve all
+
+all: manifest pdf ocr
+
+.venv/bin/python:
+	uv venv .venv
+	uv pip install --python $(PYTHON) -r requirements.txt
+
+deps: .venv/bin/python
+
+$(BUNDLE):
+	mkdir -p "$(WORK)"
+	curl -fsSL --retry 3 "$(BUNDLE_URL)" -o "$@.part"
+	printf '%s  %s\n' 'e5f475a9bc42f9bcd331cc4ba0c03b70d9aaac6dca90d80b59610c59b138808c' "$@.part" | sha256sum -c -
+	mv "$@.part" "$@"
+
+bundle: $(BUNDLE)
+
+$(TESSDATA)/deu.traineddata:
+	mkdir -p "$(TESSDATA)"
+	curl -fsSL --retry 3 https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/deu.traineddata -o "$@.part"
+	printf '%s  %s\n' '19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d' "$@.part" | sha256sum -c -
+	mv "$@.part" "$@"
+
+$(TESSDATA)/eng.traineddata:
+	mkdir -p "$(TESSDATA)"
+	curl -fsSL --retry 3 https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata -o "$@.part"
+	printf '%s  %s\n' '7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2' "$@.part" | sha256sum -c -
+	mv "$@.part" "$@"
+
+tessdata: $(TESSDATA)/deu.traineddata $(TESSDATA)/eng.traineddata
+
+download: deps bundle
+	$(PYTHON) scripts/download_report.py --bundle "$(BUNDLE)" --output-dir "$(WORK)" --download-only
+
+manifest: download
+	$(PYTHON) scripts/build_manifest.py --bundle "$(BUNDLE)" --images "$(WORK)/pages" --output data/pages.json
+
+pdf: download
+	$(PYTHON) scripts/download_report.py --bundle "$(BUNDLE)" --output-dir "$(WORK)" --pdf-only
+
+ocr: download tessdata
+	tesseract --version
+	$(PYTHON) scripts/ocr_report.py --images "$(WORK)/pages" --output "$(WORK)/ocr" --tessdata "$(TESSDATA)"
+
+test: deps
+	$(PYTHON) -m unittest discover -s tests -v
+	$(PYTHON) -m json.tool data/pages.json >/dev/null
+	$(PYTHON) -m json.tool data/evidence.json >/dev/null
+
+serve:
+	python3 -m http.server 8768 --bind 127.0.0.1

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.pdf
+*.webp
+*.png
+ocr/
+raw/
+local/
+.DS_Store
