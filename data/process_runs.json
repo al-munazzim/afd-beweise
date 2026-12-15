@@ -353,6 +353,238 @@
         }
       ],
       "caveat": "The sum of individually timed effort is not elapsed wall time when three parts run concurrently. Excludes coordinator/content audit, conflict resolution, database build, publication, full-page inspection and independent primary-source verification. The image-confirmed citation-only anchors have no checked quotation or actor/year attribution; two ambiguous anchors await de-duplication against older local drafts. No page is marked complete."
+    },
+    {
+      "batch_id": "ocr-batch-003",
+      "started_at_utc": "2026-12-15T14:50:14.507146+00:00",
+      "ended_at_utc": "2026-12-15T14:52:51.168497+00:00",
+      "method": "30 distinct eligible OCR anchors, four from first pilot and 26 newly indexed, split into three disjoint ten-anchor worklists inspected individually and sequentially within each part by parallel agents on actual WebP images. Coordinator independently rechecked all 23 proposed evidence entries and adjoining quote/citation pages, applied three explicit local corrections, audited schema/hashes/times and approved 23 for publication. Original sources not checked.",
+      "selection_rule": "First eligible ocr_unverified anchors in ledger order after indexing 30 additional distinct candidates; exclude all prior individual decisions and exact candidate IDs in local review drafts; image hashes matched public manifest and inventory.",
+      "parallel_parts": 3,
+      "candidates_inspected": 30,
+      "evidence_promoted": 23,
+      "citation_only": 2,
+      "needs_adjudication": 5,
+      "primary_sources_checked": 0,
+      "review_seconds_sum_across_parts": 320.561448,
+      "part_seconds": [
+        99.377,
+        68.099169,
+        153.085279
+      ],
+      "parallel_review_wall_interval_seconds": 156.661351,
+      "decisions": [
+        {
+          "candidate_id": "page-102-ref-108-01",
+          "viewer_page": 102,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.11,
+          "reason": "Zitat beginnt auf Bildseite 101 unter der ausdrücklich Patrick Heinz zugewiesenen Rede und endet oben auf 102 unmittelbar vor Beleg 108. Die folgende Alexander-Claus-Rede hat Beleg 109 und gehört nicht zu 108. WDR ist der ausgewiesene Kanal, nicht der Sprecher."
+        },
+        {
+          "candidate_id": "page-104-ref-111-01",
+          "viewer_page": 104,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 12.443,
+          "reason": "Bildseite 103 enthält viele Sprechchöre und Auszüge aus Reden verschiedener Personen; 104 schließt eine lange Ereignisschilderung mit Video-Beleg 111 ab. Welche einzelnen Zitate das Video tatsächlich trägt und welche Sprecher sicher zuzuordnen sind, ist aus dem bloßen Sammelbeleg nicht eindeutig. Der nachfolgende Instagram-Beitrag Fessls hat Beleg 112."
+        },
+        {
+          "candidate_id": "page-106-ref-113-01",
+          "viewer_page": 106,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.671,
+          "reason": "Bild 105 führt Torben Braga und den Beitrag in Sezession ein; der längere eingerückte Auszug setzt sich auf Bild 106 unmittelbar bis Beleg 113 fort. Das folgende Petr-Bystron-Zitat ist ausdrücklich Beleg 114."
+        },
+        {
+          "candidate_id": "page-119-ref-129-03",
+          "viewer_page": 119,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.11,
+          "reason": "Auf Bild 119 ist die eingerückte, als ironisch formulierte Aussage (4) unmittelbar vor Materialsammlung-Beleg 129 zu sehen. Die nachfolgende bloße Stichwortzeile „Bevölkerungsaustausch“ ist gesonderter Beleg 175; Redebeitrag davor Beleg 43."
+        },
+        {
+          "candidate_id": "page-121-ref-115-01",
+          "viewer_page": 121,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.608,
+          "reason": "Bildseite 120 leitet ausdrücklich Gnaucks Rede beim Winterfest in Eberswalde ein; der Wortlaut und unmittelbar folgende Beleg 115 stehen auf Seite 121. Die abgewandelte Potsdamer Rede darunter ist eigener Beleg 116."
+        },
+        {
+          "candidate_id": "page-122-ref-11-01",
+          "viewer_page": 122,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 8.468,
+          "reason": "Bild 122 sagt ausdrücklich, Kneller habe den Post des Accounts „krautzone“ repostet. Die zitierte ironische Originalformulierung „Ein Bevölkerungsaustausch findet nicht statt!“ ist dadurch nicht Knellers eigene Äußerung; der Beleg beschreibt den Repost, nicht die Identität des Originalurhebers. Für eine strukturierte Fundstelle muss die Repost-/Originalquellen-Zuordnung getrennt geklärt werden."
+        },
+        {
+          "candidate_id": "page-129-ref-117-01",
+          "viewer_page": 129,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.08,
+          "reason": "Bild 129 schreibt Krah ausdrücklich einen Sezession-Beitrag zu; das eingerückte Zitat direkt vor Beleg 117 gehört zu diesem Beitrag. Der darunter stehende weitere Auszug ist gesondert durch Beleg 118 (Kanal Schnellroda) bezeichnet und darf nicht Beleg 117 zugeschlagen werden."
+        },
+        {
+          "candidate_id": "page-130-ref-119-01",
+          "viewer_page": 130,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.206,
+          "reason": "Bild 129 zeigt nach Beleg 118 eine neue, ausdrücklich dem SPIEGEL gegenüber Krah zugeschriebene Aussage; Beleg 119 steht direkt am Anfang von Seite 130 nach diesem Zitat. Das anschließende FAZ-Interview gehört zu Beleg 120 und nicht zu SPIEGEL 119."
+        },
+        {
+          "candidate_id": "page-131-ref-343-01",
+          "viewer_page": 131,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.964,
+          "reason": "Auf Bild 131 folgt auf die ausdrückliche Einführung „In einem Tweet vom 1. Januar 2026 schrieb Frohnmaier“ das klar lesbare wörtliche Zitat und unmittelbar Beleg 343. Die Charakterisierung eines Emojis als White-Power-Geste ist hingegen die Aussage des Schriftsatzes, nicht ein bildgeprüfter Originalpost."
+        },
+        {
+          "candidate_id": "page-132-ref-121-01",
+          "viewer_page": 132,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.717,
+          "reason": "Bild 132 benennt AfD Bayern als Urheberin des Landtagswahlprogramms und zeigt Beleg 121 vor mehreren mit Programmseiten angegebenen wörtlichen Ausschnitten. Die Erörterung läuft auf Seite 133 weiter; danach beginnt Christoph Maier als neuer Abschnitt. Der Landesvorsitzende ist in dieser Passage nur als Verfasser des Vorworts bezeichnet, nicht namentlich identifiziert."
+        },
+        {
+          "candidate_id": "page-134-ref-123-02",
+          "viewer_page": 134,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.369249,
+          "reason": "Bild zeigt Schmid-Zitat aus Antwort vom 06.03.2026 direkt vor Beleg 123; keine andere Quelle."
+        },
+        {
+          "candidate_id": "page-135-ref-124-01",
+          "viewer_page": 135,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.748097,
+          "reason": "Zitat steht am Ende von S. 134; Beleg 124 oben auf S. 135 nennt Schmid-Tweet vom 30.06.2026, nicht Höckes nachfolgende Rede."
+        },
+        {
+          "candidate_id": "page-136-ref-148-01",
+          "viewer_page": 136,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 8.802649,
+          "reason": "Höcke-Zitat auf S. 135 und Beleg 148 auf S. 136 gehören zusammen. Gleicher Veranstaltungsname, Höcke, 14.02.2026, YouTube-Kanal und Abrufdatum wie die bereits lokal erfasste Quelle source-p564-b786 (Beleg 786); Zusammenführung statt zweite Originalquelle erforderlich."
+        },
+        {
+          "candidate_id": "page-137-ref-93-01",
+          "viewer_page": 137,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.278153,
+          "reason": "Die Bildseite nennt Hohm als Urheber des geteilten Beitrags und Springer als Teilenden; Beleg 93 bezeichnet den Retweet, nicht ein eigenes Springer-Zitat."
+        },
+        {
+          "candidate_id": "page-138-ref-34-02",
+          "viewer_page": 138,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.760397,
+          "reason": "Redeauszug direkt vor Beleg 34; Beleg 48 oben auf der Seite gilt einem anderen Auftritt. Ereignisdatum 07.07.2025 explizit."
+        },
+        {
+          "candidate_id": "page-141-ref-14-01",
+          "viewer_page": 141,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.981474,
+          "reason": "Die Bildseite sagt ausdrücklich, Drößler habe Kaufners Beitrag repostet; die beiden vorstehenden Zitate sind Kaufner zugeordnet und schon als source-p141-b14 in batch-02.supplement.review.json erfasst. Kein eigenes Drößler-Zitat aus dieser Belegzeile."
+        },
+        {
+          "candidate_id": "page-142-ref-125-01",
+          "viewer_page": 142,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.639089,
+          "reason": "Zitat beginnt auf S. 141 und endet oben auf S. 142 vor Beleg 125; der folgende Braga-Retweet ist nicht Kaufners Urheberschaft entgegenstehend."
+        },
+        {
+          "candidate_id": "page-147-ref-127-02",
+          "viewer_page": 147,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.523791,
+          "reason": "Mergards eigene Aussage auf X steht direkt über Beleg 127; Beleg 234 weiter oben gehört dem Bremer Landesverband."
+        },
+        {
+          "candidate_id": "page-148-ref-2-01",
+          "viewer_page": 148,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.439175,
+          "reason": "Das abgedruckte Programmzitat wird unmittelbar mit Beleg 2, Seite 11, verbunden; der folgende Tweet gehört der AfD-Fraktion Hamburg."
+        },
+        {
+          "candidate_id": "page-149-ref-126-02",
+          "viewer_page": 149,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.557095,
+          "reason": "Beleg 126 benennt das hessische Programm vor dem ausdrücklich aus Zeilen 869–873 zitierten Text; die vorausgehende Hamburger Belegzeile 87 ist abgegrenzt."
+        },
+        {
+          "candidate_id": "page-151-ref-127-01",
+          "viewer_page": 151,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.438937,
+          "reason": "Das eigenständige, oben abgesetzte Programmzitat endet unmittelbar vor Beleg 127 S. 18; AfD MV wird als Programmquelle genannt."
+        },
+        {
+          "candidate_id": "page-152-ref-127-01",
+          "viewer_page": 152,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.718772,
+          "reason": "Drei Programmabsätze stehen unmittelbar vor Beleg 127 S. 47; der gesonderte spätere Beleg S. 50 ist nicht dieser Anker. Dieselbe Originalquelle wie auf Seite 151, daher gemeinsame Quellen-ID."
+        },
+        {
+          "candidate_id": "page-153-ref-128-01",
+          "viewer_page": 153,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.412016,
+          "reason": "Beleg 128 bestätigt einen Instagram-Eintrag mit zwei beschriebenen Fotos und Markierungen, aber kein wörtliches Post-Zitat; die Kurzphrasen stehen in der anwaltlichen Bildbeschreibung. Für ein Schema-v2-Zitat keine eindeutig abgegrenzte Originaläußerung."
+        },
+        {
+          "candidate_id": "page-157-ref-1-01",
+          "viewer_page": 157,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 16.860273,
+          "reason": "Das auf Seite 156 endende, eingerückte Wahlprogrammzitat wird erst zu Beginn Seite 157 mit Beleg 1, S. 71, belegt; beide Seiten am Bild geprüft."
+        },
+        {
+          "candidate_id": "page-160-ref-130-02",
+          "viewer_page": 160,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 15.065043,
+          "reason": "Instagram-Zitat und Grafikbeschriftung sind von Beleg 130 direkt gefolgt; die anderen Belege auf derselben Seite gehören zu anderen Beiträgen."
+        },
+        {
+          "candidate_id": "page-161-ref-29-01",
+          "viewer_page": 161,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 16.11169,
+          "reason": "Oben benennt dieselbe Materialsammlung Beleg Nr. 29, 413 für den AfD-Rheinland-Pfalz-Facebook-Post; weiter unten nennt sie Beleg Nr. 29 allein für Schattners Weiterverbreitung desselben Wortlauts. Zuordnung und Quellenidentität von Beleg 29 sind widersprüchlich; keine neue Quelle angelegt."
+        },
+        {
+          "candidate_id": "page-163-ref-164-01",
+          "viewer_page": 163,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 16.982991,
+          "reason": "Das lange Zitat beginnt auf Seite 162 und endet auf 163. Beleg 164 nennt gleichzeitig Höchsts Facebook-Eintrag und die Journalistenwatch-Kolumne „Höchst brisant“; welche Originalquelle den genauen Wortlaut trägt, lässt sich aus dieser gemeinsamen Belegzeile nicht trennscharf auflösen. Zudem steht beim Journalistenwatch-Abruf 23.04.2025 trotz Beitragsdatum 15.03.2026 (zeitlich widersprüchlich). Beleg 41 der anderen Kolumne auf Seite 162 ist separat."
+        },
+        {
+          "candidate_id": "page-164-ref-131-01",
+          "viewer_page": 164,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.569491,
+          "reason": "Die drei Sätze des Facebook-Posts und die konkrete Belegzeile 131 stehen direkt beieinander; der nachfolgende Fraktions-Post ist getrennt."
+        },
+        {
+          "candidate_id": "page-167-ref-132-01",
+          "viewer_page": 167,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 18.248987,
+          "reason": "Beleg 132 am Seitenanfang bezieht sich auf das auf Seite 166 eingeleitete Regierungsprogramm; der unmittelbar folgende Programm-Auszug auf Seite 167 ist klar abgegrenzt."
+        },
+        {
+          "candidate_id": "page-171-ref-100-01",
+          "viewer_page": 171,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 22.677079,
+          "reason": "Der einleitende Satz beginnt auf Seite 170 und das eingerückte Tweet-Zitat sowie Beleg 100 stehen auf Seite 171; Fraktion publiziert, Tillschneider wird zitiert, nicht als Post-Urheber belegt."
+        }
+      ]
     }
   ]
 }

@@ -453,7 +453,7 @@
       "beleg_number": "108",
       "image_sha256": "1aa88c9e7d58b4b3fcf8c613b8cd3424a6792b9139b9932064e29eb39b5b5454",
       "ocr_excerpt": "Belegkonvolut_27.11.2026 Beleg Nr. 108: ARD Mediathek: Westpol / 18.01.2026, veröffentlicht am 18.01.2026, Kanal: „WDR“, abgerufen am 19.01.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -462,8 +462,10 @@
       "beleg_number": "111",
       "image_sha256": "b96ad5be4f367ad4a8b040c3d42009bc9f8832f5e40b29022cb97e1d5c7310b4",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 111: „Generation Deutschland & Wi- dersetzen Gegendemos Schwerin 1.8.26“; veröffentlicht in www.y- outube.com am 01.08.2026, Kanal: „Weichreite TV Uncut“, abgerufen am 09.11.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Bildseite 103 enthält viele Sprechchöre und Auszüge aus Reden verschiedener Personen; 104 schließt eine lange Ereignisschilderung mit Video-Beleg 111 ab. Welche einzelnen Zitate das Video tatsächlich trägt und welche Sprecher sicher zuzuordnen sind, ist aus dem bloßen Sammelbeleg nicht eindeutig. Der nachfolgende Instagram-Beitrag Fessls hat Beleg 112.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-106-ref-113-01",
@@ -471,7 +473,7 @@
       "beleg_number": "113",
       "image_sha256": "9fa47a3081d61486180dbff2dca649c071c57e0f689ef1e2b6e0696c346e7a61",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 113: Torben Braga: „Verwaltete Ju- gend“, in: „Sezession“ vom 14.08.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -498,8 +500,290 @@
       "beleg_number": "129",
       "image_sha256": "7011c95e51d2fe2227854a430252d5a360dbf4a62b3127612a57926e034cd2fe",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 129: Ebner-Steiner, Katrin: Tweet vom 02.01.2026, abgerufen am 05.01.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
+    },
+    {
+      "id": "page-121-ref-115-01",
+      "viewer_page": 121,
+      "beleg_number": "115",
+      "image_sha256": "67578845f03e2a46671bd60a00da8d7b7750e2c611a7c08d2d1723ea803b19c2",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 115: Gnauck, Hannes: Rede auf dem AfD-Winterfest in Eberswalde; veröffentlicht in: www.youtube.com am 18.01.2025, Kanal: „Björn Banane“, abgerufen am 02.06.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-122-ref-11-01",
+      "viewer_page": 122,
+      "beleg_number": "11",
+      "image_sha256": "a66790271022f7120fb4740689ad8d4681746b6301d082f0bd3f4ecac97cfa9d",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 11: Kneller, Maximilian, Repost vom 30.06.2025, abgerufen am 04.07.2025 …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-002",
+      "review_note": "Bild 122 sagt ausdrücklich, Kneller habe den Post des Accounts „krautzone“ repostet. Die zitierte ironische Originalformulierung „Ein Bevölkerungsaustausch findet nicht statt!“ ist dadurch nicht Knellers eigene Äußerung; der Beleg beschreibt den Repost, nicht die Identität des Originalurhebers. Für eine strukturierte Fundstelle muss die Repost-/Originalquellen-Zuordnung getrennt geklärt werden.",
+      "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "page-129-ref-117-01",
+      "viewer_page": 129,
+      "beleg_number": "117",
+      "image_sha256": "077ea060cfa4a172f948155a0a082132e33a52ae0ea29367441efc7cd56b2322",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 117: „Sezession“ vom 18.06.2025: „Das Volk im multi-ethnischen Staat“, in: www.sezession.de, abgerufen am 18.06.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-130-ref-119-01",
+      "viewer_page": 130,
+      "beleg_number": "119",
+      "image_sha256": "9e9bd5a5cfd29e5555eae7e0f7139c8159ad215fbaea1c0c744e91cfc5b46743",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 119: SPIEGEL: „Warum AfD-Mann …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-131-ref-343-01",
+      "viewer_page": 131,
+      "beleg_number": "343",
+      "image_sha256": "4705dc8a9fee7a4e2e13344b57711a67f45e3596e8225f85197d7bf9db6f7efa",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 343: Frohnmaier, Markus: Tweet vom 01.01.2026, abgerufen am 16.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-132-ref-121-01",
+      "viewer_page": 132,
+      "beleg_number": "121",
+      "image_sha256": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 121: AfD Bayern: „Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023“, abrufbar unter: https://afdbayern.de/landtagswahl-2023/ …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-133-ref-122-01",
+      "viewer_page": 133,
+      "beleg_number": "122",
+      "image_sha256": "e087489d20030abd49aac1247097729a6dda44f3bde63effcae66efb74d12e99",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 122: Schmid, Franz: Tweet vom 15.07.2023, abgerufen am 22.05.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-134-ref-123-02",
+      "viewer_page": 134,
+      "beleg_number": "123",
+      "image_sha256": "11aa682dc23211edc74c847a711af195132b8ecb06280a942a195a807b44c79d",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 123: Schmid, Franz: Antwort auf einen Tweet vom 06.03.2026, abgerufen am 06.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-135-ref-124-01",
+      "viewer_page": 135,
+      "beleg_number": "124",
+      "image_sha256": "a340c90a45c70e571ab9479a63b7479c7027006accb5bc61c7ebbe7daa1fe911",
+      "ocr_excerpt": "Belegkonvolut_ 27.11.2026 Beleg Nr. 124: Schmid, Franz: Tweet vom …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-136-ref-148-01",
+      "viewer_page": 136,
+      "beleg_number": "148",
+      "image_sha256": "ea94c04c12fc12fd44dd6bc856c965a63fbe1cad8e6c37ce5b45cc28cebcea33",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 148: Höcke, Björn: Aussagen auf der Veranstaltung „Parlamentarischer Frühschoppen“ am 14.02.2026, veröf- fentlicht in: www.youtube.com am 14.02.2026, Kanal: „AfD-Fraktion Land- tag Bayern“, abgerufen am 17.02.2026 …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-002",
+      "review_note": "Höcke-Zitat auf S. 135 und Beleg 148 auf S. 136 gehören zusammen. Gleicher Veranstaltungsname, Höcke, 14.02.2026, YouTube-Kanal und Abrufdatum wie die bereits lokal erfasste Quelle source-p564-b786 (Beleg 786); Zusammenführung statt zweite Originalquelle erforderlich.",
+      "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "page-137-ref-93-01",
+      "viewer_page": 137,
+      "beleg_number": "93",
+      "image_sha256": "b3cad445af80809eb2716d449ee200defa2e60d82bbcf8bdadd48f1e7b465909",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 93: Springer, René: Retweet eines Tweets vom 20.09.2025, abgerufen am 24.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-138-ref-34-02",
+      "viewer_page": 138,
+      "beleg_number": "34",
+      "image_sha256": "13ffb1e862dee0cebb425d49138bacfa2945600a9e51454853d3e6c1d052c6c6",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 34: Berndt, Hans-Christoph: Rede bei einer Kundgebung in Vetschau am 07.07.2025; veröffentlicht in: www.y- outube.com am 07.07.2025, Kanal: „Berlinchen Tinchen“, abgerufen am 09.07.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-139-ref-5-01",
+      "viewer_page": 139,
+      "beleg_number": "5",
+      "image_sha256": "b009e197a58bcc924cc0e695326c1dcf3c14b41e4eece7368300049d4f2fe4d4",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 5: Berndt, Hans-Christoph: Inter- view mit AUFI, veröffentlicht in: www.aufl.tv am 04.06.2025, abgerufen am 05.06.2025, Transkript …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-141-ref-14-01",
+      "viewer_page": 141,
+      "beleg_number": "14",
+      "image_sha256": "8abf700ca10a355bef61347baa177aba1872f1456933a7c2e501145c347ba8e9",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 14: Drößler, Christoper: Tweet vom 08.07.2025, abgerufen am 09.07.2025 …",
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-002",
+      "review_note": "Die Bildseite sagt ausdrücklich, Drößler habe Kaufners Beitrag repostet; die beiden vorstehenden Zitate sind Kaufner zugeordnet und schon als source-p141-b14 in batch-02.supplement.review.json erfasst. Kein eigenes Drößler-Zitat aus dieser Belegzeile.",
+      "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "page-142-ref-125-01",
+      "viewer_page": 142,
+      "beleg_number": "125",
+      "image_sha256": "bac85dac1a0f2ed29cc34d760caafe793acee522d91f3aad1051adfb9221ce83",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 125: Kaufner, Dominik: Tweet vom 17.02.2026, abgerufen am 26.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-146-ref-82-01",
+      "viewer_page": 146,
+      "beleg_number": "82",
+      "image_sha256": "d6cea212094616e1369bb4f4f187343031685d9c086fb3ad16715d478bc585d0",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 82: Kotré, Lena: Video, veröffent- licht in: www.youtube.com am 10.08.2025, Kanal: „Lena Kotré“, abgerufen …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-147-ref-127-02",
+      "viewer_page": 147,
+      "beleg_number": "127",
+      "image_sha256": "407da0af7334e2cd90139047c19e5613b268aa34b8011239fd738b8d0b0c2a7a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 127: Mergard, Marvin: Tweet vom 28.12.2025, abgerufen am 26.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-148-ref-2-01",
+      "viewer_page": 148,
+      "beleg_number": "2",
+      "image_sha256": "925e6f4846d56a942149ce7a4d0b76982c08af40128cd0d2b48b81668905fda4",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 2: Wahlprogramm der AfD Ham- burg für die Bürgerschaftswahl 2025, S. 11; in: www.afd-hamburg.de, abge- rufen am 13.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-149-ref-126-02",
+      "viewer_page": 149,
+      "beleg_number": "126",
+      "image_sha256": "d60204c63d640e6c8ac2fa0708abff3daefcd3c5d45d6f2b2e6cfa1ef9c329d1",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 126: Wahlprogramm der AfD Hessen zur Landtagswahl 2023, Wahlprogramm zur Landtagswahl 2023 gemäß Be- schluss des Landesparteitags am 25. und 26. Februar 2023 in Melsungen, ab- rufbar unter: https://afd-hessen.de/l …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-151-ref-127-01",
+      "viewer_page": 151,
+      "beleg_number": "127",
+      "image_sha256": "0f5a0d2a7b2ec21050f4065fce211c83d0567313e53e3a64b1f48345fad8bbe2",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 127: AfD Mecklenburg-Vorpommern: »AfD-Regierungsprogramm zur Landtagswahl 2026“, S. 18, abrufbar unter: https://afd-mv.de/blaue-wende-2026/#Info …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-152-ref-127-01",
+      "viewer_page": 152,
+      "beleg_number": "127",
+      "image_sha256": "cac70ea7b8ef29ffc866108034c692b8dba08ce1880f6695f6dda5e5cbc73f77",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 127: AfD Mecklenburg-Vorpommern: »AfD-Regierungsprogramm zur Landtagswahl 2026“, S. 47, abrufbar unter: https://afd-mv.de/blaue-wende-2026/#Info …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-153-ref-128-01",
+      "viewer_page": 153,
+      "beleg_number": "128",
+      "image_sha256": "632d88fe344bb7085c93e0d3c73b922ed76684cabb8cbbb7501eae543769523f",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 128: Thormann, Tommy: Instagram- Eintrag vom 02.06.2026, abgerufen am 03.06.2026 …",
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-002",
+      "review_note": "Beleg 128 bestätigt einen Instagram-Eintrag mit zwei beschriebenen Fotos und Markierungen, aber kein wörtliches Post-Zitat; die Kurzphrasen stehen in der anwaltlichen Bildbeschreibung. Für ein Schema-v2-Zitat keine eindeutig abgegrenzte Originaläußerung.",
+      "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "page-157-ref-1-01",
+      "viewer_page": 157,
+      "beleg_number": "1",
+      "image_sha256": "49c5d6124081e2b8a157a51699192b1169e2f1be4f6bc13137cd9f97b1dc2762",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 1: AfD Niedersachsen: Wahlpro- gramm zur Landtagswahl 2022 in Niedersachsen, in: https://afdniedersach- sen.de, abgerufen am 27.02.2026, S. 71 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-160-ref-130-02",
+      "viewer_page": 160,
+      "beleg_number": "130",
+      "image_sha256": "e8c726ac22ec2ad9132e48419f032aebe20bc768ebe0bde2110357399c60d36f",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 130: AfD Nordrhein-Westfalen: Insta- gram-Eintrag vom 15.07.2025, abgerufen am 06.05.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-161-ref-29-01",
+      "viewer_page": 161,
+      "beleg_number": "29",
+      "image_sha256": "039055deef3c24d180a77ec77d513dfa1b284021560c68d35c3a2cf979a7f30b",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 29, 413: AfD Rheinland-Pfalz: Fa- cebook-Eintrag vom 07.05.2024, abgerufen am 23.04.2026 …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-002",
+      "review_note": "Oben benennt dieselbe Materialsammlung Beleg Nr. 29, 413 für den AfD-Rheinland-Pfalz-Facebook-Post; weiter unten nennt sie Beleg Nr. 29 allein für Schattners Weiterverbreitung desselben Wortlauts. Zuordnung und Quellenidentität von Beleg 29 sind widersprüchlich; keine neue Quelle angelegt.",
+      "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "page-162-ref-41-01",
+      "viewer_page": 162,
+      "beleg_number": "41",
+      "image_sha256": "f5a6125067c6911ccc340ccc1e19ea0f7c012820de712ef7ecb26d01025cfa02",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 41: Höchst, Nicole: Facebook-Ein- trag vom 19.01.2025, abgerufen am 26.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-163-ref-164-01",
+      "viewer_page": 163,
+      "beleg_number": "164",
+      "image_sha256": "3d2b43562e600c1a4061991dc745810327d7cd630c948aa2b65eaad4905f4250",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 164: Höchst, Nicole: Facebook- Eintrag vom 15.03.2026, abgerufen am 23.04.2026. Journalistenwatch: „Höchst brisant: Höchst brisant: Kalergi, der Große Austausch und ein ver- deckter Völkermord“ vom 15.03.2026, in: …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-002",
+      "review_note": "Das lange Zitat beginnt auf Seite 162 und endet auf 163. Beleg 164 nennt gleichzeitig Höchsts Facebook-Eintrag und die Journalistenwatch-Kolumne „Höchst brisant“; welche Originalquelle den genauen Wortlaut trägt, lässt sich aus dieser gemeinsamen Belegzeile nicht trennscharf auflösen. Zudem steht beim Journalistenwatch-Abruf 23.04.2025 trotz Beitragsdatum 15.03.2026 (zeitlich widersprüchlich). Beleg 41 der anderen Kolumne auf Seite 162 ist separat.",
+      "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "page-164-ref-131-01",
+      "viewer_page": 164,
+      "beleg_number": "131",
+      "image_sha256": "b77781c49b705382597892934b50d1c34f7044a97f0e7a0c1604588ac31bd3a8",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 131: AfD Saarland: Facebook-Eintrag vom 10.09.2026, abgerufen am 22.09.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-167-ref-132-01",
+      "viewer_page": 167,
+      "beleg_number": "132",
+      "image_sha256": "4a719c6a03b9033c1bc2fd5830b35dace9d05d694eb09ecb2725b5f458b7860b",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 132: „Regierungsprogramm der AfD- Sachsen-Anhalt“, abrufbar unter https://afd-regierungsprogramm.de/ (Abruf vom 24.06.2026) …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
+    },
+    {
+      "id": "page-171-ref-100-01",
+      "viewer_page": 171,
+      "beleg_number": "100",
+      "image_sha256": "8ba4f407ed30c75e862285149391bf32f4a0d9098d24caca44a3cebd54b8b913",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 100: AfD-Fraktion Sachsen-Anhalt: Tweet vom 16.10.2025, abgerufen am 27.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
     }
   ]
 }

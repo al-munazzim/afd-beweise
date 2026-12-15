@@ -1581,6 +1581,1207 @@
       "verification_status": "reviewed",
       "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
       "notes": "Sprecher, kurzer Teilwortlaut und Belegzeile auf Seite 101 bildgeprüft. Beleg nennt einen NDR-Artikel; Zitat mit Video-Zeitmarke, aber eingebettetes Video nicht eigenständig geprüft. Originalbeitrag und Aufnahmedatum nicht unabhängig geprüft; Ereignisdatum 18.01.2026 nur laut Schriftsatz."
+    },
+    {
+      "id": "patrick-heinz-westpol-2026-01-18",
+      "page_refs": [
+        101,
+        102
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "108",
+          "viewer_page": 102
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "generation-deutschland",
+          "label": "Generation Deutschland"
+        }
+      ],
+      "sources": [
+        {
+          "id": "westpol-wdr-2026-01-18",
+          "type": "video",
+          "platform": "ARD Mediathek",
+          "publisher_actor_id": null,
+          "title": "Westpol / 18.01.2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-18",
+          "accessed_on": "2026-01-19",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich glaube, wir sind aber in einem Stadium in der AfD, wo wir darüberstehen können.",
+      "claim_in_filing": "Der Schriftsatz schreibt Patrick Heinz diese Äußerung auf einem Gründungskongress der GD NRW zu und verweist auf Westpol (Beleg 108).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Zitat läuft von Bildseite 101 nach 102; Bild 102 zeigt das Ende und den Beleg. Das Ausstrahlungs-/Publikationsdatum ist kein belegtes Ereignisdatum. Originalvideo und Sprecheridentität nicht unabhängig geprüft."
+    },
+    {
+      "id": "torben-braga-sezession-verwaltete-jugend-2026-08-14",
+      "page_refs": [
+        105,
+        106
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "113",
+          "viewer_page": 106
+        }
+      ],
+      "actors": [
+        {
+          "id": "torben-braga",
+          "kind": "person",
+          "name": "Torben Braga",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "generation-deutschland",
+          "label": "Generation Deutschland"
+        }
+      ],
+      "sources": [
+        {
+          "id": "torben-braga-sezession-verwaltete-jugend-2026-08-14",
+          "type": "press",
+          "platform": "Sezession",
+          "publisher_actor_id": null,
+          "title": "Verwaltete Jugend",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-08-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nun führt die Partei die Parolen selbst, und alles ist gut.",
+      "claim_in_filing": "Der Schriftsatz gibt eine Passage aus Torben Bragas Beitrag „Verwaltete Jugend“ wieder und führt dafür Beleg 113 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Längerer Auszug beginnt auf Seite 105; die gewählte Satzstelle und Belegzeile stehen auf 106. Nur Schriftsatzreproduktion bildgeprüft; Originalartikel nicht unabhängig geprüft."
+    },
+    {
+      "id": "katrin-ebner-steiner-tweet-2026-01-02",
+      "page_refs": [
+        119
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "129",
+          "viewer_page": 119
+        }
+      ],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "kind": "person",
+          "name": "Katrin Ebner-Steiner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "katrin-ebner-steiner-tweet-2026-01-02",
+          "type": "social-post",
+          "platform": "X (als Tweet bezeichnet)",
+          "publisher_actor_id": "katrin-ebner-steiner",
+          "title": "Tweet vom 02.01.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-02",
+          "accessed_on": "2026-01-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-02",
+      "occurred_end": "2026-01-02",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Altparteien wollen dieses Land radikal mit kulturfremden Menschen neu besiedeln",
+      "claim_in_filing": "Der Schriftsatz ordnet die ironisch gerahmte Aussage Katrin Ebner-Steiners Tweet vom 02.01.2026 zu (Beleg 129).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Gewählter Auszug ist die Binnenbehauptung in Anführungszeichen, nicht die unironische redaktionelle Behauptung; im Schriftsatz folgt „ist bestimmt nur eine böse Verschwörungstheorie!“. Originalpost und konkrete Plattform nicht unabhängig geprüft; „Tweet“ ist die Bezeichnung im Beleg."
+    },
+    {
+      "id": "hannes-gnauck-eberswalde-winterfest-2025-01-18",
+      "page_refs": [
+        120,
+        121
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "115",
+          "viewer_page": 121
+        }
+      ],
+      "actors": [
+        {
+          "id": "hannes-gnauck",
+          "kind": "person",
+          "name": "Hannes Gnauck",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "voelkischer-volksbegriff",
+          "label": "Völkischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hannes-gnauck-eberswalde-winterfest-2025-01-18",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Rede auf dem AfD-Winterfest in Eberswalde (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-18",
+          "accessed_on": "2026-06-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-18",
+      "occurred_end": "2025-01-18",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich muss nicht erklären, warum mir jeder Einzelne von euch viel näher ist als irgendein Syrer oder irgendein Afghane.",
+      "claim_in_filing": "Der Schriftsatz schreibt Hannes Gnauck diese Aussage in einer Rede beim AfD-Winterfest in Eberswalde zu (Beleg 115).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Seite 120 nennt den Auftritt als 18.01.2025; Seite 121 zeigt Wortlaut und Beleg. Das vom Schriftsatz behauptete Auftrittsdatum fällt mit dem angegebenen Uploadtag zusammen; Originalvideo, tatsächlicher Redezeitpunkt und Kontext nicht unabhängig geprüft."
+    },
+    {
+      "id": "maximilian-krah-sezession-multiethnischer-staat-2025-06-18",
+      "page_refs": [
+        129
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "117",
+          "viewer_page": 129
+        }
+      ],
+      "actors": [
+        {
+          "id": "maximilian-krah",
+          "kind": "person",
+          "name": "Maximilian Krah",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "maximilian-krah-sezession-multiethnischer-staat-2025-06-18",
+          "type": "press",
+          "platform": "sezession.de",
+          "publisher_actor_id": null,
+          "title": "Das Volk im multi-ethnischen Staat",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-18",
+          "accessed_on": "2025-06-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Weder wird eine Assimilation erstrebt, noch ist sie ohne weiteres möglich, und nicht immer ist ein Verschmelzen auch aus ethnisch deutscher Sicht wünschenswert.",
+      "claim_in_filing": "Der Schriftsatz schreibt Maximilian Krah eine Passage in einem Sezession-Beitrag zu und belegt sie mit Nr. 117.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Nur die Schriftsatzreproduktion und Beleggrenze bildgeprüft; Originalartikel nicht unabhängig verifiziert. Beleg 118 ist ein anderer Kanal und eine andere Passage."
+    },
+    {
+      "id": "maximilian-krah-spiegel-2025-06-18-begriffe",
+      "page_refs": [
+        129,
+        130
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "119",
+          "viewer_page": 130
+        }
+      ],
+      "actors": [
+        {
+          "id": "maximilian-krah",
+          "kind": "person",
+          "name": "Maximilian Krah",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "spiegel-krah-eigenes-lager-2025-06-18",
+          "type": "press",
+          "platform": "spiegel.de",
+          "publisher_actor_id": null,
+          "title": "Warum AfD-Mann Krah jetzt aus dem eigenen Lager angefeindet wird",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-18",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Unsere Gegenseite hat nachgelegt bei den Begriffen, es gibt inzwischen das Urteil des Oberverwaltungsgerichts Münster und den Verfassungsschutzbericht, das muss und kann man berücksichtigen.",
+      "claim_in_filing": "Der Schriftsatz gibt eine gegenüber dem SPIEGEL abgegebene Erklärung Krahs zu dem Begriff Remigration wieder und verweist auf Beleg 119.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Zitat steht unten auf Bildseite 129; Beleg folgt oben auf 130. Veröffentlichungsdatum des Artikels ist nicht Datum der Äußerung. Nur Schriftsatzreproduktion geprüft; SPIEGEL-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "markus-frohnmaier-tweet-2026-01-01",
+      "page_refs": [
+        131
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "343",
+          "viewer_page": 131
+        }
+      ],
+      "actors": [
+        {
+          "id": "markus-frohnmaier",
+          "kind": "person",
+          "name": "Markus Frohnmaier",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "markus-frohnmaier-tweet-2026-01-01",
+          "type": "social-post",
+          "platform": "X (als Tweet bezeichnet)",
+          "publisher_actor_id": "markus-frohnmaier",
+          "title": "Tweet vom 01.01.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-01",
+          "accessed_on": "2026-04-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-01",
+      "occurred_end": "2026-01-01",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Man muss sich nicht mehr dafür entschuldigen, weiß zu sein",
+      "claim_in_filing": "Der Schriftsatz ordnet diese Formulierung einem Tweet von Markus Frohnmaier zu (Beleg 343).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Nur Wortlaut und Beleg im Schriftsatz bildgeprüft. Ein Emoji und dessen Einordnung werden bloß behauptet; das Originalbild des Posts, Accountidentität und Plattform nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-bayern-landtagswahlprogramm-2023-heimat",
+      "page_refs": [
+        132
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "121",
+          "viewer_page": 132
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "voelkischer-volksbegriff",
+          "label": "Völkischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sorge um die Identität unserer Heimat",
+      "claim_in_filing": "Der Schriftsatz führt diese Passage aus dem Wahlprogramm der AfD Bayern an und wertet sie im Kontext seiner These zu einem völkisch-abstammungsmäßigen Volksverständnis (Beleg 121).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung, 15.12.2026",
+      "notes": "Auszug steht als im Schriftsatz zitierte Programmformulierung auf Seite 132 (dort mit Programmseite 10 bezeichnet). Das Jahr 2023 bezeichnet die Wahl und ist nicht als Veröffentlichungsdatum des Programms belegt. URL nur aus der bildgeprüften Belegzeile; das Originalprogramm wurde nicht unabhängig geöffnet. Die auf Bildseite 133 fortgesetzte Erörterung gehört nicht zum gewählten Zitat oder dessen Beleg."
+    },
+    {
+      "id": "filing-p134-b123",
+      "page_refs": [
+        134
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "123",
+          "viewer_page": 134
+        }
+      ],
+      "actors": [
+        {
+          "id": "franz-schmid",
+          "kind": "person",
+          "name": "Franz Schmid",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p134-b123",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "franz-schmid",
+          "title": "Antwort auf Tweet der Generation Deutschland (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-06",
+          "accessed_on": "2026-03-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-03-06",
+      "occurred_end": "2026-03-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland ist das Land der Deutschen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Franz Schmid eine Antwort auf einen Tweet der Generation Deutschland zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Zitat und unmittelbar folgende Belegzeile auf S. 134; der nachfolgende WM-Absatz gehört Beleg 124, nicht 123. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p135-b124",
+      "page_refs": [
+        134,
+        135
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "124",
+          "viewer_page": 135
+        }
+      ],
+      "actors": [
+        {
+          "id": "franz-schmid",
+          "kind": "person",
+          "name": "Franz Schmid",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p135-b124",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "franz-schmid",
+          "title": "Tweet zur Fußballnationalmannschaft (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-30",
+          "accessed_on": "2026-07-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-06-30",
+      "occurred_end": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nächstes Turnier brauchen wir wieder eine deutsche Mannschaft",
+      "claim_in_filing": "Der Schriftsatz ordnet die Äußerung zur Fußballnationalmannschaft Franz Schmid zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Zitat auf S. 134, Belegzeile 124 am Anfang von S. 135; dort beginnt anschließend eine andere Höcke-Passage. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p137-b93",
+      "page_refs": [
+        137
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "93",
+          "viewer_page": 137
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "kind": "person",
+          "name": "Jean-Pascal Hohm",
+          "aliases": [],
+          "role": "attributed_author"
+        },
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "aliases": [],
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p137-b93",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": null,
+          "title": "Von René Springer geteilter Beitrag Jean-Pascal Hohms (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-20",
+          "accessed_on": "2025-10-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-20",
+      "occurred_end": "2025-09-20",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Deutschland findet ein Bevölkerungsaustausch statt. Wir werden das stoppen und umkehren.",
+      "claim_in_filing": "Der Schriftsatz bezeichnet den zitierten Wortlaut als Beitrag Jean-Pascal Hohms, den René Springer geteilt habe.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Springer ist Reposter, nicht Urheber des zitierten Wortlauts. Beleg 93 direkt nach dem Text; Beleg 98 weiter unten ist ein anderer Tweet. Publisher des Reposts nicht sicher der ursprüngliche Verfasser, daher null. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p138-b34",
+      "page_refs": [
+        138
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "34",
+          "viewer_page": 138
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "aliases": [],
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p138-b34",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Rede in Vetschau (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-07",
+          "accessed_on": "2025-07-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-07",
+      "occurred_end": "2025-07-07",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland ist das Land der Deutschen und Deutschland soll das Land der Deutschen bleiben.",
+      "claim_in_filing": "Der Schriftsatz schreibt den Redebeitrag auf einer Kundgebung in Vetschau Hans-Christoph Berndt zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Zitat unmittelbar vor Beleg 34; nicht Beleg 48 zum COMPACT-Sommerfest weiter oben. YouTube-Kanal Berlinchen Tinchen ist genannt, aber keine gesicherte Actor-ID; Ereignis- und Uploaddatum werden beide als 07.07.2025 angegeben. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p142-b125",
+      "page_refs": [
+        141,
+        142
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "125",
+          "viewer_page": 142
+        }
+      ],
+      "actors": [
+        {
+          "id": "dominik-kaufner",
+          "kind": "person",
+          "name": "Dominik Kaufner",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p142-b125",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "dominik-kaufner",
+          "title": "Tweet zum ethnisch-kulturellen Volksbegriff (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-17",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-17",
+      "occurred_end": "2026-02-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "das Grundgesetz erlaubt demnach keine anthropologische Normalität oder organischen Gemeinschaftsgefühle.",
+      "claim_in_filing": "Der Schriftsatz schreibt die Kritik an der Einstufung des AfD-Landesverbands Niedersachsen Dominik Kaufner zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Beginn des Zitats auf S. 141, Fortsetzung und Beleg 125 auf S. 142. Torben Bragas Retweet danach ist keine Urheberschaft. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p147-b127",
+      "page_refs": [
+        147
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "127",
+          "viewer_page": 147
+        }
+      ],
+      "actors": [
+        {
+          "id": "marvin-mergard",
+          "kind": "person",
+          "name": "Marvin Mergard",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p147-b127",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "marvin-mergard",
+          "title": "Tweet zu relativer ethnischer Homogenität (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-28",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-12-28",
+      "occurred_end": "2025-12-28",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Rechten geht es um eine relative, keine absolute Homogenität und es geht mitnichten um eine Remigration aller anderen Ethnien als die der deutschen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Marvin Mergard eine Antwort in einer Diskussion auf X zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Zitat und Beleg 127 direkt auf S. 147; vorangehender Facebook-Beleg 234 gehört AfD Bremen. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p148-b2",
+      "page_refs": [
+        148
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "2",
+          "viewer_page": 148
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hamburg",
+          "kind": "organization",
+          "name": "AfD Hamburg",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p148-b2",
+          "type": "party-document",
+          "platform": "afd-hamburg.de",
+          "publisher_actor_id": "afd-hamburg",
+          "title": "Wahlprogramm der AfD Hamburg zur Bürgerschaftswahl 2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-02-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es steht einer kleinen Gruppe politischer Akteure nicht zu, das Staatsvolk anhand ethnischer Kriterien negativ umzugestalten und darauf hinzuarbeiten, die Mehrheitsbevölkerung und -kultur aufzulösen.",
+      "claim_in_filing": "Der Schriftsatz zitiert Seite 11 des Wahlprogramms der AfD Hamburg. ",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Wahljahr 2025 ist kein belegtes Publikationsdatum. Unmittelbar folgende AfD-Fraktion Hamburg ist eine andere Urheberschaft und Quelle. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p149-b126",
+      "page_refs": [
+        149
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "126",
+          "viewer_page": 149
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hessen",
+          "kind": "organization",
+          "name": "AfD Hessen",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p149-b126",
+          "type": "party-document",
+          "platform": "afd-hessen.de",
+          "publisher_actor_id": "afd-hessen",
+          "title": "Wahlprogramm der AfD Hessen zur Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afd-hessen.de/landtagswahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bisherige Bundesregierungen forcieren seit Jahren die von UN und EU geplante Ersetzungsmigration.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Wortlaut den Zeilen 869–873 des hessischen Landtagswahlprogramms zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Sichtprüfung WebP und Hashabgleich, 2026-12-15",
+      "notes": "Belegzeile 126 steht vor dem Zitat und benennt die Programmbeschlussfassung am 25./26.02.2023, nicht ein Veröffentlichungs- oder Abrufdatum. Die Hamburg-Belegzeile 87 am Seitenanfang ist getrennt. Nur Schriftsatzbild geprüft; Originalquelle und Identität nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p151-b127",
+      "page_refs": [
+        151
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "127",
+          "viewer_page": 151
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-mecklenburg-vorpommern",
+          "kind": "organization",
+          "name": "AfD Mecklenburg-Vorpommern",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-mv-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-mecklenburg-vorpommern",
+          "title": "AfD-Regierungsprogramm zur Landtagswahl 2026",
+          "identifier": null,
+          "url": "https://afd-mv.de/blaue-wende-2026/#Info",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir werden ein Baby-Begrüßungsgeld in Höhe von 3.000 Euro einführen. Damit erleichtern wir jungen Menschen die Entscheidung für den Schritt ins Elternsein.",
+      "claim_in_filing": "Der Schriftsatz beanstandet die Kopplung eines Baby-Begrüßungsgelds an deutsche Staatsbürgerschaft und Hauptwohnsitz in Mecklenburg-Vorpommern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Seite 18 des Programms; Zitat umfasst weitere Sätze über Berechtigung und Raten, hier nur die ersten beiden übernommen. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p152-b127",
+      "page_refs": [
+        152
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "127",
+          "viewer_page": 152
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-mecklenburg-vorpommern",
+          "kind": "organization",
+          "name": "AfD Mecklenburg-Vorpommern",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-mv-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-mecklenburg-vorpommern",
+          "title": "AfD-Regierungsprogramm zur Landtagswahl 2026",
+          "identifier": null,
+          "url": "https://afd-mv.de/blaue-wende-2026/#Info",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Identität unseres Volkes ist ein Schutzgut des Grundgesetzes. Der Vertrag der Europäischen Union zielt darauf, die Vielfalt der Kulturen und Traditionen der Völker Europas zu wahren.",
+      "claim_in_filing": "Der Schriftsatz kritisiert im Regierungsprogramm eine ethnonationale Migrations- und Identitätskonzeption.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Seite 47 desselben Programms und derselben Originalquelle wie Anker auf Viewer-Seite 151; drei eingerückte Programmabsätze vor Beleg 127, hier die ersten zwei Sätze des ersten Absatzes. Nicht mit dem nachfolgenden Beleg 127 zu Seite 50 verwechseln. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p157-b1",
+      "page_refs": [
+        156,
+        157
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "1",
+          "viewer_page": 157
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-niedersachsen",
+          "kind": "organization",
+          "name": "AfD Niedersachsen",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-ni-wahlprogramm-2022",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-niedersachsen",
+          "title": "Wahlprogramm zur Landtagswahl 2022 in Niedersachsen",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-02-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Massenzuwanderung stoppen – unsere Identität schützen",
+      "claim_in_filing": "Der Schriftsatz führt das Wahlprogramm als Beleg für eine national-identitäre Argumentation an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Zitat steht am Ende von Viewer-Seite 156; Beleg Nr. 1 erst am Anfang von Seite 157, Programmpaginierung S. 71. Wahljahr 2022 ist nicht als Veröffentlichungsdatum gesetzt. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Die unmittelbar folgende Auslassungsmarkierung „[…]“ gehört zur Schriftsatzwiedergabe und nicht zum hier ausgewählten Zitat."
+    },
+    {
+      "id": "filing-p160-b130",
+      "page_refs": [
+        160
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "130",
+          "viewer_page": 160
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-nrw-instagram-2025-07-15",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "Instagram-Eintrag vom 15.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-15",
+          "accessed_on": "2026-05-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ob unser Land für kommende Generationen noch halbwegs als das Deutschland unserer Mütter und Väter erkennbar bleibt, hängt unmittelbar davon ab, ob wir den ungebrochenen Zustrom an Migranten und das Verramschen der deutschen Staatsbürgerschaft stoppen.",
+      "claim_in_filing": "Der Schriftsatz stellt den Instagram-Beitrag und die begleitende Grafik „ABSCHIEBEN STATT EINBÜRGERN.“ dar.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Zitat und Bildunterschrift im Schriftsatz getrennt; kein Original-Instagram-Post eingesehen. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p164-b131",
+      "page_refs": [
+        164
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "131",
+          "viewer_page": 164
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-saarland",
+          "kind": "organization",
+          "name": "AfD Saarland",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-saarland-facebook-2026-09-10",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-saarland",
+          "title": "Facebook-Eintrag vom 10.09.2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-09-10",
+          "accessed_on": "2026-09-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration bedeutet, dass Staatsbürgerschaft nicht beliebig entwertet wird. Remigration bedeutet, dass ein Land seine demografische und soziale Zukunft nicht dem Zufall überlässt. Remigration bedeutet, dass Deutschland auf jeder Ebene Deutschland bleibt.",
+      "claim_in_filing": "Der Schriftsatz verbindet diesen Facebook-Post mit „demografischer Zukunft“ und Remigration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Nur der erste Saarland-Abschnitt und Beleg 131; folgender Absatz über AfD-Landtagsfraktion Saarland ist nicht derselbe Post. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p167-b132",
+      "page_refs": [
+        167
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "132",
+          "viewer_page": 167
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-sachsen-anhalt-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-sachsen-anhalt",
+          "title": "Regierungsprogramm der AfD-Sachsen-Anhalt",
+          "identifier": null,
+          "url": "https://afd-regierungsprogramm.de/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Einwanderung hingegen, wie von der etablierten Politik beschworen, ist nicht nur ein untaugliches Mittel gegen das Aussterben der einheimischen Bevölkerung, sie bringt auch viele weitere Probleme mit sich.",
+      "claim_in_filing": "Der Schriftsatz kritisiert die Programmstellen über ein „Aussterben“ und Migration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Beleg 132 steht am Anfang von Viewer-Seite 167, das Programm wurde auf Seite 166 eingeleitet; Zitat aus Kapitel I auf derselben Viewer-Seite. Wahltermin nicht als Veröffentlichungsdatum interpretiert. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p171-b100",
+      "page_refs": [
+        170,
+        171
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "100",
+          "viewer_page": 171
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-fraktion-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD-Fraktion Sachsen-Anhalt",
+          "aliases": [],
+          "role": "publisher"
+        },
+        {
+          "id": "ulrich-tillschneider",
+          "kind": "person",
+          "name": "Ulrich Tillschneider",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-fraktion-sa-tweet-2025-10-16",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-sachsen-anhalt",
+          "title": "Tweet vom 16.10.2025 mit Zitat von Tillschneider",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-16",
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Völker sind von Gott erschaffen, sind Ausdruck seines Schöpfungswillens. Wer sie zu erhalten strebt und gegen destruktive und illegale #Masseneinwanderung schützt, der führt Gottes Willen aus.",
+      "claim_in_filing": "Der Schriftsatz beschreibt einen Tweet der AfD-Fraktion Sachsen-Anhalt, der Tillschneider zur Kritik eines Bischofs zitiert.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "image-review-ocr-batch-003-part-3",
+      "notes": "Einleitender Satz beginnt auf Viewer-Seite 170 und setzt auf 171 fort; Tillschneider wird als Zitierter benannt, nicht als nachgewiesener Tweet-Urheber. Identität des Tweet-Verfassers nicht aus Belegzeile erschlossen. Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Schriftsatz bezeichnet Tillschneider ausdrücklich als Zitierte(n); die Rolle benennt die zugeschriebenen Worte, nicht die Post-Urheberschaft."
     }
   ]
 }
