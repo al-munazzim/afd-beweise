@@ -13,6 +13,16 @@ class SiteTests(unittest.TestCase):
                         html.index('<section aria-labelledby="pages-title">'))
         self.assertLess(html.index('id="timeline-section"'), html.index('id="entries"'))
 
+    def test_result_pagination_and_actor_scope_are_explicit(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        self.assertIn('id="entry-prev"', html)
+        self.assertIn('id="entry-next"', html)
+        self.assertIn('Akteur (nur bildgeprüfte Einträge)', html)
+        self.assertIn('const entryBatch = 24;', js)
+        self.assertIn('ORDER BY c.viewer_page, c.id LIMIT ? OFFSET ?', js)
+        self.assertIn('entryOffset = 0; renderEntries()', js)
+
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         match = re.search(r'<script src="site\.js\?v=([a-f0-9]{12})" defer>', html)

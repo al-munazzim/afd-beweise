@@ -48,6 +48,8 @@
     #entries strong { font-family: Georgia, 'Times New Roman', serif; font-size: 1.2rem; font-weight: 600; }
     .badge { display: inline-block; font: 700 .71rem/1.35 ui-sans-serif, system-ui, sans-serif; letter-spacing: .035em; text-transform: uppercase; padding: .2rem .48rem; margin-bottom: .65rem; background: #e2eeea; color: #24554d; }
     .badge.unverified { background: #f7ebd8; color: #765023; }
+    .result-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .85rem; margin: 1.5rem 0; }
+    #entry-page-status { font-variant-numeric: tabular-nums; color: var(--muted); }
     #pages small { display: block; overflow-wrap: anywhere; color: var(--muted); }
     footer { border-top: 1px solid var(--line); color: var(--muted); }
     @media (max-width: 600px) { header { padding-top: 2rem; } .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); } .controls > div:first-child { grid-column: 1 / -1; } #entries { grid-template-columns: 1fr; } #timeline-section { padding: 1rem; } #timeline li { gap: .4rem; grid-template-columns: 4.8rem minmax(0, 1fr) 2rem; } }
@@ -65,11 +67,11 @@
       <p class="eyebrow">01 / Fundstellen</p>
       <h2 id="entries-title">Fundstellen und OCR-Suchhinweise</h2>
       <p id="database-summary" class="summary" role="status">Lade Datenbankumfang …</p>
-      <p class="lede muted">Die beiden Prüfstände werden gemeinsam durchsucht, aber getrennt gekennzeichnet. Ein abgeglichener Auszug bedeutet nicht, dass die gesamte Dokumentseite geprüft wurde. Strukturfilter zeigen nur Einträge mit gesicherten Metadaten; OCR-Hinweise erscheinen ohne diese Filter.</p>
+      <p class="lede muted">Beide Prüfstände werden gemeinsam durchsucht, aber getrennt gekennzeichnet. Die Akteurs- und Zeitfacetten beruhen derzeit nur auf den bildgeprüften Einträgen: Namen oder Daten aus OCR-Belegzeilen sind keine bestätigten Zuordnungen. Ohne Filter werden alle Einträge gezeigt; per Freitext sind auch die OCR-Hinweise auffindbar. Ein geprüfter Auszug bedeutet keine vollständig geprüfte Dokumentseite.</p>
       <div class="controls">
         <div><label for="search">Freitext / OCR / Viewer-Seite</label><input id="search" type="search" placeholder="z. B. Weidel oder 53"></div>
         <div><label for="review-status">Prüfstatus</label><select id="review-status"><option value="">Alle</option><option value="image_reviewed">Am Seitenbild geprüft</option><option value="ocr_unverified">OCR ungeprüft</option></select></div>
-        <div><label for="actor">Akteur</label><select id="actor"><option value="">Alle</option></select></div>
+        <div><label for="actor">Akteur (nur bildgeprüfte Einträge)</label><select id="actor"><option value="">Alle (inkl. OCR)</option></select></div>
         <div><label for="source-type">Quellentyp</label><select id="source-type"><option value="">Alle</option></select></div>
         <div><label for="platform">Plattform</label><select id="platform"><option value="">Alle</option></select></div>
         <div><label for="publisher">Quellen-Herausgeber</label><select id="publisher"><option value="">Alle</option></select></div>
@@ -86,6 +88,7 @@
       </section>
       <p id="entry-status" role="status">Lade Belege …</p>
       <ul id="entries"></ul>
+      <nav class="result-pages" aria-label="Trefferseiten"><button id="entry-prev" type="button">Vorige Treffer</button><span id="entry-page-status" role="status">Seite 1</span><button id="entry-next" type="button">Weitere Treffer</button></nav>
       <p class="muted">OCR-Kandidaten sind weder Bildprüfung noch Primärquellenprüfung. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
     </section>
     <section aria-labelledby="pages-title">
@@ -104,6 +107,6 @@
   </main>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=adb05e55625f" defer></script>
+  <script src="site.js?v=ac2776ca7b4f" defer></script>
 </body>
 </html>

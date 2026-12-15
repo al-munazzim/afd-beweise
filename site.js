@@ -5,9 +5,11 @@
   let db = null;
   let totalPages = 0;
   let offset = 0;
+  let entryOffset = 0;
   let hasCandidates = false;
   let hasProgress = false;
   const batch = 24;
+  const entryBatch = 24;
   const sourcePattern = /^https:\/\/can-puvg-dfssae-ddlrt\.lovable\.app\/__l5e\/assets-v1\/[a-f0-9-]+\/page-\d{3}\.webp$/;
 
   function query(sql, params = []) {
@@ -131,12 +133,12 @@
     return {sql: where.length ? 'WHERE ' + where.join(' AND ') : '', args, sourceParts, sourceArgs, dateField: $('date-field').value};
   }
 
-  function candidateRows(current) {
-    if (!hasCandidates || $('review-status').value === 'image_reviewed' || ['actor', 'source-type', 'platform', 'publisher', 'topic', 'from-year', 'to-year'].some(id => $(id).value)) return [];
+  function candidateFilter() {
+    if (!hasCandidates || $('review-status').value === 'image_reviewed' || ['actor', 'source-type', 'platform', 'publisher', 'topic', 'from-year', 'to-year'].some(id => $(id).value)) return null;
     const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
     return needle
-      ? query('SELECT c.* FROM ocr_candidates c WHERE c.status=? AND (instr(lower(c.ocr_excerpt),?)>0 OR CAST(c.viewer_page AS TEXT)=?) ORDER BY c.viewer_page, c.id', ['ocr_unverified', needle, needle])
-      : query('SELECT c.* FROM ocr_candidates c WHERE c.status=? ORDER BY c.viewer_page, c.id', ['ocr_unverified']);
+      ? {sql: '(instr(lower(c.ocr_excerpt),?)>0 OR CAST(c.viewer_page AS TEXT)=?)', args: [needle, needle]}
+      : {sql: '1=1', args: []};
   }
 
   function renderTimeline(current, reviewedTotal, candidateTotal) {
@@ -159,8 +161,8 @@
     }
     const max = Math.max(1, ...years.map(row => row.n));
     $('timeline-description').textContent = sourceYear
-      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise ohne Datierung erscheinen unter „Ohne Jahr“.'
-      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise ohne Datierung erscheinen unter „Ohne Jahr“.';
+      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise erscheinen unter „Ohne Jahr“, auch wenn ihre Belegzeile Datumsfragmente enthält: Veröffentlichungs-, Vorgangs-, Abruf- und Sammlungsdatum sind noch nicht verlässlich getrennt.'
+      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise erscheinen unter „Ohne Jahr“, auch wenn ihre Belegzeile Datumsfragmente enthält: Veröffentlichungs-, Vorgangs-, Abruf- und Sammlungsdatum sind noch nicht verlässlich getrennt.';
     if (!reviewedTotal && !candidateTotal) {
       list.append(element('li', 'Keine Treffer für den Zeitstrahl.'));
       return;
@@ -187,13 +189,26 @@
       $('timeline').replaceChildren();
       $('timeline-description').textContent = 'Ungültiger Zeitraum.';
       $('entry-status').textContent = 'Ungültiger Zeitraum. Bitte Jahreszahlen von 1900 bis 2100 in aufsteigender Reihenfolge eingeben.';
+      $('entry-page-status').textContent = 'Ungültiger Zeitraum';
+      $('entry-prev').disabled = true;
+      $('entry-next').disabled = true;
       return;
     }
     const reviewedTotal = $('review-status').value === 'ocr_unverified' ? 0
       : query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
-    const candidates = candidateRows(current);
-    renderTimeline(current, reviewedTotal, candidates.length);
-    const rows = reviewedTotal ? query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT 100`, current.args) : [];
+    const candidateQuery = candidateFilter();
+    const candidateTotal = candidateQuery
+      ? query(`SELECT COUNT(*) AS n FROM ocr_candidates c WHERE c.status='ocr_unverified' AND ${candidateQuery.sql}`, candidateQuery.args)[0].n : 0;
+    const total = reviewedTotal + candidateTotal;
+    if (entryOffset >= total) entryOffset = Math.max(0, Math.ceil(total / entryBatch) - 1) * entryBatch;
+    renderTimeline(current, reviewedTotal, candidateTotal);
+    const rows = reviewedTotal && entryOffset < reviewedTotal
+      ? query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT ? OFFSET ?`, [...current.args, entryBatch, entryOffset]) : [];
+    const candidateLimit = entryBatch - rows.length;
+    const candidates = candidateQuery && candidateLimit > 0 && entryOffset + rows.length < total
+      ? query(`SELECT c.* FROM ocr_candidates c WHERE c.status='ocr_unverified' AND ${candidateQuery.sql}
+          ORDER BY c.viewer_page, c.id LIMIT ? OFFSET ?`,
+          [...candidateQuery.args, candidateLimit, Math.max(0, entryOffset - reviewedTotal)]) : [];
     $('entries').replaceChildren();
     for (const row of rows) {
       const li = document.createElement('li');
@@ -245,12 +260,17 @@
       }
       $('entries').append(li);
     }
-    const total = reviewedTotal + candidates.length;
+    const displayed = rows.length + candidates.length;
     $('entry-status').textContent = total
-      ? `Suchtreffer: ${total} · Am Bild geprüfte Auszüge: ${reviewedTotal}${reviewedTotal > 100 ? ' (erste 100 angezeigt)' : ''} · Ungeprüfte OCR-Kandidaten: ${candidates.length}.`
+      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · Am Bild geprüfte Auszüge: ${reviewedTotal} · Ungeprüfte OCR-Kandidaten: ${candidateTotal}.`
       : 'Keine Fundstellen zu dieser Suche.';
+    $('entry-page-status').textContent = total ? `Seite ${Math.floor(entryOffset / entryBatch) + 1} von ${Math.ceil(total / entryBatch)}` : 'Keine Treffer';
+    $('entry-prev').disabled = entryOffset === 0;
+    $('entry-next').disabled = entryOffset + entryBatch >= total;
   }
 
+  $('entry-prev').addEventListener('click', () => { entryOffset = Math.max(0, entryOffset - entryBatch); renderEntries(); $('entry-status').scrollIntoView(); });
+  $('entry-next').addEventListener('click', () => { entryOffset += entryBatch; renderEntries(); $('entry-status').scrollIntoView(); });
   $('prev').addEventListener('click', () => { offset = Math.max(0, offset - batch); renderPages(); });
   $('next').addEventListener('click', () => { offset += batch; renderPages(); });
   $('open').addEventListener('click', () => {
@@ -264,7 +284,7 @@
     if (url) window.open(url, '_blank', 'noopener,noreferrer');
   });
   for (const id of ['search', 'review-status', 'actor', 'source-type', 'platform', 'publisher', 'topic', 'date-field', 'from-year', 'to-year']) {
-    $(id).addEventListener(id === 'search' || id.endsWith('year') ? 'input' : 'change', () => { if (db) renderEntries(); });
+    $(id).addEventListener(id === 'search' || id.endsWith('year') ? 'input' : 'change', () => { if (db) { entryOffset = 0; renderEntries(); } });
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
