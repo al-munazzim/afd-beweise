@@ -70,6 +70,11 @@ class ReviewWorkflowTests(unittest.TestCase):
             record['entry']['page_refs'] = [51, 52]
             rows = audit_batch('01', [candidate], [record], manifest, validator, images, ocr)
             self.assertEqual(rows[0]['problems'], [])
+            (images / 'page-050.webp').write_bytes(content)
+            manifest['pages'].append({'page': 50, 'sha256': digest})
+            record['entry']['page_refs'] = [50, 51, 52]
+            rows = audit_batch('01', [candidate], [record], manifest, validator, images, ocr)
+            self.assertEqual(rows[0]['problems'], [])
             record['entry']['page_refs'] = [52]
             record['entry']['filing_citations'][0]['beleg_number'] = '6'
             rows = audit_batch('01', [candidate], [record], manifest, validator, images, ocr)
