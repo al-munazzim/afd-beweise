@@ -52,6 +52,13 @@ class SiteTests(unittest.TestCase):
         self.assertIn("instr(${germanLower('e.quote')},?)", js)
         self.assertIn("instr(${germanLower('c.ocr_excerpt')},?)", js)
 
+    def test_free_text_matches_exact_exhibit_numbers_in_both_result_types(self):
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('FROM filing_citations fc WHERE fc.evidence_id=e.id AND fc.beleg_number=?', js)
+        self.assertIn('c.beleg_number=?', js)
+        self.assertIn('Belegnummer', html)
+
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         match = re.search(r'<script src="site\.js\?v=([a-f0-9]{12})" defer>', html)

@@ -83,19 +83,27 @@
     return `lower(replace(replace(replace(replace(${column}, 'Ä', 'ä'), 'Ö', 'ö'), 'Ü', 'ü'), 'ẞ', 'ß'))`;
   }
 
+  function exhibitNumber(needle) {
+    const match = needle.match(/^(?:beleg\s*(?:nr\.?|nummer)?\s*[:#-]?\s*)?(\d+)$/i);
+    return match ? match[1] : null;
+  }
+
   function filters() {
     const where = [];
     const args = [];
     const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
     if (needle) {
+      const number = exhibitNumber(needle);
       where.push(`(instr(${germanLower('e.quote')},?)>0 OR instr(${germanLower('e.claim_in_filing')},?)>0
         OR EXISTS(SELECT 1 FROM evidence_actors ea JOIN actors a ON a.id=ea.actor_id
           WHERE ea.evidence_id=e.id AND instr(${germanLower('a.name')},?)>0)
         OR EXISTS(SELECT 1 FROM evidence_actors ea JOIN actor_aliases aa ON aa.actor_id=ea.actor_id
           WHERE ea.evidence_id=e.id AND instr(${germanLower('aa.alias')},?)>0)
         OR EXISTS(SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
-          WHERE es.evidence_id=e.id AND instr(${germanLower('s.title')},?)>0))`);
+          WHERE es.evidence_id=e.id AND instr(${germanLower('s.title')},?)>0)
+        ${number === null ? '' : 'OR EXISTS(SELECT 1 FROM filing_citations fc WHERE fc.evidence_id=e.id AND fc.beleg_number=?)'})`);
       args.push(needle, needle, needle, needle, needle);
+      if (number !== null) args.push(number);
     }
     if ($('actor').value) {
       where.push('EXISTS(SELECT 1 FROM evidence_actors ea WHERE ea.evidence_id=e.id AND ea.actor_id=?)');
@@ -143,8 +151,10 @@
   function candidateFilter() {
     if (!hasCandidates || $('review-status').value === 'image_reviewed' || ['actor', 'source-type', 'platform', 'publisher', 'topic', 'from-year', 'to-year'].some(id => $(id).value)) return null;
     const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
+    const number = exhibitNumber(needle);
     return needle
-      ? {sql: `(instr(${germanLower('c.ocr_excerpt')},?)>0 OR CAST(c.viewer_page AS TEXT)=?)`, args: [needle, needle]}
+      ? {sql: `(instr(${germanLower('c.ocr_excerpt')},?)>0 OR CAST(c.viewer_page AS TEXT)=?${number === null ? '' : ' OR c.beleg_number=?'})`,
+         args: number === null ? [needle, needle] : [needle, needle, number]}
       : {sql: '1=1', args: []};
   }
 
