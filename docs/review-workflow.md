@@ -1,0 +1,14 @@
+# Reproduzierbare Quellenprüfung (Arbeitsstand)
+
+## Datenfluss
+
+1. `make download manifest ocr candidates` erzeugt lokale Seitenbilder/OCR und `local/candidates.jsonl`. Die Bilddateien sind durch `data/pages.json` mit Viewer-Seite und SHA-256 verankert. Ein OCR-Treffer ist **keine** Fundstelle.
+2. `python3 scripts/prepare_review_batches.py` erzeugt zehn **disjunkte, deterministisch aus OCR-Ankern gewählte** Arbeitslisten mit je 20 möglichen Seiten unter `local/reviews/`. Bereits veröffentlichte Seiten werden ausgeschlossen. Reihenfolge und Auswahl ergeben sich aus dem versionierten Skript und dem lokalen OCR-Stand; bei einer anderen OCR-Version können die Listen abweichen. Für exakt gleiche Listen müssen OCR-Texte, Manifest, veröffentlichte Belege und Skriptversion gleich sein.
+3. Unteragenten bearbeiten je eine Arbeitsliste nach [`prompts/review-evidence-batch.md`](../prompts/review-evidence-batch.md). Ziel sind je zehn *bildgeprüfte* Fundstellen. Nicht belegbare Kandidaten werden verworfen. Ihre JSON-Dateien enthalten einen lokalen Prüfumschlag (Kandidaten-ID, Bild-Hash, explizite Prüfmerker) und einen Schema-v2-Eintrag. Agenten dürfen weder die öffentliche DB noch einander überlappende Dateien ändern.
+4. Eine koordinierende Prüfung vergleicht jeden Eintrag mit seiner Arbeitsliste und dem Seitenbild-Hash, prüft Zitat und zugehörige Belegzeile sowie Datierungen, sucht Dubletten und Konflikte kanonischer Akteure/Quellen und verwirft ungeklärte Fälle. Ein Prüfmerker des Agenten ist **keine automatische Wahrheitsgarantie**. Bei Fehlern wird das Seitenbild erneut angesehen; unklare Fälle bleiben lokal.
+5. Erst angenommene Datensätze werden in `data/evidence.json` übernommen; `make database test`, `node --check site.js`, `git diff --check`, SQLite-Integrität und Facetten-/Zeitabfragen müssen bestehen. Git hält Prompt, Auswahlskript, Schema und veröffentlichte Datensätze versioniert. Die Rohbilder, OCR, Arbeitslisten und Prüfentwürfe bleiben gitignoriert; kein Originalpost oder -video wird dadurch unabhängig authentifiziert.
+6. Nach dem Push müssen Remote-Commit, Pages-Build für genau diesen Commit, Live-DB-Identität und Browser-Suche geprüft werden. `reviewed` bedeutet weiterhin nur Abgleich mit dem Schriftsatzbild.
+
+## Grenzen
+
+Die bisherige 14er-Stichprobe wurde mit drei manuellen Unteragenten-Batches ohne versionierten Batch-Prompt erarbeitet; die Nachprüfung enthielt Bild- und OCR-/Hash-Abgleich, aber **keinen unabhängigen Abruf der Originalquellen**. Das neue Verfahren macht Auswahl, Auftrag und Annahmekriterien nachvollziehbarer. Eine vollständig maschinenbeweisbare inhaltliche Richtigkeit oder Primärquellenprüfung entsteht dadurch nicht. Für echte Drittprüfung wäre ein öffentlich referenzierbares Prüfprotokoll mit den zulässigen Ausschnitten und eine unabhängige Zweitprüfung sinnvoll; die Veröffentlichung ganzer Bilder/OCR wird hier nicht unterstellt.
