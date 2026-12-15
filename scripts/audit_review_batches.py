@@ -30,7 +30,7 @@ def audit_batch(batch, worklist, reviews, manifest, validator, images, ocr):
         if candidate is None or record.get('candidate_id') in existing_ids:
             problems.append('unknown_or_duplicate_candidate_id')
         existing_ids.add(record.get('candidate_id'))
-        if page_refs != [page]:
+        if not page_refs or page not in page_refs or any(abs(p - page) > 1 for p in page_refs):
             problems.append('viewer_page_mismatch')
         citations = entry.get('filing_citations', [])
         if not candidate or len(citations) != 1 or citations[0].get('beleg_number') != candidate['cited_beleg_number'] or citations[0].get('viewer_page') != page:
@@ -47,6 +47,13 @@ def audit_batch(batch, worklist, reviews, manifest, validator, images, ocr):
                 problems.append('hash_manifest_mismatch')
             if not image_path.is_file() or hashlib.sha256(image_path.read_bytes()).hexdigest() != expected_hash:
                 problems.append('image_missing_or_corrupt')
+            for referenced_page in page_refs:
+                if referenced_page not in image_meta:
+                    problems.append('unknown_referenced_page')
+                    continue
+                extra_path = images / f'page-{referenced_page:03}.webp'
+                if not extra_path.is_file() or hashlib.sha256(extra_path.read_bytes()).hexdigest() != image_meta[referenced_page]['sha256']:
+                    problems.append('referenced_image_missing_or_corrupt')
             text_path = ocr / f'page-{page:03}.txt'
             text = text_path.read_text() if text_path.is_file() else ''
             number = re.escape(candidate['cited_beleg_number'])

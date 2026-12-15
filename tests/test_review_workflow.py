@@ -65,6 +65,12 @@ class ReviewWorkflowTests(unittest.TestCase):
             manifest = {'pages': [{'page': 52, 'sha256': digest}]}
             rows = audit_batch('01', [candidate], [record], manifest, validator, images, ocr)
             self.assertEqual(rows[0]['problems'], [])
+            (images / 'page-051.webp').write_bytes(content)
+            manifest['pages'].append({'page': 51, 'sha256': digest})
+            record['entry']['page_refs'] = [51, 52]
+            rows = audit_batch('01', [candidate], [record], manifest, validator, images, ocr)
+            self.assertEqual(rows[0]['problems'], [])
+            record['entry']['page_refs'] = [52]
             record['entry']['filing_citations'][0]['beleg_number'] = '6'
             rows = audit_batch('01', [candidate], [record], manifest, validator, images, ocr)
             self.assertIn('beleg_reference_mismatch', rows[0]['problems'])
