@@ -25,6 +25,24 @@ class SiteTests(unittest.TestCase):
         self.assertIn('Prüfentscheidung vom ${candidate.reviewed_on}', js)
         self.assertIn('entryOffset = 0; renderEntries()', js)
 
+    def test_collapsible_page_to_anchor_statistics_precede_search(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        self.assertLess(html.index('<details id="work-stats"'), html.index('<label for="search">'))
+        self.assertIn('<summary>Statistik: Seiten und OCR-Anker</summary>', html)
+        for field in ('stat-pages-total', 'stat-pages-with-anchors', 'stat-pages-without-anchors',
+                      'stat-pages-anchor-reviewed', 'stat-pages-with-evidence', 'stat-pages-complete',
+                      'stat-anchors-total', 'stat-anchors-not-indexed', 'stat-anchors-indexed',
+                      'stat-anchors-reviewed', 'stat-anchors-pending', 'stat-anchors-promoted',
+                      'stat-anchors-citation', 'stat-anchors-open', 'stat-evidence-total'):
+            self.assertIn(f'id="{field}"', html)
+            self.assertIn(f"setStat('{field}'", js)
+        self.assertIn('SELECT COUNT(*) AS n FROM page_progress WHERE ocr_anchor_count > 0', js)
+        self.assertIn('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages', js)
+        self.assertIn('SELECT COUNT(*) AS n FROM page_progress WHERE full_review_status', js)
+        self.assertIn('SELECT COUNT(*) AS n FROM ocr_candidates', js)
+        self.assertIn('counts.image_reviewed', js)
+
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         match = re.search(r'<script src="site\.js\?v=([a-f0-9]{12})" defer>', html)

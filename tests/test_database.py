@@ -53,6 +53,26 @@ class DatabaseTests(unittest.TestCase):
                             'needs_adjudication': 'needs_adjudication'}[row['decision']]
                 self.assertEqual(status[0], expected, row['candidate_id'])
 
+    def test_statistics_partition_pages_and_anchors_without_claiming_full_review(self):
+        with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
+            total = db.execute('SELECT COUNT(*) FROM pages').fetchone()[0]
+            with_anchors = db.execute('SELECT COUNT(*) FROM page_progress WHERE ocr_anchor_count > 0').fetchone()[0]
+            without_anchors = db.execute('SELECT COUNT(*) FROM page_progress WHERE ocr_anchor_count = 0').fetchone()[0]
+            self.assertEqual((total, with_anchors, without_anchors), (682, 469, 213))
+            self.assertEqual(with_anchors + without_anchors, total)
+            discovered = db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0]
+            indexed = db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0]
+            statuses = dict(db.execute('SELECT status, COUNT(*) FROM ocr_candidates GROUP BY status'))
+            self.assertEqual((discovered, indexed, discovered - indexed), (1117, 80, 1037))
+            self.assertEqual(sum(statuses.values()), indexed)
+            self.assertEqual(sum(statuses.get(s, 0) for s in
+                                 ('image_reviewed', 'citation_checked', 'needs_adjudication')), 70)
+            self.assertEqual(db.execute("""SELECT COUNT(DISTINCT viewer_page) FROM ocr_candidates
+                WHERE status IN ('image_reviewed','citation_checked','needs_adjudication')""").fetchone()[0], 70)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 58)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0] - statuses['image_reviewed'], 14)
+
     def test_second_review_batch_has_30_durable_nonduplicated_decisions(self):
         runs = json.loads((ROOT / 'data/process_runs.json').read_text(encoding='utf-8'))['runs']
         run = next(x for x in runs if x['batch_id'] == 'ocr-batch-002')

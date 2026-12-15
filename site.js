@@ -22,6 +22,7 @@
       return rows;
     } finally { statement.free(); }
   }
+  const setStat = (id, value) => { $(id).textContent = Number(value).toLocaleString('de-DE'); };
   const sourceLink = row => row && sourcePattern.test(row.url) ? row.url : null;
   const element = (tag, text, className) => {
     const node = document.createElement(tag);
@@ -306,11 +307,30 @@
     const counts = Object.fromEntries(candidateCounts.map(row => [row.status, row.n]));
     const ocr = (counts.ocr_unverified || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0);
     $('database-summary').textContent = `${checked + ocr} Suchhinweise/Fundstellen: ${checked} am Seitenbild geprüfte Fundstellen, ${counts.ocr_unverified || 0} ungeprüfte OCR-Anker, ${counts.citation_checked || 0} nur am Bild bestätigte Belegzeilen, ${counts.needs_adjudication || 0} offene Zuordnungen.`;
+    setStat('stat-pages-total', totalPages);
+    setStat('stat-evidence-total', checked);
+    setStat('stat-pages-with-evidence', query('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages')[0].n);
+    if (hasCandidates) {
+      const indexed = query('SELECT COUNT(*) AS n FROM ocr_candidates')[0].n;
+      setStat('stat-anchors-indexed', indexed);
+      setStat('stat-anchors-promoted', counts.image_reviewed || 0);
+      setStat('stat-anchors-citation', counts.citation_checked || 0);
+      setStat('stat-anchors-open', counts.needs_adjudication || 0);
+      setStat('stat-anchors-pending', counts.ocr_unverified || 0);
+      setStat('stat-anchors-reviewed', (counts.image_reviewed || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0));
+      setStat('stat-pages-anchor-reviewed', query("SELECT COUNT(DISTINCT viewer_page) AS n FROM ocr_candidates WHERE status IN ('image_reviewed','citation_checked','needs_adjudication')")[0].n);
+    }
     if (hasProgress) {
       const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
         COALESCE(SUM(ocr_anchor_count),0) AS anchors, COALESCE(SUM(indexed_ocr_count),0) AS indexed,
         COALESCE(SUM(image_checked_count),0) AS checked FROM page_progress`)[0];
       $('coverage-status').textContent = `${totalPages} Dokumentseiten · ${progress.documented} mit Fortschrittsdaten · ${progress.fully} vollständig geprüft · ${progress.anchors} OCR-Anker · ${progress.indexed} indexierte OCR-Hinweise · ${progress.checked} Bezüge bildgeprüfter Fundstellen zu Seiten`;
+      const pagesWithAnchors = query('SELECT COUNT(*) AS n FROM page_progress WHERE ocr_anchor_count > 0')[0].n;
+      setStat('stat-pages-with-anchors', pagesWithAnchors);
+      setStat('stat-pages-without-anchors', totalPages - pagesWithAnchors);
+      setStat('stat-pages-complete', query("SELECT COUNT(*) AS n FROM page_progress WHERE full_review_status='complete'")[0].n);
+      setStat('stat-anchors-total', progress.anchors);
+      if (hasCandidates) setStat('stat-anchors-not-indexed', progress.anchors - query('SELECT COUNT(*) AS n FROM ocr_candidates')[0].n);
     } else {
       $('coverage-status').textContent = `${totalPages} Dokumentseiten · Seitenweiser Prüfstand noch nicht dokumentiert`;
     }
