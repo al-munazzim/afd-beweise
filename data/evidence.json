@@ -1151,6 +1151,436 @@
       "verification_status": "reviewed",
       "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
       "notes": "Einleitung, Wortlaut und zugehöriger Beleg 126 auf Bildseite 66 geprüft; der vorangehende Absatz bezieht sich auf Gottschalk, nicht auf den zitierten Tweet. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p056-b104",
+      "page_refs": [
+        56
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "104",
+          "viewer_page": 56
+        }
+      ],
+      "actors": [
+        {
+          "id": "helmut-strauf",
+          "kind": "person",
+          "name": "Helmut Strauf",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p056-b104",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": null,
+          "title": "Videobeitrag mit Rede von Helmut Strauf (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-28",
+          "accessed_on": "2026-02-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Multikulturalismus sorgt für sozialen Unfrieden und zerstört unsere Zivilisation. Darum muss die Lösung heißen: millionenfache Remigration.",
+      "claim_in_filing": "Der Schriftsatz schreibt Helmut Strauf diese Forderung in einer veröffentlichten Rede zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Wortlaut und Beleg direkt auf Bildseite 56 geprüft. Originalvideo und X-Beitrag nicht unabhängig verifiziert; Titel beschreibend. Veröffentlichungsdatum nicht als Datum der Rede behandelt."
+    },
+    {
+      "id": "filing-p067-b5",
+      "page_refs": [
+        67
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "5",
+          "viewer_page": 67
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        },
+        {
+          "id": "martin-sellner",
+          "kind": "person",
+          "name": "Martin Sellner",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p067-b5",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Gesprächsabend mit Martin Sellner (Titel in Belegzeile)",
+          "identifier": "Kanal: Björn Banane",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-22",
+          "accessed_on": "2026-01-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-22",
+      "occurred_end": "2026-01-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Brauchen wir wirklich 82 Millionen Menschen in diesem Land?",
+      "claim_in_filing": "Der Schriftsatz zitiert Lena Kotré bei einem Gesprächsabend in Vetschau zu Bevölkerungszahl und Migration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Zitat und unmittelbar zugehöriger Beleg auf Bildseite 67 geprüft. Schriftsatz datiert Gesprächsabend und YouTube-Veröffentlichung jeweils auf 22.01.2026; Originalvideo, Kanal und Veröffentlichung nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p070-b8",
+      "page_refs": [
+        70,
+        71
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "8",
+          "viewer_page": 71
+        }
+      ],
+      "actors": [],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p070-b8",
+          "type": "other",
+          "platform": "Website",
+          "publisher_actor_id": null,
+          "title": "What is Remigration (Seitenüberschrift)",
+          "identifier": "remigrationsummit.com/re-migration",
+          "url": "https://remigrationsummit.com/re-migration",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "With remigration, Europe will become more European day by day. Without remigration, it will become less European every day and will eventually cease to exist.",
+      "claim_in_filing": "Der Schriftsatz zitiert die Veranstaltungswebsite als Darstellung des Remigrationsbegriffs und einer behaupteten Gefahr für Europa.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Wortlaut Seite 70 und Belegzeile Seite 71 bildgeprüft; Kontext beginnt Seite 69. URL steht im Schriftsatz, nicht unabhängig aufgerufen; Veröffentlichungsdatum unbekannt."
+    },
+    {
+      "id": "filing-p074-b16",
+      "page_refs": [
+        74,
+        75
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "16",
+          "viewer_page": 75
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "attributed_author"
+        },
+        {
+          "id": "martin-sellner",
+          "kind": "person",
+          "name": "Martin Sellner",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p074-b16",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "lena-kotre",
+          "title": "X-Beitrag mit Foto von Kotré und Sellner (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-31",
+          "accessed_on": "2026-06-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Mit 600 Teilnehmern war die Resum26-Remigrationskonferenz die größte ihrer Art weltweit! Ich bin glücklich, dabei gewesen zu sein!",
+      "claim_in_filing": "Der Schriftsatz schreibt Lena Kotré einen X-Kommentar zu einem Foto mit Martin Sellner zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Zitat auf Bildseite 74, Foto und Belegzeile auf Bildseite 75 geprüft. Teilnehmerzahl nur als zugeschriebene Behauptung des Posts, nicht als unabhängig belegte Tatsache. Originalbeitrag nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p076-b17",
+      "page_refs": [
+        75,
+        76
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "17",
+          "viewer_page": 76
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        },
+        {
+          "id": "maximilian-maerkl",
+          "kind": "person",
+          "name": "Maximilian Märkl",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p076-b17",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "lena-kotre",
+          "title": "X-Beitrag mit Gespräch zwischen Kotré und Märkl (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-31",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und assimilieren müssen sich ganz andere, nicht unser eigenes Volk in unserem Heimatland.",
+      "claim_in_filing": "Der Schriftsatz gibt eine Äußerung Lena Kotrés aus einem Gespräch mit Maximilian Märkl zu Remigration und ethnokultureller Identität wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Transkript und Belegzeile auf Bildseite 76 geprüft; Gesprächsbeginn Seite 75. Beleg 17 nennt kein Abrufdatum. Märkl spricht in demselben Gespräch, aber das zitierte Satzfragment ist ausdrücklich Kotré zugeordnet. X-Original und Gespräch nicht unabhängig geprüft."
+    },
+    {
+      "id": "save-europe-act-website-beleg25",
+      "page_refs": [
+        79,
+        80
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "25",
+          "viewer_page": 80
+        }
+      ],
+      "actors": [
+        {
+          "id": "save-europe-act",
+          "kind": "organization",
+          "name": "Save Europe Act",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "save-europe-act-website",
+          "type": "other",
+          "platform": "Website",
+          "publisher_actor_id": "save-europe-act",
+          "title": "Save Europe Act (Website)",
+          "identifier": "www.save-europe-act.com",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-09-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "dass ein souveränes Europa das Wohlergehen, die Sicherheit und den demographischen Fortbestand seiner eigenen Völker vor Maßnahmen stellen muss, die die einheimische Bevölkerung faktisch verdrängen und ihr schaden",
+      "claim_in_filing": "Der Schriftsatz schreibt der Initiative Save Europe Act die zitierte These zu und nennt ihre Website als Beleg Nr. 25 des Belegkonvoluts vom 27.11.2026.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Wortlaut und Beleggrenze auf Seitenbild 80 geprüft; Abschnitt beginnt auf Seite 79. Zeilenumbruchtrennungen im Zitat aufgelöst. Beleg druckt die Domain www.save-europe-act.com; kein URL-Schema angegeben. Originalwebsite und Veröffentlichungsdatum nicht unabhängig geprüft. Sellner wird einleitend genannt, aber nicht als Autor des zitierten Website-Wortlauts ausgewiesen."
+    },
+    {
+      "id": "ja-nw-x-2025-02-02-huelle",
+      "page_refs": [
+        99
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "100",
+          "viewer_page": 99
+        }
+      ],
+      "actors": [
+        {
+          "id": "junge-alternative-nw",
+          "kind": "organization",
+          "name": "Junge Alternative NW",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "ja-nw-x-2025-02-02",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "junge-alternative-nw",
+          "title": "Tweet zum Fortbestand der JA-Ideen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-02",
+          "accessed_on": "2025-02-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Hülle der JA fällt weg – ihre Seele wird weiterleben.",
+      "claim_in_filing": "Der Schriftsatz führt den der Jungen Alternative NW zugeschriebenen Tweet als Beleg für die behauptete inhaltliche Fortsetzung der Jugendorganisation an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Zitat und unmittelbar folgende Belegzeile auf Seite 99 bildgeprüft; Tweet, Account und Originalkontext nicht unabhängig geprüft. Publikationsdatum ist laut Beleg und kein gesichertes Ereignisdatum. Quellen-Titel lediglich beschreibend."
+    },
+    {
+      "id": "kevin-dorow-ndr-2026-01-19-jugendorganisation",
+      "page_refs": [
+        101
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "106",
+          "viewer_page": 101
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-dorow",
+          "kind": "person",
+          "name": "Kevin Dorow",
+          "role": "speaker"
+        },
+        {
+          "id": "ndr",
+          "kind": "organization",
+          "name": "NDR",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "ndr-neumuenster-afd-2026-01-19",
+          "type": "press",
+          "platform": "NDR",
+          "publisher_actor_id": "ndr",
+          "title": "Neumünster: AfD gründet neue Jugendorganisation",
+          "identifier": null,
+          "url": "https://www.ndr.de/nachrichten/schleswig-holstein/neumuenster-afd-gruendet-jugendorganisation,afd-932.html",
+          "archive_url": null,
+          "published_on": "2026-01-19",
+          "accessed_on": "2026-11-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-18",
+      "occurred_end": "2026-01-18",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "vor allen Dingen rechter als die Junge Alternative es jemals gewesen ist",
+      "claim_in_filing": "Der Schriftsatz zitiert Kevin Dorow bei der GD-Gründungsveranstaltung in Neumünster und belegt dies mit einem NDR-Beitrag.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung plus Koordinator-Bildabgleich 15.12.2026",
+      "notes": "Sprecher, kurzer Teilwortlaut und Belegzeile auf Seite 101 bildgeprüft. Beleg nennt einen NDR-Artikel; Zitat mit Video-Zeitmarke, aber eingebettetes Video nicht eigenständig geprüft. Originalbeitrag und Aufnahmedatum nicht unabhängig geprüft; Ereignisdatum 18.01.2026 nur laut Schriftsatz."
     }
   ]
 }

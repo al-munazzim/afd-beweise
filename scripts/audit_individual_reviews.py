@@ -33,7 +33,9 @@ def audit(worklist, result, public, manifest, validator, images, ocr, expected_c
         elif item['candidate_id'] not in public_ids:
             errors.append('not_in_published_candidate_ledger')
         elif ((record.get('decision') == 'evidence_ready' and public_ids[item['candidate_id']]['status'] not in {'ocr_unverified', 'image_reviewed'})
-              or (record.get('decision') != 'evidence_ready' and public_ids[item['candidate_id']]['status'] != 'ocr_unverified')):
+              or (record.get('decision') == 'citation_only' and public_ids[item['candidate_id']]['status'] not in {'ocr_unverified', 'citation_checked'})
+              or (record.get('decision') == 'needs_adjudication' and public_ids[item['candidate_id']]['status'] not in {'ocr_unverified', 'needs_adjudication'})
+              or (record.get('decision') in {'unclear', 'reject'} and public_ids[item['candidate_id']]['status'] not in {'ocr_unverified', 'rejected'})):
             errors.append('candidate_status_inconsistent_with_decision')
         if record.get('decision') not in VALID or not isinstance(record.get('reason'), str) or not record['reason'].strip():
             errors.append('invalid_or_unexplained_decision')

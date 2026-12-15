@@ -10,6 +10,7 @@
   let hasProgress = false;
   const batch = 24;
   const entryBatch = 24;
+  const activeCandidates = "c.status IN ('ocr_unverified','citation_checked','needs_adjudication')";
   const sourcePattern = /^https:\/\/can-puvg-dfssae-ddlrt\.lovable\.app\/__l5e\/assets-v1\/[a-f0-9-]+\/page-\d{3}\.webp$/;
 
   function query(sql, params = []) {
@@ -161,8 +162,8 @@
     }
     const max = Math.max(1, ...years.map(row => row.n));
     $('timeline-description').textContent = sourceYear
-      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise erscheinen unter „Ohne Jahr“, auch wenn ihre Belegzeile Datumsfragmente enthält: Veröffentlichungs-, Vorgangs-, Abruf- und Sammlungsdatum sind noch nicht verlässlich getrennt.'
-      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. Ungeprüfte OCR-Hinweise erscheinen unter „Ohne Jahr“, auch wenn ihre Belegzeile Datumsfragmente enthält: Veröffentlichungs-, Vorgangs-, Abruf- und Sammlungsdatum sind noch nicht verlässlich getrennt.';
+      ? 'Jahr der frühesten passenden Quellenveröffentlichung laut Schriftsatz; alle aktuellen Suchfilter gelten. OCR-Verweise ohne gesicherte Quellendatierung erscheinen unter „Ohne Jahr“ – auch wenn die Belegzeile Datumsfragmente enthält oder bereits am Bild angesehen wurde.'
+      : 'Startjahr des Vorgangs laut Schriftsatz; alle aktuellen Suchfilter gelten. OCR-Verweise ohne gesicherte Vorgangsdatierung erscheinen unter „Ohne Jahr“ – auch wenn die Belegzeile Datumsfragmente enthält oder bereits am Bild angesehen wurde.';
     if (!reviewedTotal && !candidateTotal) {
       list.append(element('li', 'Keine Treffer für den Zeitstrahl.'));
       return;
@@ -198,7 +199,7 @@
       : query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
     const candidateQuery = candidateFilter();
     const candidateTotal = candidateQuery
-      ? query(`SELECT COUNT(*) AS n FROM ocr_candidates c WHERE c.status='ocr_unverified' AND ${candidateQuery.sql}`, candidateQuery.args)[0].n : 0;
+      ? query(`SELECT COUNT(*) AS n FROM ocr_candidates c WHERE ${activeCandidates} AND ${candidateQuery.sql}`, candidateQuery.args)[0].n : 0;
     const total = reviewedTotal + candidateTotal;
     if (entryOffset >= total) entryOffset = Math.max(0, Math.ceil(total / entryBatch) - 1) * entryBatch;
     renderTimeline(current, reviewedTotal, candidateTotal);
@@ -206,7 +207,7 @@
       ? query(`SELECT e.* FROM evidence e ${current.sql} ORDER BY e.occurred_start DESC, e.id LIMIT ? OFFSET ?`, [...current.args, entryBatch, entryOffset]) : [];
     const candidateLimit = entryBatch - rows.length;
     const candidates = candidateQuery && candidateLimit > 0 && entryOffset + rows.length < total
-      ? query(`SELECT c.* FROM ocr_candidates c WHERE c.status='ocr_unverified' AND ${candidateQuery.sql}
+      ? query(`SELECT c.* FROM ocr_candidates c WHERE ${activeCandidates} AND ${candidateQuery.sql}
           ORDER BY c.viewer_page, c.id LIMIT ? OFFSET ?`,
           [...candidateQuery.args, candidateLimit, Math.max(0, entryOffset - reviewedTotal)]) : [];
     $('entries').replaceChildren();
@@ -249,8 +250,12 @@
     for (const candidate of candidates) {
       const li = document.createElement('li');
       li.className = 'candidate';
-      li.append(element('span', 'OCR-Kandidat · ungeprüft', 'badge unverified'));
-      li.append(element('p', `OCR-Ausschnitt (nicht am Seitenbild geprüft; weder Zitat noch Zuschreibung bestätigt): ${candidate.ocr_excerpt || 'Kein Ausschnitt vorhanden'}`));
+      const state = candidate.status === 'citation_checked' ? 'Belegzeile am Seitenbild geprüft · kein eigenständiges Zitat'
+        : candidate.status === 'needs_adjudication' ? 'Bild angesehen · Zuordnung offen'
+          : 'OCR-Kandidat · nicht am Bild geprüft';
+      li.append(element('span', state, 'badge unverified'));
+      li.append(element('p', `OCR-Ausschnitt (${candidate.status === 'ocr_unverified' ? 'nicht am Seitenbild geprüft' : 'Wortlaut hier nicht als eigenständiges Zitat freigegeben'}; keine gesicherte Akteurs- oder Datumszuordnung): ${candidate.ocr_excerpt || 'Kein Ausschnitt vorhanden'}`));
+      if (candidate.review_note) li.append(element('p', `Prüfentscheidung vom ${candidate.reviewed_on}: ${candidate.review_note}`, 'muted'));
       li.append(element('p', `Belegnummer laut OCR-Index: ${candidate.beleg_number || 'unbekannt'} · Dokumentseite: ${candidate.viewer_page}`, 'muted'));
       const [page] = query('SELECT page, source_url AS url FROM pages WHERE page=?', [candidate.viewer_page]);
       if (sourceLink(page)) {
@@ -262,7 +267,7 @@
     }
     const displayed = rows.length + candidates.length;
     $('entry-status').textContent = total
-      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · Am Bild geprüfte Auszüge: ${reviewedTotal} · Ungeprüfte OCR-Kandidaten: ${candidateTotal}.`
+      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · Am Bild geprüfte Auszüge: ${reviewedTotal} · OCR-Verweise ohne freigegebenes Zitat: ${candidateTotal}.`
       : 'Keine Fundstellen zu dieser Suche.';
     $('entry-page-status').textContent = total ? `Seite ${Math.floor(entryOffset / entryBatch) + 1} von ${Math.ceil(total / entryBatch)}` : 'Keine Treffer';
     $('entry-prev').disabled = entryOffset === 0;
@@ -288,7 +293,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=12a509af163f').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=b934c1ee2cf5').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
@@ -297,8 +302,10 @@
     hasCandidates = tables.includes('ocr_candidates');
     hasProgress = tables.includes('page_progress');
     const checked = query('SELECT COUNT(*) AS n FROM evidence')[0].n;
-    const ocr = hasCandidates ? query("SELECT COUNT(*) AS n FROM ocr_candidates WHERE status='ocr_unverified'")[0].n : 0;
-    $('database-summary').textContent = `${checked + ocr} Einträge in der Datenbank, davon ${checked} am Seitenbild geprüfte Fundstellen und ${ocr} ungeprüfte OCR-Verweise.`;
+    const candidateCounts = hasCandidates ? query("SELECT status, COUNT(*) AS n FROM ocr_candidates GROUP BY status") : [];
+    const counts = Object.fromEntries(candidateCounts.map(row => [row.status, row.n]));
+    const ocr = (counts.ocr_unverified || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0);
+    $('database-summary').textContent = `${checked + ocr} Suchhinweise/Fundstellen: ${checked} am Seitenbild geprüfte Fundstellen, ${counts.ocr_unverified || 0} ungeprüfte OCR-Anker, ${counts.citation_checked || 0} nur am Bild bestätigte Belegzeilen, ${counts.needs_adjudication || 0} offene Zuordnungen.`;
     if (hasProgress) {
       const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
         COALESCE(SUM(ocr_anchor_count),0) AS anchors, COALESCE(SUM(indexed_ocr_count),0) AS indexed,

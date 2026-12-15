@@ -21,6 +21,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn('Akteur (nur bildgeprüfte Einträge)', html)
         self.assertIn('const entryBatch = 24;', js)
         self.assertIn('ORDER BY c.viewer_page, c.id LIMIT ? OFFSET ?', js)
+        self.assertIn("c.status IN ('ocr_unverified','citation_checked','needs_adjudication')", js)
+        self.assertIn('Prüfentscheidung vom ${candidate.reviewed_on}', js)
         self.assertIn('entryOffset = 0; renderEntries()', js)
 
     def test_site_script_url_is_content_versioned(self):

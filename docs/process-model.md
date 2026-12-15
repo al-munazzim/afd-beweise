@@ -1,6 +1,6 @@
 # Architektur und Prozessmodell
 
-**Kurzfassung:** Das Projekt führt einen öffentlichen *Suchindex zum Schriftsatz*, nicht eine eigene Sammlung verifizierter Originalposts. Es gibt zwei bewusst getrennte Arten von Treffern: (1) **am veröffentlichten Schriftsatzbild geprüfte Fundstellen** in `data/evidence.json`; (2) **ungeprüfte OCR-Belegverweise** in `data/ocr_candidates.json`. `data/afd.sqlite` ist der daraus erzeugte, öffentlich herunterladbare Suchindex. Das OCR-Rohmaterial und die Bilder sind nicht im Repository.
+**Kurzfassung:** Das Projekt führt einen öffentlichen *Suchindex zum Schriftsatz*, nicht eine eigene Sammlung verifizierter Originalposts. Es gibt zwei bewusst getrennte Arten von Treffern: (1) **am veröffentlichten Schriftsatzbild geprüfte Fundstellen** in `data/evidence.json`; (2) **OCR-Belegverweise ohne freigegebenes Zitat** in `data/ocr_candidates.json`, mit jeweils eigenem Bildprüfstatus. `data/afd.sqlite` ist der daraus erzeugte, öffentlich herunterladbare Suchindex. Das OCR-Rohmaterial und die Bilder sind nicht im Repository.
 
 ## Warum `evidence.json` zusätzlich zu SQLite?
 
@@ -32,13 +32,13 @@ flowchart LR
     N[Originalpost oder Originalvideo] -. optionale separate Primärprüfung .-> H
 ```
 
-Durchgezogene Pfeile zeigen bereits verwendete Datenflüsse; die gestrichelte Primärprüfung ist **nicht** Bestandteil des 50er-OCR-Piloten. Bildprüfung ist für bestehende geprüfte Fundstellen und inzwischen für zehn der ursprünglich 50 OCR-Verweise erfolgt: sieben wurden zu strukturierten Fundstellen, zwei bestätigten nur eine Belegzeile und ein Fall verlangt weitere Zuordnung. **Die Originalquellen** wurden in diesem Zehner-Pilot nicht unabhängig geprüft. Ein Hash belegt die Identität einer Datei, nicht die Echtheit des Schriftsatzes oder die Richtigkeit seiner Behauptungen.
+Durchgezogene Pfeile zeigen bereits verwendete Datenflüsse; die gestrichelte Primärprüfung ist **nicht** Bestandteil der OCR-Batches. In zwei aufeinanderfolgenden Prüfungen wurden **40 der ursprünglich 50 indexierten Anker** einzeln am WebP-Bild angesehen: 15 führten zu strukturierten Fundstellen, 22 bestätigten nur eine Belegzeile, drei erfordern weitere Zuordnung. Die 30 Anker des zweiten Batches wurden in drei disjunkten Zehnergruppen parallel, aber innerhalb jeder Gruppe sequenziell geprüft. **Die Originalquellen** wurden dabei nicht unabhängig geprüft. Ein Hash belegt die Identität einer Datei, nicht die Echtheit des Schriftsatzes oder die Richtigkeit seiner Behauptungen.
 
 ## Was ist ein OCR-Anker?
 
 `scripts/extract_candidates.py` sucht **pro Seite** in lokalem OCR-Text nach dem Muster `Beleg Nr. <Zahl>` bzw. `Beleg Nummer <Zahl>`. Ein Treffer wird mit einem kurzen OCR-Kontext, Viewer-Seite und Bildhash gespeichert; beispielsweise bezeichnet `page-053-ref-28-01` den ersten erkannten Verweis auf „Beleg Nr. 28“ auf **Viewer-Seite 53**. Das ist ein *Fundort im maschinell erkannten Text*, weder eine überprüfte Belegnummer noch ein eigenständiges Zitat, ein sicher identifizierter Akteur oder eine eindeutige Originalquelle. Mehrere Anker können denselben Beleg oder dieselbe Originalquelle betreffen; ein OCR-Fehler kann Anker übersehen oder erzeugen.
 
-Im vorhandenen OCR wurden **1.117 Anker auf 469 Seiten** erkannt. `data/ocr_inventory.json` hält die Ankerzahl und den Bildhash für **alle 682 Seiten**, also auch für Seiten mit null erkannten Ankern. Im Pilot wurden **50 Anker auf 50 Seiten** in `data/ocr_candidates.json` aufgenommen. Nach zehn einzelnen Bildprüfungen stehen **sieben Kandidaten auf `image_reviewed`** und als neue `evidence`-Einträge in der Datenbank; **43** stehen weiterhin auf `ocr_unverified`, davon wurden zwei Belegzeilen bereits am Bild gesehen (ohne eigenständiges Zitat) und eine Zuordnung ist offen. Der aktuelle Status kann diese drei Zwischenentscheidungen nicht separat ausdrücken: Die versionierten Entscheidungen und Zeiten stehen in `data/process_runs.json`, ausführliche Prüfdetails nur lokal. Die 43 erscheinen in der Website weiter als **ungeprüfte Suchhinweise im Sinne nicht geprüfter strukturierter Fundstellen**. Ihre OCR-Belegzeilen dürfen Fehler und Namen/Datumsfragmente enthalten; ohne Beförderung gibt es keine Akteurs- oder Jahresfacetten.
+Im vorhandenen OCR wurden **1.117 Anker auf 469 Seiten** erkannt. `data/ocr_inventory.json` hält die Ankerzahl und den Bildhash für **alle 682 Seiten**, also auch für Seiten mit null erkannten Ankern. Von **50 auf 50 Seiten indexierten Ankern** haben zehn noch keinen eigenen Bildabgleich (`ocr_unverified`), 22 sind als bloße Belegzeile geprüft (`citation_checked`), drei bedürfen der Zuordnung (`needs_adjudication`) und 15 wurden als Fundstellen übernommen (`image_reviewed`). Die übrigen **1.067 OCR-Anker** sind bislang nur im lokalen Erkennungsbestand/öffentlichen Seiteninventar gezählt, nicht einzeln im öffentlichen Ledger aufgenommen. Die versionierten Einzelentscheidungen und Zeiten stehen in `data/process_runs.json`, ausführliche Prüfentwürfe nur lokal. OCR-Belegzeilen können Fehler und Namen/Datumsfragmente enthalten; ohne Freigabe als Fundstelle gibt es keine Akteurs- oder Jahresfacetten.
 
 ## Welche Schritte und Status gibt es?
 
@@ -47,8 +47,8 @@ stateDiagram-v2
     [*] --> OCR_erkannt: lokales OCR findet Belegmuster
     OCR_erkannt --> OCR_oeffentlich_ungeprueft: ID und Batch im Ledger aufnehmen
     OCR_oeffentlich_ungeprueft --> Bild_geprueft: Schriftsatzbild und Kontext prüfen
-    OCR_oeffentlich_ungeprueft --> Nur_Belegzeile: Verweis am Bild, kein eigenständiges Zitat (lokal)
-    OCR_oeffentlich_ungeprueft --> Klaerung_offen: Belegzuordnung mehrdeutig (lokal)
+    OCR_oeffentlich_ungeprueft --> Nur_Belegzeile: Verweis am Bild, kein eigenständiges Zitat
+    OCR_oeffentlich_ungeprueft --> Klaerung_offen: Belegzuordnung mehrdeutig
     Nur_Belegzeile --> Bild_geprueft: spätere Zuordnung möglich
     Klaerung_offen --> Bild_geprueft: Klärung am Bild/mit Kontext
     OCR_oeffentlich_ungeprueft --> Verworfen: Fehler oder nicht zuordenbar
@@ -60,12 +60,12 @@ stateDiagram-v2
 
 - **OCR erkannt** ist ein *lokales* Erkennungsereignis, **kein** gespeicherter öffentlicher Kandidatenstatus. Ein noch nicht ausgewählter Anker steht nur in `local/candidates.jsonl` und als Zahl im öffentlichen Seiteninventar.
 - **OCR öffentlich ungeprüft** ist `ocr_candidates.status=ocr_unverified`: stabile Anker-ID, Seite, Belegnummer *laut OCR*, kurzer OCR-Ausschnitt, Bildhash und Batch-ID. Keine geprüften Akteurs-, Quellen- oder Zeitfelder.
-- **Nur Belegzeile / Zuordnung offen** sind Entscheidungen der Einzelprüfung, protokolliert in `data/process_runs.json` und ausführlich nur lokal. Das Ledger besitzt dafür noch keinen eigenen Status: Die betroffenen Anker bleiben im Sinne *nicht beförderter Fundstellen* `ocr_unverified`, obwohl ihre Belegzeile bereits am Bild angesehen wurde. Dies bedeutet **nicht**, dass die ganze Seite geprüft wurde.
+- **Nur Belegzeile** (`citation_checked`) bestätigt die Belegstelle am Bild, **kein eigenständiges Zitat** oder dessen Urheber. **Zuordnung offen** (`needs_adjudication`) hält eine Bildsichtung mit noch zu klärender Beleg-/Originalquellendublette fest. Beide haben Datum und begründeten Prüfvermerk im Ledger, ohne neue Akteurs- oder Jahresfacetten. Sie bleiben als Navigationshinweise suchbar. Dies bedeutet **nicht**, dass die ganze Seite geprüft wurde.
 - **Bild geprüft** verlangt tatsächlichen Vergleich von Wortlaut, Belegzuordnung und Kontext am Schriftsatzbild. Danach kann ein **neuer** strukturierter Datensatz in `data/evidence.json` erscheinen (`verification_status=reviewed`) und der bisherige Kandidat im Ledger auf `image_reviewed` gesetzt werden. Der Build verlangt dann eine passende Seiten-/Belegreferenz. Dieser Übergang ist **redaktionell/manuell**, derzeit kein Ein-Kommando-Promotionsskript.
 - **Primärquelle geprüft** ist ein **separater** Status der zugeordneten Originalquelle (`sources.verification=primary_checked`), nicht dasselbe wie `image_reviewed`. Alle aktuell publizierten Bildbelege sind hinsichtlich ihrer Originalposts/-videos nur `filing_only`.
 - **Verworfen** (`rejected`) braucht eine Begründung im Ledger; die ID bleibt gespeichert und wird nicht erneut als neu ausgewählt. Änderungen/Korrekturen sind über Git-Historie nachvollziehbar.
 
-**Unabhängiger Seitenstatus:** Ein einzelner OCR-Anker oder ein bildgeprüfter Auszug bedeutet *nicht*, dass die gesamte Seite abgearbeitet ist. `page_progress` zeigt pro Seite Anzahl erkannter OCR-Anker, aktuell ungeprüft indexierter Anker und bildgeprüfter Auszüge. Nur ein expliziter Eintrag mit Reviewer und Datum in `data/page_reviews.json` markiert eine **vollständig** geprüfte Seite (`full_review_status=complete`); der Build verbietet dies bei noch offenen veröffentlichten OCR-Kandidaten auf dieser Seite. Aktuell sind **null** Seiten so als vollständig freigegeben. Eine Seite mit `ocr_anchor_count=0` ist ebenfalls **nicht** automatisch abgeschlossen.
+**Unabhängiger Seitenstatus:** Ein einzelner OCR-Anker oder ein bildgeprüfter Auszug bedeutet *nicht*, dass die gesamte Seite abgearbeitet ist. `page_progress` zeigt pro Seite Anzahl erkannter OCR-Anker, noch als OCR-Hinweis indexierter Anker (auch `citation_checked`/`needs_adjudication`) und Bezüge bildgeprüfter Fundstellen zu Seiten. Nur ein expliziter Eintrag mit Reviewer und Datum in `data/page_reviews.json` markiert eine **vollständig** geprüfte Seite (`full_review_status=complete`); der Build verbietet dies bei noch unentschiedenen bzw. offenen Zuordnungen auf dieser Seite. Aktuell sind **null** Seiten so als vollständig freigegeben. Eine Seite mit `ocr_anchor_count=0` ist ebenfalls **nicht** automatisch abgeschlossen.
 
 ## Warum nicht einfach Seite für Seite?
 
@@ -79,11 +79,11 @@ stateDiagram-v2
 | --- | --- | --- |
 | `data/pages.json` | Ja | 682 Viewer-URLs und Hashes, **keine** Bilder. |
 | `data/ocr_inventory.json` | Ja | Hash und OCR-Ankerzahl für jede der 682 Seiten; keine Vollprüfung. |
-| `data/ocr_candidates.json` | Ja | 50 ursprünglich ausgewählte OCR-Verweise: sieben `image_reviewed`, 43 weiter `ocr_unverified` (davon zwei reine Belegstellen, ein Zuordnungsfall im Prüfprotokoll). |
-| `data/evidence.json`, `data/evidence.schema.json` | Ja | 21 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema. |
+| `data/ocr_candidates.json` | Ja | 50 ursprünglich ausgewählte OCR-Verweise: 15 `image_reviewed`, 22 `citation_checked`, drei `needs_adjudication`, zehn `ocr_unverified`. |
+| `data/evidence.json`, `data/evidence.schema.json` | Ja | 29 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema. |
 | `data/page_reviews.json` | Ja | Explizite Vollseitenfreigaben; momentan leere Liste. |
 | `data/afd.sqlite` | Ja | Aus diesen Eingaben gebauter vollständiger öffentlicher DB-Download. |
-| `data/process_runs.json` | Ja | Messungen der automatischen Auswahl **und** der zehn individuellen Bildprüfungen samt Entscheidungen; keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |
+| `data/process_runs.json` | Ja | Messung der automatischen Auswahl sowie der zehn plus 30 individuellen Bildprüfungen samt IDs/Entscheidungen; keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |
 | `scripts/`, `prompts/`, `docs/`, `index.html`, `site.js`, `vendor/sql.js/` | Ja | Verfahren, Auftrag, Dokumentation und Website; die verwendete WASM-Bibliothek ist mit Lizenz eingecheckt. |
 | `local/candidates.jsonl`, `local/reviews/`; Bilder/OCR z. B. unter `~/downloads/afd-gutachten-2026/pages/` und `~/downloads/afd-gutachten-2026/ocr/` | **Nein**, gitignoriert oder außerhalb des Repos | Alle erkannten Anker, Arbeitslisten/Prüfentwürfe, Seitenbilder und vollständiges OCR. Das Makefile nutzt standardmäßig `WORK=local`; ein anderer Download-/OCR-Ordner ist über `WORK=...` wählbar. |
 | Lokale bildbasierte PDF-Rekonstruktion (hier unter `~/downloads/afd-gutachten-2026/`), Viewer-Bundle, Tesseract-Sprachmodelle, `.venv/` | **Nein** | Lokale Hilfsartefakte/Abhängigkeiten, nicht die veröffentlichte Quelle. |
@@ -94,10 +94,11 @@ stateDiagram-v2
 
 ```bash
 make download manifest ocr candidates   # lokale Bilder und Seitentexte -> lokaler Ankerbestand
-make index-candidates COUNT=50 BATCH_ID=ocr-pilot-002  # Beispiel: NEUE Batch-ID verwenden; führt einen weiteren Batch aus
+make index-candidates COUNT=30 BATCH_ID=ocr-pilot-002  # Beispiel für zusätzliche, veröffentlichte OCR-Anker; NEUE ID
+.venv/bin/python -m scripts.select_review_worklist --batch-id ocr-batch-003 --count 30
 make database test                       # SQLite aus den versionierten JSON-Dateien neu bauen und prüfen
 ```
 
-Der OCR-Indexlauf setzt `local/candidates.jsonl` und das **gleiche** Seiteninventar voraus; ein frischer Clone enthält das lokale OCR **nicht**, kann aber `make database test` aus den bereits eingecheckten JSON-Eingaben ausführen. `make all` erzeugt lokale Artefakte und baut die vorhandene SQLite neu, **startet aber nicht automatisch einen neuen öffentlichen Kandidatenbatch**. Jede Batch-ID darf nur einmal vergeben werden. Ein weiterer Build ohne neuen Batch ist möglich; für einen weiteren Indexlauf muss eine neue ID angegeben werden. Nach einem freigegebenen Bildabgleich sind Kandidatenstatus und Evidence-Eintrag **gemeinsam** zu ändern und zu testen. `docs/review-workflow.md` beschreibt die ältere, lokale Bildprüfungs-/Unteragentenstrecke; sie ist **nicht** die automatische Freigabe der ungeprüften OCR-Anker.
+Der OCR-Indexlauf setzt `local/candidates.jsonl` und das **gleiche** Seiteninventar voraus; ein frischer Clone enthält das lokale OCR **nicht**, kann aber `make database test` aus den bereits eingecheckten JSON-Eingaben ausführen. `make all` erzeugt lokale Artefakte und baut die vorhandene SQLite neu, **startet aber nicht automatisch einen neuen öffentlichen Kandidatenbatch**. Jede Batch-ID darf nur einmal vergeben werden. `scripts/select_review_worklist.py` wählt dann nur veröffentlichte, noch `ocr_unverified` markierte IDs und schließt bereits protokollierte Entscheidungen sowie exakt passende ältere lokale Prüfentwürfe aus; je Bild werden Hash und lokale OCR-Datei geprüft. Von den zehn noch `ocr_unverified` markierten Pilot-Ankern haben **sechs bereits ältere lokale Entwürfe** (separate Dublettenabstimmung), nur vier sind für eine neue Einzelprüfung frei. Für den nächsten 30er-Batch muss deshalb erst ein weiterer, eigenständig versionierter OCR-Indexbatch angelegt werden. Eine Sichtprüfung am Anker schließt keine ganze Seite ab. Nach einem freigegebenen Bildabgleich sind Kandidatenstatus und Evidence-Eintrag **gemeinsam** zu ändern und zu testen. `docs/review-workflow.md` beschreibt die ältere, lokale Bildprüfungs-/Unteragentenstrecke; sie ist **nicht** die automatische Freigabe der OCR-Anker.
 
 **Prüfgrenzen und nächste Architekturentscheidung:** Die JSON-/SQLite-Trennung macht Freigaben nachvollziehbar, aber der Übergang vom OCR-Kandidaten zum Evidence-Eintrag und die vollständige seitenweise Abschlussprüfung benötigen heute noch manuelle Koordination. Ein nächster Ausbau sollte eine explizite Seiten-Queue mit Ankerentscheidungen, Dublettenkontrolle und dokumentierter Abschlussfreigabe implementieren. Ohne diese Schritte sind „1117 OCR-Anker“ und „50 indexierte Verweise“ keine Aussage über 1117 Quellen oder über den Bearbeitungsgrad des gesamten Schriftsatzes.

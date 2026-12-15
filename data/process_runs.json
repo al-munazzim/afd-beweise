@@ -120,6 +120,239 @@
         }
       ],
       "caveat": "Timing includes the sequential per-anchor image inspection and local draft writing, not coordinator audit, conflict resolution, database rebuild, publishing or complete-page checks. Two citation-only cases and one ambiguous case remain ocr_unverified in the public ledger because that status model lacks a citation-checked/adjudication subtype. This early-page nonrandom sample cannot justify a whole-document completion date."
+    },
+    {
+      "batch_id": "ocr-batch-002",
+      "started_at_utc": "2026-12-15T14:27:37.047501+00:00",
+      "ended_at_utc": "2026-12-15T14:31:03.068212+00:00",
+      "method": "30 distinct published OCR anchors, split into three disjoint ten-anchor worklists inspected individually and sequentially within each part by parallel agents on actual WebP images. Coordinator independently rechecked all eight proposed evidence entries and two ambiguous source overlaps, inspected adjoining quote/citation pages, applied three explicit local corrections, audited schema/hashes/times and approved eight for publication. Original sources not checked.",
+      "selection_rule": "First eligible, published ocr_unverified anchors in ledger order; exclude all prior individual decisions and exact candidate IDs in local review drafts; image hashes matched to public manifest and inventory.",
+      "parallel_parts": 3,
+      "candidates_inspected": 30,
+      "evidence_promoted": 8,
+      "citation_only": 20,
+      "needs_adjudication": 2,
+      "primary_sources_checked": 0,
+      "review_seconds_sum_across_parts": 456.127,
+      "part_seconds": [
+        131.002,
+        140.292,
+        184.833
+      ],
+      "parallel_review_wall_interval_seconds": 206.021,
+      "decisions": [
+        {
+          "candidate_id": "page-056-ref-104-02",
+          "viewer_page": 56,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.28,
+          "reason": "Absatz (15) schreibt Strauf die eingerückte Aussage aus seiner Rede zu; unmittelbar danach steht Beleg 104. Der folgende Absatz (16) betrifft eine andere Person. X ist Veröffentlichungsmedium des Videos, der 28.10.2025 kein gesichertes Rededatum."
+        },
+        {
+          "candidate_id": "page-067-ref-5-02",
+          "viewer_page": 67,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.49,
+          "reason": "Absatz (2) leitet Kotré als Sprecherin des Gesprächsabends ein; das eingerückte Zitat und Beleg 5 stehen auf derselben Bildseite. Björn Banane ist der genannte YouTube-Kanal, nicht als Sprecher oder Interviewer belegt."
+        },
+        {
+          "candidate_id": "page-069-ref-7-01",
+          "viewer_page": 69,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.897,
+          "reason": "Beleg 7 gehört zum Screenshot eines X-Profils ‚Remigration Summit‘. Die danach folgenden englischen Definitionen werden ausdrücklich einer Veranstaltungswebsite zugeschrieben und gehören zu Beleg 8, nicht zum X-Profil. Kein eindeutiger belegter Zitatwortlaut für Beleg 7."
+        },
+        {
+          "candidate_id": "page-071-ref-8-01",
+          "viewer_page": 71,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 18.66,
+          "reason": "Die Website wird auf Seite 69 eingeführt, der englische Wortlaut und Seitenscreenshot stehen auf Seite 70; die Belegzeile 8 folgt erst oben auf Seite 71, vor einem neuen Abschnitt und Beleg 9. Keine Zuschreibung der Website-Worte an das zuvor abgebildete X-Profil als Originalbeitrag."
+        },
+        {
+          "candidate_id": "page-072-ref-10-01",
+          "viewer_page": 72,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.08,
+          "reason": "Beleg 10 oben auf Seite 72 gehört zum Videobotschaft-Screenshot Höckes auf Seite 71. Der nächste Absatz (3) und dessen Bild betreffen Gottschalk und Beleg 11. Kein sicher abgrenzbares wörtliches Höcke-Zitat aus Beleg 10 im Schriftsatztext."
+        },
+        {
+          "candidate_id": "page-073-ref-12-01",
+          "viewer_page": 73,
+          "decision": "citation_only",
+          "elapsed_seconds": 14.532,
+          "reason": "Beleg 12 oben auf Seite 73 folgt auf die Abbildung und den paraphrasierenden Satz zu Sven Tritschler auf Seite 72. Die Namensliste oben ist ein Bildvermerk, nicht Tritschlers eigenes Zitat; ab Absatz (5) folgen andere Teilnehmende. Kein eindeutig abgegrenztes wörtliches Zitat."
+        },
+        {
+          "candidate_id": "page-074-ref-14-01",
+          "viewer_page": 74,
+          "decision": "citation_only",
+          "elapsed_seconds": 12.704,
+          "reason": "Beleg 14 gehört zum Deutschland-Kurier-X-Screenshot von Gabrielle Mailbeck auf Seite 74, während die groß gedruckten Kotré-Zitate darunter dem folgenden Beleg 15 zugeordnet sind. Aus der kleinen Screenshotbeschriftung kein gesichertes Beleg-14-Zitat übertragen."
+        },
+        {
+          "candidate_id": "page-075-ref-16-01",
+          "viewer_page": 75,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.068,
+          "reason": "Der Schriftsatz führt auf Seite 74 ausdrücklich Kotré als Urheberin des Foto-Kommentars ein; dessen Wortlaut steht unmittelbar vor Foto und Beleg 16 auf Seite 75. Die anschließende Gesprächspassage mit Märkl gehört Beleg 17, nicht demselben X-Post."
+        },
+        {
+          "candidate_id": "page-076-ref-17-01",
+          "viewer_page": 76,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.79,
+          "reason": "Auf Seite 75 wird das separate Gespräch Kotré/Märkl eingeführt; Kotré wird im Transkript auf Seite 76 vor ihrem Satz ausdrücklich als Sprecherin bezeichnet, darauf folgt Beleg 17. Beleg 18 beginnt erst beim späteren Bild."
+        },
+        {
+          "candidate_id": "page-077-ref-19-01",
+          "viewer_page": 77,
+          "decision": "citation_only",
+          "elapsed_seconds": 12.501,
+          "reason": "Beleg 19 oben auf Seite 77 gehört zum Kay-Gottschalk-X-Screenshot unten auf Seite 76 im Abschnitt über Treffen mit Gregory Bovino. Der anschließende Screenshot auf Seite 77 gehört bereits zu Kotré/Beleg 20. Kein verlässlich abgegrenztes wörtliches Gottschalk-Zitat für Beleg 19."
+        },
+        {
+          "candidate_id": "page-078-ref-22-01",
+          "viewer_page": 78,
+          "decision": "citation_only",
+          "elapsed_seconds": 8.888,
+          "reason": "Seite 78 beschreibt Gottschalks Foto mit Bovino und zeigt einen Screenshot; kein eindeutig lesbares, direkt Gottschalk zugeschriebenes Textzitat. Die Zeile Nr. 22 belegt den X-Beitrag, nicht die vorangehenden SZ-/Spiegel-Zeilen."
+        },
+        {
+          "candidate_id": "page-079-ref-23-01",
+          "viewer_page": 79,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.234,
+          "reason": "Der auf Seite 78 beginnende Gesprächsbericht setzt sich auf Seite 79 fort; Bovinos Wendung „And I’m a phone call away“ ist nicht Gottschalks eigenes Zitat. Nr. 23 nennt Gottschalks X-Beitrag; das folgende wörtliche Kotrè-Zitat gehört zu Nr. 24."
+        },
+        {
+          "candidate_id": "page-080-ref-25-01",
+          "viewer_page": 80,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 24.973,
+          "reason": "Bildseite 80 enthält einen klar abgegrenzten Ausschnitt der von der Initiative „Save Europe Act“ postulierten These und die unmittelbar folgende Website-Belegzeile Nr. 25. Seite 79 zeigt den Anfang des Abschnitts; weder die dortige Erwähnung Sellners noch Nr. 26 (Tweets zur Unterzeichnung) wird zum Urheber des Website-Wortlauts gemacht. Originalwebsite nicht unabhängig geprüft."
+        },
+        {
+          "candidate_id": "page-085-ref-28-01",
+          "viewer_page": 85,
+          "decision": "citation_only",
+          "elapsed_seconds": 14.194,
+          "reason": "Nr. 28 ist ein YouTube-Videonachweis für die Gründungsveranstaltung in Gießen; der zugehörige Absatz beschreibt Wahl und Namen der Jugendorganisation, enthält aber kein direktes Videowortlaut-Zitat. Das folgende Satzungsthema gehört Nr. 29."
+        },
+        {
+          "candidate_id": "page-086-ref-29-01",
+          "viewer_page": 86,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.788,
+          "reason": "Die nach dem Seitenumbruch von 85 auf 86 fortgesetzte Satzungsdarstellung paraphrasiert Regeln und Paragraphen; Beleg Nr. 29 ist ein Satzungsnachweis, kein abgrenzbares wörtliches Quellenzitat. Das Gründungsdatum 29.11.2015 ist vom Änderungsdatum 05.07.2026 zu unterscheiden."
+        },
+        {
+          "candidate_id": "page-087-ref-32-01",
+          "viewer_page": 87,
+          "decision": "citation_only",
+          "elapsed_seconds": 14.476,
+          "reason": "Nr. 32 belegt biografische Angaben zu Jean-Pascal Hohm, nicht eine Aussage von ihm. Der RBB24-Artikeltitel ist kein Hohm-Zitat. Die Belegzeile nennt als Abruf 13.04.2021 vor dem angegebenen Artikeldatum 14.04.2021; nicht stillschweigend korrigieren."
+        },
+        {
+          "candidate_id": "page-088-ref-33-01",
+          "viewer_page": 88,
+          "decision": "citation_only",
+          "elapsed_seconds": 16.936,
+          "reason": "Nr. 33 steht am Beginn von Seite 88 und schließt die biografischen Hohm-Angaben von Seite 87 ab; nur Artikel-/Archivnachweis, kein überprüfbarer wörtlicher Auszug. 26.03.2017 ist Artikeldatum, 21.01.2026 Archivabruf."
+        },
+        {
+          "candidate_id": "page-089-ref-40-01",
+          "viewer_page": 89,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.945,
+          "reason": "Die Zeile Nr. 40 oben auf Seite 89 gehört zum unmittelbar vorangehenden biografischen Absatz über Lennard Scharpe auf Seite 88. Die Junge Alternative Sachsen ist angegebene Instagram-Quelle, nicht Sprecher eines wörtlich zitierten Satzes."
+        },
+        {
+          "candidate_id": "page-090-ref-47-01",
+          "viewer_page": 90,
+          "decision": "citation_only",
+          "elapsed_seconds": 8.948,
+          "reason": "Nr. 47 belegt eine biografische Aussage über Florian Ruß; AfD Sachsen-Anhalt ist die Facebook-Quelle, nicht Urheber eines sichtbaren wörtlichen Zitats. Nr. 48 betrifft eine spätere Amtszeit."
+        },
+        {
+          "candidate_id": "page-091-ref-54-01",
+          "viewer_page": 91,
+          "decision": "citation_only",
+          "elapsed_seconds": 21.91,
+          "reason": "Nr. 54 belegt Benjamin Götz’ GD-Vorsitz seit Juni 2026. „Generation Baden-Württemberg“ ist die angegebene Tweet-Quelle; weder Tweet-Wortlaut noch ein Autorenzitat ist auf der Seite abgedruckt. Nr. 55 belegt getrennt eine frühere JA-Funktion."
+        },
+        {
+          "candidate_id": "page-092-ref-61-01",
+          "viewer_page": 92,
+          "decision": "citation_only",
+          "elapsed_seconds": 17.443,
+          "reason": "Bildseite 92: Beleg 61 folgt auf die Angabe, Martin Kohler sei seit Februar 2026 Vorsitzender der GD Berlin. Dies ist eine belegte Personalangabe, kein direktes Zitat aus dem Facebook-Eintrag; die folgende Amtsbiografie gehört zu Belegen 62/63. Kein eigenständiger zitierter Quellenauszug."
+        },
+        {
+          "candidate_id": "page-093-ref-68-01",
+          "viewer_page": 93,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.437,
+          "reason": "Beleg 68 steht unmittelbar nach der Angabe zu Marvin Mergards stellvertretendem GD-Bremen-Vorsitz seit Januar 2026. Die nachfolgenden JA-Bremen-Ämter stützen andere Belege (69/70); kein direktes Zitat aus Beleg 68."
+        },
+        {
+          "candidate_id": "page-094-ref-73-01",
+          "viewer_page": 94,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.665,
+          "reason": "Die Personalangabe zu Alexander Tschich beginnt auf Bildseite 93 und wird auf 94 mit Beleg 73 belegt; der folgende Satz zur JA-Vergangenheit ist Beleg 74 zugeordnet. Beleg 73 enthält kein direktes Zitat; Tschich ist nicht allein durch die Belegzeile Sprecher eines zitierbaren Ausschnitts."
+        },
+        {
+          "candidate_id": "page-095-ref-79-01",
+          "viewer_page": 95,
+          "decision": "citation_only",
+          "elapsed_seconds": 11.673,
+          "reason": "Beleg 79 am Anfang von Seite 95 gehört zur auf Seite 94 beginnenden Personalhistorie von Luca Hofrath in GD Nordrhein-Westfalen/JA Düsseldorf. Keine wörtliche Äußerung aus der Bezirkszeitung; der folgende Abschnitt über den Kölner JA-Bezirksverband gehört Beleg 80."
+        },
+        {
+          "candidate_id": "page-096-ref-85-01",
+          "viewer_page": 96,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.259,
+          "reason": "Beleg 85 folgt auf Seite 96 auf die auf Seite 95 endende Angabe zu Bailey Wollenweber und JA Rheinland-Pfalz. Die sichtbare Quellenzeile nennt die Webseite 'Vorstand', Abrufdatum 14.02.2024, aber keinen wörtlichen Ausschnitt oder Veröffentlichungszeitpunkt; die nächste GD-Sachsen-Angabe ist Beleg 86."
+        },
+        {
+          "candidate_id": "page-097-ref-93-01",
+          "viewer_page": 97,
+          "decision": "citation_only",
+          "elapsed_seconds": 11.043,
+          "reason": "Bildseite 97: Beleg 93 'JA Südholstein' folgt einer Personalangabe zu Jasper Griebel und Tim Ackermann. Ohne konkrete Originalquelle, Datum und wörtlichen Quellenausschnitt kein eigenständiger strukturiert zitierbarer Befund; die folgende Facebook-Quelle ist Beleg 94."
+        },
+        {
+          "candidate_id": "page-098-ref-96-01",
+          "viewer_page": 98,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 18.146,
+          "reason": "Bildseite 98 schreibt Alice Weidel 'keine Veranlassung zur Mäßigung' zu; Beleg 96 nennt das YouTube-Video vom 03.12.2024 und Abruf 05.12.2024, Beleg 97 dessen Transkript. Bereits lokaler Entwurf batch-01.review.json/page-098-ref-97-02 erfasst dasselbe Video und denselben Wortlaut unter source-p098-b97. Nicht als neue Originalquelle oder zweite unabhängige Fundstelle befördern; Koordinator soll Belege 96/97 zusammenführen und Quellen-ID konsolidieren."
+        },
+        {
+          "candidate_id": "page-099-ref-100-03",
+          "viewer_page": 99,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 27.125,
+          "reason": "Bildseite 99 zeigt ein ausdrücklich der JA Nordrhein-Westfalen zugeschriebenes zweites X-Zitat unmittelbar vor Beleg 100. Beleg 99 stützt allein das erste Zitat ('Geist der Jugendorganisation'); Beleg 101 beginnt erst nach dem folgenden langen Instagram-Auszug. In öffentlichen Einträgen und früheren batch-*.review.json kein gleiches Zitat/Originaltweet gefunden. Nur Schriftsatzbild geprüft."
+        },
+        {
+          "candidate_id": "page-100-ref-102-01",
+          "viewer_page": 100,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 11.323,
+          "reason": "Seite 99 leitet Jean-Pascal Hohms Interviewzitat ein; Seite 100 enthält das Zitat und Beleg 102 zum RBB24-YouTube-Video. Der lokale Entwurf batch-04.review.json/page-243-ref-150-03 erfasst bereits dieselbe Originalsendung ('Neue AfD-Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung', Veröffentlichung 29.11.2025, RBB24) mit anderem Zitat und source-p243-b150. Zitat ist eigenständig, Quelle jedoch nicht neu; gemeinsame Quellen-ID und eventuelle Mehrfachfundstelle adjudizieren."
+        },
+        {
+          "candidate_id": "page-101-ref-106-01",
+          "viewer_page": 101,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 58.719,
+          "reason": "Bildseite 101 nennt Kevin Dorow ausdrücklich als Äußernden bei der GD-Gründungsveranstaltung in Neumünster am 18.01.2026, zeigt sein Zitat und darunter Beleg 106 zum NDR-Beitrag vom 19.01.2026. Zitat enthält Videomarker 'ab Min. 0:10'; der Beleg nennt einen NDR-Artikel, keinen separat identifizierten Videolink. Frühere lokale Fundstelle zu Dorow (batch-02.supplement.review.json/page-172-ref-36-01) betrifft einen anderen TikTok-Beitrag und ein anderes Zitat; nicht dieselbe Originalquelle."
+        }
+      ],
+      "caveat": "The sum of individually timed effort is not elapsed wall time when three parts run concurrently. Excludes coordinator/content audit, conflict resolution, database build, publication, full-page inspection and independent primary-source verification. The image-confirmed citation-only anchors have no checked quotation or actor/year attribution; two ambiguous anchors await de-duplication against older local drafts. No page is marked complete."
     }
   ]
 }

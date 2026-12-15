@@ -16,8 +16,10 @@
       "beleg_number": "1",
       "image_sha256": "862cc033e9526d785c52b9c4333bbc5188e5eca0f453335614453761aa7371ac",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 1: Gottschalk, Kay: Tweet vom 21.11.2025, abgerufen am 24.11.2025.",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg Nr. 1 gehört zum kurzen zustimmenden Tweet „So sieht’s aus.“ von Gottschalk, nicht zum vorigen Videobeitrag/Beleg 42. Dieselbe Person, Plattform und Veröffentlichungsdatum wie bestehende Quellen-ID kay-gottschalk-x-2025-11-21, jedoch offenbar anderer Beitrag; eigene stabile Quellen-ID und Beziehung bedürfen Klärung.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-055-ref-42-01",
@@ -25,8 +27,10 @@
       "beleg_number": "42",
       "image_sha256": "0b6c76d3334e0148f20b08d72afd0dac7b5cb31fc8f4f7c1d58fe1540b99b3fb",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 42: AfD-Kreisverband Herne, Fa- cebook vom 23.11.2025, abgerufen am 16.12.202 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Der AfD-Kreisverband Herne verbreitete lediglich das auf Seite 54 Kay Gottschalk zugeschriebene Video auf Facebook weiter. Kein eigenständiger zitierter Wortlaut des Kreisverbands; Belegnummer 42 erscheint auf dieser Seite auch für Aachen, jedoch nicht als dessen Urheberschaft.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-056-ref-104-02",
@@ -34,7 +38,7 @@
       "beleg_number": "104",
       "image_sha256": "047c9d22a29d85a8462a342027c3fd47b5588fce3c6a8949fe2de5562d6e64f8",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 104: Strauf, Helmut: Videobeitrag, veröffentlicht in: Tweet vom 28.10.2025, abgerufen am 10.02.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -88,8 +92,10 @@
       "beleg_number": "3",
       "image_sha256": "5a0b20a39cabba19801bd76ad23ed98640b7ad70b5092d49cb97956e34d8eb50",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 3: Bayerische Infor- mationsstelle gegen Extremismus: „Rechtsextremistische Zeichen und Symbole“, in: www.bige.bayern.de, abgerufen am 09.11.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 3 verweist auf eine Informationsseite der Bayerischen Informationsstelle gegen Extremismus als Referenz für Erläuterungen zur Handgeste; kein ihr zugeschriebenes wörtliches Zitat oder eigener AfD-Ausspruch. 09.11.2026 ist Abrufdatum, nicht Publikationsdatum.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-063-ref-303-02",
@@ -133,7 +139,7 @@
       "beleg_number": "5",
       "image_sha256": "6fe10710af760a907f61f1c81fea65292a02a1d9d300a8805614135183218a73",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 5: Kotré, Lena: Gesprächsabend mit Martin Sellner; veröffentlicht in: www.youtube.com am 22.01.2026, Kanal: „Björn Banane“, abgerufen am 23.01.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -151,8 +157,10 @@
       "beleg_number": "7",
       "image_sha256": "e76def261cf4d539bb037b60cfebf9d187699a6f5533ea12a2a1e821b6a06c29",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 7: Remigration Summit: X-Profil, ab- gerufen am 03.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 7 gehört zum Screenshot eines X-Profils ‚Remigration Summit‘. Die danach folgenden englischen Definitionen werden ausdrücklich einer Veranstaltungswebsite zugeschrieben und gehören zu Beleg 8, nicht zum X-Profil. Kein eindeutiger belegter Zitatwortlaut für Beleg 7.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-071-ref-8-01",
@@ -160,7 +168,7 @@
       "beleg_number": "8",
       "image_sha256": "c0e231666b546c5bba28800994c07ab33c15f4ebd6bd804b83cc1d75b887d91a",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 8: https://remigrationsummit.com/re- migration, abgerufen am 02.06.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -169,8 +177,10 @@
       "beleg_number": "10",
       "image_sha256": "da50cbae07802b8d52d2f384934449a61edbdb79cdb3682d5c69444c4001dd3d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 10: Deutschland-Kurier: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 10 oben auf Seite 72 gehört zum Videobotschaft-Screenshot Höckes auf Seite 71. Der nächste Absatz (3) und dessen Bild betreffen Gottschalk und Beleg 11. Kein sicher abgrenzbares wörtliches Höcke-Zitat aus Beleg 10 im Schriftsatztext.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-073-ref-12-01",
@@ -178,8 +188,10 @@
       "beleg_number": "12",
       "image_sha256": "31a88e46f3a610bb968f498589fb5f1026c0738c6201d27119fd5b344a2701af",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 12: Sven Tritschler: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 12 oben auf Seite 73 folgt auf die Abbildung und den paraphrasierenden Satz zu Sven Tritschler auf Seite 72. Die Namensliste oben ist ein Bildvermerk, nicht Tritschlers eigenes Zitat; ab Absatz (5) folgen andere Teilnehmende. Kein eindeutig abgegrenztes wörtliches Zitat.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-074-ref-14-01",
@@ -187,8 +199,10 @@
       "beleg_number": "14",
       "image_sha256": "ef0ea78463d7308154586e3aae294b164f1f6377a416a61a5e4951ac701e093c",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 14: Deutschland Kurier, X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 14 gehört zum Deutschland-Kurier-X-Screenshot von Gabrielle Mailbeck auf Seite 74, während die groß gedruckten Kotré-Zitate darunter dem folgenden Beleg 15 zugeordnet sind. Aus der kleinen Screenshotbeschriftung kein gesichertes Beleg-14-Zitat übertragen.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-075-ref-16-01",
@@ -196,7 +210,7 @@
       "beleg_number": "16",
       "image_sha256": "66556d8ae49291d9ddf6362a12a34af09bf48fa8cf78bdca98f7d81a00be76ee",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 16: Lena Kotré, X-Beitrag vom 31.05.2026, abgerufen am 02.06.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -205,7 +219,7 @@
       "beleg_number": "17",
       "image_sha256": "3042c1770024d22963566f601eb63704f0e87049261794cc79342e0548b645d8",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 17: Lena Kotré, X-Beitrag vom 31.05.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -214,8 +228,10 @@
       "beleg_number": "19",
       "image_sha256": "a8569d5e3b910bae90e49b037fbd7705904d73dcca032ddf4ac27c701e74652a",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 19: Kay Gottschalk: X-Beitrag vom …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 19 oben auf Seite 77 gehört zum Kay-Gottschalk-X-Screenshot unten auf Seite 76 im Abschnitt über Treffen mit Gregory Bovino. Der anschließende Screenshot auf Seite 77 gehört bereits zu Kotré/Beleg 20. Kein verlässlich abgegrenztes wörtliches Gottschalk-Zitat für Beleg 19.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-078-ref-22-01",
@@ -223,8 +239,10 @@
       "beleg_number": "22",
       "image_sha256": "8a12bcc5a3ddb81ad6cc8abfba1b2481e58c587c3d98c8ddabfdb821cc1779e6",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 22: Kay Gottschalk: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Seite 78 beschreibt Gottschalks Foto mit Bovino und zeigt einen Screenshot; kein eindeutig lesbares, direkt Gottschalk zugeschriebenes Textzitat. Die Zeile Nr. 22 belegt den X-Beitrag, nicht die vorangehenden SZ-/Spiegel-Zeilen.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-079-ref-23-01",
@@ -232,8 +250,10 @@
       "beleg_number": "23",
       "image_sha256": "9a581b088134bcdb2981e94af233a63f750062f41734c10062bf654abf87613f",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 23: Kay Gottschalk: X-Beitrag vom 01.06.2026, abgerufen am 01.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Der auf Seite 78 beginnende Gesprächsbericht setzt sich auf Seite 79 fort; Bovinos Wendung „And I’m a phone call away“ ist nicht Gottschalks eigenes Zitat. Nr. 23 nennt Gottschalks X-Beitrag; das folgende wörtliche Kotrè-Zitat gehört zu Nr. 24.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-080-ref-25-01",
@@ -241,7 +261,7 @@
       "beleg_number": "25",
       "image_sha256": "957a2d55523b119db7439c29e13b3e88f70d796c36159757b095962cd15127b1",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 25: Website „Save Europe Act“, www.save- europe-act.com, abgerufen am 11.09.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -250,8 +270,10 @@
       "beleg_number": "28",
       "image_sha256": "4530896e3711aab9aa8b384a0b69821670e93851b28b69b5553760dcdac515ea",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 28: „Gründung der AfD-Jugendorganisation live aus Gießen!“; veröffentlicht in www.youtube.com am 29.11.2025, Kanal: …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Nr. 28 ist ein YouTube-Videonachweis für die Gründungsveranstaltung in Gießen; der zugehörige Absatz beschreibt Wahl und Namen der Jugendorganisation, enthält aber kein direktes Videowortlaut-Zitat. Das folgende Satzungsthema gehört Nr. 29.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-086-ref-29-01",
@@ -259,8 +281,10 @@
       "beleg_number": "29",
       "image_sha256": "df93aab3e66a4f3ed22df0f366c9efd83bcd1e8d3e9962f47b566cc0622541ba",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 29: AfD: Bundessatzung vom 29.11.2015, zu- letzt geändert am 05.07.2026, in: www.afd.de …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Die nach dem Seitenumbruch von 85 auf 86 fortgesetzte Satzungsdarstellung paraphrasiert Regeln und Paragraphen; Beleg Nr. 29 ist ein Satzungsnachweis, kein abgrenzbares wörtliches Quellenzitat. Das Gründungsdatum 29.11.2015 ist vom Änderungsdatum 05.07.2026 zu unterscheiden.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-087-ref-32-01",
@@ -268,8 +292,10 @@
       "beleg_number": "32",
       "image_sha256": "a1a5789fd302cf00ab6632a10ef91d6ae8609ac5d7a54ab7703c44a462d36a98",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 32: RBB24: „Jean-Pascal Hohm ist neuer Vorsitzender der AfD Cottbus“ vom 14.04.2021, in: www.rbb24.de, abgerufen am 13.04.2021 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Nr. 32 belegt biografische Angaben zu Jean-Pascal Hohm, nicht eine Aussage von ihm. Der RBB24-Artikeltitel ist kein Hohm-Zitat. Die Belegzeile nennt als Abruf 13.04.2021 vor dem angegebenen Artikeldatum 14.04.2021; nicht stillschweigend korrigieren.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-088-ref-33-01",
@@ -277,8 +303,10 @@
       "beleg_number": "33",
       "image_sha256": "c3439d708a544dcf895699d00a00358a372d4763d51063a46cd95cac5b196ac8",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 33: Junge Alternative Brandenburg: „JA wählt neuen Landesvorstand“ vom 26.03.2017, in: www.ja-brandenburg.de, abgerufen via web-archive.org am 21.01.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Nr. 33 steht am Beginn von Seite 88 und schließt die biografischen Hohm-Angaben von Seite 87 ab; nur Artikel-/Archivnachweis, kein überprüfbarer wörtlicher Auszug. 26.03.2017 ist Artikeldatum, 21.01.2026 Archivabruf.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-089-ref-40-01",
@@ -286,8 +314,10 @@
       "beleg_number": "40",
       "image_sha256": "7e79674ddc2915200130308603c7e1cb8b3e72920562abcaa8b192df2297b9c3",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 40: Junge Alternative Sachsen: Insta- gram-Eintrag vom 26.10.2024, abgerufen am 28.10.2024 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Die Zeile Nr. 40 oben auf Seite 89 gehört zum unmittelbar vorangehenden biografischen Absatz über Lennard Scharpe auf Seite 88. Die Junge Alternative Sachsen ist angegebene Instagram-Quelle, nicht Sprecher eines wörtlich zitierten Satzes.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-090-ref-47-01",
@@ -295,8 +325,10 @@
       "beleg_number": "47",
       "image_sha256": "e48f6baadda69eed0b8f0c4c3fe4db48fd95937769f7c58cf1751dbba1d9c233",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 47: AfD Sachsen-Anhalt: Facebook- Eintrag vom 08.12.2019, abgerufen am 09.12.2019 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Nr. 47 belegt eine biografische Aussage über Florian Ruß; AfD Sachsen-Anhalt ist die Facebook-Quelle, nicht Urheber eines sichtbaren wörtlichen Zitats. Nr. 48 betrifft eine spätere Amtszeit.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-091-ref-54-01",
@@ -304,8 +336,10 @@
       "beleg_number": "54",
       "image_sha256": "d72d35d53041bc9886a8b8bc19182f7d5893922e54b1674cfd63f8d8aa702984",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 54: Generation Baden-Württemberg: Tweet vom 18.06.2026, abgerufen am 24.06.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Nr. 54 belegt Benjamin Götz’ GD-Vorsitz seit Juni 2026. „Generation Baden-Württemberg“ ist die angegebene Tweet-Quelle; weder Tweet-Wortlaut noch ein Autorenzitat ist auf der Seite abgedruckt. Nr. 55 belegt getrennt eine frühere JA-Funktion.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-092-ref-61-01",
@@ -313,8 +347,10 @@
       "beleg_number": "61",
       "image_sha256": "3e23b4fa23868626b28cdcfbfff0fd50f698cc62c75aff773cc9a006462ddf13",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 61: AfD-Bezirksverband Lichtenberg: Facebook-Eintrag vom 08.02.2026, abgerufen am 09.02.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Bildseite 92: Beleg 61 folgt auf die Angabe, Martin Kohler sei seit Februar 2026 Vorsitzender der GD Berlin. Dies ist eine belegte Personalangabe, kein direktes Zitat aus dem Facebook-Eintrag; die folgende Amtsbiografie gehört zu Belegen 62/63. Kein eigenständiger zitierter Quellenauszug.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-093-ref-68-01",
@@ -322,8 +358,10 @@
       "beleg_number": "68",
       "image_sha256": "2a6ebb9e44062181ef3f0330841dfc47383c900da7c974b940d3d07660f28f9f",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 68: Generation Deutschland Bremen: Instagram-Eintrag vom 01.02.2026, abgerufen am 10.02.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 68 steht unmittelbar nach der Angabe zu Marvin Mergards stellvertretendem GD-Bremen-Vorsitz seit Januar 2026. Die nachfolgenden JA-Bremen-Ämter stützen andere Belege (69/70); kein direktes Zitat aus Beleg 68.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-094-ref-73-01",
@@ -331,8 +369,10 @@
       "beleg_number": "73",
       "image_sha256": "8405c831cccbdfc8ad1e222d21b3b4218adb062b0b07c87eebcb5c6ed4be47f6",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 73: Tschich, Alexander: Facebook-Ein- trag vom 11.01.2026, abgerufen am 12.01.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Die Personalangabe zu Alexander Tschich beginnt auf Bildseite 93 und wird auf 94 mit Beleg 73 belegt; der folgende Satz zur JA-Vergangenheit ist Beleg 74 zugeordnet. Beleg 73 enthält kein direktes Zitat; Tschich ist nicht allein durch die Belegzeile Sprecher eines zitierbaren Ausschnitts.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-095-ref-79-01",
@@ -340,8 +380,10 @@
       "beleg_number": "79",
       "image_sha256": "af1df7eb83fab579a44e00c9670056cf951613a1b5d8aa4045601d4e8d3b6a32",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 79: AfD Bezirksverband Diisseldorf: BND Bezirksnachrichten Diisseldorf Ausgabe 14 vom 01.12.2023, S. 5 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 79 am Anfang von Seite 95 gehört zur auf Seite 94 beginnenden Personalhistorie von Luca Hofrath in GD Nordrhein-Westfalen/JA Düsseldorf. Keine wörtliche Äußerung aus der Bezirkszeitung; der folgende Abschnitt über den Kölner JA-Bezirksverband gehört Beleg 80.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-096-ref-85-01",
@@ -349,8 +391,10 @@
       "beleg_number": "85",
       "image_sha256": "f54f12356ea265f08ee3e22456271ae9335565ed8b124f3cbd16769a730144df",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 85: Junge Alternative Rheinland-Pfalz: „Vorstand“, in: https://ja-rlp.de, abgerufen am 14.02.2024 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Beleg 85 folgt auf Seite 96 auf die auf Seite 95 endende Angabe zu Bailey Wollenweber und JA Rheinland-Pfalz. Die sichtbare Quellenzeile nennt die Webseite 'Vorstand', Abrufdatum 14.02.2024, aber keinen wörtlichen Ausschnitt oder Veröffentlichungszeitpunkt; die nächste GD-Sachsen-Angabe ist Beleg 86.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-097-ref-93-01",
@@ -358,8 +402,10 @@
       "beleg_number": "93",
       "image_sha256": "c7ad0a9c5a8f69ffac70742f13243ab459b1ad083ac56cfd423b7070160d4c8c",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 93: JA Südholstein …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "citation_checked",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Bildseite 97: Beleg 93 'JA Südholstein' folgt einer Personalangabe zu Jasper Griebel und Tim Ackermann. Ohne konkrete Originalquelle, Datum und wörtlichen Quellenausschnitt kein eigenständiger strukturiert zitierbarer Befund; die folgende Facebook-Quelle ist Beleg 94.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-098-ref-96-01",
@@ -367,8 +413,10 @@
       "beleg_number": "96",
       "image_sha256": "fad8f7b766c40aab962f25db5513b85f3ae3b5699915f9beaa1f1e49634f4d4e",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 96: Alice Weidel: „Deutschland droht eine Kriegskoalition! Presseerklärung von Alice Weidel & Tino Chrupalla“, veröffentlicht in: www.youtube.com am 03.12.2024, Kanal: „AfD-Fraktion Bundestag“, abgerufen am 05.12 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Bildseite 98 schreibt Alice Weidel 'keine Veranlassung zur Mäßigung' zu; Beleg 96 nennt das YouTube-Video vom 03.12.2024 und Abruf 05.12.2024, Beleg 97 dessen Transkript. Bereits lokaler Entwurf batch-01.review.json/page-098-ref-97-02 erfasst dasselbe Video und denselben Wortlaut unter source-p098-b97. Nicht als neue Originalquelle oder zweite unabhängige Fundstelle befördern; Koordinator soll Belege 96/97 zusammenführen und Quellen-ID konsolidieren.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-099-ref-100-03",
@@ -376,7 +424,7 @@
       "beleg_number": "100",
       "image_sha256": "45a92e379467ceb881281157cc8982c010ddb92caff8399b4f2b27098d1629d9",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 100: Junge Alternative NW: Tweet vom 02.02.2025, abgerufen am 03.02.2025 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -385,8 +433,10 @@
       "beleg_number": "102",
       "image_sha256": "f2df2247ee6163b583ce8beb51b11c6403e1e9421965747bc963a17da400610d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 102: Jean-Pascal Hohm: „Neue AfD- Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung“, veröffentlicht in www.youtube.com am 29.11.2025, Kanal: „RBB24“, abge- rufen am 22.01.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "needs_adjudication",
+      "batch_id": "ocr-pilot-001",
+      "review_note": "Seite 99 leitet Jean-Pascal Hohms Interviewzitat ein; Seite 100 enthält das Zitat und Beleg 102 zum RBB24-YouTube-Video. Der lokale Entwurf batch-04.review.json/page-243-ref-150-03 erfasst bereits dieselbe Originalsendung ('Neue AfD-Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung', Veröffentlichung 29.11.2025, RBB24) mit anderem Zitat und source-p243-b150. Zitat ist eigenständig, Quelle jedoch nicht neu; gemeinsame Quellen-ID und eventuelle Mehrfachfundstelle adjudizieren.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "id": "page-101-ref-106-01",
@@ -394,7 +444,7 @@
       "beleg_number": "106",
       "image_sha256": "2017ca6ef3cac72447d65e664aa3a43a5dd4aeefe604bff11e4cc57ddbcb2733",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 106: NDR vom 19.01.2026: „Neumün- ster: AfD gründet neue Jugendorganisation“, https://www.ndr.de/nachrich- ten/schleswig-holstein/neumuenster-afd-gruendet-jugendorganisation,afd- 932.html, abgerufen am 26.11.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {

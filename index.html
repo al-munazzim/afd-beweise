@@ -62,7 +62,7 @@
     <p>Quellenindex zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25).</p>
   </header>
   <main>
-    <p class="note"><strong>Prüfstatus:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Bildabgeglichene Fundstellen belegen nur den Wortlaut im Schriftsatz, nicht die ursprüngliche Zuschreibung oder Primärquelle. OCR-Kandidaten sind ungeprüfte Suchhinweise, keine verifizierten Zitate oder Tatsachen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>; Bild-Hashes sichern nur die Identität indexierter Dateien. Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft.</p>
+    <p class="note"><strong>Prüfstatus:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Bildabgeglichene Fundstellen belegen nur den Wortlaut im Schriftsatz, nicht die ursprüngliche Zuschreibung oder Primärquelle. OCR-Hinweise sind keine verifizierten Zitate oder Tatsachen: Einige Belegzeilen wurden am Bild gesehen, ohne dass daraus ein eigenständiges Zitat folgt; andere Zuordnungen sind offen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>; Bild-Hashes sichern nur die Identität indexierter Dateien. Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft.</p>
     <section aria-labelledby="entries-title">
       <p class="eyebrow">01 / Fundstellen</p>
       <h2 id="entries-title">Fundstellen und OCR-Suchhinweise</h2>
@@ -70,7 +70,7 @@
       <p class="lede muted">Beide Prüfstände werden gemeinsam durchsucht, aber getrennt gekennzeichnet. Die Akteurs- und Zeitfacetten beruhen derzeit nur auf den bildgeprüften Einträgen: Namen oder Daten aus OCR-Belegzeilen sind keine bestätigten Zuordnungen. Ohne Filter werden alle Einträge gezeigt; per Freitext sind auch die OCR-Hinweise auffindbar. Ein geprüfter Auszug bedeutet keine vollständig geprüfte Dokumentseite.</p>
       <div class="controls">
         <div><label for="search">Freitext / OCR / Viewer-Seite</label><input id="search" type="search" placeholder="z. B. Weidel oder 53"></div>
-        <div><label for="review-status">Prüfstatus</label><select id="review-status"><option value="">Alle</option><option value="image_reviewed">Am Seitenbild geprüft</option><option value="ocr_unverified">OCR ungeprüft</option></select></div>
+        <div><label for="review-status">Prüfstatus</label><select id="review-status"><option value="">Alle</option><option value="image_reviewed">Fundstelle am Seitenbild geprüft</option><option value="ocr_unverified">OCR-Verweise ohne freigegebenes Zitat</option></select></div>
         <div><label for="actor">Akteur (nur bildgeprüfte Einträge)</label><select id="actor"><option value="">Alle (inkl. OCR)</option></select></div>
         <div><label for="source-type">Quellentyp</label><select id="source-type"><option value="">Alle</option></select></div>
         <div><label for="platform">Plattform</label><select id="platform"><option value="">Alle</option></select></div>
@@ -89,13 +89,13 @@
       <p id="entry-status" role="status">Lade Belege …</p>
       <ul id="entries"></ul>
       <nav class="result-pages" aria-label="Trefferseiten"><button id="entry-prev" type="button">Vorige Treffer</button><span id="entry-page-status" role="status">Seite 1</span><button id="entry-next" type="button">Weitere Treffer</button></nav>
-      <p class="muted">OCR-Kandidaten sind weder Bildprüfung noch Primärquellenprüfung. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
+      <p class="muted">Ein geprüfter OCR-Belegverweis ist noch keine geprüfte Aussage oder Primärquelle. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
     </section>
     <section aria-labelledby="pages-title">
       <p class="eyebrow">02 / Seitenindex</p>
       <h2 id="pages-title">Dokumentseiten</h2>
       <p id="coverage-status" class="summary" role="status">Lade Seitenabdeckung …</p>
-      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; ein einzelner geprüfter Auszug reicht dafür nicht. Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=12a509af163f" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
+      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; ein einzelner geprüfter Auszug reicht dafür nicht. Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=b934c1ee2cf5" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -107,6 +107,6 @@
   </main>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=08ca50c06e55" defer></script>
+  <script src="site.js?v=6ee51a88325d" defer></script>
 </body>
 </html>

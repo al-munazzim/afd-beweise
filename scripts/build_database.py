@@ -44,8 +44,9 @@ CREATE TABLE filing_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
                               PRIMARY KEY(evidence_id,collection,beleg_number,viewer_page));
 CREATE TABLE ocr_candidates(id TEXT PRIMARY KEY, viewer_page INTEGER NOT NULL REFERENCES pages(page),
                             beleg_number TEXT NOT NULL, ocr_excerpt TEXT NOT NULL,
-                            status TEXT NOT NULL CHECK(status IN ('ocr_unverified','image_reviewed','rejected')),
-                            batch_id TEXT NOT NULL, rejection_reason TEXT);
+                            status TEXT NOT NULL CHECK(status IN ('ocr_unverified','citation_checked','needs_adjudication','image_reviewed','rejected')),
+                            batch_id TEXT NOT NULL, rejection_reason TEXT,
+                            review_note TEXT, reviewed_on TEXT);
 CREATE INDEX ocr_candidates_by_page ON ocr_candidates(viewer_page);
 CREATE TABLE page_progress(page INTEGER PRIMARY KEY REFERENCES pages(page),
                            ocr_anchor_count INTEGER NOT NULL CHECK(ocr_anchor_count>=0),
@@ -192,22 +193,28 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
         seen_candidate_ids.add(candidate_id)
         if row['image_sha256'] != pages[number - 1]['sha256'] or not row['ocr_excerpt'].strip() or not row['batch_id'].strip():
             raise ValueError(f'Invalid OCR candidate provenance: {candidate_id}')
-        if row['status'] not in {'ocr_unverified', 'image_reviewed', 'rejected'}:
+        if row['status'] not in {'ocr_unverified', 'citation_checked', 'needs_adjudication', 'image_reviewed', 'rejected'}:
             raise ValueError(f'Invalid OCR candidate status: {candidate_id}')
         if row['status'] == 'rejected' and not row.get('rejection_reason', '').strip():
             raise ValueError(f'Rejected candidate needs a reason: {candidate_id}')
         if row['status'] != 'rejected' and row.get('rejection_reason'):
             raise ValueError(f'Non-rejected candidate cannot have a rejection reason: {candidate_id}')
+        if row['status'] in {'citation_checked', 'needs_adjudication'}:
+            if not isinstance(row.get('review_note'), str) or not row['review_note'].strip() or not row.get('reviewed_on'):
+                raise ValueError(f'Intermediate image-review status needs a dated explanation: {candidate_id}')
+            day(row['reviewed_on'])
+        elif row.get('review_note') or row.get('reviewed_on'):
+            raise ValueError(f'Unexpected review explanation on candidate status: {candidate_id}')
         checked_citation = conn.execute(
             'SELECT 1 FROM filing_citations WHERE viewer_page=? AND beleg_number=?',
             (number, row['beleg_number'])).fetchone()
         if row['status'] == 'image_reviewed' and not checked_citation:
             raise ValueError(f'Promoted candidate without matching checked citation: {candidate_id}')
-        if row['status'] == 'ocr_unverified' and checked_citation:
+        if row['status'] in {'ocr_unverified', 'citation_checked', 'needs_adjudication'} and checked_citation:
             raise ValueError(f'OCR candidate already has a checked citation: {candidate_id}')
-        conn.execute('INSERT INTO ocr_candidates VALUES (?,?,?,?,?,?,?)',
+        conn.execute('INSERT INTO ocr_candidates VALUES (?,?,?,?,?,?,?,?,?)',
                      (candidate_id, number, row['beleg_number'], row['ocr_excerpt'], row['status'],
-                      row['batch_id'], row.get('rejection_reason')))
+                      row['batch_id'], row.get('rejection_reason'), row.get('review_note'), row.get('reviewed_on')))
     completed = set()
     for row in page_reviews['completed_pages']:
         number = row['page']
@@ -215,11 +222,11 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
             raise ValueError(f'Invalid or duplicate full-page review: {number}')
         day(row['reviewed_on'])
         completed.add(number)
-        if conn.execute("SELECT 1 FROM ocr_candidates WHERE viewer_page=? AND status='ocr_unverified'", (number,)).fetchone():
+        if conn.execute("SELECT 1 FROM ocr_candidates WHERE viewer_page=? AND status IN ('ocr_unverified','needs_adjudication')", (number,)).fetchone():
             raise ValueError(f'Page marked complete despite pending OCR candidate: {number}')
     conn.executemany('INSERT INTO page_progress VALUES (?,?,?,?,?)', [
         (row['page'], row['ocr_anchor_count'],
-         conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE viewer_page=? AND status='ocr_unverified'", (row['page'],)).fetchone()[0],
+         conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE viewer_page=? AND status IN ('ocr_unverified','citation_checked','needs_adjudication')", (row['page'],)).fetchone()[0],
          conn.execute('SELECT COUNT(*) FROM evidence_pages WHERE page=?', (row['page'],)).fetchone()[0],
          'complete' if row['page'] in completed else 'not_reviewed')
         for row in inventory['pages']
@@ -251,14 +258,14 @@ def main():
         conn = sqlite3.connect(temp)
         try:
             count = populate(conn, manifest, evidence, candidates, inventory, page_reviews)
-            active_candidates = conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status='ocr_unverified'").fetchone()[0]
+            active_candidates = conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status IN ('ocr_unverified','citation_checked','needs_adjudication')").fetchone()[0]
         finally:
             conn.close()
         temp.replace(args.output)
     finally:
         temp.unlink(missing_ok=True)
     print(f'Public SQLite v2: 682 page references, {count} image-reviewed entries, '
-          f'{active_candidates} OCR-unverified anchors → {args.output}')
+          f'{active_candidates} OCR citation hints without approved quotation → {args.output}')
 
 
 if __name__ == '__main__':
