@@ -34,10 +34,10 @@
     <p>Quellenindex zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25).</p>
   </header>
   <main>
-    <p class="note"><strong>Arbeitsstand:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Die nachfolgenden Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>. Die Bild-Hashes sichern nur die Identität der indexierten Dateien. Ein geprüfter Belegindex ist noch nicht veröffentlicht.</p>
+    <p class="note"><strong>Arbeitsstand:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>. Die Bild-Hashes sichern nur die Identität der indexierten Dateien. Der erste Pilotbeleg wurde mit dem Schriftsatzbild abgeglichen; seine ursprüngliche Quelle wurde nicht unabhängig geprüft.</p>
     <section aria-labelledby="pages-title">
       <h2 id="pages-title">Dokumentseiten</h2>
-      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert.</p>
+      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält derzeit nur Seitenindex und geprüfte Belege).</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -47,14 +47,15 @@
       <div class="controls"><button id="prev" type="button">Zurück</button><button id="next" type="button">Weiter</button></div>
     </section>
     <section aria-labelledby="entries-title">
-      <h2 id="entries-title">Geprüfte Belege</h2>
-      <div class="controls"><div><label for="search">Name oder Quelle suchen</label><input id="search" type="search" placeholder="Noch keine geprüften Einträge"></div></div>
+      <h2 id="entries-title">Am Seitenbild geprüfte Fundstellen</h2>
+      <div class="controls"><div><label for="search">Name oder Quelle suchen</label><input id="search" type="search" placeholder="z. B. Stendal"></div></div>
       <p id="entry-status" role="status">Lade Belege …</p>
       <ul id="entries"></ul>
       <p class="muted">OCR und KI-Vorschläge werden nicht als geprüfte Tatsachen dargestellt. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
     </section>
   </main>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
+  <script src="vendor/sql.js/sql-wasm.js" defer></script>
   <script src="site.js" defer></script>
 </body>
 </html>

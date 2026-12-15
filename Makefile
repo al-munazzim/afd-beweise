@@ -4,9 +4,9 @@ BUNDLE := $(WORK)/PdfDocumentCard-Do1H81TL.js
 BUNDLE_URL := https://can-puvg-dfssae-ddlrt.lovable.app/assets/PdfDocumentCard-Do1H81TL.js
 TESSDATA := $(WORK)/tessdata
 
-.PHONY: deps bundle tessdata download manifest pdf ocr test serve all
+.PHONY: deps bundle tessdata download manifest pdf ocr candidates database test serve all
 
-all: manifest pdf ocr
+all: manifest pdf ocr candidates database
 
 .venv/bin/python:
 	uv venv .venv
@@ -48,6 +48,13 @@ pdf: download
 ocr: download tessdata
 	tesseract --version
 	$(PYTHON) scripts/ocr_report.py --images "$(WORK)/pages" --output "$(WORK)/ocr" --tessdata "$(TESSDATA)"
+
+# OCR candidates are local review material, never part of the public SQLite artifact.
+candidates: deps
+	$(PYTHON) scripts/extract_candidates.py --manifest data/pages.json --ocr-pages "$(WORK)/ocr/pages" --output local/candidates.jsonl
+
+database: deps
+	$(PYTHON) scripts/build_database.py --manifest data/pages.json --evidence data/evidence.json --output data/afd.sqlite
 
 test: deps
 	$(PYTHON) -m unittest discover -s tests -v

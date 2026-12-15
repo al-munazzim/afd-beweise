@@ -1,4 +1,19 @@
 {
   "schema_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "stendal-facebook-2025-06-04",
+      "page_refs": [400],
+      "people": [],
+      "organizations": ["AfD-Kreisverband Stendal (ST)"],
+      "source_type": "social-post",
+      "primary_source_url": null,
+      "quote": "Remigration rettet Leben... das ist ein Fakt, der nicht zu leugnen ist.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz einem Facebook-Eintrag des AfD-Kreisverbands Stendal vom 04.06.2025 zu (Materialsammlung 21.05.2026, Beleg Nr. 264).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Nazim – Abgleich mit Seitenbild am 15.12.2026",
+      "notes": "Wortlaut und Zuordnung im Schriftsatz gegen das Seitenbild geprüft. Der originale Facebook-Eintrag wurde nicht unabhängig eingesehen; die Attribution ist damit nicht unabhängig bestätigt."
+    }
+  ]
 }
