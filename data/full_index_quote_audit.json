@@ -1,0 +1,1558 @@
+{
+  "schema_version": 1,
+  "scope": "Vollerhebung der 75 zuvor nicht in Seitenwechsel-Audit oder Zwölferstichprobe enthaltenen öffentlichen Zitat-Fundstellen (Ausgangsbestand 127). Kein Audit aller OCR-Anker oder der Originalposts/-videos.",
+  "selection": {
+    "published_entries_before": 127,
+    "previously_audited_entries": 52,
+    "individually_checked_here": 75,
+    "additional_separate_quotes_published": 21,
+    "separate_phrases_not_indexed": 12
+  },
+  "entries": [
+    {
+      "id": "fabian-kueble-x-2025-08-16",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        52
+      ],
+      "quote_sha256": "da9f989465d2e6259766334ba1bc9da6ef51e2fbf7c9b193814fa9054702b04a",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "52": "62d2bdd8113287298f44a07f242ca40c37e30737705c03f3efe28e11a73a0547"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "kay-gottschalk-x-2025-11-21",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored_with_separate_quotes",
+      "quote_pages": [
+        54
+      ],
+      "quote_sha256": "f1013f34a54624c37ae1b1e83d7de2a94e1de47f180e10309038883f0d6a97b1",
+      "additional_quote_ids": [
+        "kay-gottschalk-x-2025-11-21-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "54": "862cc033e9526d785c52b9c4333bbc5188e5eca0f453335614453761aa7371ac"
+      },
+      "additional_quote_details": [
+        {
+          "id": "kay-gottschalk-x-2025-11-21-separate-01",
+          "quote_pages": [
+            54
+          ],
+          "quote_sha256": "22ff3dedbe5efa2061648f49b7d77e8297ad3a0b3bafff3652e3509fc3296850",
+          "image_sha256": {
+            "54": "862cc033e9526d785c52b9c4333bbc5188e5eca0f453335614453761aa7371ac"
+          },
+          "source_id": "kay-gottschalk-x-2025-11-21-comment-response"
+        }
+      ]
+    },
+    {
+      "id": "thorsten-weiss-x-2026-02-16",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        59
+      ],
+      "quote_sha256": "870eac387d3ba37519a0cccd199d3b021277bcad96e7f6a48377662b33a6871f",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "59": "3304b1c70bb12c00e8b2dde11232863385bf711b830fdbcbb1a15dff19aeabc2"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "bjoern-hoecke-youtube-2023-12-12",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        67
+      ],
+      "quote_sha256": "c64dbfbeb50b900f3992275f47a19f2cc9662d0564f2e42be2ace2e24c282528",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "67": "6fe10710af760a907f61f1c81fea65292a02a1d9d300a8805614135183218a73"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "froelich-instagram-2026-01-03",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        204
+      ],
+      "quote_sha256": "4a9736216496114181f8b43ebaa22ac271384a390e6ac49de5de7d73160ed605",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "204": "ee5d754ab079629bee5b30be2115e73e0031fd7a39a9ba3fda533c1af3b0945f"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "schiessl-x-2026-05-11",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        216
+      ],
+      "quote_sha256": "be77cb34412a4239f0931fb005cb37c5bd243b8eba7d68c0332c8a5036fe249e",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "216": "ced0cbf71db0455b8083d1ad72fe14cbc14b3695ea4ebfad9cb3f949b5414fb7"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "michalzik-x-2025-06-12",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        234
+      ],
+      "quote_sha256": "9e3dffa02d337ab247588c8a57812829d3e9ee18d413c4f1fa4196b33be82a30",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "234": "142ab68b2b5445f709e1d4d6f7b0da56666cc34170b5235116a0441599211192"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "baumann-facebook-video-2025-12-31",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        285
+      ],
+      "quote_sha256": "df8a740c92406ebff9eef4a52cda6de2278a8c59ba0207560defa028fbf1aeff",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "285": "1c005c8cc758620ff9f63ca9e4b12320937c197cf18042e8a1f0c76885cb77bf"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "weidel-afdtv-2026-03-19",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        286
+      ],
+      "quote_sha256": "0f73418dec5913160eb0aac7c522c8523ca24469b27baff9edb6adc824d875b7",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "286": "742a2337f2fd20c2bc44162a3226d0eb5881a3a92d4aec662347e8b89f88ccf0"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "stendal-facebook-2025-06-04",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        400
+      ],
+      "quote_sha256": "fede6ce6c586ea0c8db0242f3334a80975768ebfb4ed7822aa7a508aaf7786fb",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "400": "3a0e6943e577bcb8cd86005fb3b256fc90db9adf9ab13d5e9f59c342adbb2b45"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "afd-facebook-2026-01-06-pressefreiheit",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        495
+      ],
+      "quote_sha256": "99b606a0a5d8b48b5898f591ed56460c7aa727f634a8bfa60c63fb8d19bba0be",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "495": "92b39f4d1df8a5a77cbaaa243ff3ba788f18a6a5dfddc91998941a9197ca35bc"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "blex-facebook-2026-07-15-stasi",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        540
+      ],
+      "quote_sha256": "0d0320593a80d094db8a3de014e0f6ac82e2c2951e6d7a4c1231188e72f5cf4f",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "540": "f23d5a2f9d675171ff304291037ce2186abaa51dd5611f0794132eba051938e4"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "hoecke-tweet-2025-05-02-verfassungsschutz",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        557
+      ],
+      "quote_sha256": "1377062bf443c46288dda1058068782d3f34ab803e1aa2a40d96841f79354925",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "557": "6b42858f9700d1671036d8f389b889d8afbad8994e6557a39cb0c15f976c534a"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "thorsten-weiss-x-2025-08-15",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        59
+      ],
+      "quote_sha256": "2cc19b7c8af1768ac32765458a3e9157f0671c7b30d41a6878c56578702bdb6d",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "59": "3304b1c70bb12c00e8b2dde11232863385bf711b830fdbcbb1a15dff19aeabc2"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "christoph-grimm-facebook-2026-01-30",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        60
+      ],
+      "quote_sha256": "0bcbf58e0e233e025c397456f8b9cba6fa7bbab3613b9f36f6a605ddf4ebd932",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "60": "4f4cbcdf90959d25ff45d4020ac0fead2cbc44572f267a98e4419721b6a5b141"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "robert-teske-telegram-2025-08-06",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        64
+      ],
+      "quote_sha256": "367315c898d41ef1acc44b30d3eb3613fb6c65bd3c4f309547387ee599e9f82c",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "64": "63fdab1012c16f46d203c9d2079e251776f8d96b74fd7c5837fa47bf9a40754c"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "fabian-kueble-x-2025-12-28",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        66
+      ],
+      "quote_sha256": "a460fb5e672113af588a2dfa005d4f8fcfe305fff87f32407ebe8dcb6cd0bda3",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "66": "fddf7f2508456596d2d5b3b86d346e87a317ca3f30e5fa489a6e69a9337f3b8c"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p056-b104",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        56
+      ],
+      "quote_sha256": "ceefa1da6e8501457346c4de65788f55ec2721871fd39c277095834592eb0a07",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "56": "047c9d22a29d85a8462a342027c3fd47b5588fce3c6a8949fe2de5562d6e64f8"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p067-b5",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        67
+      ],
+      "quote_sha256": "3abe7ab84cd7a39d3c23bc6658ae332efb041bd4a080beaa5710588b32e21d81",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "67": "6fe10710af760a907f61f1c81fea65292a02a1d9d300a8805614135183218a73"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "ja-nw-x-2025-02-02-huelle",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        99
+      ],
+      "quote_sha256": "63cfa61977a316b425bd7a69d0017c8d3deb97e11818ac45b0667766bdde3ceb",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "99": "45a92e379467ceb881281157cc8982c010ddb92caff8399b4f2b27098d1629d9"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "kevin-dorow-ndr-2026-01-19-jugendorganisation",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        101
+      ],
+      "quote_sha256": "475216116654cbed33f38b1a26bb5697c9618eaf5b6a43f231d78f342d2a3651",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "101": "2017ca6ef3cac72447d65e664aa3a43a5dd4aeefe604bff11e4cc57ddbcb2733"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "afd-bayern-landtagswahlprogramm-2023-heimat",
+      "initial_classification": "separate_quotes",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        132
+      ],
+      "quote_sha256": "db9d6036a3473b51588662900c7e4d11a3cdd783e7bee2b76afbdca1f277b974",
+      "additional_quote_ids": [
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-01",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-02",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-03",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-04",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-05",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-06",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-07",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-09",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-10",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-12",
+        "afd-bayern-landtagswahlprogramm-2023-heimat-separate-13"
+      ],
+      "separate_phrases_not_indexed": 3,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+      },
+      "additional_quote_details": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-01",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "17873a2f66ab048f1b90f726c954b51ac090a4c553e2ddcbc7b02edd0203b584",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-02",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "c76a6438692d5ab6ddb2770334c55c2cc7bacfdf2079a91a7b443f9d2e545905",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-03",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "caacfb20aaeb30399bff1de70216bfc17b6b0234480fa1c6e9bddf5e3b5bec1c",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-04",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "e9a30e4c9cdfa59ce0b40642ad36393574e25085f29c1ffbd40a2c3ac4ab43ef",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-05",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "f7505848f147c6b0bf08348a8f79606b35cb44107d6fdb8b68ad4422c343acde",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-06",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "30f6fa7ae33ff566872c13295b218771df918a9bbd9814ac94a8cc925ab589ef",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-07",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "6c362390db8378535ed2e1d56465159dec69c318b818c34053f50d0b8ff325fa",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-09",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "fd8a2aa2d4b2e6dc1ed23941d3de1bfd2f761d75bb44628bc26fbaa9d639a409",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-10",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "e17aeda04b38bd3dc6a058c3bcbffa80f175e766c08e27e437219b2f49785256",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-12",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "d8e312331aaf69a1cb57f9a7dc010e658f01723dcd187d0d51b19b378b8daed7",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        },
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023-heimat-separate-13",
+          "quote_pages": [
+            132
+          ],
+          "quote_sha256": "a94d89a7955b916cbd46b06eb6624c2ff7ccbf6ac318910ab9f90d6b741ea6f3",
+          "image_sha256": {
+            "132": "8aa44e887e2ff4d13884016a2c7d29fd902715d64ca6392be7a79d35a72f711d"
+          },
+          "source_id": "afd-bayern-landtagswahlprogramm-2023"
+        }
+      ]
+    },
+    {
+      "id": "filing-p137-b93",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        137
+      ],
+      "quote_sha256": "22e3e3321f4aa69c9485e23f47ac9f3fb2312b9774c16373812a8416aaf2736b",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "137": "b3cad445af80809eb2716d449ee200defa2e60d82bbcf8bdadd48f1e7b465909"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p138-b34",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        138
+      ],
+      "quote_sha256": "6fa26cccab80a7ed5400434fe65dfffe00f52a5e877d490f25a953c24ec1876b",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "138": "13ffb1e862dee0cebb425d49138bacfa2945600a9e51454853d3e6c1d052c6c6"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p147-b127",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        147
+      ],
+      "quote_sha256": "8de99141c85216db51e66facee390bbadd658aebee8cdd6620b8ccaf37341368",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "147": "407da0af7334e2cd90139047c19e5613b268aa34b8011239fd738b8d0b0c2a7a"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p148-b2",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        148
+      ],
+      "quote_sha256": "b5c68cbb0e1d60c38d02a89f91d5a227b53292c8299be57ce541f7649f6ec788",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "148": "925e6f4846d56a942149ce7a4d0b76982c08af40128cd0d2b48b81668905fda4"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p149-b126",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored_with_separate_quotes",
+      "quote_pages": [
+        149
+      ],
+      "quote_sha256": "758848c65f3c7c981d6aa8cc898da6ef98a4fd28aacce2a6b5d4eee022c64e30",
+      "additional_quote_ids": [
+        "filing-p149-b126-separate-01",
+        "filing-p149-b126-separate-02",
+        "filing-p149-b126-separate-03"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "149": "d60204c63d640e6c8ac2fa0708abff3daefcd3c5d45d6f2b2e6cfa1ef9c329d1"
+      },
+      "additional_quote_details": [
+        {
+          "id": "filing-p149-b126-separate-01",
+          "quote_pages": [
+            149
+          ],
+          "quote_sha256": "364cb975c95dd3906fed0758ac1268debcf6854e17ac56def03775f663b181af",
+          "image_sha256": {
+            "149": "d60204c63d640e6c8ac2fa0708abff3daefcd3c5d45d6f2b2e6cfa1ef9c329d1"
+          },
+          "source_id": "source-p149-b126"
+        },
+        {
+          "id": "filing-p149-b126-separate-02",
+          "quote_pages": [
+            149
+          ],
+          "quote_sha256": "5ef73fdd2661d45778856ac9df1eb0791be2ecf5e8b4900cccfd269fa8280369",
+          "image_sha256": {
+            "149": "d60204c63d640e6c8ac2fa0708abff3daefcd3c5d45d6f2b2e6cfa1ef9c329d1"
+          },
+          "source_id": "source-p149-b126"
+        },
+        {
+          "id": "filing-p149-b126-separate-03",
+          "quote_pages": [
+            149
+          ],
+          "quote_sha256": "5dd8876ff7e22a7e7995389d1e51e0fff76209cd23427d8dfe591a8109489f24",
+          "image_sha256": {
+            "149": "d60204c63d640e6c8ac2fa0708abff3daefcd3c5d45d6f2b2e6cfa1ef9c329d1"
+          },
+          "source_id": "source-p149-b126"
+        }
+      ]
+    },
+    {
+      "id": "filing-p151-b127",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        151
+      ],
+      "quote_sha256": "118c0dd66aa04654f57020d286de5ffe407fc32aa6207a797252ba7f4e222fce",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "151": "0f5a0d2a7b2ec21050f4065fce211c83d0567313e53e3a64b1f48345fad8bbe2"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p152-b127",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored_with_separate_quotes",
+      "quote_pages": [
+        152
+      ],
+      "quote_sha256": "89cb40ebb8ed3fe37da2c7fb0121cec4517953271562e6329f5e0faf5fde8f40",
+      "additional_quote_ids": [
+        "filing-p152-b127-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "152": "cac70ea7b8ef29ffc866108034c692b8dba08ce1880f6695f6dda5e5cbc73f77"
+      },
+      "additional_quote_details": [
+        {
+          "id": "filing-p152-b127-separate-01",
+          "quote_pages": [
+            152
+          ],
+          "quote_sha256": "bf4abb7e3e762c9149120fed9ab1a28296ba4cf5457ab3eb4df5eb945927defd",
+          "image_sha256": {
+            "152": "cac70ea7b8ef29ffc866108034c692b8dba08ce1880f6695f6dda5e5cbc73f77"
+          },
+          "source_id": "source-afd-mv-regierungsprogramm-2026"
+        }
+      ]
+    },
+    {
+      "id": "filing-p164-b131",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        164
+      ],
+      "quote_sha256": "4fafef58a63e259e8493fcf74a604abf0ecb9b10835e63d1a539914b7ff84f97",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "164": "b77781c49b705382597892934b50d1c34f7044a97f0e7a0c1604588ac31bd3a8"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p167-b132",
+      "initial_classification": "separate_quotes",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        167
+      ],
+      "quote_sha256": "d30e214d5109cd64e2d8403239e5501cf3ab08a74c8a97a72e8bf88ca929c6e4",
+      "additional_quote_ids": [
+        "filing-p167-b132-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "167": "4a719c6a03b9033c1bc2fd5830b35dace9d05d694eb09ecb2725b5f458b7860b"
+      },
+      "additional_quote_details": [
+        {
+          "id": "filing-p167-b132-separate-01",
+          "quote_pages": [
+            167
+          ],
+          "quote_sha256": "ee98d53556039f8f5a99e288cc9b0df534a9ae5dd4a2cc31353c75633482d8fd",
+          "image_sha256": {
+            "167": "4a719c6a03b9033c1bc2fd5830b35dace9d05d694eb09ecb2725b5f458b7860b"
+          },
+          "source_id": "source-afd-sachsen-anhalt-regierungsprogramm-2026"
+        }
+      ]
+    },
+    {
+      "id": "filing-p187-b13",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        187
+      ],
+      "quote_sha256": "1c26a9ae6dfe06e8da9668f10e547edeceb7f26bc618ea2827327029b00c8a79",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "187": "50460c188eb8d1bde5e2156a8ee5c66d291e2fc1e7fcf57c39a8f14ed3df7d4d"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p199-b24",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        199
+      ],
+      "quote_sha256": "2360c2035d2d446732a7c3a4c40e4855465b354bafabc7c9b453704179463416",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "199": "24290dd997a252a9ec202554a99454fdafc047dc33662aff468620c6c441e14a"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p202-b138",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        202
+      ],
+      "quote_sha256": "f2d76edb2a0d393b5cd8ba4048763279e5c84aca0d187b91a2284f9c2480b94e",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "202": "8d38274287c4e496d24ba802819b07e208b68bb1da1684b3e53501ddeefc8635"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p206-b134",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        206
+      ],
+      "quote_sha256": "bf2fbae9a2e103ed1f6360cfad472c97a57c84af25df678e070324fc732b2c2d",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "206": "2d0848f5ca993b654ac3fef4fda23bbb118108196ff9ed8469fa393500e75b94"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p210-b28",
+      "initial_classification": "full",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        210
+      ],
+      "quote_sha256": "4f5c8c560c523e9bbc2f00d552e3a24ae0455a3b68100e61d8ba02ec704901df",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "adjust",
+      "image_sha256": {
+        "210": "2c4a6475e221be9d311cbc61afc893fe30de4562b445b81e577ffcd7461a3bac"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p211-b13",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        211
+      ],
+      "quote_sha256": "2aed38d4a5956cea0c9fd7a46eb31673569b3ae1536139b5919c9643267cfe96",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "211": "e0b906143960fc392de11593ae24b98a15419ae02fb8e842ee4fbf775c3ea513"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p212-b103",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        212
+      ],
+      "quote_sha256": "c25da2db14b3bfb86493a0a3ce6a03f56a2b91a0b6238a735376ddb0638e5c29",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "212": "812eb60a646df54fa4dda1c669d541bb006253b7b07194fb9676452586cc6a07"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p213-b30",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        213
+      ],
+      "quote_sha256": "685feca8a0e6e8780ef554098c75b4308f8d635486851745b34544025c5dc869",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "adjust",
+      "image_sha256": {
+        "213": "de1e3f52299a1db8e0f4e66d0346bf8988ff54cfbe216dc7c41722e9ba9db6cc"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "tobias-teich-x-2025-12-29",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        218
+      ],
+      "quote_sha256": "4f1e0371bd760de2d4a678f5f70e856d5cbb4f3255ba2322f952ebd628924522",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "218": "6b7f36ed940f99f2f02337ee3b5827a70b6902f9c5144a1c5872bc1ce1995c92"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "tobias-teich-x-2026-05-26",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        220
+      ],
+      "quote_sha256": "235915140222af697b5ccb7633d7220828889ae47fdf83168f0deb3cef91f734",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "220": "9dc9e317a34efe2afd45e8b5aff240bb4aee8948af74266cb7eb966805969e54"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "christian-wirth-x-2025-12-08",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        222
+      ],
+      "quote_sha256": "c26167291c2ac711116d68b98bfa34b926ebe99c0301d25b0a81695f5b4da548",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "222": "c90b740575cc58baf99d9f6bdf1145b49544a0b56eef0d12bff8b98bac28384f"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "daniel-zerbin-facebook-2025-06-11",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        223
+      ],
+      "quote_sha256": "6282488ffe3802ea966f4665ca0473f46a2bf2b555ce73c9e2ee6b7ed034bdd4",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "223": "8de5bb6378e505dd9aa914588ebcc2c354d77d70d4fc12bc85f59bba6266d247"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "marvin-jobs-instagram-2025-12-03",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        225
+      ],
+      "quote_sha256": "640b49bf5748a2c82fdc78af9066be280fd79dce13417441c2aad41fe361ec27",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "225": "84d04579ce0949e3134589d7d38422fc1eaf25fb2ed0f6a4785ac4e02e0bbaef"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "afd-berlin-mitte-x-2023-05-18",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        226
+      ],
+      "quote_sha256": "91aa2496fa794b33271f9cd4c2e1f1ce7b3c4fbc6c70d0d23fc6c4e925d81a59",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "226": "21c775eb3b6b0e9b2cfc16cb98dc843ee4b50798b1e7e63c3c6ff7b605f4d668"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "fabian-kueble-x-2026-03-09",
+      "initial_classification": "separate_quotes",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        227
+      ],
+      "quote_sha256": "7efbaba15dad556ff584d122b8518e3eadb32cdb162d8d2472f98c2c49784d50",
+      "additional_quote_ids": [
+        "fabian-kueble-x-2026-03-09-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "227": "0210cd24449f60420ddbf10603a1f3baaa8ff90d611655a69e7aef3184c868fa"
+      },
+      "additional_quote_details": [
+        {
+          "id": "fabian-kueble-x-2026-03-09-separate-01",
+          "quote_pages": [
+            227
+          ],
+          "quote_sha256": "1cff1c1d4eb1dc16a9775fa6e8dc49c3bdf1d24f6ca683bf20507def606037f4",
+          "image_sha256": {
+            "227": "0210cd24449f60420ddbf10603a1f3baaa8ff90d611655a69e7aef3184c868fa"
+          },
+          "source_id": "fabian-kueble-x-2026-03-09"
+        }
+      ]
+    },
+    {
+      "id": "afd-ortsverband-ettlingen-facebook-2026-03-27",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        228
+      ],
+      "quote_sha256": "bcb12aa2c5367bab7df6e5d4c7436d9055f828e108dabe6e8c7795fad4fc9e6b",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "228": "ac444d421a3fb8ecd12fdeef017fdb66e16442ad8b2825cfc9fa32f9b16ec5c6"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p230-b12",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        230
+      ],
+      "quote_sha256": "3fae16c94a318af125eeb4a335bfb95a84cf9a0929d997fff7c6a05fea574935",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "230": "fc078be5d54f6be6cb9f0866620a16be7b56ab21eb9a5c99b42e68ed2d314ed1"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p231-b61",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        231
+      ],
+      "quote_sha256": "b2526f7a86594bd67e023ea038f592862a7dadee5df8509f8421718fab6a1b21",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "231": "e20a7a285390ddb9394bf492887e0573ed60c9d55ad9069a9005b8fdf686b147"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p232-b58",
+      "initial_classification": "separate_quotes",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        232
+      ],
+      "quote_sha256": "f94d12e01abe5f89f9de9b4ce6bbf4a21fd972a549f487cb7f46f6e2fd55dce8",
+      "additional_quote_ids": [
+        "filing-p232-b58-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "232": "a38a35e5ffb081bc7a7d4e4134d76c7c9cf8be3db286b52efe75d1bc19c65e00"
+      },
+      "additional_quote_details": [
+        {
+          "id": "filing-p232-b58-separate-01",
+          "quote_pages": [
+            232
+          ],
+          "quote_sha256": "e3f5642516b0fb2b0416dc5e0a9aecdae7abb0cc64fb04776eba3e982807e858",
+          "image_sha256": {
+            "232": "a38a35e5ffb081bc7a7d4e4134d76c7c9cf8be3db286b52efe75d1bc19c65e00"
+          },
+          "source_id": "source-p232-b58"
+        }
+      ]
+    },
+    {
+      "id": "filing-p233-b147",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        233
+      ],
+      "quote_sha256": "2d81c2ac91ef6f402487a77929931d7b0c40bbc5e066ad80c17d953bb1ba4b66",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 1,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "adjust",
+      "image_sha256": {
+        "233": "9fb283832bd0370ee0b9f7879a719a6178540fc0bb27744837b45f045133dafc"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p234-b34",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        234
+      ],
+      "quote_sha256": "067a239b1a9d180e42f87331abda9489b6f780a0fcb890758388ba835e1d88e2",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 2,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "adjust",
+      "image_sha256": {
+        "234": "142ab68b2b5445f709e1d4d6f7b0da56666cc34170b5235116a0441599211192"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p235-b115",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        235
+      ],
+      "quote_sha256": "dc09ff1741af4a7bba07c3a4498c42894f1fc1079987624bb75dfd0a95a364f9",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "235": "d30e12b691d243258111d23654aacefdbebfdf522ebdc79d93d79b8df59121e3"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p236-b15",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        236
+      ],
+      "quote_sha256": "f99e56f34982c7bcc469b4d91cb4e35925160f72d7e7aecbe8d41a8205158d50",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "236": "403edd96bb2b4b7b7b3cb68c5d228aa93d2e8d4c76d82c046ac6b820b1cb1a49"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p237-b16",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        237
+      ],
+      "quote_sha256": "7775843b0abf671fdf1ae6bd28880f3fc45460216828665f54e1528d0742758f",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "237": "77a2df2224ea16227ad1a66acffcdb99f774e4992ce092802d6be9e29163c4e0"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p238-b26",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        238
+      ],
+      "quote_sha256": "1eee0bba8ef78f066fef43d3065721c9e6820b798a8b91e8754e8ddc009426e0",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "238": "8740ae46f8c75c3950a90253c57320f5165c7fc037917371477ce020cd4cbe8c"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p239-b112",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        239
+      ],
+      "quote_sha256": "0e6c7b7dd431791dfab2494f0aacf10db1dd097f6109bf374a80c110715d23b3",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "239": "d951f095f4378e39ec593980c945b0b7b6ee16f113328d93dafe7e58a3d14f4c"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p244-b151",
+      "initial_classification": "separate_quotes",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        244
+      ],
+      "quote_sha256": "15ba6639f7f579bf4bcada15d222f7a496438620f93007abc9ca9dc1559dd895",
+      "additional_quote_ids": [
+        "filing-p244-b151-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "244": "6b370dbdbb9a64b77b81cdc7c0ded92a826e2639e0dc135830fac08cf43e3937"
+      },
+      "additional_quote_details": [
+        {
+          "id": "filing-p244-b151-separate-01",
+          "quote_pages": [
+            244
+          ],
+          "quote_sha256": "c1f8d2bbb3b1e60ac040b0bb13d1bbd59f6fd92e2f8313f385301d7567219bb4",
+          "image_sha256": {
+            "244": "6b370dbdbb9a64b77b81cdc7c0ded92a826e2639e0dc135830fac08cf43e3937"
+          },
+          "source_id": "wdr-afd-jugend-nw-2026-01-17"
+        }
+      ]
+    },
+    {
+      "id": "filing-p246-b153",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        246
+      ],
+      "quote_sha256": "f55e52cfcc838c7382b18179d7744be3d0b9c0cd80790da97e73aa98d151072a",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "246": "c67024d6539bd38bb74ac514dd5443ea7fb9232d1864d8724895f97e7ccc553e"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p253-b171",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        253
+      ],
+      "quote_sha256": "3283c030ce38c15a6c7af4e5ba44d550c593d8a0ae6f9000fd703d5241d29dbc",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "253": "c2411cd3123c949285aa084e1fbe1f351cc8e122cbab50b9539ecc818bbdca65"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p254-b173",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        254
+      ],
+      "quote_sha256": "7b6919c79a5a61457607ebd96721a23ac12b73119fb01692164393af38172051",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "254": "55b88bffaea8f5506398dc6ecd3e42bed8472fab5f0000c4200604edffc0d4f7"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p255-b174",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        255
+      ],
+      "quote_sha256": "6a0b7d52515754d533ce331ce4a671bb74eb6dc43ac9fdb2f1a9c3c45d244579",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "255": "118d29ab66e63852510807e7c98bed6c98adee3b7ef3946964526dd4e92c12bb"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p257-b175",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        257
+      ],
+      "quote_sha256": "def1509048301ee050e99d3ea9db5759999add4449697f35815dcdbb9b3d6661",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 4,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "257": "33db5bc3a95b54068c077e8f7e126bd429eafcbd25a254c474634cc7e0ad27bf"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p263-b188",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        263
+      ],
+      "quote_sha256": "1e4a2d12e30800beecac155064b2b7320badddbd6400b33185f91ef81c0690c8",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "263": "13c0182a176b607ffeba43d2f531b7c1b238c216e219d702abd92f84005a32e4"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p264-b189",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        264
+      ],
+      "quote_sha256": "1e1f25bedb94f2ade2c7cdaa80478650b72f0ac9c4fc4c714e38fa58649d4232",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "264": "420e73e8b74cc9fef78fd62084889289e69e4a3134691342a7302acdf1ad4854"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p266-b130",
+      "initial_classification": "separate_quotes",
+      "disposition": "separate_quotes_published",
+      "quote_pages": [
+        266
+      ],
+      "quote_sha256": "21c672fe58cf73c15703a757d8615d213d326fcd0a02a86b52cf0e440c8a5565",
+      "additional_quote_ids": [
+        "filing-p266-b130-separate-01"
+      ],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "266": "0f0ca92574a896754791c6363a3c329b49082499c0209973c57d5b05cebd2fbf"
+      },
+      "additional_quote_details": [
+        {
+          "id": "filing-p266-b130-separate-01",
+          "quote_pages": [
+            266
+          ],
+          "quote_sha256": "e1d9ea98889dd9984c5626b3d01ce601e27133c4f65057cdfe07601f2784b584",
+          "image_sha256": {
+            "266": "0f0ca92574a896754791c6363a3c329b49082499c0209973c57d5b05cebd2fbf"
+          },
+          "source_id": "source-teuchert-instagram-2026-01-02"
+        }
+      ]
+    },
+    {
+      "id": "filing-p267-b192",
+      "initial_classification": "full",
+      "disposition": "full_block_confirmed",
+      "quote_pages": [
+        267
+      ],
+      "quote_sha256": "9a588f26172b15d28e23499c998dbe0796345bb866144b45631983ec512c7ca0",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "267": "74eb12337577583ae835ccdbe765752e2bebec455a3df97812e186a098278443"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p279-b198",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        279
+      ],
+      "quote_sha256": "5e8c08ff0770292ef4db8c8bcc798f80fa0bd70554dabb2ccc6e17466da03dac",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "279": "8271a3c1a1728361ec4b4af9e89a182e99f757a7cf46c7ba69b75bf998e967f1"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p281-b202",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        281
+      ],
+      "quote_sha256": "2dd6711a1e8e4acebcd16fb746ab47ea52a25ef50c8535c887347a63f227e6dc",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "281": "141e38279d3c402634d44ed185972b6ba932b6d62727f2e97fe456e39c2ba7fc"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p282-b205",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        282
+      ],
+      "quote_sha256": "2c13a7edc10c6dd2637c6050e53c4eae5aa93ae1af53d297c3bc9406e6ac1d59",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "282": "6a69a3844bd56d50c5423d6b5ff2357023375b80283ae3a466a1c76f45d7e63e"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p286-b76",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        286
+      ],
+      "quote_sha256": "544a88fc933b51168ec6b9970be27d7b761ea384ad70a4c01c4c03681b08134c",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "286": "742a2337f2fd20c2bc44162a3226d0eb5881a3a92d4aec662347e8b89f88ccf0"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p289-b103",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        289
+      ],
+      "quote_sha256": "39b09fbaf7762ce04b74faa3a5d5cb57932e4768ad34e7007e8c92de6a3da79f",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "289": "6cc23054558b3d30a48c2787584110329abf993c8784a281a5ab54a7e211b659"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p291-b804",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        291
+      ],
+      "quote_sha256": "c799916ffdb2b00ac90a04f02b715a237207be1519b297de14be244a44075f37",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "adjust",
+      "image_sha256": {
+        "291": "54f8f5d2d11723929367daafdeebf436401cf057074a6c3357368b4139426ad9"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p297-b302",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        297
+      ],
+      "quote_sha256": "698162ebb7fb2e91735da597ba646ad85f5a6c628d654941748a584aa52072c7",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 2,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "297": "3d0a5b77ce199669c08e0d361c3918fe9528a2591026d353de8d998a391eeb85"
+      },
+      "additional_quote_details": []
+    },
+    {
+      "id": "filing-p299-b99",
+      "initial_classification": "truncated",
+      "disposition": "full_block_restored",
+      "quote_pages": [
+        299
+      ],
+      "quote_sha256": "009007bf297b6c046ba0c0843f7d13397c386c949813f6c30f36530a775cf186",
+      "additional_quote_ids": [],
+      "separate_phrases_not_indexed": 0,
+      "review_method": "individual_filing_webp_transcription_and_independent_image_qc",
+      "qc": "pass",
+      "image_sha256": {
+        "299": "262463823be5f074c1a8c199be9e910cba1ec185be98646b648c6ee8b129fce9"
+      },
+      "additional_quote_details": []
+    }
+  ]
+}

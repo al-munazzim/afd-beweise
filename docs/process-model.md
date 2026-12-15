@@ -80,9 +80,10 @@ stateDiagram-v2
 | `data/pages.json` | Ja | 682 Viewer-URLs und Hashes, **keine** Bilder. |
 | `data/ocr_inventory.json` | Ja | Hash und OCR-Ankerzahl für jede der 682 Seiten; keine Vollprüfung. |
 | `data/ocr_candidates.json` | Ja | 180 ausgewählte OCR-Verweise: 111 `image_reviewed`, 38 `citation_checked`, 20 `needs_adjudication`, zehn `ocr_unverified`, einer `rejected`. |
-| `data/evidence.json`, `data/evidence.schema.json` | Ja | 127 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema; zwei separate Phrasen zum selben Beleg zusätzlich erfasst. |
+| `data/evidence.json`, `data/evidence.schema.json` | Ja | 148 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema; 23 separate Phrasen/Blöcke zum selben Beleg zusätzlich erfasst. |
 | `data/page_break_audit.json` | Ja | 38 ursprünglich mehrseitig referenzierte Fundstellen: fünf anfangs vollständige Blöcke, ein früher ergänzter (Beleg 108), 31 jetzt vollständig wiederhergestellt und ein fälschlich als Auszug gekennzeichneter, tatsächlich vollständiger Sprecherturn. Zitatseiten und Hashes für die 32 erneuten Prüfungen. |
-| `data/quote_completeness_sample.json` | Ja | Zwölf deterministisch ausgewählte einseitige Einträge am Bild mit Nachbarseiten geprüft: sechs ergänzt, vier bestätigt, bei zwei Belegen getrennte Phrasen als eigene Fundstellen publiziert. Andere einseitige Einträge nicht dadurch freigegeben. |
+| `data/quote_completeness_sample.json` | Ja | Zwölf deterministisch ausgewählte einseitige Einträge am Bild mit Nachbarseiten geprüft: sechs ergänzt, vier bestätigt, bei zwei Belegen getrennte Phrasen als eigene Fundstellen publiziert. |
+| `data/full_index_quote_audit.json` | Ja | Die 75 übrigen bisher veröffentlichten Fundstellen individuell und unabhängig bildgeprüft: 47 verkürzte Blöcke und ein fehlender Punkt korrigiert, 21 weitere separate Phrasen veröffentlicht. Zwölf andere Kurzphrasen/Abschnitte nicht als neue Akteursbehauptung indexiert; keine Vollprüfung aller OCR-Verweise. |
 | `data/page_reviews.json` | Ja | Explizite Vollseitenfreigaben; momentan leere Liste. |
 | `data/afd.sqlite` | Ja | Aus diesen Eingaben gebauter vollständiger öffentlicher DB-Download. |
 | `data/process_runs.json` | Ja | Messung der automatischen Auswahl sowie der zehn, zweimal 30 und einmal 100 individuellen Bildprüfungen samt IDs/Entscheidungen; keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |
