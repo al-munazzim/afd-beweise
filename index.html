@@ -42,17 +42,6 @@
   </header>
   <main>
     <p class="note"><strong>Arbeitsstand:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>. Die Bild-Hashes sichern nur die Identität der indexierten Dateien. Die aufgenommenen Fundstellen wurden mit den Schriftsatzbildern abgeglichen; die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft.</p>
-    <section aria-labelledby="pages-title">
-      <h2 id="pages-title">Dokumentseiten</h2>
-      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und bildabgeglichene Fundstellen).</p>
-      <div class="controls">
-        <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
-        <button id="open" type="button">Quellseite öffnen</button>
-      </div>
-      <p id="status" role="status">Lade Seitenindex …</p>
-      <ul id="pages"></ul>
-      <div class="controls"><button id="prev" type="button">Zurück</button><button id="next" type="button">Weiter</button></div>
-    </section>
     <section aria-labelledby="entries-title">
       <h2 id="entries-title">Am Seitenbild geprüfte Fundstellen</h2>
       <div class="controls">
@@ -76,9 +65,20 @@
       <ul id="entries"></ul>
       <p class="muted">OCR und KI-Vorschläge werden nicht als geprüfte Tatsachen dargestellt. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
     </section>
+    <section aria-labelledby="pages-title">
+      <h2 id="pages-title">Dokumentseiten</h2>
+      <p class="muted">Nach Seitenzahl öffnen; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und bildabgeglichene Fundstellen).</p>
+      <div class="controls">
+        <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
+        <button id="open" type="button">Quellseite öffnen</button>
+      </div>
+      <p id="status" role="status">Lade Seitenindex …</p>
+      <ul id="pages"></ul>
+      <div class="controls"><button id="prev" type="button">Zurück</button><button id="next" type="button">Weiter</button></div>
+    </section>
   </main>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=5aaedb38a4e7" defer></script>
 </body>
 </html>
