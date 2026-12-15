@@ -50,6 +50,51 @@ class IndividualReviewAuditTests(unittest.TestCase):
             records[0]['image_sha256'] = '0'*64
             bad = audit(worklist, {'entries': records}, public, manifest, validator, images, images)
             self.assertIn('image_hash_mismatch', bad['decisions'][0]['problems'])
+    def test_v2_cross_page_quote_requires_verified_full_boundaries(self):
+        import copy
+        schema = json.loads((ROOT/'data/evidence.schema.json').read_text())
+        validator = Draft202012Validator({'$schema': schema['$schema'], '$defs': schema['$defs'], '$ref': '#/$defs/entry'})
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            images = root/'images'; ocr = root/'ocr'; images.mkdir(); ocr.mkdir()
+            pages = []
+            for page in (1, 2):
+                content = f'image {page}'.encode()
+                (images/f'page-{page:03}.webp').write_bytes(content)
+                pages.append({'page': page, 'sha256': hashlib.sha256(content).hexdigest()})
+            (ocr/'page-002.txt').write_text('Beleg Nr. 108: Belegzeile')
+            item = {'candidate_id':'page-002-ref-108-01','viewer_page':2,'beleg_number':'108','image_sha256':pages[1]['sha256']}
+            entry = copy.deepcopy(next(x for x in json.loads((ROOT/'data/evidence.json').read_text())['entries']
+                                       if x['id']=='patrick-heinz-westpol-2026-01-18'))
+            entry['quote']='Alter Wein in neuen Schläuchen. Wir können darüberstehen.'
+            entry['page_refs']=[1,2]
+            entry['filing_citations'][0]['viewer_page']=2
+            record: dict[str, object] = dict(candidate_id=item['candidate_id'],viewer_page=2,beleg_number='108',
+                          image_sha256=item['image_sha256'],started_at_utc='2026-12-15T13:00:00Z',
+                          ended_at_utc='2026-12-15T13:00:02Z',elapsed_seconds=2,decision='evidence_ready',
+                          reason='Bildgeprüfter Test',observed_citation='Beleg 108',image_quote_verified=True,
+                          image_citation_verified=True,entry=entry)
+            public = {'entries':[{'id':item['candidate_id'],'status':'ocr_unverified'}]}
+            args = ({'entries':[item], 'required_decision_schema_version':2}, {'schema_version':2,'entries':[record]}, public,
+                    {'pages':pages},validator,images,ocr)
+            self.assertIn('decision_schema_version_mismatch', audit(
+                {'entries':[item], 'required_decision_schema_version':2},
+                {'schema_version':1,'entries':[record]}, public, {'pages':pages},
+                validator,images,ocr,expected_count=1)['global_problems'])
+            errors = audit(*args,expected_count=1)['decisions'][0]['problems']
+            self.assertIn('missing_full_quote_boundary_check',errors)
+            record.update(full_filing_quote_verified=True,quote_start_page=1,quote_end_page=2,
+                          quote_pages_checked=[1,2],observed_quote_start='Alter Wein',
+                          observed_quote_end='darüberstehen.')
+            errors = audit(*args,expected_count=1)['decisions'][0]['problems']
+            self.assertEqual(errors,[])
+            record['quote_pages_checked']=[2]
+            errors = audit(*args,expected_count=1)['decisions'][0]['problems']
+            self.assertIn('quote_pages_incomplete',errors)
+            record['quote_pages_checked']=[1,2]
+            record['observed_quote_start']='Falscher Anfang'
+            errors = audit(*args,expected_count=1)['decisions'][0]['problems']
+            self.assertIn('quote_boundary_mismatch',errors)
 
 
 if __name__ == '__main__':

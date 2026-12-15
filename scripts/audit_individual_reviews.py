@@ -17,6 +17,11 @@ def audit(worklist, result, public, manifest, validator, images, ocr, expected_c
     expected = worklist['entries']
     records = result['entries']
     problems = []
+    version = result.get('schema_version', 1)
+    if version not in (1, 2):
+        problems.append('unsupported_review_schema_version')
+    if version != worklist.get('required_decision_schema_version', 1):
+        problems.append('decision_schema_version_mismatch')
     if len(expected) != expected_count or len(records) != expected_count:
         problems.append(f'expected_exactly_{expected_count}')
     ids = [r.get('candidate_id') for r in records]
@@ -77,6 +82,29 @@ def audit(worklist, result, public, manifest, validator, images, ocr, expected_c
                     errors.append('no_matching_citation')
                 if record['entry'].get('date_basis') != 'attributed_in_filing' or any(s.get('verification') != 'filing_only' for s in record['entry'].get('sources', [])):
                     errors.append('unsubstantiated_primary_verification')
+            if version == 2 and isinstance(record.get('entry'), dict):
+                entry = record['entry']
+                start = record.get('quote_start_page')
+                end = record.get('quote_end_page')
+                pages = record.get('quote_pages_checked')
+                first = record.get('observed_quote_start')
+                last = record.get('observed_quote_end')
+                if (record.get('full_filing_quote_verified') is not True
+                    or not isinstance(start, int) or isinstance(start, bool)
+                    or not isinstance(end, int) or isinstance(end, bool)
+                    or not isinstance(pages, list) or not isinstance(first, str) or not first.strip()
+                    or not isinstance(last, str) or not last.strip()):
+                    errors.append('missing_full_quote_boundary_check')
+                else:
+                    refs = entry.get('page_refs', [])
+                    if (start < 1 or end > 682 or start > end or end > record.get('viewer_page', 0)
+                        or pages != list(range(start, end + 1))
+                        or not set(pages).issubset(refs)):
+                        errors.append('quote_pages_incomplete')
+                    quote = ' '.join(entry.get('quote', '').split())
+                    if (not quote.startswith(' '.join(first.split()))
+                        or not quote.endswith(' '.join(last.split()))):
+                        errors.append('quote_boundary_mismatch')
         elif record.get('entry') is not None:
             errors.append('entry_on_nonready_decision')
         if record.get('decision') == 'citation_only' and record.get('image_citation_verified') is not True:

@@ -70,7 +70,7 @@ def main():
                       json.loads((ROOT/'data/pages.json').read_text()),
                       json.loads((ROOT/'data/ocr_inventory.json').read_text()),
                       excluded, args.count, args.images, args.ocr)
-    common = {'schema_version': 1, 'batch_id': args.batch_id,
+    common = {'schema_version': 1, 'required_decision_schema_version': 2, 'batch_id': args.batch_id,
               'selection_rule': 'First eligible, published ocr_unverified anchors in ledger order; exclude all prior individual decisions and exact candidate IDs in local review drafts; image hashes matched to public manifest and inventory.'}
     for p, rows in zip(outputs, [selected] + [selected[i:i+args.part_size] for i in range(0, args.count, args.part_size)]):
         p.parent.mkdir(parents=True, exist_ok=True)

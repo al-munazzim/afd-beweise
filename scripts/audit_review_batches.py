@@ -30,7 +30,8 @@ def audit_batch(batch, worklist, reviews, manifest, validator, images, ocr):
         if candidate is None or record.get('candidate_id') in existing_ids:
             problems.append('unknown_or_duplicate_candidate_id')
         existing_ids.add(record.get('candidate_id'))
-        if not page_refs or page not in page_refs or any(abs(p - page) > 1 for p in page_refs):
+        if (not page_refs or page not in page_refs
+            or sorted(page_refs) != list(range(min(page_refs), max(page_refs) + 1))):
             problems.append('viewer_page_mismatch')
         citations = entry.get('filing_citations', [])
         if not candidate or len(citations) != 1 or citations[0].get('beleg_number') != candidate['cited_beleg_number'] or citations[0].get('viewer_page') != page:
