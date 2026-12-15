@@ -1319,6 +1319,101 @@
         }
       ],
       "caveat": "Gemessene Einzelprüfsekunden ohne zweite Gegenprüfung, Koordination, Konfliktlösung, Build, Veröffentlichung, vollständige Seitenprüfung oder Primärquellenprüfung. Parallele Wallclock ist nicht summierter Aufwand; 14 bloße Belegzeilen und 12 offene Zuordnungen haben kein freigegebenes Zitat. Ein OCR-Anker wegen falscher Belegnummer verworfen. Keine Seite vollständig freigegeben."
+    },
+    {
+      "batch_id": "ocr-batch-005-pilot10",
+      "started_at_utc": "2026-12-15T20:15:08.212804+00:00",
+      "ended_at_utc": "2026-12-15T20:17:19.669302+00:00",
+      "method": "Zehner-Pilot: sequentielle v2-WebP-Einzelprüfungen, unabhängige zweite WebP-Bild-QC für alle zehn Anker, mechanische Grenz-/Hash-/Schema-Auditierung und redaktionelle Provenienzkorrektur. Keine Originalquelle authentifiziert.",
+      "selection_rule": "Zehn neue geeignete OCR-Anker auf unterschiedlichen Bildseiten; ältere individuelle Entscheidungen und lokale Entwürfe schon bei Indexierung anhand exakter IDs ausgeschlossen.",
+      "parallel_parts": 1,
+      "candidates_inspected": 10,
+      "evidence_promoted": 6,
+      "citation_only": 0,
+      "needs_adjudication": 4,
+      "rejected": 0,
+      "primary_sources_checked": 0,
+      "review_seconds_sum_across_parts": 131.456375,
+      "part_seconds": [
+        131.456375
+      ],
+      "parallel_review_wall_interval_seconds": 131.456498,
+      "independent_qc_items": 10,
+      "coordinator_corrections": 1,
+      "ocr_only_warnings_acknowledged": 5,
+      "decisions": [
+        {
+          "candidate_id": "page-304-ref-207-02",
+          "viewer_page": 304,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 14.320428,
+          "reason": "Mehrere eigenständig gedruckte Auszüge der bayerischen Remigrationsresolution auf S. 304–305 sind durch anwaltliche Einordnung getrennt. Einzelne Stellen und ihre jeweiligen Grenzen müssen separat zugeordnet werden."
+        },
+        {
+          "candidate_id": "page-307-ref-366-01",
+          "viewer_page": 307,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 10.821641,
+          "reason": "Der Seitenwechsel von S. 306 zu S. 307 führt anwaltliche Prosa fort, keinen durchgehenden Quellen-Zitatblock. Getrennte zugeschriebene Formulierungen des Positionspapiers und ein nachfolgender anderer Beleg erfordern gesonderte Zuordnung."
+        },
+        {
+          "candidate_id": "page-308-ref-62-02",
+          "viewer_page": 308,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 8.110255,
+          "reason": "Das Interview auf S. 308 enthält getrennte Antworten und eine eigenständige Interviewerfrage. Die anschließende Rede gehört zu einem anderen Beleg. Sprecherturns und Quellenstellen müssen getrennt modelliert werden."
+        },
+        {
+          "candidate_id": "page-309-ref-399-01",
+          "viewer_page": 309,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.393109,
+          "reason": "Der geschlossene eingerückte Berndt-Redebeitrag unter (3) steht vollständig auf S. 309 und endet direkt vor Beleg 399. Der vorherige Absatz ist Schriftsatzkommentar; der nachfolgende Parlamentsbeitrag unter (4) ist eine andere Quelle. 21.04.2026 ist Veröffentlichungsdatum des YouTube-Videos, kein nachgewiesenes Demonstrationsdatum."
+        },
+        {
+          "candidate_id": "page-312-ref-82-01",
+          "viewer_page": 312,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.585832,
+          "reason": "Der eingerückte Kotré-Videowortlaut unter (4) ist ein einzelner geschlossener Block auf S. 312 vor Beleg 82. Die davor/danach gedruckten Plenarreden und die anwaltliche Anmoderation sind nicht Teil des Videobeitrags. Das Video wurde laut Beleg am 10.08.2025 veröffentlicht, sein Aufnahmedatum bleibt offen."
+        },
+        {
+          "candidate_id": "page-313-ref-215-01",
+          "viewer_page": 313,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.253612,
+          "reason": "S. 312 endet lediglich mit der anwaltlichen Einleitung: Kotré bekundete im Tweet vom 01.02.2026 ihre Position; dort steht kein Wort des hier erfassten Zitatblocks und keine Belegzeile 215. S. 313 beginnt mit weiterer anwaltlicher Einleitung; erst danach steht vollständig das Kotré-Zitat von „Es hält sich hartnäckig das Gerücht“ bis „Entweder man unterstützt unsere Politik oder eben nicht.“; entry.quote stimmt. Daraufhin benennt der Schriftsatz Braga ausdrücklich als Retweeter, Belegkonvolut 27.11.2026 Nr. 215 nennt Bragas Retweet eines Tweets vom 01.02.2026, Abruf 03.02.2026. Kotré bleibt zugeschriebene Autorin, Braga Verbreiter, nicht Sprecher. page_refs [312,313] widerspricht jedoch der Regel für Zitat- und Belegseiten: nur 313."
+        },
+        {
+          "candidate_id": "page-314-ref-403-02",
+          "viewer_page": 314,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 17.417449,
+          "reason": "Der zusammenhängende AfD-Bremen-Tweet unter (4) auf S. 314 endet vor Beleg 403. Die vorherige Grafik/Beleg 96 und die nachfolgende AfD-Hamburg-Reihe sind andere Beiträge. Die gedruckte interne Auslassung bleibt erhalten."
+        },
+        {
+          "candidate_id": "page-315-ref-74-01",
+          "viewer_page": 315,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 18.832027,
+          "reason": "Beleg 74 oben S. 315 schließt den AfD-Hamburg-Facebook-Text ab, dessen Öffnung und erster Teil unten S. 314 stehen. S. 314 enthält zuvor den separaten Beleg 73, und S. 315 folgt anschließend der Instagram-Beitrag Beleg 94. Beide dürfen nicht in diesen Text geraten."
+        },
+        {
+          "candidate_id": "page-316-ref-392-01",
+          "viewer_page": 316,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 9.394792,
+          "reason": "Auf S. 315 stehen ein zugeschriebenes Tweet-Zitat und eine separat gedruckte Grafikaufschrift; die Belegzeile folgt erst auf S. 316. Tweet-Sprecher und Grafikherausgeber sind vor einer Freigabe als getrennte Fundstellen zuzuordnen."
+        },
+        {
+          "candidate_id": "page-318-ref-57-02",
+          "viewer_page": 318,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.32723,
+          "reason": "Andersons eingerückter Redebeitrag unter (1) steht auf S. 318 geschlossen vor Beleg 57. Vorher steht eine Lamely-Quelle (Beleg 70), danach allein anwaltliche Deutung. 03.05.2024 ist das im Beleg benannte Rededatum, 09.05.2024 die Veröffentlichung auf YouTube."
+        }
+      ],
+      "caveat": "Vier Anker bleiben wegen mehrerer getrennter Quellenzitate oder Sprechergrenzen offen; sie sind keine freigegebenen Aussagen. Zeitangabe zählt nur die Erstprüfung, nicht QC/Koordination/Build. Keine Seite vollständig geprüft."
     }
   ]
 }

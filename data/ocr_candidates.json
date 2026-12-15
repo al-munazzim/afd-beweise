@@ -1737,6 +1737,104 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 220: Rupp, Ruben: Retweet eines Tweets von Enxhi Seli-Zacharias vom 22.01.2025, abgerufen am 24.03.2026 …",
       "status": "image_reviewed",
       "batch_id": "ocr-pilot-003"
+    },
+    {
+      "id": "page-304-ref-207-02",
+      "viewer_page": 304,
+      "beleg_number": "207",
+      "image_sha256": "c9be0adaf2c13625f03a6257869caf9d211e0af8f146d6718642babc51d0d1fe",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 207; AfD Bayern: „Bayerische Resolu- …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-batch-005-pilot10",
+      "reviewed_on": "2026-12-15",
+      "review_note": "Mehrere eigenständig gedruckte Auszüge der bayerischen Remigrationsresolution auf S. 304–305 sind durch anwaltliche Einordnung getrennt. Einzelne Stellen und ihre jeweiligen Grenzen müssen separat zugeordnet werden. Unabhängige Bild-QC bestätigt die offene Trennung."
+    },
+    {
+      "id": "page-307-ref-366-01",
+      "viewer_page": 307,
+      "beleg_number": "366",
+      "image_sha256": "dadb691a5a415a030ebe19824e6c941c2cad863576aa1562c0fcf71078be66f1",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 366: AfD-Fraktion im Bayerischen …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-batch-005-pilot10",
+      "reviewed_on": "2026-12-15",
+      "review_note": "Der Seitenwechsel von S. 306 zu S. 307 führt anwaltliche Prosa fort, keinen durchgehenden Quellen-Zitatblock. Getrennte zugeschriebene Formulierungen des Positionspapiers und ein nachfolgender anderer Beleg erfordern gesonderte Zuordnung. Unabhängige Bild-QC bestätigt die offene Trennung."
+    },
+    {
+      "id": "page-308-ref-62-02",
+      "viewer_page": 308,
+      "beleg_number": "62",
+      "image_sha256": "b373ffab0fb4346efbc0fed65d1d42ae999520c4ff2fc576b1ba9509690a275d",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 62: „Interview mit Dr. Hans-Chris- toph Berndt“, in: Aufgewacht, Ausgabe Januar/Februar 2025, S. 16 ff.",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-batch-005-pilot10",
+      "reviewed_on": "2026-12-15",
+      "review_note": "Das Interview auf S. 308 enthält getrennte Antworten und eine eigenständige Interviewerfrage. Die anschließende Rede gehört zu einem anderen Beleg. Sprecherturns und Quellenstellen müssen getrennt modelliert werden. Unabhängige Bild-QC bestätigt die offene Trennung."
+    },
+    {
+      "id": "page-309-ref-399-01",
+      "viewer_page": 309,
+      "beleg_number": "399",
+      "image_sha256": "25d8b6f61188216ab0680f08c6d02a4275b8b2bc5ffcdc2b9d65ca85f153a843",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 399: Berndt, Hans-Christoph: Aus- sagen bei einer Demonstration; veröffentlicht in: www.youtube.com, Kanal: „Björn Banane“ am 21.04.2026, abgerufen am 23.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
+    },
+    {
+      "id": "page-312-ref-82-01",
+      "viewer_page": 312,
+      "beleg_number": "82",
+      "image_sha256": "4309c90d229265589ab9323ac9a4b4af71731057856b7a283ca003d28956432d",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 82: Kotré, Lena: Video, veröffent- licht in: www.youtube.com am 10.08.2025, Kanal: „Lena Kotre“, abgerufen am 18.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
+    },
+    {
+      "id": "page-313-ref-215-01",
+      "viewer_page": 313,
+      "beleg_number": "215",
+      "image_sha256": "dad08b05b4bc5a3bdf37a48c1faedaf29aa3392ede1c1d38431c30f32e7cb32b",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 215: Braga, Torben: Retweet eines Tweets vom 01.02.2026, abgerufen am 03.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
+    },
+    {
+      "id": "page-314-ref-403-02",
+      "viewer_page": 314,
+      "beleg_number": "403",
+      "image_sha256": "a377259a7c344f777de74af88cabd9aadd6dbeecc15fdb0818fdb85320a81b19",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 403: AfD Bremen: Tweet vom 04.05.2026, abgerufen am 06.05.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
+    },
+    {
+      "id": "page-315-ref-74-01",
+      "viewer_page": 315,
+      "beleg_number": "74",
+      "image_sha256": "033ab0212538e29b2ae6046235abd051cf04a410682b773775b545e0ff82db87",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 74: AfD Hamburg: Facebook-Ein- trag vom 27.06.2025, abgerufen am 13.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
+    },
+    {
+      "id": "page-316-ref-392-01",
+      "viewer_page": 316,
+      "beleg_number": "392",
+      "image_sha256": "cff6f409e75919bd8c9db42a26b0be900414442ad64b0bd3500297aeed1a29a5",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 392: AfD-Fraktion Hamburg: Tweet vom 04.04.2026, abgerufen am 10.04.2026 …",
+      "status": "needs_adjudication",
+      "batch_id": "ocr-batch-005-pilot10",
+      "reviewed_on": "2026-12-15",
+      "review_note": "Auf S. 315 stehen ein zugeschriebenes Tweet-Zitat und eine separat gedruckte Grafikaufschrift; die Belegzeile folgt erst auf S. 316. Tweet-Sprecher und Grafikherausgeber sind vor einer Freigabe als getrennte Fundstellen zuzuordnen. Unabhängige Bild-QC bestätigt die offene Trennung."
+    },
+    {
+      "id": "page-318-ref-57-02",
+      "viewer_page": 318,
+      "beleg_number": "57",
+      "image_sha256": "c39b4259d908900388ab5a683a2b59abd35a7617c01e8aa3cd5c15495444d54a",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 57: Anderson, Christine: Rede vom 03.05.2024 in Neu-Anspach; veröffentlicht in: www.youtube.com am 09.05.2024, Kanal „Abendland Deutschland“, abgerufen am 22.07.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
     }
   ]
 }

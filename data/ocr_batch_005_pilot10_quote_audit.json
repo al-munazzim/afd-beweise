@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "batch_id": "ocr-batch-005-pilot10",
+  "scope": "Zehn ausgewählte OCR-Verweisanker einzeln und unabhängig am WebP geprüft; sechs Zitatblöcke veröffentlicht, vier offene Mehrblock-/Sprecherfälle ohne freigegebenes Zitat. Originalquellen nicht geprüft.",
+  "entries": [
+    {
+      "candidate_id": "page-304-ref-207-02",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "page_refs": [
+        304
+      ],
+      "image_sha256": {
+        "304": "c9be0adaf2c13625f03a6257869caf9d211e0af8f146d6718642babc51d0d1fe"
+      },
+      "qc": "pass",
+      "reason": "Mehrere eigenständig gedruckte Auszüge der bayerischen Remigrationsresolution auf S. 304–305 sind durch anwaltliche Einordnung getrennt. Einzelne Stellen und ihre jeweiligen Grenzen müssen separat zugeordnet werden."
+    },
+    {
+      "candidate_id": "page-307-ref-366-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "page_refs": [
+        307
+      ],
+      "image_sha256": {
+        "307": "dadb691a5a415a030ebe19824e6c941c2cad863576aa1562c0fcf71078be66f1"
+      },
+      "qc": "pass",
+      "reason": "Der Seitenwechsel von S. 306 zu S. 307 führt anwaltliche Prosa fort, keinen durchgehenden Quellen-Zitatblock. Getrennte zugeschriebene Formulierungen des Positionspapiers und ein nachfolgender anderer Beleg erfordern gesonderte Zuordnung."
+    },
+    {
+      "candidate_id": "page-308-ref-62-02",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "page_refs": [
+        308
+      ],
+      "image_sha256": {
+        "308": "b373ffab0fb4346efbc0fed65d1d42ae999520c4ff2fc576b1ba9509690a275d"
+      },
+      "qc": "pass",
+      "reason": "Das Interview auf S. 308 enthält getrennte Antworten und eine eigenständige Interviewerfrage. Die anschließende Rede gehört zu einem anderen Beleg. Sprecherturns und Quellenstellen müssen getrennt modelliert werden."
+    },
+    {
+      "candidate_id": "page-309-ref-399-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p309-b399",
+      "quote_pages": [
+        309
+      ],
+      "page_refs": [
+        309
+      ],
+      "quote_sha256": "ebf54352e8a950c2c2c6a8bb8d99abd8ce56465a2d4163c8414eb49857833b46",
+      "image_sha256": {
+        "309": "25d8b6f61188216ab0680f08c6d02a4275b8b2bc5ffcdc2b9d65ca85f153a843"
+      },
+      "qc": "pass",
+      "coordinator_correction": null
+    },
+    {
+      "candidate_id": "page-312-ref-82-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p312-b82",
+      "quote_pages": [
+        312
+      ],
+      "page_refs": [
+        312
+      ],
+      "quote_sha256": "ec1db265a937ae8815ed03c88007cddcf7bc23b61ee297602aa548537d5ece14",
+      "image_sha256": {
+        "312": "4309c90d229265589ab9323ac9a4b4af71731057856b7a283ca003d28956432d"
+      },
+      "qc": "pass",
+      "coordinator_correction": null
+    },
+    {
+      "candidate_id": "page-313-ref-215-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p313-b215",
+      "quote_pages": [
+        313
+      ],
+      "page_refs": [
+        313
+      ],
+      "quote_sha256": "da7d0480875a275f696cec9864d67f34f2b5e6741c8c9d698d0c5f1ad881c27b",
+      "image_sha256": {
+        "313": "dad08b05b4bc5a3bdf37a48c1faedaf29aa3392ede1c1d38431c30f32e7cb32b"
+      },
+      "qc": "adjust",
+      "coordinator_correction": "page_refs_and_retweet_date"
+    },
+    {
+      "candidate_id": "page-314-ref-403-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p314-b403",
+      "quote_pages": [
+        314
+      ],
+      "page_refs": [
+        314
+      ],
+      "quote_sha256": "d1b10a6dacad333caad651c798d36822f6b3276f568aab1f7496d288fcc6be7c",
+      "image_sha256": {
+        "314": "a377259a7c344f777de74af88cabd9aadd6dbeecc15fdb0818fdb85320a81b19"
+      },
+      "qc": "pass",
+      "coordinator_correction": null
+    },
+    {
+      "candidate_id": "page-315-ref-74-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p315-b74",
+      "quote_pages": [
+        314,
+        315
+      ],
+      "page_refs": [
+        314,
+        315
+      ],
+      "quote_sha256": "d2d1cce3e9d2d5441d2e43728c79a7d24df55b7c3ad0572cc2785a942b9aec81",
+      "image_sha256": {
+        "314": "a377259a7c344f777de74af88cabd9aadd6dbeecc15fdb0818fdb85320a81b19",
+        "315": "033ab0212538e29b2ae6046235abd051cf04a410682b773775b545e0ff82db87"
+      },
+      "qc": "pass",
+      "coordinator_correction": null
+    },
+    {
+      "candidate_id": "page-316-ref-392-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "page_refs": [
+        316
+      ],
+      "image_sha256": {
+        "316": "cff6f409e75919bd8c9db42a26b0be900414442ad64b0bd3500297aeed1a29a5"
+      },
+      "qc": "pass",
+      "reason": "Auf S. 315 stehen ein zugeschriebenes Tweet-Zitat und eine separat gedruckte Grafikaufschrift; die Belegzeile folgt erst auf S. 316. Tweet-Sprecher und Grafikherausgeber sind vor einer Freigabe als getrennte Fundstellen zuzuordnen."
+    },
+    {
+      "candidate_id": "page-318-ref-57-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p318-b57",
+      "quote_pages": [
+        318
+      ],
+      "page_refs": [
+        318
+      ],
+      "quote_sha256": "6da514a0b85a8ade698fef890069c7ef800b2aea113c4d950f0a49f8c6b5f743",
+      "image_sha256": {
+        "318": "c39b4259d908900388ab5a683a2b59abd35a7617c01e8aa3cd5c15495444d54a"
+      },
+      "qc": "pass",
+      "coordinator_correction": null
+    }
+  ]
+}

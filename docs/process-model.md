@@ -79,14 +79,15 @@ stateDiagram-v2
 | --- | --- | --- |
 | `data/pages.json` | Ja | 682 Viewer-URLs und Hashes, **keine** Bilder. |
 | `data/ocr_inventory.json` | Ja | Hash und OCR-Ankerzahl für jede der 682 Seiten; keine Vollprüfung. |
-| `data/ocr_candidates.json` | Ja | 180 ausgewählte OCR-Verweise: 111 `image_reviewed`, 38 `citation_checked`, 20 `needs_adjudication`, zehn `ocr_unverified`, einer `rejected`. |
-| `data/evidence.json`, `data/evidence.schema.json` | Ja | 148 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema; 23 separate Phrasen/Blöcke zum selben Beleg zusätzlich erfasst. |
+| `data/ocr_candidates.json` | Ja | 190 ausgewählte OCR-Verweise: 117 `image_reviewed`, 38 `citation_checked`, 24 `needs_adjudication`, zehn `ocr_unverified`, einer `rejected`. |
+| `data/evidence.json`, `data/evidence.schema.json` | Ja | 154 bildgeprüfte, strukturierte Fundstellen und deren JSON-Schema; 23 separate Phrasen/Blöcke zum selben Beleg zusätzlich erfasst. |
 | `data/page_break_audit.json` | Ja | 38 ursprünglich mehrseitig referenzierte Fundstellen: fünf anfangs vollständige Blöcke, ein früher ergänzter (Beleg 108), 31 jetzt vollständig wiederhergestellt und ein fälschlich als Auszug gekennzeichneter, tatsächlich vollständiger Sprecherturn. Zitatseiten und Hashes für die 32 erneuten Prüfungen. |
 | `data/quote_completeness_sample.json` | Ja | Zwölf deterministisch ausgewählte einseitige Einträge am Bild mit Nachbarseiten geprüft: sechs ergänzt, vier bestätigt, bei zwei Belegen getrennte Phrasen als eigene Fundstellen publiziert. |
 | `data/full_index_quote_audit.json` | Ja | Die 75 übrigen bisher veröffentlichten Fundstellen individuell und unabhängig bildgeprüft: 47 verkürzte Blöcke und ein fehlender Punkt korrigiert, 21 weitere separate Phrasen veröffentlicht. Zwölf andere Kurzphrasen/Abschnitte nicht als neue Akteursbehauptung indexiert; keine Vollprüfung aller OCR-Verweise. |
+| `data/ocr_batch_005_pilot10_quote_audit.json` | Ja | Kleiner v2-Pilot mit zehn neu ausgewählten OCR-Ankern: sechs Quote-Fundstellen freigegeben, vier getrennte Mehrblock-/Sprecherfälle offen; Bildseiten, Beleggrenzen und Quote-Hashes dokumentiert. |
 | `data/page_reviews.json` | Ja | Explizite Vollseitenfreigaben; momentan leere Liste. |
 | `data/afd.sqlite` | Ja | Aus diesen Eingaben gebauter vollständiger öffentlicher DB-Download. |
-| `data/process_runs.json` | Ja | Messung der automatischen Auswahl sowie der zehn, zweimal 30 und einmal 100 individuellen Bildprüfungen samt IDs/Entscheidungen; keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |
+| `data/process_runs.json` | Ja | Messung der automatischen Auswahl sowie der ersten zehn, zweimal 30, einmal 100 und des v2-Zehner-Pilots samt individuellen Bildentscheidungen; keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |
 | `scripts/`, `prompts/`, `docs/`, `index.html`, `site.js`, `vendor/sql.js/` | Ja | Verfahren, Auftrag, Dokumentation und Website; die verwendete WASM-Bibliothek ist mit Lizenz eingecheckt. |
 | `local/candidates.jsonl`, `local/reviews/`; Bilder/OCR z. B. unter `~/downloads/afd-gutachten-2026/pages/` und `~/downloads/afd-gutachten-2026/ocr/` | **Nein**, gitignoriert oder außerhalb des Repos | Alle erkannten Anker, Arbeitslisten/Prüfentwürfe, Seitenbilder und vollständiges OCR. Das Makefile nutzt standardmäßig `WORK=local`; ein anderer Download-/OCR-Ordner ist über `WORK=...` wählbar. |
 | Lokale bildbasierte PDF-Rekonstruktion (hier unter `~/downloads/afd-gutachten-2026/`), Viewer-Bundle, Tesseract-Sprachmodelle, `.venv/` | **Nein** | Lokale Hilfsartefakte/Abhängigkeiten, nicht die veröffentlichte Quelle. |

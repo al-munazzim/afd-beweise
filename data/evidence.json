@@ -7320,7 +7320,6 @@
       "reviewer": "Vollständigkeitsprüfung und unabhängige WebP-Bild-QC, 15.12.2026",
       "notes": "Separat gedruckte wörtliche Phrase beziehungsweise eigenständiger Block; Bildseitenprüfung und unabhängige Bild-QC zum Basiseintrag afd-bayern-landtagswahlprogramm-2023-heimat. Nicht mit anderen Zitaten zu einem Wortlaut verbunden."
     },
-
     {
       "id": "filing-p149-b126-separate-01",
       "page_refs": [
@@ -7802,6 +7801,301 @@
       "verification_status": "reviewed",
       "reviewer": "Vollständigkeitsprüfung und unabhängige WebP-Bild-QC, 15.12.2026",
       "notes": "Separat gedruckte wörtliche Phrase beziehungsweise eigenständiger Block; Bildseitenprüfung und unabhängige Bild-QC zum Basiseintrag filing-p266-b130. Nicht mit anderen Zitaten zu einem Wortlaut verbunden. Bildaufschrift, nicht als Teucherts gesprochener Wortlaut zugeschrieben."
+    },
+    {
+      "id": "filing-p309-b399",
+      "page_refs": [
+        309
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "399",
+          "viewer_page": 309
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p309-b399",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Berndts Aussagen bei einer Demonstration (beschreibender Titel)",
+          "identifier": "Kanal: Björn Banane",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-21",
+          "accessed_on": "2026-04-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und als ich jung war und auch als ich älter war, da kannten wir das überhaupt nicht. Wer kannte von uns überhaupt den Begriff Gruppenvergewaltigung in den 70er, 80er oder 90er Jahren? Das gehört nicht zu uns und das gehört nicht zu unserer Kultur. Das ist das Ergebnis der Grenzöffnung und der Massenmigration seit 2015. Dieses Unheil ist importiertes Unheil. [...] Es sind Menschen, die Täter sind. Und diese Menschen sind zum großen Teil nach Deutschland gekommen seit 2015. Dass die jungen Leute, die hier sind, die jungen Mädchen, die dort in Fürstenwalde im Park spazieren gegangen sind, auch hier ihre Heimat haben. Und dass die ihnen nicht von Zuwanderern weggenommen wird, die sich hier nicht wie Schutzbefohlene, sondern wie Herren aufführen und uns unterdrücken wollen. Das nehmen wir nicht hin. Wir haben nur eine Heimat.",
+      "claim_in_filing": "Der Schriftsatz deutet Berndts Aussagen über Gruppenvergewaltigung und Migration als pauschale Ablehnung und Angsterzeugung gegenüber Migranten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-15",
+      "notes": "Vollständiger zusammenhängender im Schriftsatz gedruckter Ausschnitt einschließlich interner Auslassung; Video nicht unabhängig geprüft. Demonstrationsdatum unbekannt."
+    },
+    {
+      "id": "filing-p312-b82",
+      "page_refs": [
+        312
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "82",
+          "viewer_page": 312
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p312-b82",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "lena-kotre",
+          "title": "Kotré-Video zur Remigrationskonferenz (beschreibender Titel)",
+          "identifier": "Kanal: Lena Kotre",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-10",
+          "accessed_on": "2025-08-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn man sich die norwegische Statistik genau anschaut, sieht man die üblichen Verdächtigen wie bei uns. Es sind immer die gleichen Einwanderergruppen, immer die gleichen Völker, die hier in Europa ihre eigene Heimat replizieren. Diese Leute zu integrieren bedeutet einen enormen Verlust an Sicherheit, Geld, öffentlichem Vertrauen, Bildungsniveau, positivem Stadtbild oder einfach nur zivilisatorischem Standard, der uns Europäer global an die Spitze aller Kulturen gesetzt hat",
+      "claim_in_filing": "Der Schriftsatz bezeichnet Kotré-Aussagen über Einwanderer und Kultur als pauschal verunglimpfend.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-15",
+      "notes": "Bildgeprüfter Videoblock auf S. 312; schließendes Anführungszeichen vor Beleg, gedrucktes Satzzeichen danach außerhalb des Zitats. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p313-b215",
+      "page_refs": [
+        313
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "215",
+          "viewer_page": 313
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "attributed_author"
+        },
+        {
+          "id": "torben-braga",
+          "kind": "person",
+          "name": "Torben Braga",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p313-b215",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "torben-braga",
+          "title": "Bragas Retweet eines Kotré-Tweets (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-02-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es hält sich hartnäckig das Gerücht, bestimmte migrantische Gruppen, insbesondere Türken und Muslime, würden verlässlich AfD wählen und man müsse sich stärker an sie anpassen, anstatt zu erwarten, dass sich unsere Gäste uns anpassen. Zuletzt phantasierte der AfD-Bundestagsabgeordnete @KrahMax sogar von einem Vielvölkerstaat auf deutschem Boden. Für die AfD gibt es keinen Anpassungsdruck. Die AfD ist eine Partei für deutsche Interessen und für das christlich geprägte Abendland. Denn Deutschland ist das Land der Deutschen, nicht eins der Migranten oder Muslime. Wir vertreten Positionen, die bewusst nicht auf die Interessen islamischer oder migrantischer Milieus zugeschnitten sind, weil staatliche Politik sich am eigenen Volk orientieren muss und nicht an importierten Parallelgesellschaften. Migranten, die unsere Politik aus Überzeugung unterstützen, gibt es und sie sind als Wähler selbstverständlich willkommen. Konzepte, die darauf abzielen, die AfD programmatisch zu verbiegen, um bestimmte Gruppen gezielt zu gewinnen, lehne ich jedoch klar ab. Entweder man unterstützt unsere Politik oder eben nicht.",
+      "claim_in_filing": "Der Schriftsatz führt einen Kotré zugeschriebenen, von Braga retweeteten Beitrag über Anpassung, Migration und AfD-Wähler an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-15",
+      "notes": "Vollständiger Kotré-Tweet und Beleg 215 allein auf Bildseite 313; Seite 312 liefert nur den vorhergehenden anwaltlichen Kontext der Urheberzuweisung. Kotré als zugeschriebene Autorin, Braga ausschließlich als Retweeter/Verbreiter; Originalpost und Retweet nicht unabhängig geprüft. Nicht mit Kotré-Video Beleg 82 vereinigen. Das Datum 01.02.2026 bezeichnet laut Beleg den ursprünglichen Tweet; ein gesondertes Retweet-Datum ist nicht ausgewiesen."
+    },
+    {
+      "id": "filing-p314-b403",
+      "page_refs": [
+        314
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "403",
+          "viewer_page": 314
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bremen",
+          "kind": "organization",
+          "name": "AfD Bremen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p314-b403",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-bremen",
+          "title": "AfD-Bremen-Tweet zu Bremen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-04",
+          "accessed_on": "2026-05-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-05-04",
+      "occurred_end": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Müssen auch IHRE Finger bald ‚Multikulti‘ erfahren? Das übliche Spiel: Messer-Fachkräfte aus Nordafrika haben in Bremen mal wieder zugestochen – die Soko ‚Junge Räuber‘ ermittelt mal wieder. [...] Nur mit der AfD wird Bremen zum Remigrationszentrum für ausländische Kriminelle, die unsere Heimat und unseren Rechtsstaat verachten! ‚Junge Räuber‘ aus Nordafrika brauchen keine Sozialarbeiter und eine Unterbringung in der Forensik, sondern ein One-Way-Ticket in die Heimat!",
+      "claim_in_filing": "Der Schriftsatz führt einen AfD-Bremen-Tweet über Messerkriminalität und Remigration an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-15",
+      "notes": "Gedruckter Block einschließlich Auslassung, Beleg und Grenzen auf S. 314 geprüft; Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p315-b74",
+      "page_refs": [
+        314,
+        315
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "74",
+          "viewer_page": 315
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hamburg",
+          "kind": "organization",
+          "name": "AfD Hamburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p315-b74",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-hamburg",
+          "title": "AfD-Hamburg-Facebook-Eintrag zu Messerkriminalität (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-27",
+          "accessed_on": "2026-02-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-27",
+      "occurred_end": "2025-06-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wieder eine Messerstecherei in Hamburg. Wieder mit tödlichem Ausgang. Wieder mit migrantischem Hintergrund. Wieder dort, wo wir gestern noch mit unseren Familien saßen und Spaß hatten. Ein Mann musste sterben, weil er angeblich die Familienehre eines anderen verletzt hat. Wir können es nicht mehr hören. Wir haben die Nase voll. Es reicht. Hamburg ist auf dem Weg zu einem Failed-State. Zu einem Shithole voller Gewalt. Die Menschen haben genug von einer verantwortungslosen Migrationspolitik, die uns alle gefährdet. Wir wollen diese Barbarei nicht mehr. Und wir wollen auch nicht mehr den fortwährenden Import von Menschen, die gewaltorientierte Kulturen mitbringen",
+      "claim_in_filing": "Der Schriftsatz führt den Facebook-Beitrag als Beispiel für die Verknüpfung von Einwanderung und Gewalt durch AfD Hamburg an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-15",
+      "notes": "Zitat über S. 314–315 verfolgt; die Belegseite enthält das Ende, die vorherige Bildseite den Anfang. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p318-b57",
+      "page_refs": [
+        318
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "57",
+          "viewer_page": 318
+        }
+      ],
+      "actors": [
+        {
+          "id": "christine-anderson",
+          "kind": "person",
+          "name": "Christine Anderson",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p318-b57",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Rede in Neu-Anspach am 03.05.2024 (beschreibender Titel)",
+          "identifier": "Kanal: Abendland Deutschland",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-09",
+          "accessed_on": "2025-07-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-05-03",
+      "occurred_end": "2024-05-03",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Denn mit dem Massenimport von Millionen junger, wehrfähiger Männer etablieren wir stattdessen die brutale Gewalt und die gelebte Geschlechterapartheit aus jenen rückständigen und archaischen Gesellschaften, aus denen das wertvolle Gold geflohen ist. [...] Tägliche Messerattacken, brutale Gruppenvergewaltigungen, mittlerweile offene Forderungen nach einem Kalifat?",
+      "claim_in_filing": "Der Schriftsatz wertet Andersons Rede als pauschale Darstellung männlicher Migranten als gewalttätig sowie als abwertende Bezeichnung von Menschen als Import.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-15",
+      "notes": "Vollständiger im Schriftsatz gedruckter Redenausschnitt einschließlich Auslassung; Originalvideo nicht unabhängig geprüft. Datumstypen getrennt erfasst."
     }
   ]
 }
