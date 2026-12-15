@@ -30,7 +30,19 @@ def citation_excerpt(row):
     return snippet if len(snippet) >= 20 else None
 
 
-def select(candidates, published, existing, inventory, count, batch_id):
+def reviewed_ids(reviews):
+    """Exclude exact anchors with earlier local decisions or review drafts."""
+    if not reviews.is_dir():
+        raise ValueError(f'Local reviews directory not found: {reviews}')
+    excluded = set()
+    for path in reviews.glob('*.decisions.json'):
+        excluded.update(row['candidate_id'] for row in json.loads(path.read_text())['entries'])
+    for path in reviews.glob('batch-*.review.json'):
+        excluded.update(row['candidate_id'] for row in json.loads(path.read_text()))
+    return excluded
+
+
+def select(candidates, published, existing, inventory, count, batch_id, excluded_ids=()):
     if count < 1:
         raise ValueError('count must be positive')
     pages = {p['page']: p for p in inventory['pages']}
@@ -41,7 +53,7 @@ def select(candidates, published, existing, inventory, count, batch_id):
     available = []
     for row in candidates:
         page = row['viewer_page']
-        if row['id'] in selected_ids or (page, row['cited_beleg_number']) in reviewed_refs:
+        if row['id'] in selected_ids or row['id'] in excluded_ids or (page, row['cited_beleg_number']) in reviewed_refs:
             continue
         if page not in pages or row['image_sha256'] != pages[page]['image_sha256']:
             raise ValueError(f'Candidate image identity mismatch on page {page}')
@@ -86,6 +98,8 @@ def main():
     ap.add_argument('--inventory', type=Path, default=Path('data/ocr_inventory.json'))
     ap.add_argument('--count', type=int, default=50)
     ap.add_argument('--batch-id', default='ocr-pilot-001')
+    ap.add_argument('--exclude-local-reviews', type=Path, default=None,
+                    help='Optional local/reviews directory: skip exact drafted/decided IDs while indexing')
     args = ap.parse_args()
     if not args.output.resolve().is_relative_to((Path.cwd() / 'data').resolve()):
         ap.error('Output must be a tracked data/ file so work cannot be forgotten')
@@ -101,12 +115,14 @@ def main():
         raise ValueError('Invalid existing candidate ledger')
     if any(r['batch_id'] == args.batch_id for r in existing['entries']):
         raise ValueError(f'Batch id {args.batch_id} already exists; choose an explicit new id for another batch')
-    selected, new = select(rows, published, existing, inventory, args.count, args.batch_id)
+    excluded = reviewed_ids(args.exclude_local_reviews) if args.exclude_local_reviews else set()
+    selected, new = select(rows, published, existing, inventory, args.count, args.batch_id, excluded)
     args.inventory.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + '\n')
     args.output.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + '\n')
     print(f'Indexed {len(new)} OCR-unverified anchors on {len({r["viewer_page"] for r in new})} pages; '
           f'{len(selected["entries"])} total in tracked ledger; '
-          f'inventory={sum(p["ocr_anchor_count"] for p in inventory["pages"])} anchors. '
+          f'inventory={sum(p["ocr_anchor_count"] for p in inventory["pages"])} anchors; '
+          f'excluded_local_review_ids={len(excluded)}. '
           f'No page images or primary sources checked.')
 
 

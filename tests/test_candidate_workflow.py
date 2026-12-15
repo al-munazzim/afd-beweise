@@ -1,8 +1,9 @@
 import json
 from pathlib import Path
+import tempfile
 import unittest
 
-from scripts.index_ocr_candidates import citation_excerpt, inventory_from_candidates, select
+from scripts.index_ocr_candidates import citation_excerpt, inventory_from_candidates, reviewed_ids, select
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = json.loads((ROOT / 'data/pages.json').read_text())
@@ -36,6 +37,23 @@ class CandidateWorkflowTests(unittest.TestCase):
         assert excerpt is not None
         self.assertTrue(excerpt.startswith('Beleg Nr. 42:'))
         self.assertNotIn('ungesichertes Zitat', excerpt)
+
+    def test_explicit_local_review_exclusion_skips_exact_ids_before_indexing(self):
+        rows = [
+            {'id': f'page-{page:03}-ref-{page}-01', 'viewer_page': page,
+             'cited_beleg_number': str(page), 'image_sha256': MANIFEST['pages'][page - 1]['sha256'],
+             'ocr_context': f'Beleg Nr. {page}: Beitrag vom 01.01.2026 und Quelle im Schriftsatz'}
+            for page in (100, 101, 102, 103)
+        ]
+        with tempfile.TemporaryDirectory() as temp:
+            reviews = Path(temp)
+            (reviews / 'old.decisions.json').write_text(json.dumps({'entries': [{'candidate_id': rows[0]['id']}]}) + '\n')
+            (reviews / 'batch-01.review.json').write_text(json.dumps([{'candidate_id': rows[1]['id']}]) + '\n')
+            excluded = reviewed_ids(reviews)
+            self.assertEqual(excluded, {rows[0]['id'], rows[1]['id']})
+            _, selected = select(rows, {'entries': []}, {'entries': []},
+                                 inventory_from_candidates(MANIFEST, rows), 2, 'new-batch', excluded)
+            self.assertEqual([x['id'] for x in selected], [rows[2]['id'], rows[3]['id']])
 
 
 if __name__ == '__main__':
