@@ -215,6 +215,7 @@
   function renderEntries() {
     const current = filters();
     if (!current) {
+      $('database-summary').textContent = 'Aktuelle Suche: ungültiger Zeitraum.';
       $('entries').replaceChildren();
       $('timeline').replaceChildren();
       $('timeline-description').textContent = 'Ungültiger Zeitraum.';
@@ -230,6 +231,7 @@
     const candidateTotal = candidateQuery
       ? query(`SELECT COUNT(*) AS n FROM ocr_candidates c WHERE ${activeCandidates} AND ${candidateQuery.sql}`, candidateQuery.args)[0].n : 0;
     const total = reviewedTotal + candidateTotal;
+    $('database-summary').textContent = `Aktuelle Suche: ${total.toLocaleString('de-DE')} Treffer = ${reviewedTotal.toLocaleString('de-DE')} Fundstellen + ${candidateTotal.toLocaleString('de-DE')} OCR-Hinweise ohne freigegebenes Zitat.`;
     if (entryOffset >= total) entryOffset = Math.max(0, Math.ceil(total / entryBatch) - 1) * entryBatch;
     renderTimeline(current, reviewedTotal, candidateTotal);
     const rows = reviewedTotal && entryOffset < reviewedTotal
@@ -342,28 +344,32 @@
     const checked = query('SELECT COUNT(*) AS n FROM evidence')[0].n;
     const candidateCounts = hasCandidates ? query("SELECT status, COUNT(*) AS n FROM ocr_candidates GROUP BY status") : [];
     const counts = Object.fromEntries(candidateCounts.map(row => [row.status, row.n]));
-    const ocr = (counts.ocr_unverified || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0);
-    $('database-summary').textContent = `${checked + ocr} Suchhinweise/Fundstellen: ${checked} am Seitenbild geprüfte Fundstellen, ${counts.ocr_unverified || 0} ungeprüfte OCR-Anker, ${counts.citation_checked || 0} nur am Bild bestätigte Belegzeilen, ${counts.needs_adjudication || 0} offene Zuordnungen.`;
+
+    const indexed = hasCandidates ? query('SELECT COUNT(*) AS n FROM ocr_candidates')[0].n : 0;
+    const decided = (counts.image_reviewed || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0) + (counts.rejected || 0);
+    const detected = hasProgress ? query('SELECT COALESCE(SUM(ocr_anchor_count),0) AS n FROM page_progress')[0].n : 0;
+    if (hasCandidates && indexed !== decided + (counts.ocr_unverified || 0)) throw Error('OCR-Statuszahlen widersprüchlich');
+    if (hasProgress && hasCandidates && detected < indexed) throw Error('OCR-Inventar widersprüchlich');
     setStat('stat-pages-total', totalPages);
     setStat('stat-evidence-total', checked);
     setStat('stat-pages-with-evidence', query('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages')[0].n);
     if (hasCandidates) {
-      const indexed = query('SELECT COUNT(*) AS n FROM ocr_candidates')[0].n;
       setStat('stat-anchors-indexed', indexed);
       setStat('stat-anchors-promoted', counts.image_reviewed || 0);
       setStat('stat-anchors-citation', counts.citation_checked || 0);
       setStat('stat-anchors-open', counts.needs_adjudication || 0);
       setStat('stat-anchors-rejected', counts.rejected || 0);
       setStat('stat-anchors-pending', counts.ocr_unverified || 0);
-      setStat('stat-anchors-reviewed', (counts.image_reviewed || 0) + (counts.citation_checked || 0) + (counts.needs_adjudication || 0) + (counts.rejected || 0));
+      setStat('stat-anchors-reviewed', decided);
       setStat('stat-pages-anchor-reviewed', query("SELECT COUNT(DISTINCT viewer_page) AS n FROM ocr_candidates WHERE status IN ('image_reviewed','citation_checked','needs_adjudication','rejected')")[0].n);
     }
     if (hasProgress) {
       const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
         COALESCE(SUM(ocr_anchor_count),0) AS anchors, COALESCE(SUM(indexed_ocr_count),0) AS indexed,
         COALESCE(SUM(image_checked_count),0) AS checked FROM page_progress`)[0];
-      $('coverage-status').textContent = `${totalPages} Dokumentseiten · ${progress.documented} mit Fortschrittsdaten · ${progress.fully} vollständig geprüft · ${progress.anchors} OCR-Anker · ${progress.indexed} indexierte OCR-Hinweise · ${progress.checked} Bezüge bildgeprüfter Fundstellen zu Seiten`;
+      $('coverage-status').textContent = `Seitenindex: ${totalPages} Dokumentseiten · ${progress.fully} vollständig geprüft. Ein einzelner Fundstellen- oder Ankerbezug schließt keine Seite ab.`;
       const pagesWithAnchors = query('SELECT COUNT(*) AS n FROM page_progress WHERE ocr_anchor_count > 0')[0].n;
+      if (progress.documented !== totalPages || progress.anchors !== detected || pagesWithAnchors > totalPages) throw Error('Seiteninventar widersprüchlich');
       setStat('stat-pages-with-anchors', pagesWithAnchors);
       setStat('stat-pages-without-anchors', totalPages - pagesWithAnchors);
       setStat('stat-pages-complete', query("SELECT COUNT(*) AS n FROM page_progress WHERE full_review_status='complete'")[0].n);
@@ -377,6 +383,7 @@
     renderEntries();
   }).catch(error => {
     console.error('SQLite load failed:', error);
+    $('database-summary').textContent = 'Zählungen und Suche derzeit nicht verfügbar.';
     $('status').textContent = 'Datenbank konnte nicht geladen werden. Bitte später erneut versuchen.';
     $('entry-status').textContent = 'Belegindex nicht verfügbar.';
   });
