@@ -29,7 +29,16 @@ class SiteTests(unittest.TestCase):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         js = (ROOT / 'site.js').read_text(encoding='utf-8')
         self.assertLess(html.index('<details id="work-stats"'), html.index('<label for="search">'))
-        self.assertIn('<summary>Statistik: Seiten und OCR-Anker</summary>', html)
+        self.assertIn('<details id="work-stats" class="work-stats" open>', html)
+        self.assertIn('Bestand und Bearbeitungsstand: drei getrennte Zählungen', html)
+        for heading in ('Fundstellen (Zitate)', 'OCR-Anker (Belegverweise)', 'Dokumentseiten'):
+            self.assertIn(heading, html)
+        self.assertEqual(html.count('<details class="stat-help">'), 3)
+        self.assertLess(html.index('id="work-stats"'), html.index('id="database-summary"'))
+        self.assertLess(html.index('id="to-year"'), html.index('id="database-summary"'))
+        self.assertIn('Aktuelle Suche: ${total.toLocaleString', js)
+        self.assertIn('OCR-Statuszahlen widersprüchlich', js)
+        self.assertIn('Seiteninventar widersprüchlich', js)
         for field in ('stat-pages-total', 'stat-pages-with-anchors', 'stat-pages-without-anchors',
                       'stat-pages-anchor-reviewed', 'stat-pages-with-evidence', 'stat-pages-complete',
                       'stat-anchors-total', 'stat-anchors-not-indexed', 'stat-anchors-indexed',
