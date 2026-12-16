@@ -2424,6 +2424,21 @@
       "audit_file": "data/ocr_batch_008_300_release_3_quote_audit.json",
       "method": "Five corrected topic-ID drafts independently second-QC-checked at filing WebP and separately editorially approved.",
       "caveat": "The filing images, not original social posts, were checked. Other held OCR anchors remain held."
+    },
+    {
+      "batch_id": "ocr-batch-009-250",
+      "reviewed_on": "2026-12-16",
+      "selected_anchor_count": 250,
+      "visually_decided_count": 250,
+      "mechanically_audited_ready_count": 117,
+      "independent_image_qc_count": 250,
+      "evidence_promoted": 86,
+      "citation_checked_count": 111,
+      "needs_adjudication_count": 53,
+      "primary_sources_independently_verified": 0,
+      "audit_file": "data/ocr_batch_009_250_quote_audit.json",
+      "method": "Independent WebP image QC and separate editorial gate; only 86 exact hash-bound approvals promoted.",
+      "caveat": "Original sources not independently verified. 53 open cases, including two approved drafts blocked by data-integrity collisions and two duplicate-page merge proposals, were not released."
     }
   ]
 }
