@@ -56,6 +56,7 @@
     #entries > li.candidate { border-top-color: #a87335; }
     #entries p { margin: .6rem 0; }
     #entries strong { font-family: Georgia, 'Times New Roman', serif; font-size: 1.2rem; font-weight: 600; }
+    #entries .report-link { display: block; margin-top: 1rem; padding-top: .5rem; border-top: 1px solid var(--line); font-weight: 650; }
     .badge { display: inline-block; font: 700 .71rem/1.35 ui-sans-serif, system-ui, sans-serif; letter-spacing: .035em; text-transform: uppercase; padding: .2rem .48rem; margin-bottom: .65rem; background: #e2eeea; color: #24554d; }
     .badge.unverified { background: #f7ebd8; color: #765023; }
     .result-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .85rem; margin: 1.5rem 0; }
@@ -78,6 +79,7 @@
       <h2 id="entries-title">Fundstellen und OCR-Suchhinweise</h2>
       <p id="database-summary" class="summary" role="status">Lade Datenbankumfang …</p>
       <p class="lede muted">Beide Prüfstände werden gemeinsam durchsucht, aber getrennt gekennzeichnet. Die Akteurs- und Zeitfacetten beruhen derzeit nur auf den bildgeprüften Einträgen: Namen oder Daten aus OCR-Belegzeilen sind keine bestätigten Zuordnungen. Ohne Filter werden alle Einträge gezeigt; per Freitext sind auch die OCR-Hinweise auffindbar. Ein geprüfter Auszug bedeutet keine vollständig geprüfte Dokumentseite.</p>
+      <p class="lede muted">Fehler gefunden? Jede Trefferkarte hat einen Link zur vorausgefüllten GitHub-Meldung (GitHub-Konto erforderlich). Eine Meldung ist noch keine bestätigte Korrektur; wir prüfen sie am Seitenbild, bevor sich der Index ändert.</p>
       <details id="work-stats" class="work-stats">
         <summary>Statistik: Seiten und OCR-Anker</summary>
         <div class="stats-grid">
@@ -145,6 +147,6 @@
   </main>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=8b813cebed46" defer></script>
+  <script src="site.js?v=5edefb128735" defer></script>
 </body>
 </html>

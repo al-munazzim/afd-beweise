@@ -1,0 +1,68 @@
+name: Fundstelle oder OCR-Anker korrigieren
+# Field IDs are URL query parameters from the public index; keep them stable.
+description: Fehler in Transkription, Zitatgrenze, Belegnummer oder Zuordnung melden.
+title: "[Fundstelle] Korrektur melden"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für die Meldung. Dies ist ein Hinweis zur Prüfung, **keine bestätigte Korrektur**. Bitte vor dem Absenden nach bestehenden Meldungen suchen. GitHub-Konto erforderlich; keine privaten Informationen oder ungekürzten Dokumentseiten hochladen.
+  - type: dropdown
+    id: fehlerart
+    attributes:
+      label: Fehlerart
+      options:
+        - Transkription / Wortlaut
+        - Verkürztes oder falsch abgegrenztes Zitat
+        - Falsche Belegnummer oder Dokumentseite
+        - Falsche Sprecher-, Akteurs- oder Quellenzuordnung
+        - Anderer Fehler
+    validations:
+      required: true
+  - type: input
+    id: fundstelle-id
+    attributes:
+      label: Fundstellen-ID (falls vorhanden)
+      description: Beim Aufruf aus einer geprüften Fundstelle automatisch eingesetzt; bitte nicht mit der Belegnummer verwechseln.
+    validations:
+      required: false
+  - type: input
+    id: anker-id
+    attributes:
+      label: OCR-Anker-ID (falls vorhanden)
+      description: Beim Aufruf aus einem noch nicht freigegebenen OCR-Hinweis automatisch eingesetzt.
+    validations:
+      required: false
+  - type: input
+    id: belegnummer
+    attributes:
+      label: Belegnummer laut Index
+    validations:
+      required: false
+  - type: input
+    id: viewer-seite
+    attributes:
+      label: Viewer-Seite
+      description: Die Viewer-Seitennummer kann von der gedruckten Seitenzahl abweichen.
+    validations:
+      required: false
+  - type: input
+    id: seitenbild
+    attributes:
+      label: Link zum Seitenbild
+      description: Nur der Link; Bilder werden nicht in dieses Repository hochgeladen.
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was ist falsch und wie müsste es lauten?
+      description: Bitte genaue Stelle und nachprüfbare Abweichung beschreiben. Bei Seitenwechsel beide Seiten nennen. Keine Behauptung über die Echtheit der Originalposts oder Videos aus dem Schriftsatzbild ableiten.
+      placeholder: "Im Bild steht …, im Index steht …; betroffen ist die Zeile …"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Maintainer: ID/Seite am WebP abgleichen, Zitatgrenzen und Provenienz unabhängig prüfen. Bis dahin den bestehenden Eintrag nicht automatisch überschreiben. Bestätigte Korrekturen in den JSON-Quellen vornehmen, SQLite neu bauen und Tests/Pages prüfen; andernfalls begründet schließen. Originalquellen bleiben separat zu verifizieren.

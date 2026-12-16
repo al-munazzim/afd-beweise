@@ -59,6 +59,24 @@ class SiteTests(unittest.TestCase):
         self.assertIn('c.beleg_number=?', js)
         self.assertIn('Belegnummer', html)
 
+    def test_issue_report_links_keep_evidence_and_ocr_ids_distinct(self):
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        form = (ROOT / '.github/ISSUE_TEMPLATE/fundstelle-korrigieren.yml').read_text(encoding='utf-8')
+        self.assertIn("template: 'fundstelle-korrigieren.yml'", js)
+        self.assertIn("'fundstelle-id': row.id", js)
+        self.assertIn("'anker-id': candidate.id", js)
+        self.assertIn("belegnummer: [...new Set(citations.map(c => c.beleg_number))]", js)
+        self.assertIn("'viewer-seite': candidate.viewer_page", js)
+        self.assertIn('sourceLink(reportPage)', js)
+        self.assertIn('sourceLink(page)', js)
+        self.assertIn('Fehler zu diesem Eintrag melden (GitHub)', js)
+        self.assertIn('GitHub-Konto erforderlich', html)
+        for field in ('fundstelle-id', 'anker-id', 'belegnummer', 'viewer-seite', 'seitenbild', 'fehlerart', 'problem'):
+            self.assertIn(f'id: {field}', form)
+        self.assertIn('required: true', form)
+        self.assertIn('labels: ["bug"]', form)
+
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         match = re.search(r'<script src="site\.js\?v=([a-f0-9]{12})" defer>', html)

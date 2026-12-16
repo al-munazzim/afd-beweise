@@ -12,6 +12,7 @@
   const entryBatch = 24;
   const activeCandidates = "c.status IN ('ocr_unverified','citation_checked','needs_adjudication')";
   const sourcePattern = /^https:\/\/can-puvg-dfssae-ddlrt\.lovable\.app\/__l5e\/assets-v1\/[a-f0-9-]+\/page-\d{3}\.webp$/;
+  const reportBase = 'https://github.com/al-munazzim/afd-beweise/issues/new';
 
   function query(sql, params = []) {
     const statement = db.prepare(sql);
@@ -30,6 +31,18 @@
     if (className) node.className = className;
     return node;
   };
+
+  function reportLink(fields) {
+    const params = new URLSearchParams({template: 'fundstelle-korrigieren.yml'});
+    for (const [key, value] of Object.entries(fields)) {
+      if (value !== null && value !== undefined && value !== '') params.set(key, String(value));
+    }
+    const a = element('a', 'Fehler zu diesem Eintrag melden (GitHub)', 'report-link');
+    a.href = `${reportBase}?${params.toString()}`;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    return a;
+  }
 
   function renderPages() {
     const rows = hasProgress
@@ -250,17 +263,24 @@
           const a = element('a', 'Archiv'); a.href = source.archive_url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a, document.createTextNode(' '));
         }
       }
-      for (const citation of query('SELECT collection,collection_date,beleg_number,viewer_page FROM filing_citations WHERE evidence_id=? ORDER BY viewer_page', [row.id])) {
+      const citations = query('SELECT collection,collection_date,beleg_number,viewer_page FROM filing_citations WHERE evidence_id=? ORDER BY viewer_page', [row.id]);
+      for (const citation of citations) {
         li.append(element('p', `Schriftsatz-Beleg: ${citation.collection} ${citation.collection_date || ''}, Nr. ${citation.beleg_number}`, 'muted'));
       }
       li.append(element('p', `Vorgang: ${row.occurred_start || 'Datum unbekannt'}${row.occurred_end && row.occurred_end !== row.occurred_start ? ' bis ' + row.occurred_end : ''} (${row.date_basis === 'primary_checked' ? 'Primärquelle' : 'laut Schriftsatz'})`, 'muted'));
       if (row.notes) li.append(element('p', `Prüfhinweis: ${row.notes}`, 'muted'));
-      for (const page of query('SELECT p.page,p.source_url AS url FROM evidence_pages ep JOIN pages p ON p.page=ep.page WHERE ep.evidence_id=? ORDER BY p.page', [row.id])) {
+      const evidencePages = query('SELECT p.page,p.source_url AS url FROM evidence_pages ep JOIN pages p ON p.page=ep.page WHERE ep.evidence_id=? ORDER BY p.page', [row.id]);
+      for (const page of evidencePages) {
         if (!sourceLink(page)) continue;
         const a = element('a', `Schriftsatz: Seite ${page.page}`);
         a.href = page.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
         li.append(a, document.createTextNode(' '));
       }
+      const firstCitation = citations[0];
+      const reportPage = evidencePages.find(page => page.page === firstCitation?.viewer_page) || evidencePages[0];
+      li.append(reportLink({'fundstelle-id': row.id,
+        belegnummer: [...new Set(citations.map(c => c.beleg_number))].join(', '),
+        'viewer-seite': reportPage?.page, seitenbild: sourceLink(reportPage)}));
       $('entries').append(li);
     }
     for (const candidate of candidates) {
@@ -279,6 +299,8 @@
         a.href = page.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
         li.append(a);
       }
+      li.append(reportLink({'anker-id': candidate.id, belegnummer: candidate.beleg_number,
+        'viewer-seite': candidate.viewer_page, seitenbild: sourceLink(page)}));
       $('entries').append(li);
     }
     const displayed = rows.length + candidates.length;
