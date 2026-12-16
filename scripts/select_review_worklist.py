@@ -5,8 +5,10 @@ This never re-indexes OCR or marks a page fully reviewed. If fewer than count
 unreviewed published anchors remain, index a fresh OCR batch first.
 """
 import argparse
+import fcntl
 import hashlib
 import json
+import os
 from pathlib import Path
 if __package__:
     from .index_ocr_candidates import reviewed_ids
@@ -59,19 +61,33 @@ def main():
         ap.error('count and part-size must be positive; count must be divisible by part-size')
     if not args.batch_id.startswith('ocr-batch-') or not args.batch_id.replace('-', '').isalnum():
         ap.error('use a simple ocr-batch-NNN identifier')
+    args.reviews.mkdir(parents=True, exist_ok=True)
     outputs = [args.reviews/f'{args.batch_id}.worklist.json'] + [args.reviews/f'{args.batch_id}.part-{i}.worklist.json' for i in range(1, args.count//args.part_size+1)]
-    if any(p.exists() for p in outputs):
-        ap.error('worklist already exists; choose a fresh batch ID (never overwrite previous work)')
-    excluded = reviewed_ids(args.reviews, ROOT/'data/process_runs.json')
-    selected = select(json.loads((ROOT/'data/ocr_candidates.json').read_text()),
-                      json.loads((ROOT/'data/pages.json').read_text()),
-                      json.loads((ROOT/'data/ocr_inventory.json').read_text()),
-                      excluded, args.count, args.images, args.ocr)
-    common = {'schema_version': 1, 'required_decision_schema_version': 2, 'batch_id': args.batch_id,
-              'selection_rule': 'First eligible, tracked ocr_unverified anchors in ledger order; exclude prior decisions, drafts, reserved OCR and legacy worklists, and process-run decisions by exact candidate ID; image hashes matched to manifest and inventory.'}
-    for p, rows in zip(outputs, [selected] + [selected[i:i+args.part_size] for i in range(0, args.count, args.part_size)]):
-        p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(json.dumps({**common, 'entries': rows}, ensure_ascii=False, indent=2)+'\n')
+    # Serialize selection against every other invocation of this CLI, not just
+    # invocations using the same batch ID. Reservations survive an interrupted run.
+    with (args.reviews/'.ocr-worklist.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if any(p.exists() for p in outputs) or any(args.reviews.glob(f'{args.batch_id}.*')):
+            ap.error('batch ID already reserved (possibly incomplete); inspect before retrying')
+        excluded = reviewed_ids(args.reviews, ROOT/'data/process_runs.json')
+        selected = select(json.loads((ROOT/'data/ocr_candidates.json').read_text()),
+                          json.loads((ROOT/'data/pages.json').read_text()),
+                          json.loads((ROOT/'data/ocr_inventory.json').read_text()),
+                          excluded, args.count, args.images, args.ocr)
+        common = {'schema_version': 1, 'required_decision_schema_version': 2, 'batch_id': args.batch_id,
+                  'selection_rule': 'First eligible, tracked ocr_unverified anchors in ledger order; exclude prior decisions, drafts, reserved OCR and legacy worklists, and process-run decisions by exact candidate ID; image hashes matched to manifest and inventory.'}
+        for p, rows in zip(outputs, [selected] + [selected[i:i+args.part_size] for i in range(0, args.count, args.part_size)]):
+            # Exclusive create prevents an overwrite even if another tool ignores our lock.
+            with p.open('x') as out:
+                json.dump({**common, 'entries': rows}, out, ensure_ascii=False, indent=2)
+                out.write('\n')
+                out.flush()
+                os.fsync(out.fileno())
+        directory_fd = os.open(args.reviews, os.O_RDONLY)
+        try:
+            os.fsync(directory_fd)
+        finally:
+            os.close(directory_fd)
     print(f'{args.batch_id}: selected {len(selected)} distinct IDs; excluded {len(excluded)} previously decided/drafted IDs; pages {selected[0]["viewer_page"]}–{selected[-1]["viewer_page"]}')
     print('\n'.join(p.name for p in outputs))
 

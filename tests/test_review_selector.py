@@ -37,6 +37,19 @@ class ReviewSelectorTests(unittest.TestCase):
                 saved = json.loads((reviews/name).read_text())
                 self.assertEqual(saved['required_decision_schema_version'], 2)
                 self.assertEqual([x['candidate_id'] for x in saved['entries']], ['page-001-ref-7-01'])
+            master = reviews/'ocr-batch-005-fixture.worklist.json'
+            original = master.read_bytes()
+            with patch.object(selector, 'ROOT', root), patch.object(sys, 'argv', args):
+                with self.assertRaises(SystemExit):
+                    selector.main()
+            self.assertEqual(master.read_bytes(), original)
+            (reviews/'ocr-batch-006-partial.worklist.json').write_text('{}')
+            partial_args = args.copy()
+            partial_args[partial_args.index('ocr-batch-005-fixture')] = 'ocr-batch-006-partial'
+            with patch.object(selector, 'ROOT', root), patch.object(sys, 'argv', partial_args):
+                with self.assertRaises(SystemExit):
+                    selector.main()
+            self.assertFalse((reviews/'ocr-batch-006-partial.part-1.worklist.json').exists())
 
     def test_selects_distinct_unreviewed_ids_and_validates_actual_images(self):
         with tempfile.TemporaryDirectory() as tmp:
