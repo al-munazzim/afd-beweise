@@ -1414,6 +1414,940 @@
         }
       ],
       "caveat": "Vier Anker bleiben wegen mehrerer getrennter Quellenzitate oder Sprechergrenzen offen; sie sind keine freigegebenen Aussagen. Zeitangabe zählt nur die Erstprüfung, nicht QC/Koordination/Build. Keine Seite vollständig geprüft."
+    },
+    {
+      "batch_id": "ocr-batch-006-100",
+      "started_at_utc": "2026-12-16T07:40:05.252597+00:00",
+      "ended_at_utc": "2026-12-16T07:45:50.100356+00:00",
+      "method": "100 disjunkte OCR-Anker in zehn parallelen Zehnerteilen einzeln am WebP gelesen; unabhängige zweite WebP-Bild-QC für alle 100; v2-Grenz-, Hash- und Schema-Audit; acht redaktionelle Provenienz-/Metadatenkorrekturen. Keine Originalquelle authentifiziert.",
+      "selection_rule": "100 neue geeignete OCR-Anker nach Ausschluss früherer Entscheidungen und exakter IDs lokaler Entwürfe schon bei Indexierung; Hashgleichheit zu Manifest und Inventar.",
+      "parallel_parts": 10,
+      "candidates_inspected": 100,
+      "evidence_promoted": 74,
+      "citation_only": 7,
+      "needs_adjudication": 19,
+      "rejected": 0,
+      "primary_sources_checked": 0,
+      "review_seconds_sum_across_parts": 1054.026965,
+      "part_seconds": [
+        141.0,
+        197.254091,
+        128.029,
+        103.170558,
+        97.107153,
+        102.640765,
+        77.37887,
+        70.508,
+        69.363528,
+        67.575
+      ],
+      "parallel_review_wall_interval_seconds": 344.847759,
+      "independent_qc_items": 100,
+      "coordinator_corrections": 8,
+      "ocr_only_warnings_acknowledged": 52,
+      "decisions": [
+        {
+          "candidate_id": "page-319-ref-104-02",
+          "viewer_page": 319,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 17.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-320-ref-289-04",
+          "viewer_page": 320,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-321-ref-65-01",
+          "viewer_page": 321,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-327-ref-200-01",
+          "viewer_page": 327,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "actors,claim_in_filing"
+        },
+        {
+          "candidate_id": "page-328-ref-109-02",
+          "viewer_page": 328,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-330-ref-89-01",
+          "viewer_page": 330,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 13.0,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-331-ref-216-02",
+          "viewer_page": 331,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-332-ref-208-03",
+          "viewer_page": 332,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-333-ref-333-02",
+          "viewer_page": 333,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-335-ref-79-01",
+          "viewer_page": 335,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 27.0,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-336-ref-209-01",
+          "viewer_page": 336,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 19.004439,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-338-ref-69-01",
+          "viewer_page": 338,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 14.004242,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-339-ref-70-01",
+          "viewer_page": 339,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.697222,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-340-ref-239-03",
+          "viewer_page": 340,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.47173,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-344-ref-229-01",
+          "viewer_page": 344,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 21.632924,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "notes"
+        },
+        {
+          "candidate_id": "page-345-ref-206-01",
+          "viewer_page": 345,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 11.970234,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-346-ref-61-01",
+          "viewer_page": 346,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.535468,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "notes"
+        },
+        {
+          "candidate_id": "page-347-ref-396-04",
+          "viewer_page": 347,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.385517,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-348-ref-80-01",
+          "viewer_page": 348,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 14.06195,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-349-ref-87-01",
+          "viewer_page": 349,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 78.490365,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-351-ref-58-01",
+          "viewer_page": 351,
+          "decision": "citation_only",
+          "elapsed_seconds": 8.938,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-352-ref-211-01",
+          "viewer_page": 352,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.423,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-353-ref-260-02",
+          "viewer_page": 353,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 11.284,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-354-ref-212-02",
+          "viewer_page": 354,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.153,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-357-ref-202-02",
+          "viewer_page": 357,
+          "decision": "citation_only",
+          "elapsed_seconds": 10.698,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-358-ref-213-01",
+          "viewer_page": 358,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 16.377,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-359-ref-116-01",
+          "viewer_page": 359,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 16.997,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-360-ref-251-02",
+          "viewer_page": 360,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.237,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-361-ref-83-01",
+          "viewer_page": 361,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 19.314,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-362-ref-217-01",
+          "viewer_page": 362,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.608,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "actors,claim_in_filing,notes"
+        },
+        {
+          "candidate_id": "page-363-ref-325-01",
+          "viewer_page": 363,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 13.932158,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-364-ref-81-01",
+          "viewer_page": 364,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.539506,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-365-ref-214-01",
+          "viewer_page": 365,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.936046,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-367-ref-300-01",
+          "viewer_page": 367,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 13.674418,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-368-ref-216-02",
+          "viewer_page": 368,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.816057,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-369-ref-261-01",
+          "viewer_page": 369,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.695037,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-370-ref-223-01",
+          "viewer_page": 370,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.834276,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-371-ref-295-01",
+          "viewer_page": 371,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.595083,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-372-ref-270-02",
+          "viewer_page": 372,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.400576,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-373-ref-278-01",
+          "viewer_page": 373,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.747401,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-374-ref-351-01",
+          "viewer_page": 374,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 9.610536,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-375-ref-117-02",
+          "viewer_page": 375,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 9.614804,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-376-ref-204-01",
+          "viewer_page": 376,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 16.958264,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-378-ref-186-01",
+          "viewer_page": 378,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.728685,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-379-ref-183-03",
+          "viewer_page": 379,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.769583,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-381-ref-219-02",
+          "viewer_page": 381,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.264196,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "actors,sources"
+        },
+        {
+          "candidate_id": "page-382-ref-196-01",
+          "viewer_page": 382,
+          "decision": "citation_only",
+          "elapsed_seconds": 9.602016,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-383-ref-176-02",
+          "viewer_page": 383,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.038698,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-384-ref-307-01",
+          "viewer_page": 384,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.313436,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-385-ref-178-03",
+          "viewer_page": 385,
+          "decision": "citation_only",
+          "elapsed_seconds": 6.206935,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-386-ref-280-01",
+          "viewer_page": 386,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.300865,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-387-ref-132-02",
+          "viewer_page": 387,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.61219,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-388-ref-68-02",
+          "viewer_page": 388,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.44727,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-389-ref-185-01",
+          "viewer_page": 389,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.31205,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-390-ref-184-01",
+          "viewer_page": 390,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.298743,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-391-ref-210-01",
+          "viewer_page": 391,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.278489,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-392-ref-201-01",
+          "viewer_page": 392,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.187894,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-393-ref-193-03",
+          "viewer_page": 393,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 12.443738,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-395-ref-232-01",
+          "viewer_page": 395,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 9.672659,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-396-ref-177-01",
+          "viewer_page": 396,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 21.086867,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-397-ref-195-01",
+          "viewer_page": 397,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.989643,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-398-ref-182-02",
+          "viewer_page": 398,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.238479,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-399-ref-198-03",
+          "viewer_page": 399,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.293811,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-401-ref-218-02",
+          "viewer_page": 401,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.012895,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-402-ref-220-01",
+          "viewer_page": 402,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.67239,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-403-ref-223-01",
+          "viewer_page": 403,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.245373,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-404-ref-224-01",
+          "viewer_page": 404,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 7.051051,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-405-ref-225-01",
+          "viewer_page": 405,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.247578,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-415-ref-478-01",
+          "viewer_page": 415,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 16.839226,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-418-ref-466-01",
+          "viewer_page": 418,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.788424,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-419-ref-112-01",
+          "viewer_page": 419,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.809,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "claim_in_filing"
+        },
+        {
+          "candidate_id": "page-422-ref-481-02",
+          "viewer_page": 422,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 10.348,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-425-ref-428-01",
+          "viewer_page": 425,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.498,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-426-ref-228-01",
+          "viewer_page": 426,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.221,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-427-ref-451-01",
+          "viewer_page": 427,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.489,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-429-ref-111-03",
+          "viewer_page": 429,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 8.45,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-430-ref-125-02",
+          "viewer_page": 430,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.338,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-431-ref-229-01",
+          "viewer_page": 431,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 5.866,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-432-ref-103-01",
+          "viewer_page": 432,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.587,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-433-ref-230-01",
+          "viewer_page": 433,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.902,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-434-ref-232-02",
+          "viewer_page": 434,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 9.509,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-435-ref-135-01",
+          "viewer_page": 435,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 5.960035,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "date_precision,notes,occurred_end,occurred_start,sources"
+        },
+        {
+          "candidate_id": "page-436-ref-117-01",
+          "viewer_page": 436,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.431523,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-438-ref-460-01",
+          "viewer_page": 438,
+          "decision": "citation_only",
+          "elapsed_seconds": 6.323032,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-439-ref-436-01",
+          "viewer_page": 439,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.762654,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-440-ref-233-02",
+          "viewer_page": 440,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.336978,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-441-ref-309-01",
+          "viewer_page": 441,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.338519,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "adjust",
+          "coordinator_correction": "claim_in_filing,filing_citations"
+        },
+        {
+          "candidate_id": "page-442-ref-474-02",
+          "viewer_page": 442,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.706925,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-443-ref-116-03",
+          "viewer_page": 443,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.048734,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-444-ref-234-01",
+          "viewer_page": 444,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.946128,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-447-ref-471-01",
+          "viewer_page": 447,
+          "decision": "citation_only",
+          "elapsed_seconds": 5.975,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-448-ref-147-01",
+          "viewer_page": 448,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 5.51,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-449-ref-375-01",
+          "viewer_page": 449,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.683,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-450-ref-140-01",
+          "viewer_page": 450,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.876,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-451-ref-130-01",
+          "viewer_page": 451,
+          "decision": "citation_only",
+          "elapsed_seconds": 7.415,
+          "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-452-ref-409-02",
+          "viewer_page": 452,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.815,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-453-ref-123-01",
+          "viewer_page": 453,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 6.136,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-454-ref-124-01",
+          "viewer_page": 454,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.232,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-455-ref-124-02",
+          "viewer_page": 455,
+          "decision": "evidence_ready",
+          "elapsed_seconds": 7.881,
+          "reason": "Vollständiger zugehöriger Zitatblock und Beleggrenze individuell am Seitenbild und unabhängig gegengeprüft; Primärquelle nicht authentifiziert.",
+          "qc": "pass",
+          "coordinator_correction": null
+        },
+        {
+          "candidate_id": "page-457-ref-149-01",
+          "viewer_page": 457,
+          "decision": "needs_adjudication",
+          "elapsed_seconds": 6.052,
+          "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+          "qc": "pass",
+          "coordinator_correction": null
+        }
+      ],
+      "caveat": "Sekunden sind die protokollierte individuelle Bildprüfzeit, nicht QC/Integration/Primärquellenprüfung; Teil 9 erfasste nur den zweiten Bilddurchgang pro Anker und unterschätzt Erstaufwand. 19 Mehrblock-/Provenienzfälle offen, sieben bloße Belegzeilen; keine Seite vollständig freigegeben."
     }
   ]
 }

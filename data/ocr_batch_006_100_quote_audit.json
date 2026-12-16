@@ -1,0 +1,1704 @@
+{
+  "schema_version": 1,
+  "batch_id": "ocr-batch-006-100",
+  "scope": "100 individuell und unabhängig am WebP geprüfte OCR-Anker: 74 vollständige Zitatblöcke freigegeben, 19 offene Fälle und sieben Belegzeilen ohne freigegebenen Zitatblock. Primärquellen nicht geprüft.",
+  "entries": [
+    {
+      "candidate_id": "page-319-ref-104-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p319-b104",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        319
+      ],
+      "quote_pages": [
+        319
+      ],
+      "image_sha256": {
+        "319": "0b9ce9047a10a2f53219277eedb114f12de33788df5d0d26cc2ea4757f4e3f07"
+      },
+      "quote_sha256": "5a44d08d980af0ad36bed44bae1eb840ff7f9808b8471371bee4785f1ac8172d"
+    },
+    {
+      "candidate_id": "page-320-ref-289-04",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p320-b289",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        320
+      ],
+      "quote_pages": [
+        320
+      ],
+      "image_sha256": {
+        "320": "607985f80b74a463764e2e136169b5497e5b7c311057aa1af4529fa2fce613b3"
+      },
+      "quote_sha256": "01740d437fbc1f99e25f36d50beed9175757fb8fbc6399c9de56d05752524ae6"
+    },
+    {
+      "candidate_id": "page-321-ref-65-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p321-b65",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        321
+      ],
+      "quote_pages": [
+        321
+      ],
+      "image_sha256": {
+        "321": "010f9e68b1268c23ce270af4d6b138082b9f20500327d5e3c0fa16561c0adccc"
+      },
+      "quote_sha256": "f175c1a8756c970cbf2c7bdd5e22663800c87b8303731547c735ebd819dc421c"
+    },
+    {
+      "candidate_id": "page-327-ref-200-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p327-b200",
+      "qc": "adjust",
+      "coordinator_correction": "actors,claim_in_filing",
+      "page_refs": [
+        327
+      ],
+      "quote_pages": [
+        327
+      ],
+      "image_sha256": {
+        "327": "becfcc011e7a378beddadcaf0136f16ec05f54abddadc4fa9363cfffe0b626cf"
+      },
+      "quote_sha256": "f4cab3c7d78b69e46313c594f36d42544b0547dc14e67db43bf0532af003a6d7"
+    },
+    {
+      "candidate_id": "page-328-ref-109-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p328-b109",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        328
+      ],
+      "quote_pages": [
+        328
+      ],
+      "image_sha256": {
+        "328": "bfcaf2d3c95ad230ba1206462fd6eb58c4419011c7c135d51d02acea48a4ebd0"
+      },
+      "quote_sha256": "b30dd0704c69a705b7034e982f21b48692a863a149d9de905ceba4cf501c5830"
+    },
+    {
+      "candidate_id": "page-330-ref-89-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        330
+      ],
+      "image_sha256": {
+        "330": "01b395559d759328d70ac6d736a8efd01646a01f52a2b178d7da7953ebb28617"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-331-ref-216-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p331-b216",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        331
+      ],
+      "quote_pages": [
+        331
+      ],
+      "image_sha256": {
+        "331": "3904ef4dbfb7c23e53fbb779c23805b30fee6006861397f9df94e58de3ede92d"
+      },
+      "quote_sha256": "24e13f25fd5fad7fc1e7eeb0eb49108ce414a4c06b2ee313125c7a4d6c895982"
+    },
+    {
+      "candidate_id": "page-332-ref-208-03",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p332-b208",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        332
+      ],
+      "quote_pages": [
+        332
+      ],
+      "image_sha256": {
+        "332": "5f02fe14291c2b30a7d45c964bb2de8c190e08625bee99b1bb921b18ea4fdaa3"
+      },
+      "quote_sha256": "c221db0b3aedbc3453e725d9f9137ef9f79a8b5e836cbcca312d92347bcb5a9e"
+    },
+    {
+      "candidate_id": "page-333-ref-333-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p333-b333",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        333
+      ],
+      "quote_pages": [
+        333
+      ],
+      "image_sha256": {
+        "333": "9de5b667670cbb3508140f831075d951daa8493ecedd42dc03d58fa18a1b37c6"
+      },
+      "quote_sha256": "0e9236840c5b3a1924117a8a8354e5ccbc03ed1471b36e34e71d509d5925f15e"
+    },
+    {
+      "candidate_id": "page-335-ref-79-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p335-b79",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        335
+      ],
+      "quote_pages": [
+        335
+      ],
+      "image_sha256": {
+        "335": "6004f3072c0803d0c64ab1bd5cd5ba6b844e566cb536a4af6e9121584f394ad6"
+      },
+      "quote_sha256": "b885ddac2d91e7cd866a3673737f7cead554f1471505437fdb285997b2f7869f"
+    },
+    {
+      "candidate_id": "page-336-ref-209-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        336
+      ],
+      "image_sha256": {
+        "336": "578acabea594db9473e3be8e976b22e7e8e086e766b03b7c4a1dc05daed8ee95"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-338-ref-69-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p338-b69",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        338
+      ],
+      "quote_pages": [
+        338
+      ],
+      "image_sha256": {
+        "338": "298bf04e4fb55f57a18de7a6efd1a85d6368d7b609d54b5a38ff4139b1309a41"
+      },
+      "quote_sha256": "b8c7caa33c5928ee6e80ce8c1ccba6bd1a94570ad939b8f3197bbadf1d30ccff"
+    },
+    {
+      "candidate_id": "page-339-ref-70-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p339-b70",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        339
+      ],
+      "quote_pages": [
+        339
+      ],
+      "image_sha256": {
+        "339": "7bf468c0f13526966e5eb18873f7129d3e4a2e7ce0533f1d8244125a6d42fe7a"
+      },
+      "quote_sha256": "a2706338917b08a2035b9c2934ec405d30b272782646f712ae1301c5867e724b"
+    },
+    {
+      "candidate_id": "page-340-ref-239-03",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p340-b239",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        340
+      ],
+      "quote_pages": [
+        340
+      ],
+      "image_sha256": {
+        "340": "c491790f6f36d2466d884a6b1976fb7e67a12f4d9f5658ea463ac9db8db7511a"
+      },
+      "quote_sha256": "87ba078a33c7c938e9d1d6c2ef88b3a51821acb6d09c54091e137656543ee072"
+    },
+    {
+      "candidate_id": "page-344-ref-229-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p344-b229",
+      "qc": "adjust",
+      "coordinator_correction": "notes",
+      "page_refs": [
+        344
+      ],
+      "quote_pages": [
+        344
+      ],
+      "image_sha256": {
+        "344": "3c396552889c1d7fa256b8695f7e14b132a8d4cc3b4dc114814bd19c6bf9201c"
+      },
+      "quote_sha256": "ff39325b09ff514183979dcaddde76ae365a5a68b12f296e77bb3523cb009d60"
+    },
+    {
+      "candidate_id": "page-345-ref-206-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p345-b206",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        345
+      ],
+      "quote_pages": [
+        345
+      ],
+      "image_sha256": {
+        "345": "9c6b54f79aebc89f87ecc0481a459a70e5e3aae5f53738c8054414de6e72a99a"
+      },
+      "quote_sha256": "5c196a121b51574b3d8a42e5c92a078170329ffcb048ed1e4a2511934c7b943e"
+    },
+    {
+      "candidate_id": "page-346-ref-61-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p346-b61",
+      "qc": "adjust",
+      "coordinator_correction": "notes",
+      "page_refs": [
+        346
+      ],
+      "quote_pages": [
+        346
+      ],
+      "image_sha256": {
+        "346": "ba40ebf279b49da3722596faacee7f5138eae4b36bb3cb5de9e668028b928f03"
+      },
+      "quote_sha256": "b5ff707ba3896ee46bff1ba8fd53268eed0a01632a552747d22ef8ea40ddfe89"
+    },
+    {
+      "candidate_id": "page-347-ref-396-04",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p347-b396",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        347
+      ],
+      "quote_pages": [
+        347
+      ],
+      "image_sha256": {
+        "347": "3395ae03b1d321000e6f711e85cb7a7b2576e45bbb6fd28373239549ccd04888"
+      },
+      "quote_sha256": "3a0774bc27cb0dddf3be6a2d931591c87667656dedeaec239589d7f7f3b7b8b3"
+    },
+    {
+      "candidate_id": "page-348-ref-80-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        348
+      ],
+      "image_sha256": {
+        "348": "3035410f2793b4a81def9c87611cb48c5e359ab09f243cdfe059e39255536638"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-349-ref-87-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p349-b87",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        348,
+        349
+      ],
+      "quote_pages": [
+        348,
+        349
+      ],
+      "image_sha256": {
+        "348": "3035410f2793b4a81def9c87611cb48c5e359ab09f243cdfe059e39255536638",
+        "349": "79dea71d10a67abdadc3ed20a796b22e23f195f9fef28432feb75bf9d86f8dc6"
+      },
+      "quote_sha256": "6c032e89c8b67fcbac333b864c175211cede918fe87a85aa7099f862a2054349"
+    },
+    {
+      "candidate_id": "page-351-ref-58-01",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        351
+      ],
+      "image_sha256": {
+        "351": "3d6824bd6663c433f861be6442cb989b939369af34d359af01cb5f45951d97ff"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-352-ref-211-01",
+      "decision": "evidence_ready",
+      "evidence_id": "christoph-birghan-retweet-2026-07-30",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        352
+      ],
+      "quote_pages": [
+        352
+      ],
+      "image_sha256": {
+        "352": "9d130d74825e72223b4e15ab4d9af059ebd478a06d39d73104353f557b277659"
+      },
+      "quote_sha256": "f7abe1148c4520600e952e1a8b9d5d7d38b35c6b059d2b4b2ba0e68f994a666c"
+    },
+    {
+      "candidate_id": "page-353-ref-260-02",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        353
+      ],
+      "image_sha256": {
+        "353": "ac05b2149972673c8008286fb188f7481c4ee0a91c346ede84f7e8417caf9e49"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-354-ref-212-02",
+      "decision": "evidence_ready",
+      "evidence_id": "erhard-brucker-facebook-2026-05-31",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        354
+      ],
+      "quote_pages": [
+        354
+      ],
+      "image_sha256": {
+        "354": "0f3c812de6febdf09ee95c014de75ae009a3f0e7f9691b03b229ec7fa56c219a"
+      },
+      "quote_sha256": "6a5a744d8a3397700481cd829648fd14a03e017e391ce6a33152fb21f16676c1"
+    },
+    {
+      "candidate_id": "page-357-ref-202-02",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        357
+      ],
+      "image_sha256": {
+        "357": "eb3098b0472d38e66bdf4cefca04465e38312a5dc95d0b47975c5e86318e1ce9"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-358-ref-213-01",
+      "decision": "evidence_ready",
+      "evidence_id": "christopher-droessler-facebook-2026-02-12",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        357,
+        358
+      ],
+      "quote_pages": [
+        357,
+        358
+      ],
+      "image_sha256": {
+        "357": "eb3098b0472d38e66bdf4cefca04465e38312a5dc95d0b47975c5e86318e1ce9",
+        "358": "5359d6b596b2a9316dacf39552e9bfc77c27e048ceb634b5ecb5d9e5f623be9e"
+      },
+      "quote_sha256": "0885f485c52f02f1e481c1c62df9d4f097bca9d017ea09d9f95a797dcbbd4e49"
+    },
+    {
+      "candidate_id": "page-359-ref-116-01",
+      "decision": "evidence_ready",
+      "evidence_id": "christoph-grimm-facebook-2026-01-17",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        358,
+        359
+      ],
+      "quote_pages": [
+        358,
+        359
+      ],
+      "image_sha256": {
+        "358": "5359d6b596b2a9316dacf39552e9bfc77c27e048ceb634b5ecb5d9e5f623be9e",
+        "359": "1174fc0da370f97b8830b29e397bacee116eea236106602976e656807ab92da4"
+      },
+      "quote_sha256": "6a2e8ba98b6d468344e26394711cd5c276632dea127dccb35dabbb2d32445311"
+    },
+    {
+      "candidate_id": "page-360-ref-251-02",
+      "decision": "evidence_ready",
+      "evidence_id": "benjamin-haupt-facebook-2025-04-26",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        360
+      ],
+      "quote_pages": [
+        360
+      ],
+      "image_sha256": {
+        "360": "8a474dd925de56bea72b560a4198388d75859dfaaeea2cb32855c2eba706c579"
+      },
+      "quote_sha256": "5db7a7dc8c4f84a17f18e54789cb427708921069db1cf6bacc647b6123814632"
+    },
+    {
+      "candidate_id": "page-361-ref-83-01",
+      "decision": "evidence_ready",
+      "evidence_id": "karsten-hilse-interview-telegram-2025-08-26",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        361
+      ],
+      "quote_pages": [
+        361
+      ],
+      "image_sha256": {
+        "361": "dc13f8fd91a8294ef90700888d24ed43638151ea32e694f98c00ab1c373ed1f9"
+      },
+      "quote_sha256": "dc147ce877ae8da03e0c94258df7d7082b9e104f9ed2b2fb00c350755614a735"
+    },
+    {
+      "candidate_id": "page-362-ref-217-01",
+      "decision": "evidence_ready",
+      "evidence_id": "ralf-kelch-video-facebook-2025-01-07",
+      "qc": "adjust",
+      "coordinator_correction": "actors,claim_in_filing,notes",
+      "page_refs": [
+        362
+      ],
+      "quote_pages": [
+        362
+      ],
+      "image_sha256": {
+        "362": "535874faecb10036f5811a9367a95f41edb63e4d07e8cb643d6db8b93ac1c1a0"
+      },
+      "quote_sha256": "4b833dee7f7d5d2cd57040aeabf27f28b8088f23f480aa026b29afc816fac6bc"
+    },
+    {
+      "candidate_id": "page-363-ref-325-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p363-b325",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        363
+      ],
+      "quote_pages": [
+        363
+      ],
+      "image_sha256": {
+        "363": "6f8677eb91e8e2f9f8dda8e67da0c5c15b786dca8cf0a77de5636cca4f96e283"
+      },
+      "quote_sha256": "2c8999df5f9955bcb55e46fd67a2729b870045c6333d26a4377d11b94b1a7971"
+    },
+    {
+      "candidate_id": "page-364-ref-81-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p364-b81",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        364
+      ],
+      "quote_pages": [
+        364
+      ],
+      "image_sha256": {
+        "364": "7576edf3f4f3c6c85b6bf53814e7f3b0f83be7992107792a033f6241dcc3a073"
+      },
+      "quote_sha256": "89f37e90e56470b81cf796ed9f502a9e40e8dfd0569620e6ff9d7fb3d174be28"
+    },
+    {
+      "candidate_id": "page-365-ref-214-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p365-b214",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        365
+      ],
+      "quote_pages": [
+        365
+      ],
+      "image_sha256": {
+        "365": "30d601efa534190c83c392b31b5952a596e4cc4c8c3854e8f96ad00d2841a6a6"
+      },
+      "quote_sha256": "44befd3907ae16a2838bd78708fbb1561080ff39eeb0380ba0ec40b364310464"
+    },
+    {
+      "candidate_id": "page-367-ref-300-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        367
+      ],
+      "image_sha256": {
+        "367": "73425a8904d7cf51dad775530d63ac233ddf0fdd61e5de7a787507cae3a5adff"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-368-ref-216-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p368-b216",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        368
+      ],
+      "quote_pages": [
+        368
+      ],
+      "image_sha256": {
+        "368": "da2299a4dce4857e84454ff699a7f189717790385856d113acfe8521cc9e9335"
+      },
+      "quote_sha256": "a024a9a0e42935a4541755d0fb131d81d1a8c6f1b0a74e028f79e56b875e3413"
+    },
+    {
+      "candidate_id": "page-369-ref-261-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p369-b261",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        369
+      ],
+      "quote_pages": [
+        369
+      ],
+      "image_sha256": {
+        "369": "4d6717de29ef5816ed39b00f4d01a1b3991269f9906c423c5f07f0cde1121ef8"
+      },
+      "quote_sha256": "42fe16e8fc486600bcb90375dd4bb54ffebb6309997b1cad5e3b0b9079ec2d2a"
+    },
+    {
+      "candidate_id": "page-370-ref-223-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p370-b223",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        370
+      ],
+      "quote_pages": [
+        370
+      ],
+      "image_sha256": {
+        "370": "7dd498794f86290b159ec70c69b18f5c9640f62aed534a82b48769634b379179"
+      },
+      "quote_sha256": "5aad4f37f63b50a4468b805465b76f39896342a3edaef41e51d26924261d2d43"
+    },
+    {
+      "candidate_id": "page-371-ref-295-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p371-b295",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        371
+      ],
+      "quote_pages": [
+        371
+      ],
+      "image_sha256": {
+        "371": "7bfd9d833900e6fceea08fca221bcf420b3c84676e7b6b2cf8fd0134f3a39d1e"
+      },
+      "quote_sha256": "980784a8e91ac02dbdda53e5b5d0bef5e73469151673379ea331d6944e28f30a"
+    },
+    {
+      "candidate_id": "page-372-ref-270-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p372-b270",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        372
+      ],
+      "quote_pages": [
+        372
+      ],
+      "image_sha256": {
+        "372": "0d29ca3d428b65105dae91001c3464d1404464e492c57334f2a8439e5bc57d3a"
+      },
+      "quote_sha256": "d45ee96b6e6e21212b2275adbd5c2cb16f189ae352af1fc2ce7b34799807540b"
+    },
+    {
+      "candidate_id": "page-373-ref-278-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p373-b278",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        373
+      ],
+      "quote_pages": [
+        373
+      ],
+      "image_sha256": {
+        "373": "c3bafee098932472ba233a32b8e6a94cdafcb0fc8b001e69b24461b21065e028"
+      },
+      "quote_sha256": "3eac9ec277bc991c1254f89d9aad53b11993aad8878762d62d4ab69c3ba04cd1"
+    },
+    {
+      "candidate_id": "page-374-ref-351-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        374
+      ],
+      "image_sha256": {
+        "374": "7e2b9d541d728701d941218b13b3093bb49819fe38193ec2f06ba3c4cdc9e3f2"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-375-ref-117-02",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        375
+      ],
+      "image_sha256": {
+        "375": "5d4229d46f810b05a2bf0db3fbca0deda14628d6b5179cc0244e433778bea2b8"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-376-ref-204-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p376-b204",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        376
+      ],
+      "quote_pages": [
+        376
+      ],
+      "image_sha256": {
+        "376": "b70035db71bf1e738d5877bdd832841e3b825d4a11fe37952946370b251c39d8"
+      },
+      "quote_sha256": "2659d8e51a88b0e1da876ebe02dd2f8d64fdb68bce1a545df8564feaf45cadd9"
+    },
+    {
+      "candidate_id": "page-378-ref-186-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p378-b186",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        378
+      ],
+      "quote_pages": [
+        378
+      ],
+      "image_sha256": {
+        "378": "ad90414b072facc0fe1c53442b0eb6de11a64f6e243069dc762b41f790d140ab"
+      },
+      "quote_sha256": "f04d7a812a9f6f29d19412910895104ef334c0b2bb46689cb0bfbb5845a469c1"
+    },
+    {
+      "candidate_id": "page-379-ref-183-03",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p379-b183",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        379
+      ],
+      "quote_pages": [
+        379
+      ],
+      "image_sha256": {
+        "379": "c9acac5232360af7c34cb317ca867929bc165247c0f45d5fc67b903226589eaa"
+      },
+      "quote_sha256": "058d1a98c49bcf3fc459e80c11dbd51a50bf46b4222c66f102ab57f550723ab2"
+    },
+    {
+      "candidate_id": "page-381-ref-219-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p381-b219",
+      "qc": "adjust",
+      "coordinator_correction": "actors,sources",
+      "page_refs": [
+        381
+      ],
+      "quote_pages": [
+        381
+      ],
+      "image_sha256": {
+        "381": "edf99c6e05b410a92aae9dfc467ffa6a2ed4e4c02953aa6c3e0ad9985d188eca"
+      },
+      "quote_sha256": "ea57ab7ebaee218d3780307847df1d7f916f4ef12fc68fb890739ec2e6b08b41"
+    },
+    {
+      "candidate_id": "page-382-ref-196-01",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        382
+      ],
+      "image_sha256": {
+        "382": "e3d00e0c0090845b4bef8d11648e1bdfae1f16f3f8f959fe82704625a7abf0c3"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-383-ref-176-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p383-b176",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        383
+      ],
+      "quote_pages": [
+        383
+      ],
+      "image_sha256": {
+        "383": "3200fb80bac515fa8034697bfd6ead2f7bccd3b88d45d78053ff1117a6e5bc3f"
+      },
+      "quote_sha256": "9977e93d5aced3dff67ca5a7ea3864b53f36688458532480685560eb8bc825f4"
+    },
+    {
+      "candidate_id": "page-384-ref-307-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p384-b307",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        384
+      ],
+      "quote_pages": [
+        384
+      ],
+      "image_sha256": {
+        "384": "1ecd509e3934e4f7a24fcbb2afd42e30e13c62f217fa16aeec41a0b45a92dc03"
+      },
+      "quote_sha256": "c1c60bb510c2b41c50c0aab1bf3b2795b13a73be56562162c12cff4b0f4e789c"
+    },
+    {
+      "candidate_id": "page-385-ref-178-03",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        385
+      ],
+      "image_sha256": {
+        "385": "b4863b5c009028cb4aa3e1e85848ff86a3c0fa2e40632e9ee77a1217299564c9"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-386-ref-280-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p386-b280",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        386
+      ],
+      "quote_pages": [
+        386
+      ],
+      "image_sha256": {
+        "386": "761ca1a3cffdb1b552d7c8ff0abf532d7dbe4b415c9349fb78dce65c3acfbaf3"
+      },
+      "quote_sha256": "76daf2234192fab43318bbac8079f915e0c95d0c580887eba7f13900923714e2"
+    },
+    {
+      "candidate_id": "page-387-ref-132-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p387-b132",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        387
+      ],
+      "quote_pages": [
+        387
+      ],
+      "image_sha256": {
+        "387": "f560711f9027bbb775bab1e416c59c43e2d0d91482683530b6d1d0c6d595199d"
+      },
+      "quote_sha256": "16c6266faac07647a47817e9c2f4add903c6d9f54a1002e7a93bb7ac14bec878"
+    },
+    {
+      "candidate_id": "page-388-ref-68-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p388-b68",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        388
+      ],
+      "quote_pages": [
+        388
+      ],
+      "image_sha256": {
+        "388": "9ab0783d9280f94afe1463672594f7ee0e8ddea3fd21ececede7f3ca889a759b"
+      },
+      "quote_sha256": "74d67110d1d44ed0c9fd41554be47cbb053e3d9347565c2e86542524ba856aab"
+    },
+    {
+      "candidate_id": "page-389-ref-185-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p389-b185",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        388,
+        389
+      ],
+      "quote_pages": [
+        388
+      ],
+      "image_sha256": {
+        "388": "9ab0783d9280f94afe1463672594f7ee0e8ddea3fd21ececede7f3ca889a759b",
+        "389": "7988418dbe4409aac311e16618fd2b65f4e4f0f4d5fb3fc28c2b3be2fb2809a3"
+      },
+      "quote_sha256": "aed34476873777e9bbf096ecdde0b7a2adc14319506d2bd9efd037ddbc8cd20b"
+    },
+    {
+      "candidate_id": "page-390-ref-184-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p390-b184",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        390
+      ],
+      "quote_pages": [
+        390
+      ],
+      "image_sha256": {
+        "390": "b3d48b204bb1e479f5e0898f592a7659e4309f62d88a92feed218d8ed462753f"
+      },
+      "quote_sha256": "d12faff760ac3b174ce536ae5a989782e77279443dfbea342e0991e170b2b687"
+    },
+    {
+      "candidate_id": "page-391-ref-210-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p391-b210",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        391
+      ],
+      "quote_pages": [
+        391
+      ],
+      "image_sha256": {
+        "391": "32f31128143d19e384b88049bc2dab840a373c13db5e5cb843aedc6d9520359f"
+      },
+      "quote_sha256": "6ef30bb2c31555a25d24f20b0de9c5dacb7b3918a789712c507fa01f63278c90"
+    },
+    {
+      "candidate_id": "page-392-ref-201-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p392-b201",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        392
+      ],
+      "quote_pages": [
+        392
+      ],
+      "image_sha256": {
+        "392": "784360140b57ae1a8958c583af2bc87a07fff34d62618264781462a67d8fb24b"
+      },
+      "quote_sha256": "99bbc0b49920f554b6291ebe133708fd4ca5486d807ef69712826f5012103c37"
+    },
+    {
+      "candidate_id": "page-393-ref-193-03",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p393-b193",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        393
+      ],
+      "quote_pages": [
+        393
+      ],
+      "image_sha256": {
+        "393": "45eaf11b9dbfd1e25c67036230fe4b2bb6354ea78712697b02be109ede120df9"
+      },
+      "quote_sha256": "41d9242b8b631783e57352c104ca8e4f5fa9ac4c70364b62d385856c9fabe4ca"
+    },
+    {
+      "candidate_id": "page-395-ref-232-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p395-b232",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        394,
+        395
+      ],
+      "quote_pages": [
+        394,
+        395
+      ],
+      "image_sha256": {
+        "394": "af0626089840b186679271676eb0111581a327a4110f3413b99a6bb6addef785",
+        "395": "a61e8bb46a0202160aa008d464e8404922df64fffed01cdde7f34e80d87b459a"
+      },
+      "quote_sha256": "8bf820dd506e165389908470e5055a07c6750f77520db923f6af6e24ab3b471f"
+    },
+    {
+      "candidate_id": "page-396-ref-177-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p396-b177",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        396
+      ],
+      "quote_pages": [
+        396
+      ],
+      "image_sha256": {
+        "396": "7efdfb1ffe607ce54d3126fc5e84d122879c80ad330d9839af694e08c4bc7484"
+      },
+      "quote_sha256": "7d98262c93888d836c0909d6fb10477b7410d7f0158833ba45556288ca298955"
+    },
+    {
+      "candidate_id": "page-397-ref-195-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p397-b195",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        397
+      ],
+      "quote_pages": [
+        397
+      ],
+      "image_sha256": {
+        "397": "4c6b782e6e8649ba4da138394b25fdbd605291a8a07790d1cf3e78f0bcc9bfa2"
+      },
+      "quote_sha256": "730788e7b24e33aed9856ea6303a12cb75151858870bc61ee06b5b3beb8f079e"
+    },
+    {
+      "candidate_id": "page-398-ref-182-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p398-b182",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        398
+      ],
+      "quote_pages": [
+        398
+      ],
+      "image_sha256": {
+        "398": "87128890fda4b2d71db3e51dc856e5beabfbb59946f3531ac0952776339c1b9d"
+      },
+      "quote_sha256": "ae4e215acb4261105bb0a4da981db1779e9639224d52026b360d15bd44e212c6"
+    },
+    {
+      "candidate_id": "page-399-ref-198-03",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        399
+      ],
+      "image_sha256": {
+        "399": "02b3f21a4e903add737397d0aef18d89cc6cd11e56070bcb3521a6856c0170f7"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-401-ref-218-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p401-b218",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        401
+      ],
+      "quote_pages": [
+        401
+      ],
+      "image_sha256": {
+        "401": "5d84509a6264817d91ae14b6865437278dfa2004c6ff5abe4cda1f13539a2130"
+      },
+      "quote_sha256": "bcc4b6a0dd633b6956b1b3fe09ed03478bc769e4a47e3373c6985673dacb4ef0"
+    },
+    {
+      "candidate_id": "page-402-ref-220-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p402-b220",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        402
+      ],
+      "quote_pages": [
+        402
+      ],
+      "image_sha256": {
+        "402": "fcf4128f9263b1b97bd3c54e6987481e0bdab977fe254c636fdf02f82088b678"
+      },
+      "quote_sha256": "a9829511e2ebd8b2df39b768c74c13ba7f1ade840158ba4f6bb8bd11f27a9283"
+    },
+    {
+      "candidate_id": "page-403-ref-223-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p403-b223",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        403
+      ],
+      "quote_pages": [
+        403
+      ],
+      "image_sha256": {
+        "403": "2aac05a74ffd450272d5fac75c08547a4b5ee4f9451229e14328c70d0a6ed9a7"
+      },
+      "quote_sha256": "67ccbe4ca66ec5b78ab28cd4e70d21ec886b32c49a6e7d49ab7d6bd14b351aa6"
+    },
+    {
+      "candidate_id": "page-404-ref-224-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        404
+      ],
+      "image_sha256": {
+        "404": "1fded850e996b5eeee5dd8accda6b424da2d793f36cdcca4161e8ae7ad5e86ec"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-405-ref-225-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        405
+      ],
+      "image_sha256": {
+        "405": "ef500873ef7d5d11d0aeb6806f9ccbd692e3c3227c18843ac51401c8a0cade56"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-415-ref-478-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p415-b478",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        415
+      ],
+      "quote_pages": [
+        415
+      ],
+      "image_sha256": {
+        "415": "fb5c78770f8aa4c47ce35d3834922d093c862d0ee414e53628a3e6ef0028b969"
+      },
+      "quote_sha256": "568a37abf1b3fe3fc9f2f0df8b5fa9d300ec078210eab77502a56644a63eb8ed"
+    },
+    {
+      "candidate_id": "page-418-ref-466-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p418-b466",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        418
+      ],
+      "quote_pages": [
+        418
+      ],
+      "image_sha256": {
+        "418": "6899c76c479c501f1e1dcc6797149c368f44a2cafe4b5c960644515f09328ed2"
+      },
+      "quote_sha256": "32976ccf4ef483ff260655275a5b0147e1781142155bcf4fddcc068c55e20611"
+    },
+    {
+      "candidate_id": "page-419-ref-112-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p419-b112",
+      "qc": "adjust",
+      "coordinator_correction": "claim_in_filing",
+      "page_refs": [
+        418,
+        419
+      ],
+      "quote_pages": [
+        418
+      ],
+      "image_sha256": {
+        "418": "6899c76c479c501f1e1dcc6797149c368f44a2cafe4b5c960644515f09328ed2",
+        "419": "c12b17a47ba55796488d995b6040cd7bba79565b87f468f119f29bb5e53f3af1"
+      },
+      "quote_sha256": "368ad155569a912b9348c9d44ff42cb7b0ed6db82222414d8a19094a01a6546d"
+    },
+    {
+      "candidate_id": "page-422-ref-481-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p422-b481",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        422
+      ],
+      "quote_pages": [
+        422
+      ],
+      "image_sha256": {
+        "422": "b19e2aca69d56c36028a5bf2dd44f7c813e9ee63b7bc42be1a8d7cee7f9c93e9"
+      },
+      "quote_sha256": "0bee6754e7d26ed0cd99e992cd0fc1bb39d1db449a9022dc0b2dc571f959e38b"
+    },
+    {
+      "candidate_id": "page-425-ref-428-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p425-b428",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        425
+      ],
+      "quote_pages": [
+        425
+      ],
+      "image_sha256": {
+        "425": "9c48d8e68b54cec9905bc3fbc0db643d7cc3de5fa422910b49e4007e3dcb62e2"
+      },
+      "quote_sha256": "0699b1d015883709cf5acdd4e741f76515fdce19a468374483cbd4cdfae3dde9"
+    },
+    {
+      "candidate_id": "page-426-ref-228-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        426
+      ],
+      "image_sha256": {
+        "426": "99802d497fde178a8590f9cded32b7fb4fffdec57cb88625685500634485e64d"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-427-ref-451-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p427-b451",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        426,
+        427
+      ],
+      "quote_pages": [
+        426,
+        427
+      ],
+      "image_sha256": {
+        "426": "99802d497fde178a8590f9cded32b7fb4fffdec57cb88625685500634485e64d",
+        "427": "58b5bef1889090639cb963aa87d913826f9533218e3c92623fd6624b3ecd6104"
+      },
+      "quote_sha256": "02a740735559dcae4149294a44b45f8f482b1663760710e2290c2ee3e45815e9"
+    },
+    {
+      "candidate_id": "page-429-ref-111-03",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p429-b111",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        429
+      ],
+      "quote_pages": [
+        429
+      ],
+      "image_sha256": {
+        "429": "19c0edb20433e28e4e4e8a0d051ec7dce234818c8923ea88ab72e0fdc0af1096"
+      },
+      "quote_sha256": "9a4d1c0b60ee00fb343364e8adb8535a56e3fec891e0076218523e7fdeb27a12"
+    },
+    {
+      "candidate_id": "page-430-ref-125-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p430-b125",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        430
+      ],
+      "quote_pages": [
+        430
+      ],
+      "image_sha256": {
+        "430": "a307caeb5db56418e998a09cd7a0c943c60d2bc9d491a74f8cc8b8a623ab1df2"
+      },
+      "quote_sha256": "561bf475be5aedcb9f0ae296060caa0c3172cbb4d3e309085eaa96178faed03d"
+    },
+    {
+      "candidate_id": "page-431-ref-229-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        431
+      ],
+      "image_sha256": {
+        "431": "3369bef36866d50a510cfa33b4f55b5545183cefbfe6b8bebf46b9e8b18cfa26"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-432-ref-103-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p432-b103",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        432
+      ],
+      "quote_pages": [
+        432
+      ],
+      "image_sha256": {
+        "432": "7eb98837ada4302496426e2c3439a1b434a067f3d6faacc2c7663bd39f0fa093"
+      },
+      "quote_sha256": "883ba6dd78ef4de82e7e790f3c478516e920c7d225f0125516922be73cdcaee9"
+    },
+    {
+      "candidate_id": "page-433-ref-230-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p433-b230",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        433
+      ],
+      "quote_pages": [
+        433
+      ],
+      "image_sha256": {
+        "433": "ac9e884d116a9851ffb4c068f4a8e8bd8b2b867466d066988539953f6082609b"
+      },
+      "quote_sha256": "f986f00f5ed671f787f582e6d8816c919de5cd6bafe89a2d9e75e9fa855a808f"
+    },
+    {
+      "candidate_id": "page-434-ref-232-02",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        434
+      ],
+      "image_sha256": {
+        "434": "781173f1220de025bf214f35942db8c1e6f95352237dd26569848aae87e701f3"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-435-ref-135-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p435-b135",
+      "qc": "adjust",
+      "coordinator_correction": "date_precision,notes,occurred_end,occurred_start,sources",
+      "page_refs": [
+        435
+      ],
+      "quote_pages": [
+        435
+      ],
+      "image_sha256": {
+        "435": "02f835da4bc5b296926bf3b6e5b08e4a8e97a5ea47c1a8ecc02c676799cf786e"
+      },
+      "quote_sha256": "735604df03aa22c459ebdf4c64e101776bb09b08451f07ab26b349cc65a72ada"
+    },
+    {
+      "candidate_id": "page-436-ref-117-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p436-b117",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        436,
+        437
+      ],
+      "quote_pages": [
+        436
+      ],
+      "image_sha256": {
+        "436": "d1e4808b9934d60dddad73ac1ca21ebfdf5415304fd8097cfe3ff3efb5ae83a8",
+        "437": "0ecb75a6897020a2f31a7a153515b7ed41d566dbcc5e6e1dfb5ca8076842f55f"
+      },
+      "quote_sha256": "dfda4768c41c0ef358811253fb1fc45e0abde5a5376bccef7ed17d17d294fcbb"
+    },
+    {
+      "candidate_id": "page-438-ref-460-01",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        438
+      ],
+      "image_sha256": {
+        "438": "c45690fc23d2060c522ee092a1c207aad83f547547cfa447984bdd9b9e108771"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-439-ref-436-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        439
+      ],
+      "image_sha256": {
+        "439": "dd37c3aa940326549906d41e358c12eea2c0e34266a61098a6c6db0ab2506a88"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-440-ref-233-02",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        440
+      ],
+      "image_sha256": {
+        "440": "ea7fda054446ed1dc2a86d319ea2203e63b6a5ee5341d636d473af73fe993038"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-441-ref-309-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p441-b309",
+      "qc": "adjust",
+      "coordinator_correction": "claim_in_filing,filing_citations",
+      "page_refs": [
+        441
+      ],
+      "quote_pages": [
+        441
+      ],
+      "image_sha256": {
+        "441": "5835e84967e494c90ac1cda2fbb49826f2e073ff6474beb826bf0192e67a61a8"
+      },
+      "quote_sha256": "f62bcdb9c84e6a326afde2952b5b7a132a8e1a2f4b74f90f9281240cbb8bedec"
+    },
+    {
+      "candidate_id": "page-442-ref-474-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p442-b474",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        442
+      ],
+      "quote_pages": [
+        442
+      ],
+      "image_sha256": {
+        "442": "0c742a28aa8989010994f9919b7f3d52c5bdeb793b233da20e6506cfb09b793b"
+      },
+      "quote_sha256": "52af59212f0b01c70a5886ca2fe3e9008d55cf754a53ffe1da6859a436020f03"
+    },
+    {
+      "candidate_id": "page-443-ref-116-03",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p443-b116",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        443
+      ],
+      "quote_pages": [
+        443
+      ],
+      "image_sha256": {
+        "443": "c211f04b48fc79c24b79a6bffa55b64d474f01d6730136e3d9092c08631a222c"
+      },
+      "quote_sha256": "0be5ebc70b7c3011c64a9537650c4b9005a1c5af80757b445fd246b953ae86d3"
+    },
+    {
+      "candidate_id": "page-444-ref-234-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        444
+      ],
+      "image_sha256": {
+        "444": "e2e821e2394cdce81a94438c617b437991d9cbb55045d8b4461c0ade5273922d"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-447-ref-471-01",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        447
+      ],
+      "image_sha256": {
+        "447": "dee0babd69a825c410a565ffc501be7c07fb50489ba105a8c5815afa590e27b4"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-448-ref-147-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        448
+      ],
+      "image_sha256": {
+        "448": "dcb131b2453240be7f78229cf1d58d55418c4169dcf7f336a8779057d36de821"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-449-ref-375-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p449-b375",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        448,
+        449
+      ],
+      "quote_pages": [
+        448
+      ],
+      "image_sha256": {
+        "448": "dcb131b2453240be7f78229cf1d58d55418c4169dcf7f336a8779057d36de821",
+        "449": "8d3c50af72ad2d0b3417cbf3ffa0f42491c98dba0c6f6ca7774506282adddb2e"
+      },
+      "quote_sha256": "c2a8f311667937f9f740b47fee500ac3a9a1c75e74fd9ab11258cfeb712fc360"
+    },
+    {
+      "candidate_id": "page-450-ref-140-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p450-b140",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        450
+      ],
+      "quote_pages": [
+        450
+      ],
+      "image_sha256": {
+        "450": "29392251d49e3a0157dd96126ca912359010884f4138fe7cc9bc2a32bdbb44df"
+      },
+      "quote_sha256": "b7604a06bd0030590c0dd598bcf71226023c7a073a3e1115a543d4b8fc0fa543"
+    },
+    {
+      "candidate_id": "page-451-ref-130-01",
+      "decision": "citation_only",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Belegzeile am Seitenbild geprüft; kein eigenständiger Zitatblock aus diesem Anker freigegeben.",
+      "page_refs": [
+        451
+      ],
+      "image_sha256": {
+        "451": "8d395e6c9dccbcf2f703d6e8a76a158aed62ab212462ebad93f0c4657575fec6"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-452-ref-409-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p452-b409",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        452
+      ],
+      "quote_pages": [
+        452
+      ],
+      "image_sha256": {
+        "452": "83071c8352159deb3f2271fe3bcd4c20c1a650bf15ca155cf0fb0e4a14d1d051"
+      },
+      "quote_sha256": "393507e41cbbcdb54b418f3d1775c3ddccaaa102bbc23052f45a4803cc0697b7"
+    },
+    {
+      "candidate_id": "page-453-ref-123-01",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p453-b123",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        453
+      ],
+      "quote_pages": [
+        453
+      ],
+      "image_sha256": {
+        "453": "c19e54e8929a80a678cfc984e52bb7f06df8dc9f1a7f9a624677f8feaa314a92"
+      },
+      "quote_sha256": "2ae1609f52252b995de52169d7ec9f0be586d87a3d25942355f27d10ffcf1021"
+    },
+    {
+      "candidate_id": "page-454-ref-124-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        454
+      ],
+      "image_sha256": {
+        "454": "aa786aeeda41a2979de3a72f243a8b0a85798ef765a02a1a8f64031e40ad7dbf"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    },
+    {
+      "candidate_id": "page-455-ref-124-02",
+      "decision": "evidence_ready",
+      "evidence_id": "filing-p455-b124",
+      "qc": "pass",
+      "coordinator_correction": null,
+      "page_refs": [
+        455
+      ],
+      "quote_pages": [
+        455
+      ],
+      "image_sha256": {
+        "455": "f2e3e5948f280e4bc21c4d599548b08104270e1cf110ec81b6ed6aae28521df8"
+      },
+      "quote_sha256": "9cf010780782c9537f19e1b6d434f016bac14c050b418ce75c3bcdabe73102d3"
+    },
+    {
+      "candidate_id": "page-457-ref-149-01",
+      "decision": "needs_adjudication",
+      "evidence_id": null,
+      "qc": "pass",
+      "coordinator_correction": null,
+      "reason": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben.",
+      "page_refs": [
+        457
+      ],
+      "image_sha256": {
+        "457": "2e3b538c0a47ebc63b8aa7465d51d2c58fbc2cbb0cb3e8dc246e05ede8b33336"
+      },
+      "quote_pages": [],
+      "quote_sha256": null
+    }
+  ]
+}
