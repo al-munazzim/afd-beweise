@@ -55,12 +55,33 @@ def select(queue, reviews, count):
             'completed_pages': len(completed)}
 
 
-def write_batch(path, batch):
+def write_batch(path, batch, queue):
     """Publish atomically without overwriting an earlier selection."""
+    if batch['queue_sha256'] != digest(queue) or batch['queue_run_id'] != queue['run_id']:
+        raise ValueError('batch does not match supplied queue')
     if path.exists():
         existing = json.loads(path.read_text(encoding='utf-8'))
-        if (existing.get('queue_sha256'), existing.get('count_pages')) != (batch['queue_sha256'], batch['count_pages']):
+        if (existing.get('schema_version'), existing.get('queue_run_id'),
+                existing.get('queue_sha256'), existing.get('count_pages')) != (
+                batch['schema_version'], batch['queue_run_id'],
+                batch['queue_sha256'], batch['count_pages']):
             raise ValueError('existing batch belongs to another queue/count')
+        # A digest alone does not authenticate the stored selection: verify
+        # every stored ID/hash against the immutable source queue on replay.
+        pages = existing.get('pages')
+        source = {p['page']: p for p in queue['pages']}
+        if (not isinstance(pages, list) or len(pages) > batch['count_pages']
+                or any(not isinstance(p, dict) for p in pages)
+                or any(not isinstance(p.get('page'), int) or isinstance(p['page'], bool)
+                       for p in pages)
+                or [p['page'] for p in pages] != sorted(set(p['page'] for p in pages))
+                or any(set(p) != {'page', 'image_sha256', 'anchor_ids', 'visual_scan_required'}
+                       or p['visual_scan_required'] is not True
+                       or p['page'] not in source
+                       or p['image_sha256'] != source[p['page']]['image_sha256']
+                       or p['anchor_ids'] != [a['id'] for a in source[p['page']]['anchors']]
+                       for p in pages)):
+            raise ValueError('existing batch has invalid page selection')
         # An interrupted batch must retain its original pages, not silently
         # acquire new ones because review records changed since first selection.
         return existing, False
@@ -77,7 +98,7 @@ def write_batch(path, batch):
         os.link(name, path)  # exclusive creation; a concurrent batch cannot be overwritten
         return batch, True
     except FileExistsError:
-        return write_batch(path, batch)
+        return write_batch(path, batch, queue)
     finally:
         if name is not None:
             Path(name).unlink(missing_ok=True)
@@ -94,7 +115,7 @@ def main():
         parser.error('batch must remain under local/')
     queue = json.loads(args.queue.read_text(encoding='utf-8'))
     reviews = json.loads(args.page_reviews.read_text(encoding='utf-8'))
-    batch, created = write_batch(args.output, select(queue, reviews, args.count_pages))
+    batch, created = write_batch(args.output, select(queue, reviews, args.count_pages), queue)
     print(json.dumps({'created': created, 'queue_run_id': batch['queue_run_id'],
                       'selected_pages': [p['page'] for p in batch['pages']],
                       'completed_pages': batch['completed_pages'],

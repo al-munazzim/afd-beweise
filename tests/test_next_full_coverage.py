@@ -18,14 +18,17 @@ class NextFullCoverageTest(unittest.TestCase):
             {'page': 3, 'image_sha256': 'hash3', 'anchors': [{'id': 'c'}]}]}
         self.reviews = {'schema_version': 1, 'completed_pages': []}
 
+    def write(self, batch, path=None):
+        return write_batch(path or self.path, batch, self.queue)
+
     def test_bounded_resume_and_new_batch_only_after_verified_closure(self):
         first = select(self.queue, self.reviews, 2)
         self.assertEqual([p['page'] for p in first['pages']], [1, 2])
         self.assertEqual(first['pages'][0]['anchor_ids'], ['a', 'b'])
         self.assertEqual(first['pages'][1]['anchor_ids'], [])
-        self.assertTrue(write_batch(self.path, first)[1])
+        self.assertTrue(self.write(first)[1])
         self.assertEqual(json.loads(self.path.read_text()), first)
-        self.assertFalse(write_batch(self.path, first)[1])
+        self.assertFalse(self.write(first)[1])
         # A selection alone cannot skip a page on retry, even after a crash.
         self.assertEqual([p['page'] for p in select(self.queue, self.reviews, 2)['pages']], [1, 2])
         self.reviews['completed_pages'].append({
@@ -33,10 +36,10 @@ class NextFullCoverageTest(unittest.TestCase):
             'reviewed_on': '2026-12-16', 'visual_scan_complete': True,
             'anchor_ids': ['a', 'b']})
         self.assertEqual([p['page'] for p in select(self.queue, self.reviews, 2)['pages']], [2, 3])
-        old, created = write_batch(self.path, select(self.queue, self.reviews, 2))
+        old, created = self.write(select(self.queue, self.reviews, 2))
         self.assertFalse(created)
         self.assertEqual([p['page'] for p in old['pages']], [1, 2])
-        new, created = write_batch(self.path.parent/'part-2.json', select(self.queue, self.reviews, 2))
+        new, created = self.write(select(self.queue, self.reviews, 2), self.path.parent/'part-2.json')
         self.assertTrue(created)
         self.assertEqual([p['page'] for p in new['pages']], [2, 3])
 
@@ -46,12 +49,25 @@ class NextFullCoverageTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'closure fields'):
             select(self.queue, self.reviews, 1)
         self.reviews['completed_pages'] = []
-        write_batch(self.path, select(self.queue, self.reviews, 1))
+        self.write(select(self.queue, self.reviews, 1))
         with self.assertRaisesRegex(ValueError, 'another queue/count'):
-            write_batch(self.path, select(self.queue, self.reviews, 2))
+            self.write(select(self.queue, self.reviews, 2))
         self.queue['pages'][0]['anchors'][0]['id'] = 'changed'
         with self.assertRaisesRegex(ValueError, 'another queue/count'):
-            write_batch(self.path, select(self.queue, self.reviews, 1))
+            self.write(select(self.queue, self.reviews, 1))
+
+    def test_tampered_replay_fails_closed(self):
+        first = select(self.queue, self.reviews, 2)
+        self.write(first)
+        for mutation in (lambda x: x['pages'][0].update(anchor_ids=['other']),
+                         lambda x: x['pages'][1].update(image_sha256='wrong'),
+                         lambda x: x['pages'].append(x['pages'][0]),
+                         lambda x: x.update(queue_run_id='unrelated')):
+            changed = json.loads(json.dumps(first))
+            mutation(changed)
+            self.path.write_text(json.dumps(changed))
+            with self.assertRaisesRegex(ValueError, 'invalid page selection|another queue'):
+                self.write(first)
 
     def test_invalid_queue_or_duplicate_anchor_refused(self):
         self.queue['pages'][2]['anchors'][0]['id'] = 'a'
