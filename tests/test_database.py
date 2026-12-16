@@ -20,11 +20,11 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute('SELECT COUNT(*) FROM pages').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 417)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'ocr_unverified': 10, 'citation_checked': 135, 'needs_adjudication': 161,
+                             {'ocr_unverified': 260, 'citation_checked': 135, 'needs_adjudication': 161,
                               'image_reviewed': 382, 'rejected': 2})
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_progress').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0], 1117)
-            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 306)
+            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 556)
             self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 486)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 386)
@@ -66,7 +66,7 @@ class DatabaseTests(unittest.TestCase):
             discovered = db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0]
             indexed = db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0]
             statuses = dict(db.execute('SELECT status, COUNT(*) FROM ocr_candidates GROUP BY status'))
-            self.assertEqual((discovered, indexed, discovered - indexed), (1117, 690, 427))
+            self.assertEqual((discovered, indexed, discovered - indexed), (1117, 940, 177))
             self.assertEqual(sum(statuses.values()), indexed)
             self.assertEqual(sum(statuses.get(s, 0) for s in
                                  ('image_reviewed', 'citation_checked', 'needs_adjudication', 'rejected')), 680)
