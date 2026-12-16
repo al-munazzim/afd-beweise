@@ -19,11 +19,11 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute('SELECT COUNT(*) FROM pages').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 228)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'ocr_unverified': 10, 'citation_checked': 45, 'needs_adjudication': 43,
+                             {'ocr_unverified': 110, 'citation_checked': 45, 'needs_adjudication': 43,
                               'image_reviewed': 191, 'rejected': 1})
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_progress').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0], 1117)
-            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 98)
+            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 198)
             self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 277)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 200)
@@ -65,7 +65,7 @@ class DatabaseTests(unittest.TestCase):
             discovered = db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0]
             indexed = db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0]
             statuses = dict(db.execute('SELECT status, COUNT(*) FROM ocr_candidates GROUP BY status'))
-            self.assertEqual((discovered, indexed, discovered - indexed), (1117, 290, 827))
+            self.assertEqual((discovered, indexed, discovered - indexed), (1117, 390, 727))
             self.assertEqual(sum(statuses.values()), indexed)
             self.assertEqual(sum(statuses.get(s, 0) for s in
                                  ('image_reviewed', 'citation_checked', 'needs_adjudication', 'rejected')), 280)
