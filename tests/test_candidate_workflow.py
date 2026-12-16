@@ -55,6 +55,24 @@ class CandidateWorkflowTests(unittest.TestCase):
                                  inventory_from_candidates(MANIFEST, rows), 2, 'new-batch', excluded)
             self.assertEqual([x['id'] for x in selected], [rows[2]['id'], rows[3]['id']])
 
+    def test_reserved_and_recorded_ids_excluded_without_excluding_other_page_ids(self):
+        with tempfile.TemporaryDirectory() as temp:
+            reviews = Path(temp)
+            (reviews/'ocr-batch-old.worklist.json').write_text(json.dumps({
+                'entries': [{'candidate_id': 'page-100-ref-1-01'}]}))
+            (reviews/'batch-01.worklist.json').write_text(json.dumps([
+                {'id': 'page-101-ref-1-01'}]))
+            (reviews/'full-quote.worklist.json').write_text(json.dumps({
+                'entries': [{'id': 'public-evidence-id', 'page_refs': [100]}]}))
+            runs = reviews/'process_runs.json'
+            runs.write_text(json.dumps({'runs': [{'decisions': [
+                {'candidate_id': 'page-102-ref-1-01'}]}]}))
+            self.assertEqual(reviewed_ids(reviews, runs), {
+                'page-100-ref-1-01', 'page-101-ref-1-01', 'page-102-ref-1-01'})
+            (reviews/'ocr-batch-broken.worklist.json').write_text('{')
+            with self.assertRaises(json.JSONDecodeError):
+                reviewed_ids(reviews, runs)
+
 
 if __name__ == '__main__':
     unittest.main()

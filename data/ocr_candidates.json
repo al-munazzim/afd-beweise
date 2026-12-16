@@ -2787,6 +2787,906 @@
       "batch_id": "ocr-batch-006-100",
       "reviewed_on": "2026-12-16",
       "review_note": "Mehrere getrennte Zitatblöcke oder unklare Sprecher-, Quellen- oder Beleggrenzen; Einzelzuordnung bleibt offen, kein eigenständiges Zitat freigegeben."
+    },
+    {
+      "id": "page-458-ref-418-01",
+      "viewer_page": 458,
+      "beleg_number": "418",
+      "image_sha256": "1c9fb8d6e48168c4363039f24d2716b74befa78417f36a382256541d3d9c289a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 418: Weiß, Thorsten: Telegram-Bei- trag vom 02.03.2025, abgerufen am 03.03.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-459-ref-281-01",
+      "viewer_page": 459,
+      "beleg_number": "281",
+      "image_sha256": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 281: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 16.07.2025, abgerufen am 16.07.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-460-ref-412-02",
+      "viewer_page": 460,
+      "beleg_number": "412",
+      "image_sha256": "f9dd7cba433a39d1b1722d722bd86dab0a0921f03c9943a4f9e2a305e59cb4a5",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 412: AfD-Stadträte Heidelberg: Fa- cebook-Eintrag vom 29.04.2024, abgerufen am 17.01.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-462-ref-410-01",
+      "viewer_page": 462,
+      "beleg_number": "410",
+      "image_sha256": "79d67aa8cbc75afeeb49c087e3d8542d399beab4aca2e34bdfaa65a539dc0408",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 410: AfD Mainz: Facebook-Eintrag vom 16.01.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-463-ref-270-02",
+      "viewer_page": 463,
+      "beleg_number": "270",
+      "image_sha256": "1bf91bab661054583d2c425665af559251a74f79b3a8924971a00049efe094ae",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 270: Kaiser, Marie-Therese: Insta- gram-Eintrag vom 11.03.2025, abgerufen am 11.03.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-464-ref-236-02",
+      "viewer_page": 464,
+      "beleg_number": "236",
+      "image_sha256": "001c5bee89e25e974f3a7f30ffc119f179a7caf585f5ec4541e33762d7975553",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 236: Youtube-Kanal Deutschland Kurier, Vi- deo: „Remigration ist kein Tabu — sondern ein Versprechen!“, Patrick Heinz (Ge- neration Deutschland“, in: www.youtube.com vom 04.12.2025, abgerufen am 05.12.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-483-ref-182-01",
+      "viewer_page": 483,
+      "beleg_number": "182",
+      "image_sha256": "b11308e00543bd6930d4c827328f4475cddfda8bc7a3c9f66588cf1cb8ae053b",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 182: Aust, René: Tweet vom 08.07.2025, abgerufen am 14.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-495-ref-237-01",
+      "viewer_page": 495,
+      "beleg_number": "237",
+      "image_sha256": "92b39f4d1df8a5a77cbaaa243ff3ba788f18a6a5dfddc91998941a9197ca35bc",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 237: AfD: „Stephan Brandner: …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-496-ref-238-01",
+      "viewer_page": 496,
+      "beleg_number": "238",
+      "image_sha256": "f001bc626cbc3795f7bd8161428cb97ba6bb788a892945a3d88ba8fc83f5f446",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 238: AfD: Facebook-Eintrag vom 28.04.2026, abgerufen am 12.08.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-497-ref-241-01",
+      "viewer_page": 497,
+      "beleg_number": "241",
+      "image_sha256": "961b8942df230aeae29364e3469be79fe2fcf224500cc67ee66c95fa7be3646b",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 241: AfD: „Peter Boehringer: EU for- ciert Kampf gegen die reale Gesellschaft - NGO-Komplex soll massiv aus- gebaut werden“ vom 21.01.2026, in: www.afd.de, abgerufen am 10.08.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-500-ref-183-01",
+      "viewer_page": 500,
+      "beleg_number": "183",
+      "image_sha256": "5469c7985c0a3cac68be6ca6d942a70b195f2093070f380623fa845dab86642d",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 183: Weidel, Alice: Sommerinter- view mit Stattzeitung; veröffentlicht in: www.stattzeitung.org am 13.07.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-501-ref-257-02",
+      "viewer_page": 501,
+      "beleg_number": "257",
+      "image_sha256": "9ad824bfa90c29e1641d20b292b7f43f5d2273cc330cc500eca20f034eefb08e",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 257: A-WEF: „AfD-Weidel beim A-WEF 2025: ‚Frieden in Europa kann es nicht ohne Russland geben.‘“, in: www.awef.com, ohne Datum, abgerufen am 16.12.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-502-ref-259-01",
+      "viewer_page": 502,
+      "beleg_number": "259",
+      "image_sha256": "e906009ffd171ac3ef133e722d6223595a00acbdc2d4cf51f9bb6e07e35b6499",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 259: AfD: „Peter Boehringer: Teuf- lisch: Voßkuhle projiziert linkstotalitäre Politikrealität auf seine faktenfern- surreale Phantasiewelt“ vom 28.12.2025, in: www.afd.de, abgerufen am 05.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-507-ref-165-01",
+      "viewer_page": 507,
+      "beleg_number": "165",
+      "image_sha256": "072c4c9b8142bc83bd24c8d0588ba34053b654e9256054826dd8989d8cf43dce",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 165: Brandner, Stephan: Tweet vom 21.05.2025, abgerufen am 02.06.2025; Tweet vom 19.06.2025, abgerufen am 07.07.2025; Tweet vom 25.06.2025, abgerufen am 07.07.2025; Tweet vom 26.06.2025, abgerufen am 07.07.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-508-ref-202-01",
+      "viewer_page": 508,
+      "beleg_number": "202",
+      "image_sha256": "e9469dfc3d0e0e1528cdfc255f73aa23d1abf67b8b7a3da86aa3c95580e46380",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 202: Gottschalk, Kay: Facebook- Eintrag vom 27.08.2025, abgerufen am 27.10.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-509-ref-804-01",
+      "viewer_page": 509,
+      "beleg_number": "804",
+      "image_sha256": "b1e0d199202f66a7efb22e7628d2efd0db4eda06fd04096f297bbf7a3845920a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 804: Gottschalk, Kay: Videobeitrag; veröffentlicht in: Instagram-Eintrag vom 28.03.2026, Kanal: „kay.gott- schalk.mdb.111“, abgerufen am 10.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-511-ref-163-02",
+      "viewer_page": 511,
+      "beleg_number": "163",
+      "image_sha256": "486df77ba87a226a6086a38aa8f3125e62df07789f6bdf924ec80632efaa7f86",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 163: Möller, Stefan: Instagram-Ein- trag vom 18.05.2025, abgerufen am 02.06.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-512-ref-201-03",
+      "viewer_page": 512,
+      "beleg_number": "201",
+      "image_sha256": "267630e2c9c736d53817ba43a08dbc50dfe02a4a6712f94f51b2d3cbd8f87b23",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 201: Braga, Torben: Retweet eines Tweets vom 25.08.2025, abgerufen am 05.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-513-ref-662-01",
+      "viewer_page": 513,
+      "beleg_number": "662",
+      "image_sha256": "c4639fe6ab5cb8be17a39eb75f3db04ec610d4dd3b7cbb3cd74608ae20d7860c",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 662: Jungbluth, Alexander: Vide- obeitrag; veröffentlicht in: Facebook-Eintrag vom 27.06.2025, abgerufen am 14.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-514-ref-616-01",
+      "viewer_page": 514,
+      "beleg_number": "616",
+      "image_sha256": "d2bfb2bb9411407bd85872764937f5253d7e85add0bdec7ddf6824dfc5a04ed4",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 616: Reichardt, Martin: Tweet vom 30.03.2025, abgerufen am 31.03.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-516-ref-795-01",
+      "viewer_page": 516,
+      "beleg_number": "795",
+      "image_sha256": "d768a91926ca0445ce17eda7c3fb11bf22409362f4e761788a72671cffb526c4",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 795: AfD Baden-Württemberg: Wahlprogramm zur Landtagswahl 2026 in Baden-Wiirttemberg, in: www.afd- bw.de, abgerufen am 27.02.2026, S. 46 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-517-ref-611-02",
+      "viewer_page": 517,
+      "beleg_number": "611",
+      "image_sha256": "52ad9166c5bb8995440d67d6077c03a2d4dcc489527de1858bc58329ec104255",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 611: Hess, Martin: Facebook-Ein- trag vom 25.03.2025, abgerufen am03.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-518-ref-218-02",
+      "viewer_page": 518,
+      "beleg_number": "218",
+      "image_sha256": "6afc473daccc802e1eab8e71b6fdcd54dd7ae03949bbc4d2cd548ffe5123095b",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 218: Bernhard, Marc: Tweet vom 22.09.2025, abgerufen am 29.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-521-ref-717-01",
+      "viewer_page": 521,
+      "beleg_number": "717",
+      "image_sha256": "07632353d7a106cf2b5a6b9b7ad654f97b39e315e5b1c94f08d6d19688b5a09a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 717: Wiedenhaupt, Rolf: Instagram- Eintrag vom 23.10.2025, abgerufen am 23.10.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-522-ref-673-02",
+      "viewer_page": 522,
+      "beleg_number": "673",
+      "image_sha256": "a3feb4517f850adcabd931d324e961a6404f04758b73af2bc5b7736dd02d11c6",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 673: Springer, René: Retweet eines Tweets vom 02.08.2025, abgerufen am 11.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-523-ref-689-01",
+      "viewer_page": 523,
+      "beleg_number": "689",
+      "image_sha256": "b62138ebdf7e3f391ab3f3bd46c930038c408bb7deed3f4628835cf22f69128b",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 689: Springer, René: Retweet eines Tweets vom 25.08.2025, abgerufen am 24.10.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-524-ref-102-01",
+      "viewer_page": 524,
+      "beleg_number": "102",
+      "image_sha256": "b1a4dcc5f9c193ac5292a7ad79533e0b1c9d232b5dca577cd0c3d53600968945",
+      "ocr_excerpt": "31.07.2025 Beleg Nr. 102: Springer, Rene: Redebeitrag auf dem Winterfest der AfD Brandenburg am 15.02.2025 in Königs Wusterhausen (BB); veröf- fentlicht in: www.youtube.com am 15.02.2025, Kanal: „Björn Banane“ abge- rufen am 31.03.202 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-525-ref-680-01",
+      "viewer_page": 525,
+      "beleg_number": "680",
+      "image_sha256": "be4985c9caf3c46973492b180927a0ad25f891ce12dd96cdea3a8f6a36ae5769",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 680: Berndt, Hans-Christoph: Ins- tagram-Story vom 13.08.2025, abgerufen am 14.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-527-ref-234-01",
+      "viewer_page": 527,
+      "beleg_number": "234",
+      "image_sha256": "59b533519f215ba6152454c4736a4a8df70bbdb52a6d9bef7acc6aab29a34d53",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 234: AfD Bremen: Facebook-Ein- trag vom 30.10.2025, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-528-ref-175-02",
+      "viewer_page": 528,
+      "beleg_number": "175",
+      "image_sha256": "b0fa02cd8ae5e23ed80b013fcda6c58683f467112dbfe0d3922d6de91b1312cf",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 175: AfD Hamburg: Facebook-Ein- trag vom 02.07.2025, abgerufen am 13.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-529-ref-161-01",
+      "viewer_page": 529,
+      "beleg_number": "161",
+      "image_sha256": "2965bc193859b37a46a55ad973c97bf3cd78bc2b609d87fc6add6b3cc9982242",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 161: Wolf, Alexander: Facebook- Eintrag vom 05.05.2025, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-530-ref-159-02",
+      "viewer_page": 530,
+      "beleg_number": "159",
+      "image_sha256": "4110be6390cc56563fd720d80d3da2cf40e88dbdfdaa5a4f2a6d353ffbb3be80",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 159: Anderson, Christine: Tele- gram-Beitrag vom 08.04.2025, abgerufen am 09.04.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-531-ref-169-04",
+      "viewer_page": 531,
+      "beleg_number": "169",
+      "image_sha256": "c55664b863fde8053478d0e9372c82d6811c2fe549ef44467df0ea916d0e98ad",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 169: Holm, Leif-Erik: Facebook- Eintrag vom 28.11.2025, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-538-ref-532-01",
+      "viewer_page": 538,
+      "beleg_number": "532",
+      "image_sha256": "95ba3a8a32afe3bcb6142fd05c30eae55768c89392f1b25e534ac49c538801b4",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 532: AfD-Kreisverband Hersfeld- Rotenburg: Facebook-Eintrag vom 13.04.2023 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-539-ref-258-01",
+      "viewer_page": 539,
+      "beleg_number": "258",
+      "image_sha256": "dd2cb9ec84d1a0f55b4b61d2bbc603ef2acd4dbcf829f48e79d6d00b76efd409",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 258: Renner, Martin: Facebook-Ein- trag vom 27.11.2024, abgerufen am 16.09.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-540-ref-245-02",
+      "viewer_page": 540,
+      "beleg_number": "245",
+      "image_sha256": "f23d5a2f9d675171ff304291037ce2186abaa51dd5611f0794132eba051938e4",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 245: AfD-Landtagsfraktion Nordrhein- Westfalen: Facebook-Eintrag vom 06.08.2026, abgerufen am 17.09.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-541-ref-246-02",
+      "viewer_page": 541,
+      "beleg_number": "246",
+      "image_sha256": "860de17e0522e23cdca713768ad93ab7a929562362218495be02627941e94103",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 246: Seli-Zacharias, Enxhi: Facebook- Eintrag vom 01.01.2026, abgerufen am 09.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-542-ref-784-02",
+      "viewer_page": 542,
+      "beleg_number": "784",
+      "image_sha256": "c621c8f30e992a89e3f2c34e4e810a7ea29b593bc673b3813bbf0c68aa6f4711",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 784: AfD Rheinland-Pfalz: Face- book-Eintrag vom 11.02.2026, abgerufen am 15.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-543-ref-712-01",
+      "viewer_page": 543,
+      "beleg_number": "712",
+      "image_sha256": "966f1e94ce2623361bc9cf018b6b5236b17df675b78c2e3dcf756bebf7c4b6e3",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 712: Lohr, Damian: Facebook-Ein- trag vom 10.10.2025, abgerufen am 25.03.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-544-ref-579-02",
+      "viewer_page": 544,
+      "beleg_number": "579",
+      "image_sha256": "df8c43ce7e50e9c54fbbea4460e425180630d8ae61c4e3f6c6eea0fb2b60e0fd",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 579: Münzenmaier, Sebastian: „Münzenmaiers Magazin“, Ausgabe 01/2025, S. 16.; Münzenmaier, Sebas- …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-545-ref-630-02",
+      "viewer_page": 545,
+      "beleg_number": "630",
+      "image_sha256": "348700a2dfedba2f12b6b747c81353dc4e290c9b3859e6f27306c36b7166b8a6",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 630: Münzenmaier, Sebastian: Fa- cebook-Eintrag vom 03.05.2025, abgerufen am 14.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-546-ref-248-01",
+      "viewer_page": 546,
+      "beleg_number": "248",
+      "image_sha256": "3e5bab741c776970ade540dcbaa8d986d5ee49f0751c3d577bf3278fc680567e",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 248: Jan Bollinger, Facebook vom 19.04.2023 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-547-ref-663-02",
+      "viewer_page": 547,
+      "beleg_number": "663",
+      "image_sha256": "dca941c3749cc694415719752a59fa4b9d4bdda272d7bf35280b177c98f4d22a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 663: Bollinger, Jan: Facebook-Ein- trag vom 04.07.2025, abgerufen am 24.03.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-548-ref-581-01",
+      "viewer_page": 548,
+      "beleg_number": "581",
+      "image_sha256": "307deb074c03b860b75d538f1a1989a383c6a0224c765bebfed3baa810a5d651",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 581: Höchst, Nicole: Facebook-Ein- trag vom 06.01.2025, abgerufen am 26.04.2026. Journalistenwatch: „Höchst brisant: Musk und die Götterdämmerung des globalistischen Machtkartells“ vom 05.01.2025, in: www.journali …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-549-ref-249-04",
+      "viewer_page": 549,
+      "beleg_number": "249",
+      "image_sha256": "9a0185f453154f2cfa747ec987148072cd900c9be917b08a3dabd4635ee6b7d1",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 249: AfD Sachsen: Facebook-Eintrag vom 01.03.2024, abgerufen am 17.09.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-550-ref-251-01",
+      "viewer_page": 550,
+      "beleg_number": "251",
+      "image_sha256": "910ab504d959e2430912d3e39165fe485b690f7b219955b557e48a670c5ddbf3",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 251: Urban, Jörg: Videobeitrag; veröf- fentlicht in: www.youtube.com, Kanal: „AfD in Sachsen und Dresden — Die Dokumentation“ am 04.05.2024, abgerufen am 17.09.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-552-ref-265-02",
+      "viewer_page": 552,
+      "beleg_number": "265",
+      "image_sha256": "75ed8662363deff728a01c09279bb703d85e700d72a7bf3cbbcd89e65dbcc870",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 265: Entwurf des Regierungspro- gramms der AfD Sachsen-Anhalt zur Landtagswahl 2026 vom 23.01.2026, veröffentlicht in: www.POLITICO.eu am 25.01.2026, abgerufen am 27.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-553-ref-760-02",
+      "viewer_page": 553,
+      "beleg_number": "760",
+      "image_sha256": "0470cd1bf1887dbb9cee606d156c42623cfb9268dacdd8a2123cdb4cb7bedcd7",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 760: Kirchner, Oliver: Facebook- Eintrag vom 25.12.2025, abgerufen am 29.12.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-554-ref-240-02",
+      "viewer_page": 554,
+      "beleg_number": "240",
+      "image_sha256": "ff6ab46b9dd70699f917e250ee02a4de27f06cd37894dcdd1b588eeeb09480f7",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 240: Tillschneider, Hans-Thomas: Tweet vom 14.11.2025, abgerufen am 06.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-558-ref-199-02",
+      "viewer_page": 558,
+      "beleg_number": "199",
+      "image_sha256": "150969cca5c84efde8237b87f156c7173f8ef9d73392c54b9e83400a121bed8c",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 199: Höcke, Björn: Sommerinter- view 2025; veröffentlicht in: www.youtube.com am 21.08.2025, Kanal: „Os- carAmfFreitagTV“, abgerufen am 22.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-560-ref-211-01",
+      "viewer_page": 560,
+      "beleg_number": "211",
+      "image_sha256": "7a7f1a5749522c3e01b60cb8bfbacbfdb50e5d32666f88bceb15eaa2f1dd040f",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 211: Höcke, Björn: Facebook-Ein- trag vom 13.09.2025, abgerufen am 15.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-561-ref-233-01",
+      "viewer_page": 561,
+      "beleg_number": "233",
+      "image_sha256": "3d60bcd01a9eb55dbec61415ae2034b1d1584c25d15e93b8907cc4d882ac6de0",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 233: Höcke, Björn: Interview mit AUFI; veröffentlicht in: www.aufl.tv am 29.10.2025, abgerufen am 30.10.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-563-ref-598-01",
+      "viewer_page": 563,
+      "beleg_number": "598",
+      "image_sha256": "909b4676bac819eab136ce5865228a3786c6a1c2ca7171d7c85e6619b42fb7ac",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 598: Höcke, Björn: Redebeitrag am 28.02.2026 in Reutlingen; veröffentlicht in: www.youtube.comam 28.02.2026, Kanal: „Björn Höcke“, abgerufen am 02.03.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-564-ref-770-01",
+      "viewer_page": 564,
+      "beleg_number": "770",
+      "image_sha256": "74cecbbd07c71bb9d973cd5e70fa548ac58f86dd89ec9d1b61f099aab18dfb91",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 770: Höcke, Björn: Aussagen im In- terview mit AUFI; veröffentlicht in: „Thüringens AfD-Chef Höcke: ‚Die BRD ist eine Diktatur neuen Typs“ vom 16.01.2026, in: https://aufl.tv, abge- rufen am 19.01.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-565-ref-787-01",
+      "viewer_page": 565,
+      "beleg_number": "787",
+      "image_sha256": "ceb1bc3b013be67d71f1353842907e438157a3636a3234a15765eb93e6fe77a4",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 787: Höcke, Björn: Redebeitrag am 15.02.2026 in Lindenberg; veröffentlicht in: www.youtube.com am 15.02.2026, Kanal: „Dr. Rainer Rothfuß“, abgerufen am 17.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-566-ref-814-01",
+      "viewer_page": 566,
+      "beleg_number": "814",
+      "image_sha256": "678a0b130c0e942006870f163fa6c2f6f1a156144ddbb0885040e23073c58509",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 814: Höcke, Björn: Podcast-Inter- view bei „{ungeskriptet}“, veröffentlicht in: www.youtube.com am 29.04.2026, Kanal: „{ungeskriptet} by Ben“, abgerufen am 30.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-567-ref-182-02",
+      "viewer_page": 567,
+      "beleg_number": "182",
+      "image_sha256": "f3248ab2c8d789126c4f92b75aa9e0c7126b9ba36262036675da63672c0b5171",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 182: Haseloff, Daniel: Retweet ei- nes Tweets vom 08.07.2025, abgerufen am 14.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-568-ref-739-02",
+      "viewer_page": 568,
+      "beleg_number": "739",
+      "image_sha256": "6f15636b4e922aab4ccfe350bb5ceda29052c6728384856765b948a6a1ddcd65",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 BelegNr. 739: Arndt, Anja: Facebook-Eintrag vom 21.11.2025, abgerufen am 12.12.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-569-ref-627-03",
+      "viewer_page": 569,
+      "beleg_number": "627",
+      "image_sha256": "b9ffc0dd88f50d1134fc9f0b9062d2aed8c935ab92e201b2c612d232cb84aac3",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 627: Balzer, Rainer: Facebook-Ein- trag vom 02.05.2025, abgerufen am 17.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-570-ref-168-02",
+      "viewer_page": 570,
+      "beleg_number": "168",
+      "image_sha256": "6666a5eff9cdf9ff49f6f1ed6c970008b8b673740796a6d2319e0f3cd5dd71bb",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 168: Baum, Christina: Redebeitrag vom 25.05.2025; veröffentlicht in: www.youtube.com am 24.05.2025, Kanal: „Dr. Christina Baum AfD“, abgerufen am 25.05.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-571-ref-210-01",
+      "viewer_page": 571,
+      "beleg_number": "210",
+      "image_sha256": "de119f1ee0a31324f6b43c44b7c9e3ca08c5d9ed3f7f809ed1f091713e357d12",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 210: Benninghaus, Thomas: Face- book-Eintrag vom 11.09.2025, abgerufen am 20.10.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-572-ref-255-02",
+      "viewer_page": 572,
+      "beleg_number": "255",
+      "image_sha256": "943af9e2cc364f83132c0d6371d517746efca0f7e87da64b045a3dbaced91d5e",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 255: AfD im EU-Parlament: Telegram- Beitrag vom 05.06.2025, abgerufen am 18.09.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-574-ref-189-01",
+      "viewer_page": 574,
+      "beleg_number": "189",
+      "image_sha256": "d9df654687dc9d79e4325be85c7f9c1a5a345cbdcab6f946ad576cac0b35a93e",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 189: Czuppon, Torsten: geteilter Vi- deobeitrag; veröffentlicht in: Facebook-Eintrag vom 22.07.2025, Kanal: „Torsten Czuppon“, abgerufen am 13.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-575-ref-256-01",
+      "viewer_page": 575,
+      "beleg_number": "256",
+      "image_sha256": "61452ac1cf7454be8d7116ada456e744d45ace5072db9dda3c04acdc1ff375ad",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 256: Dietz, Thomas: Facebook-Eintrag vom 03.10.2025, abgerufen am 02.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-576-ref-562-03",
+      "viewer_page": 576,
+      "beleg_number": "562",
+      "image_sha256": "12e7d313cb73536c0e1704dbae58b7c2e56e5d660ea467ff6b39a5e1904a060b",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 562: Goßner, Hans-Jürgen: Tweet vom 05.09.2024, abgerufen am 01.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-577-ref-597-02",
+      "viewer_page": 577,
+      "beleg_number": "597",
+      "image_sha256": "3139bf74a46636725508e5782b2dd9b34b6c6f2fb1ff07aa7af0ff9002606a2a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 597: Haupt, Benjamin: Facebook- Eintrag vom 26.02.2025, abgerufen am 04.05.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-578-ref-539-03",
+      "viewer_page": 578,
+      "beleg_number": "539",
+      "image_sha256": "1605c624314e8334784c30497227e476bd5660ae2f5f3490231d9cb5264d2bf0",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 539: Herrmann, Klaus: Facebook- Eintrag vom 29.10.2023 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-580-ref-257-01",
+      "viewer_page": 580,
+      "beleg_number": "257",
+      "image_sha256": "e0d34d9ac7f7b5463608ffbcf785db9adaf447faaf4b3485a391686fc1dc743c",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 257: Hilmer, Olaf: Facebook vom 02.06.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-581-ref-580-01",
+      "viewer_page": 581,
+      "beleg_number": "580",
+      "image_sha256": "7444df7d35d71998645031ade9e451b32c101bd06f8481799e535c79a479cfb2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 580: Jacobi, Fabian: Bewerbungs- rede um Listenplatz bei Bundestagswahl 2025; veröffentlicht in: www.y- outube.com am 04.01.2025, Kanal: „AfD Landesverband NRW“, abgerufen am 03.02.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-582-ref-734-01",
+      "viewer_page": 582,
+      "beleg_number": "734",
+      "image_sha256": "785d37d629fd4e9362c2a025093d96b45982bce4f165b7298bf2b27dfdff89c3",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 734: Jacobi, Fabian: Tweet vom 17.11.2025, abgerufen am 05.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-583-ref-601-01",
+      "viewer_page": 583,
+      "beleg_number": "601",
+      "image_sha256": "93b13fadb54833880b076cba17a18d1f6f59f3faa71c0f583c53a77032317ebe",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 601: Kelch, Ralf: Videobeitrag; in: Facebook-Eintrag vom 04.03.2025, abgerufen am 22.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-584-ref-544-01",
+      "viewer_page": 584,
+      "beleg_number": "544",
+      "image_sha256": "cc8aeb3d0d06974971cf1c3d7fe28a27f7b5f4b739a7af1dceab83b3ac14603c",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 544: Klages, Delia: Facebook-Ein- trag vom 29.01.2024, abgerufen am 08.07.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-585-ref-568-02",
+      "viewer_page": 585,
+      "beleg_number": "568",
+      "image_sha256": "85ae333c5e28112b4859dd5bde70a62ce63cd57ca0f5af08bfd667226488c308",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 568: König, Jörn: Facebook-Ein- trag vom 09.11.2024, abgerufen am 07.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-586-ref-573-01",
+      "viewer_page": 586,
+      "beleg_number": "573",
+      "image_sha256": "10620793fab31c1e7f0e2c0117d91c39a215a19d8ab0401164afe7d5a134d8be",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 573: König, Jörn: Facebook-Eintrag vom 11.12.2024, abgerufen am 07.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-589-ref-558-03",
+      "viewer_page": 589,
+      "beleg_number": "558",
+      "image_sha256": "6135c414f97bdad9b7dd68a4606be61e1b998173fe8a4099a838c9fd4856ef3a",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 558: Laatsch, Harald: Tweet vom 21.07.2024, abgerufen am 22.07.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-590-ref-621-02",
+      "viewer_page": 590,
+      "beleg_number": "621",
+      "image_sha256": "6d401d97ca0640efe2abcfe6d57eb1a39dc3c54d044f9b0c98a2af42261e74bf",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 621: Lindemann, Gunnar: Tele- gram-Beitrag vom 04.04.2025, abgerufen am 07.04.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-592-ref-550-03",
+      "viewer_page": 592,
+      "beleg_number": "550",
+      "image_sha256": "bcc72859dd66238f2673c5e0a7f74d29e5eff8aa9a1fc84c0f91e4abad1db476",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 550: Marzischewski-Drewes, Ste- fan: Facebook-Eintrag vom 16.03.2024, abgerufen am 11.08.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-593-ref-203-01",
+      "viewer_page": 593,
+      "beleg_number": "203",
+      "image_sha256": "0cf6f5e2e6436b55919dba7f6c7948b1407c12242ad5fa46c6555eadf0cfb571",
+      "ocr_excerpt": "Materialsammlung Stand Januar 2024 Beleg Nr. 203: Moosdorf, Matthias: …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-594-ref-198-02",
+      "viewer_page": 594,
+      "beleg_number": "198",
+      "image_sha256": "7b4ed0b59b40a32fd688a4f573faf710ea608dc19dce374d8d2fd4c67219044f",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 198: Mühlmann, Ringo: Facebook- Eintrag vom 13.08.2025, abgerufen am 05.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-595-ref-223-01",
+      "viewer_page": 595,
+      "beleg_number": "223",
+      "image_sha256": "d8b5d34ab31cc048cc2cdd4e3ea6836b3da5f7afa945601f2f3108662bf1d161",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 223: Nolte, Benjamin: Tweet vom 03.10.2025, abgerufen am 07.10.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-596-ref-584-01",
+      "viewer_page": 596,
+      "beleg_number": "584",
+      "image_sha256": "818c2cbdfd21e82754ce19f19ed0ebe0b194c6c842086577dd7076904c8d5a37",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 584: Rathert, Anna: Bewerbungs- rede um Kandidatur bei der Bundestagswahl 2025; veröffentlicht in: www.youtube.com am 11.01.2025, Kanal: „AfD Landesverband NRW“, ab- gerufen am 03.02.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-597-ref-156-03",
+      "viewer_page": 597,
+      "beleg_number": "156",
+      "image_sha256": "fc1eada437461dcaf6f4111523a94b6bd97c159094a297a51095b9ab8bd1486c",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 156: Rykena, Harm: Facebook-Ein- trag vom 15.01.2025, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-598-ref-608-02",
+      "viewer_page": 598,
+      "beleg_number": "608",
+      "image_sha256": "b7e1d179b2b0e2afd3ecfec6af4fa5b0943f6060077de362774cb6310ab50dc6",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 608: Schmidt, Martin: Retweet ei- nes Tweets vom 18.03.2025, abgerufen am 01.04.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-599-ref-659-02",
+      "viewer_page": 599,
+      "beleg_number": "659",
+      "image_sha256": "f9ed93335ee2783954f1a47ffafef8fabb597a61a078792fd02ed1783e73f3ae",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 659: Schulz, Dimitri: Facebook- Eintrag vom 17.06.2025, abgerufen am 08.07.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-600-ref-166-01",
+      "viewer_page": 600,
+      "beleg_number": "166",
+      "image_sha256": "3382572c132c8504c3b9fffcc54f027c26c3f57afc50552c2d3c12e470778c88",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 166: Seifert, Dario: Facebook-Ein- trag vom 22.05.2025, abgerufen am 09.02.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-601-ref-552-01",
+      "viewer_page": 601,
+      "beleg_number": "552",
+      "image_sha256": "1b587d0919b1967bce6019a6e2cb8442b9d0307011b17bfe79cf85293ce1ddcf",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 552: Sichert, Martin: Facebook- Eintrag vom 07.04.2024, abgerufen am 11.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-602-ref-603-01",
+      "viewer_page": 602,
+      "beleg_number": "603",
+      "image_sha256": "8eaf3b44b3818608795577a3f3b81b4914864c244211e5a4bd7e0f0537f7c122",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 603: Sichert, Martin: Facebook- Eintrag vom 12.03.2025, abgerufen am 07.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-604-ref-602-01",
+      "viewer_page": 604,
+      "beleg_number": "602",
+      "image_sha256": "06cabf2dffb953ff6701510b8c1a146db6fbd028460567fae55a28e702d88d3d",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 602: Stein, Uwe: Facebook-Ein- trag vom 11.03.2025, abgerufen am 27.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-605-ref-679-01",
+      "viewer_page": 605,
+      "beleg_number": "679",
+      "image_sha256": "a4006cbfd01a275f4aacc109ed943198d98133dff1e8d0c8e3b7d959bac05a79",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 679: Storch, Beatrix von: Insta- gram-Story vom 13.08.2025, abgerufen am 14.08.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-606-ref-536-02",
+      "viewer_page": 606,
+      "beleg_number": "536",
+      "image_sha256": "fb53ddd7da280374f4a31b5625635a6b835b21fa1d65ac5cf29ad6a766ed03a9",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 536: Weiß, Thorsten: Facebook- Eintrag vom 18.07.2023, abgerufen am 24.07.2023 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-607-ref-337-02",
+      "viewer_page": 607,
+      "beleg_number": "337",
+      "image_sha256": "b7926cb3e866d190d78d16cc880e53e90d22dff61482efb812ea7474e3b82058",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 337: Wirth, Christian: Tweet vom 08.12.2025, abgerufen am 17.12.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-608-ref-637-01",
+      "viewer_page": 608,
+      "beleg_number": "637",
+      "image_sha256": "cd51f622740372e707773017144015d7fac6e0edebdb4285a9c375eabacafa6c",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 637: Zerbin, Daniel: Facebook- Eintrag vom 08.05.2025, abgerufen am 06.05.2026 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-609-ref-557-01",
+      "viewer_page": 609,
+      "beleg_number": "557",
+      "image_sha256": "9de2e5a46be51295a4a7aded0a39f3f3671e4c3725ff383a92c99734d6a251f2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 557: AfD-Ortsverband Altkreis Melsungen: Facebook-Eintrag vom 02.07.2024 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-610-ref-610-03",
+      "viewer_page": 610,
+      "beleg_number": "610",
+      "image_sha256": "d2225cec1d8644d7519446b03fb43a174ddeae057993af40a1e773d86c3d39c4",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 610: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 25.03.2025, abgerufen am 26.03.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-611-ref-620-01",
+      "viewer_page": 611,
+      "beleg_number": "620",
+      "image_sha256": "44d10a4fc2a64f193ed37695ad9909d3d3f1b09f9ec7670eaeb431edda67cbb9",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 620: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 03.04.2025, abgerufen am 04.04.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-612-ref-737-02",
+      "viewer_page": 612,
+      "beleg_number": "737",
+      "image_sha256": "daecfd2e58fbff66a38db638d6a5506d06747233cb7f7398805e3a569a801399",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 737: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 19.11.2025, abgerufen am 20.11.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-613-ref-566-01",
+      "viewer_page": 613,
+      "beleg_number": "566",
+      "image_sha256": "7be2eb4e88592a0ddf71ddc36c55272dc713946bf7a326b16bafe30e4865d8d2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 566: AfD-Kreisverband Cloppen- burg-Vechta: Facebook-Eintrag vom 28.09.2024, abgerufen am 12.06.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-615-ref-698-01",
+      "viewer_page": 615,
+      "beleg_number": "698",
+      "image_sha256": "cb3d74530fd046356bba7d9ae30afb230e6d0621678460968c8ae394c6528805",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 698: Küble, Fabian: Tweet vom 01.09.2025, abgerufen am 02.09.2025 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-616-ref-571-05",
+      "viewer_page": 616,
+      "beleg_number": "571",
+      "image_sha256": "8b934355e2808164b0aafe677ed82032e6efde381bede787df0430f0ecf42d70",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 571: AfD-Kreisverband Goslar: Fa- cebook-Eintrag vom 20.11.2024, abgerufen am 07.09.2025.",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
+    },
+    {
+      "id": "page-617-ref-530-01",
+      "viewer_page": 617,
+      "beleg_number": "530",
+      "image_sha256": "055da9116b195c1c0a28e078da4a6bbd088ac525f3ecfff482e682bf1470c492",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 530: AfD Kasse I-Stadt: Facebook- Eintrag vom 12.04.2023, abgerufen am 29.06.2023 …",
+      "status": "ocr_unverified",
+      "batch_id": "ocr-index-20261216-real100"
     }
   ]
 }

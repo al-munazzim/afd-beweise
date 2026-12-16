@@ -30,15 +30,32 @@ def citation_excerpt(row):
     return snippet if len(snippet) >= 20 else None
 
 
-def reviewed_ids(reviews):
-    """Exclude exact anchors with earlier local decisions or review drafts."""
+def reviewed_ids(reviews, process_runs=None):
+    """Exclude exact anchors from decisions, drafts, reservations and recorded runs.
+
+    A reserved worklist counts even if its decisions were never written. Legacy
+    batch worklists store raw candidate rows under ``id``; unrelated page/quote
+    worklists do not contain OCR candidate IDs and must not exclude whole pages.
+    """
     if not reviews.is_dir():
         raise ValueError(f'Local reviews directory not found: {reviews}')
     excluded = set()
-    for path in reviews.glob('*.decisions.json'):
-        excluded.update(row['candidate_id'] for row in json.loads(path.read_text())['entries'])
-    for path in reviews.glob('batch-*.review.json'):
-        excluded.update(row['candidate_id'] for row in json.loads(path.read_text()))
+    for pattern in ('*.decisions.json', 'batch-*.review.json', '*.worklist.json'):
+        for path in reviews.glob(pattern):
+            data = json.loads(path.read_text())
+            rows = data if isinstance(data, list) else data['entries']
+            for row in rows:
+                candidate_id = row.get('candidate_id')
+                if candidate_id is None and path.name.startswith('batch-'):
+                    candidate_id = row.get('id')
+                if candidate_id is None:
+                    if path.name.startswith('ocr-batch-') or pattern != '*.worklist.json':
+                        raise ValueError(f'Missing candidate ID in {path}')
+                    continue  # non-OCR page and quotation worklists
+                excluded.add(candidate_id)
+    if process_runs is not None:
+        for run in json.loads(process_runs.read_text())['runs']:
+            excluded.update(row['candidate_id'] for row in run.get('decisions', []))
     return excluded
 
 
@@ -115,7 +132,7 @@ def main():
         raise ValueError('Invalid existing candidate ledger')
     if any(r['batch_id'] == args.batch_id for r in existing['entries']):
         raise ValueError(f'Batch id {args.batch_id} already exists; choose an explicit new id for another batch')
-    excluded = reviewed_ids(args.exclude_local_reviews) if args.exclude_local_reviews else set()
+    excluded = reviewed_ids(args.exclude_local_reviews, Path('data/process_runs.json')) if args.exclude_local_reviews else set()
     selected, new = select(rows, published, existing, inventory, args.count, args.batch_id, excluded)
     args.inventory.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + '\n')
     args.output.write_text(json.dumps(selected, ensure_ascii=False, indent=2) + '\n')

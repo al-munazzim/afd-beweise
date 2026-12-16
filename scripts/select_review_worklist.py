@@ -8,6 +8,10 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+if __package__:
+    from .index_ocr_candidates import reviewed_ids
+else:  # Support the documented `python scripts/select_review_worklist.py` entry point.
+    from index_ocr_candidates import reviewed_ids
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -58,20 +62,13 @@ def main():
     outputs = [args.reviews/f'{args.batch_id}.worklist.json'] + [args.reviews/f'{args.batch_id}.part-{i}.worklist.json' for i in range(1, args.count//args.part_size+1)]
     if any(p.exists() for p in outputs):
         ap.error('worklist already exists; choose a fresh batch ID (never overwrite previous work)')
-    excluded = set()
-    for p in args.reviews.glob('*.decisions.json'):
-        excluded.update(row['candidate_id'] for row in json.loads(p.read_text())['entries'])
-    for p in args.reviews.glob('batch-*.review.json'):
-        excluded.update(row['candidate_id'] for row in json.loads(p.read_text()))
-    runs = json.loads((ROOT/'data/process_runs.json').read_text())
-    for run in runs['runs']:
-        excluded.update(row['candidate_id'] for row in run.get('decisions', []))
+    excluded = reviewed_ids(args.reviews, ROOT/'data/process_runs.json')
     selected = select(json.loads((ROOT/'data/ocr_candidates.json').read_text()),
                       json.loads((ROOT/'data/pages.json').read_text()),
                       json.loads((ROOT/'data/ocr_inventory.json').read_text()),
                       excluded, args.count, args.images, args.ocr)
     common = {'schema_version': 1, 'required_decision_schema_version': 2, 'batch_id': args.batch_id,
-              'selection_rule': 'First eligible, published ocr_unverified anchors in ledger order; exclude all prior individual decisions and exact candidate IDs in local review drafts; image hashes matched to public manifest and inventory.'}
+              'selection_rule': 'First eligible, tracked ocr_unverified anchors in ledger order; exclude prior decisions, drafts, reserved OCR and legacy worklists, and process-run decisions by exact candidate ID; image hashes matched to manifest and inventory.'}
     for p, rows in zip(outputs, [selected] + [selected[i:i+args.part_size] for i in range(0, args.count, args.part_size)]):
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps({**common, 'entries': rows}, ensure_ascii=False, indent=2)+'\n')
