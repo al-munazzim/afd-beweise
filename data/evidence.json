@@ -6384,7 +6384,8 @@
     {
       "id": "filing-p291-b804",
       "page_refs": [
-        291
+        291,
+        509
       ],
       "filing_citations": [
         {
@@ -6392,6 +6393,12 @@
           "collection_date": "2026-05-21",
           "beleg_number": "804",
           "viewer_page": 291
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "804",
+          "viewer_page": 509
         }
       ],
       "actors": [
@@ -16831,6 +16838,4421 @@
       "verification_status": "reviewed",
       "reviewer": "Hermes image review part 30",
       "notes": "Schriftsatz-Bildzitat vollständig von Eröffnung bis Schluss überprüft, ohne den Beleg 293 zu vermengen. Erreichbare Sezession-Seite mit denselben vier Autoren und dem Zitat hat den Originaltitel „Alternative heißt: Es geht ganz anders.“; Beleg 294 schreibt „auch anders“. Zitatprüfung bezieht sich auf den gedruckten Schriftsatz, Quellenfeld bleibt filing_only."
+    },
+    {
+      "id": "filing-p458-b418",
+      "page_refs": [
+        458
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "418",
+          "viewer_page": 458
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p458-b418",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Telegram-Beitrag von Thorsten Weiß",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-02",
+          "accessed_on": "2025-03-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Berlin-Tiergarten hängt erstmals eine deutsche Behörde eine Ramadan-Beleuchtung auf und die Bezirksbürgermeisterin (selbst keine Muslima) lädt zum feierlichen Fastenbrechen ein. Gleichzeitig fallen Karnevalsumzüge wegen der akuten Gefahr von Terroranschlägen aus. Solche Sicherheitsbedenken gibt es bei Zuckerfesten in Deutschland bezeichnenderweise nicht, denn bei uns herrscht Religionsfreiheit. Wenn sich aber Menschen an unseren Werten und unserer Lebensfreude stören, dann sind sie hier falsch. Ramadan mit Taliban? Wem das gefällt, dem hilft Käpt'n Rückflug bei der Heimreise!",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von Thorsten Weiß unter Beleg 418 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Der Textblock vor Beleg 418 steht vollständig auf S. 458; die eigenständig abgedruckte Grafik ist kein Teil des laufenden Textzitats. Originalbeitrag und Grafik nicht unabhängig geprüft. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p459-b281",
+      "page_refs": [
+        459
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "281",
+          "viewer_page": 459
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p459-b281",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag des AfD-Stadtverbands Bitterfeld-Wolfen",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-16",
+          "accessed_on": "2025-07-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Mörder sind unter uns. […] ‚Der #Mann habe Stimmen gehört. Diese Stimme befiehlt: Töte die Ungläubigen!‘",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von AfD-Stadtverband Bitterfeld-Wolfen unter Beleg 281 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Nur Zitat (1) vor Beleg 281, nicht die getrennten Zitate zu Belegen 445 und 447. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p460-b412",
+      "page_refs": [
+        460
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "412",
+          "viewer_page": 460
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtraete-heidelberg",
+          "kind": "organization",
+          "name": "AfD-Stadträte Heidelberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p460-b412",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtraete-heidelberg",
+          "title": "Facebook-Eintrag der AfD-Stadträte Heidelberg",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-29",
+          "accessed_on": "2025-01-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Alle Moscheen müssen überwacht und beim geringsten Aufruf gegen unsere Werteordnung geschlossen werden. Jedwede Finanzierung, ob aus dem Ausland oder mit dem Geld der deutschen Steuerzahler muss beendet werden. Der Ausbreitung des Islam muss auf allen gesellschaftlichen Ebenen entgegengetreten werden: kein Islamunterricht an deutschen Schulen, keine Islam-Demos, keine politischen Aktivitäten von Islamvereinen, keine ‚Bildungsarbeit‘ von Islamisten und so fort. Es muss ein Signal an die Welt gesendet werden: Ihr seid hier unerwünscht und ihr werdet euch in unserem Land niemals durchsetzen.",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von AfD-Stadträte Heidelberg unter Beleg 412 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Schriftsatz schreibt den Facebook-Text der AfD-Fraktion im Gemeinderat Heidelberg zu; die Belegzeile bezeichnet AfD-Stadträte Heidelberg. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p462-b410",
+      "page_refs": [
+        461,
+        462
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "410",
+          "viewer_page": 462
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-mainz",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Mainz",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p462-b410",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-mainz",
+          "title": "Facebook-Eintrag des AfD-Kreisverbands Mainz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-16",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Aktuell gesehen in den Fussgängerzonen von Mainz und Wiesbaden, nicht Kabul! Der islamische Staat hat expandiert und bietet jetzt alles für die Vollverschleierung an. Nein, eine Islamisierung findet nicht statt, alles nur ‚Verschwörungstheorie.‘",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von AfD-Kreisverband Mainz unter Beleg 410 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Zitat vollständig auf S. 461, zugehöriger Beleg erst oben auf S. 462. Kein Abrufdatum angegeben. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p483-b182",
+      "page_refs": [
+        483
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "182",
+          "viewer_page": 483
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-aust",
+          "kind": "person",
+          "name": "René Aust",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p483-b182",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-aust",
+          "title": "Tweet von René Aust zum Kartellparteien-Vorwurf",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-08",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Man spricht von einem Kartell, wenn eigentlich voneinander unabhängige Gruppen, die offiziell im Wettbewerb zueinander stehen, sich insgeheim absprechen oder ihr Verhalten aufeinander abstimmen - nicht um sich gegenseitig zu bekämpfen, sondern um gemeinsam ihre Macht zu sichern. […] PS: Man darf nicht Kartellparteien sagen, sonst kommt man in den Verfassungsschutzbericht",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von René Aust unter Beleg 182 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Nur erster Tweet vor Beleg 182; der folgende Retweet trägt Beleg 196. S. 482 enthält keinen Wortlaut des Aust-Tweets. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p497-b241",
+      "page_refs": [
+        497
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "241",
+          "viewer_page": 497
+        }
+      ],
+      "actors": [
+        {
+          "id": "peter-boehringer",
+          "kind": "person",
+          "name": "Peter Boehringer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p497-b241",
+          "type": "press",
+          "platform": "afd.de",
+          "publisher_actor_id": null,
+          "title": "Peter Boehringer: EU forciert Kampf gegen die reale Gesellschaft - NGO-Komplex soll massiv ausgebaut werden",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-21",
+          "accessed_on": "2026-08-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Schon heute leistet sich die EU einen NGO-Komplex, der allein in Deutschland nach offiziellen Angaben rund 400 Organisationen umfasst. Ein sagenhaftes, steuerfinanziertes Netzwerk aus sogenannten Aktivisten, das sich um gesellschaftliche Unterwanderung durch Migranten, die Aufrechterhaltung der Klimahysterie und die Glorifizierung von Geschlechtsverirrungen einerseits und gleichzeitig um die Bekämpfung von Bürgern mit unliebsamer Meinung kümmert. Doch wer großes vorhat, nämlich die einstmals freien und prosperierenden Gesellschaften Europas in ein links-ideologisches Korsett zu zwängen, dem reicht dieses Netzwerk noch lange nicht.\n\nEs ist ein untrügliches Kennzeichen jeder ideologischen Diktatur, dass sie die Gesellschaft mit bezahlten Spitzeln, Zuträgern, Tugendwächtern, Zensoren und abhängigen Vollstreckern durchsetzt, die offiziell als ‚Zivilgesellschaft‘ auftreten, in Wahrheit jedoch als ‚fünfte Kolonne‘ die Zersetzung der natürlich gewachsenen Strukturen betreiben. Die EU ist längst auf diesem Weg unterwegs und sie wird sich dabei auch nicht beirren oder durch ‚Reformen‘ davon abbringen lassen. Sie kann nur aufgelöst und durch eine neu zu gründende Europäische Wirtschafts- und Interessengemeinschaft ersetzt werden, wie es das AfD-Programm vorsieht. Eine solche neue Gemeinschaft würde die Errungenschaften der europäischen Integration betonen, etwa den Binnenmarkt oder die Kooperation beim Schutz der Außengrenzen und den Schutz der abendländischen Kultur; sie würde jedoch die gescheiterte EU-Wirtschafts- und EU-Gesellschaftspolitik und damit auch den gesamten Sumpf aus Subventionen, Förderungen, Zuwendungen und Korruption beseitigen.",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von Peter Boehringer unter Beleg 241 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Zwei Absätze bilden einen einzigen gedruckten Anführungsblock auf S. 497. Der Beitrag wird Boehringer zugeschrieben, AfD ist Herausgeber; Original nicht geprüft. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p500-b183",
+      "page_refs": [
+        500
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "183",
+          "viewer_page": 500
+        }
+      ],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p500-b183",
+          "type": "interview",
+          "platform": "stattzeitung.org",
+          "publisher_actor_id": null,
+          "title": "Sommerinterview mit Stattzeitung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie haben bei der Abstimmung gesehen, dass der gesamte DDR-Block gegen die AfD steht",
+      "claim_in_filing": "Der Schriftsatz führt Weidels Aussage über einen „DDR-Block“ unter Beleg 183 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte lokale WebP-Erstprüfung, Part 2",
+      "notes": "Nur Schriftsatzbild geprüft; Veröffentlichungsdatum ist nicht zwingend Interviewdatum. Die äußeren Anführungszeichen sind nicht Teil des gespeicherten Zitattextes."
+    },
+    {
+      "id": "filing-p501-b257",
+      "page_refs": [
+        501
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "257",
+          "viewer_page": 501
+        }
+      ],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p501-b257",
+          "type": "speech",
+          "platform": "awef.com",
+          "publisher_actor_id": null,
+          "title": "AfD-Weidel beim A-WEF 2025: ‚Frieden in Europa kann es nicht ohne Russland geben.‘",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-12-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das erinnert mich geschichtlich an diese einzelnen Kampagne von Mao Zedong im kommunistischen China. Da wurde das einer vorhergegangen. Der Mao hat gesagt, jetzt wird das hier so gemacht und dann rennen alle hinterher und haben es dann auch gemacht. Stichwort großer Sprung nach vorn. Was ist das heutzutage anders in Deutschland, was dort gemacht wird?",
+      "claim_in_filing": "Der Schriftsatz gibt eine Weidel-Äußerung zu Mao Zedong und Deutschland wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte lokale WebP-Erstprüfung, Part 2",
+      "notes": "Umgangssprachliche Grammatik des gedruckten Wortlauts beibehalten; Jahreszahl 2025 im Titel ist kein gesichertes Rededatum. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p502-b259",
+      "page_refs": [
+        502
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "259",
+          "viewer_page": 502
+        }
+      ],
+      "actors": [
+        {
+          "id": "peter-boehringer",
+          "kind": "person",
+          "name": "Peter Boehringer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p502-b259",
+          "type": "press",
+          "platform": "afd.de",
+          "publisher_actor_id": null,
+          "title": "Peter Boehringer: Teuflisch: Voßkuhle projiziert linkstotalitäre Politikrealität auf seine faktenfern-surreale Phantasiewelt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-28",
+          "accessed_on": "2026-01-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Teuflisch: Voßkuhle projiziert linkstotalitäre Politikrealität auf seine faktenfern-surreale Phantasiewelt. […] Voßkuhle versteigt sich hier ungefragt und faktenfern zu emotionalen Vulgärvorwürfen gegen demokratisch gewählte Regierungen in Ungarn und den USA sowie gegen die größte deutsche Partei, die AfD. […] Kompetenzüberschreitungen bei den übergriffigen Entscheidungen von EU, EuGH und mehreren Bundesregierungen gegen Demokratie und Recht erkannt hätte. […] Hätte Voßkuhle in seiner aktiven Zeit die vielen fatalen Anmaßungen des EuGH als ultra vires eingestuft und gestoppt, hätten wir heute demokratischere Zustände und die Republik wäre souveräner, demokratischer und rechtsstaatlicher. […] Jeder objektive Beobachter der deutschen Politik der letzten Jahrzehnte muss zu dem Schluss kommen, dass gerade die unser-demokratischen Altparteien immer häufiger und immer schamloser ‚parteiisch die Justiz kontrollieren oder Polizei und Staatsanwaltschaft gegen politische Gegner einsetzen‘. Nicht ‚Maßnahmen-konforme‘ Bürger und Richter in der Coronazeit sowie die vielen durch willfährige Staatsanwaltschaften sanktionierten, hausdurchsuchten oder gar inhaftierten unschuldigen Dissidenten wie ein Michael Ballweg wissen, wovon die Rede ist. […] Diese intellektuelle und rhetorische Entgleisung fällt direkt auf den Teufels-Sprecher zurück",
+      "claim_in_filing": "Der Schriftsatz zitiert Boehringers AfD-Beitrag über Voßkuhle und die Justiz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte lokale WebP-Erstprüfung, Part 2",
+      "notes": "Interne Auslassungen aus dem gedruckten Block erhalten; AfD ist Veröffentlichungsort, Boehringer zugeschriebener Autor. Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p508-b202",
+      "page_refs": [
+        508
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "202",
+          "viewer_page": 508
+        }
+      ],
+      "actors": [
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p508-b202",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "kay-gottschalk",
+          "title": "Facebook-Eintrag vom 27.08.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-27",
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland wird in den Gerichten von undemokratischen, linken und machtversessenen Parteien durchsetzt. Der Altparteienfilz muß weg!",
+      "claim_in_filing": "Der Schriftsatz führt Gottschalks Facebook-Äußerung über Gerichte unter Beleg 202 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte lokale WebP-Erstprüfung, Part 2",
+      "notes": "Orthographie „muß“ aus dem Bild erhalten; Datum bezeichnet den Facebook-Eintrag. Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p511-b163-second-quote",
+      "page_refs": [
+        511
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "163",
+          "viewer_page": 511
+        }
+      ],
+      "actors": [
+        {
+          "id": "stefan-moeller",
+          "kind": "person",
+          "name": "Stefan Möller",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p511-b163",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "stefan-moeller",
+          "title": "Instagram-Eintrag vom 18.05.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-18",
+          "accessed_on": "2025-06-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Riecht Ihr auch diesen muffigen DDR-Geruch? Ich glaube der kommt aus den Parteizentralen von Linken, SPD und Grünen ...",
+      "claim_in_filing": "Der Schriftsatz gibt zwei getrennte Möller-Zitate zum DDR-Vergleich wieder; dieser Eintrag erfasst nur den zweiten Block.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte lokale WebP-Erstprüfung, Part 2",
+      "notes": "Erster optisch separater Zitatblock nicht mit dem zweiten vermengt; die gedruckten drei Auslassungspunkte bleiben erhalten. Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p513-b662",
+      "page_refs": [
+        512,
+        513
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "662",
+          "viewer_page": 513
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-jungbluth",
+          "kind": "person",
+          "name": "Alexander Jungbluth",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p513-b662",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": null,
+          "title": "Videobeitrag im Facebook-Eintrag vom 27.06.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-27",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Du willst ins Ausland reisen? Verboten. Woher kennt man das? Richtig, aus Nordkorea und seit neuestem auch aus Deutschland. Einige rechte Aktivisten wollten im Mai zum Remigrationsgipfel nach Mailand ausreisen und wurden am Flughafen von schwer bewaffneten Beamten aus dem Flieger geholt. Der offizielle Grund: sie würden dem Ansehen Deutschlands im Ausland schaden. Grenzschutz also. Nur andersrum. Statt illegale Einreise von abertausenden illegalen Migranten zu unterbinden, verbietet man den eigenen Bürgern die Ausreise. Und wenn man dann tatsächlich reist, obwohl Vater Staat es einem verbietet, dann gibt es Hausdurchsuchungen. Wegen unerlaubter Ausreisen. Bei einigen der Aktivisten wurde die Tür eingetreten, Handys und Laptops beschlagnahmt. Man wollte ihnen das Umgehen des Ausreiseverbots nachweisen, so die Beamten. Es geht am Ende nur um eines: Repression. Es geht darum, allen hier im Land deutlich zu machen, dass man mit den Methoden eines Polizeistaats rechnen muss, wenn man sich der Meinung der Mächtigen widersetzt. Ein Land, das die Ausreise seiner Bürger verbietet, ist sicher alles, nur nicht die selbsternannt beste Demokratie, die es je gab.",
+      "claim_in_filing": "Der Schriftsatz führt Jungbluths Facebook-Videobeitrag über eine untersagte Ausreise an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte lokale WebP-Erstprüfung, Part 2",
+      "notes": "Zitat läuft über die Seiten 512–513; Veröffentlichungsdatum ist kein belegtes Aufnahmedatum. Tatsachenbehauptungen des Redners nicht unabhängig geprüft."
+    },
+    {
+      "id": "rene-springer-winterfest-2025-02-15-beleg-102",
+      "page_refs": [
+        523,
+        524
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-07-29",
+          "beleg_number": "102",
+          "viewer_page": 524
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "role": "speaker"
+        },
+        {
+          "id": "bjoern-banane",
+          "kind": "organization",
+          "name": "Björn Banane",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "rene-springer-winterfest-youtube-2025-02-15",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "bjoern-banane",
+          "title": "Redebeitrag auf dem Winterfest der AfD Brandenburg (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-15",
+          "accessed_on": "2025-03-31",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-02-15",
+      "occurred_end": "2025-02-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und jeder, der wie Boris Pistorius behauptet, wir hätten Demokratie und Meinungsfreiheit hier in Deutschland, denen rufe ich zu: Das ist die Demokratie der SED! Das ist das Demokratieverständnis von Erich Mielke. Das wollen wir nicht und das werden wir bekämpfen. […] Und zu guter Letzt werden wir die Verbrechen in der jüngeren Geschichte der Bundesrepublik Deutschland aufarbeiten. Und damit meine ich die größten Grundrechtsverletzungen in der Nachkriegsgeschichte. Das, was in der Coronazeit passiert ist, ist unverzeihlich. […] Wir werden dieses Unrecht aufarbeiten. Wir werden dafür sorgen, dass Leute wie Karl Lauterbach in Handschellen vor dem Richter stehen und sich dort zu verantworten haben. Und ja, das ist kein einfacher Weg, das ist uns klar. […] All der Kampf gegen rechts hat nichts gebracht, wir sind am Ende doch stärker. Und das, das liegt einzig und allein daran, dass es bei den Deutschen den Willen zur Freiheit gibt und der Wille zur Freiheit, der wird zum Ausdruck gebracht durch ein ganz besonderes Gedicht, das ich kurz vortragen möchte, nämlich von Theodor Körner, ein Freiheitskämpfer und Dichter, der 1813 in den Freiheitskriegen gegen die napoleonische Armee gefallen ist. Und er schrieb damals: ‚Noch sitzt ihr da oben, ihr feigen Gestalten, vom Feinde bezahlt und dem Volke zum Spott. Doch einst wird wieder Gerechtigkeit walten, dann richtet das Volk und es gnade euch Gott.‘ Und genau das werden wir auch tun. Wir holen uns unser Land zurück und all diejenigen, die unsere Interessen verraten haben, werden wir aus den Parlamenten jagen.",
+      "claim_in_filing": "Der Schriftsatz schreibt René Springer diesen Redebeitrag auf dem AfD-Winterfest in Königs Wusterhausen zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Vollständiger Druckzitatblock auf 523–524 einschließlich interner Auslassungen und des von Springer innerhalb seiner Rede zitierten Gedichts; nicht als eigene Äußerung Körners gezählt. Schriftsatz nennt Rede- und Video-Veröffentlichungstag 15.02.2025; Originalaufnahme und Kanal nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p561-b233",
+      "page_refs": [
+        561
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "233",
+          "viewer_page": 561
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p561-b233",
+          "type": "interview",
+          "platform": "AUF1",
+          "publisher_actor_id": null,
+          "title": "Interview mit AUF1 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-29",
+          "accessed_on": "2025-10-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ja, ich als Oppositioneller muss sagen, ich habe nicht mehr das Gefühl, in einer funktionierenden Demokratie zu leben, auch nicht mehr in einem funktionierenden Rechtsstaat. Ich bin selber Opfer von politischer Justiz geworden. Das ist ein Urteil gegen mich, das ich jetzt nicht in Erinnerung rufen muss. Jeder kennt es, das bezeugt, dass wir es mittlerweile mit einer politisch eingefärbten Justiz zu tun haben und wir erkennen den Missbrauch auch des Bundesverfassungsgerichtes. Immer öfter urteilt das Bundesverfassungsgericht die Regierungslinie aus. Wir erkennen immer mehr das Herauskristallisieren einer politischen Justiz",
+      "claim_in_filing": "Der Schriftsatz schreibt den gedruckten Text Björn Höcke zu und nennt Beleg Nr. 233.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstprüfung ocr-batch-007-100 part-6",
+      "notes": "Block (9) vollständig auf S. 561. Vorseite 560 geprüft: dort endet ein anderer Beleg, kein Text dieses Zitats. Interviewdatum nicht aus Veröffentlichungsdatum abgeleitet. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p568-b739",
+      "page_refs": [
+        568
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "739",
+          "viewer_page": 568
+        }
+      ],
+      "actors": [
+        {
+          "id": "anja-arndt",
+          "kind": "person",
+          "name": "Anja Arndt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p568-b739",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "anja-arndt",
+          "title": "Facebook-Eintrag von Anja Arndt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-21",
+          "accessed_on": "2025-12-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Volksentscheid zur Klimaneutralität 2040 hat Hamburg in ein politisches Durcheinander gestürzt. […] Die Wahrheit ist: Alle Kartellparteien haben Hamburg in dieses Chaos geführt.",
+      "claim_in_filing": "Der Schriftsatz schreibt den gedruckten Text Anja Arndt zu und nennt Beleg Nr. 739.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstprüfung ocr-batch-007-100 part-6",
+      "notes": "Einzelner vollständig gedruckter Block bei (1) auf S. 568; nachfolgende NDR-Passage ist anwaltliche Kontextinformation, nicht Zitatteil. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p569-b627",
+      "page_refs": [
+        569
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "627",
+          "viewer_page": 569
+        }
+      ],
+      "actors": [
+        {
+          "id": "rainer-balzer",
+          "kind": "person",
+          "name": "Rainer Balzer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p569-b627",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "rainer-balzer",
+          "title": "Facebook-Eintrag von Rainer Balzer",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-02",
+          "accessed_on": "2025-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wer verstehen möchte, wie sich NSDAP und SED ihre Macht ergaunern und sichern konnten, der muss heuer nur auf Faeser, den sogenannten Verfassungsschutz und die SPD blicken.",
+      "claim_in_filing": "Der Schriftsatz schreibt den gedruckten Text Rainer Balzer zu und nennt Beleg Nr. 627.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstprüfung ocr-batch-007-100 part-6",
+      "notes": "Nur Balzers Block (1) vor Beleg 627 auf S. 569; Block (2) beginnt danach und gehört nicht zu diesem Beleg. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p571-b210",
+      "page_refs": [
+        570,
+        571
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "210",
+          "viewer_page": 571
+        }
+      ],
+      "actors": [
+        {
+          "id": "thomas-benninghaus",
+          "kind": "person",
+          "name": "Thomas Benninghaus",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "thomas-benninghaus-facebook-2025-09-11",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-benninghaus",
+          "title": "Facebook-Eintrag vom 11.09.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-11",
+          "accessed_on": "2025-10-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Die deutsche Gerichtsbarkeit ist unabhängig und die Erde eine Scheibe.“",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung als Infragestellung der Unabhängigkeit der Gerichte an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p572-b255",
+      "page_refs": [
+        572
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "255",
+          "viewer_page": 572
+        }
+      ],
+      "actors": [
+        {
+          "id": "petr-bystron",
+          "kind": "person",
+          "name": "Petr Bystron",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-im-eu-parlament",
+          "kind": "organization",
+          "name": "AfD im EU-Parlament",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "petr-bystron-telegram-2025-06-05",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "afd-im-eu-parlament",
+          "title": "Telegram-Beitrag „AfD im EU-Parlament“ vom 05.06.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-05",
+          "accessed_on": "2026-09-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Statt nach New York gehört Baerbock in Deutschland auf die Anklagebank.“",
+      "claim_in_filing": "Der Schriftsatz wertet die Äußerung als Forderung nach Anklage Annalena Baerbocks.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p575-b256",
+      "page_refs": [
+        574,
+        575
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "256",
+          "viewer_page": 575
+        }
+      ],
+      "actors": [
+        {
+          "id": "thomas-dietz",
+          "kind": "person",
+          "name": "Thomas Dietz",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "thomas-dietz-facebook-2025-10-03",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-dietz",
+          "title": "Facebook-Eintrag vom 03.10.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-03",
+          "accessed_on": "2026-02-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Schon Corona hat uns gezeigt, wohin die Reise geht. Ein Staat, der mit Verboten, Zwang und Angst regiert, der Grundrechte nach Belieben aus- und einschaltet, als hätten wir nichts aus der DDR gelernt. Heute nennt man es ‚Klimaschutz‘ oder ‚Energiewende‘, aber in Wahrheit erleben wir den gleichen sozialistischen Geist in neuem Gewand. Freiheitsrechte werden eingeschränkt, Familienbetriebe zerstört, die Menschen in unserem Land bevormundet. Die eigentliche Spaltung verläuft nicht zwischen Ost und West, sondern zwischen oben und unten. Zwischen einer Politikerkaste, die uns verkauft und den Bürgern, die Tag für Tag den Karren ziehen.“",
+      "claim_in_filing": "Der Schriftsatz beschreibt einen Vergleich mit dem DDR-Regime.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p576-b562",
+      "page_refs": [
+        576
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "562",
+          "viewer_page": 576
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-juergen-gossner",
+          "kind": "person",
+          "name": "Hans-Jürgen Goßner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "hans-juergen-gossner-x-2024-09-05",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "hans-juergen-gossner",
+          "title": "Tweet vom 05.09.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-05",
+          "accessed_on": "2026-04-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Das #BSW ist die jüngste aller #Altparteien in #Deutschland ! Nur zwei Tage nach der #Wahl zeigt das #trojanische Pferd sein wahres Gesicht. Das #BSW war von Anfang an nichts anderes als ein Teil des politischen Kartells. Eines wird erneut unmissverständlich klar: Es gibt nur eine wahre #Alternative !“",
+      "claim_in_filing": "Der Schriftsatz zitiert Goßners Kritik am BSW als Teil eines politischen Kartells.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p577-b597",
+      "page_refs": [
+        577
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "597",
+          "viewer_page": 577
+        }
+      ],
+      "actors": [
+        {
+          "id": "benjamin-haupt",
+          "kind": "person",
+          "name": "Benjamin Haupt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "benjamin-haupt-facebook-2025-02-26",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "benjamin-haupt",
+          "title": "Facebook-Eintrag vom 26.02.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-26",
+          "accessed_on": "2026-05-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Da Trump drauf und dran ist, den Ukraine-Krieg bald zu beenden, die Kartellparteien ihn jedoch weiter am Kochen halten wollen – Blackrock, Rheinmetall und Co verdienen sich schließlich dumm und dämlich an dem Gemetzel –, hat Merz einen raffinierten Schlachtplan ausgeheckt […] Die Kartellparteien haben sich den Staat offensichtlich zur Beute gemacht.“",
+      "claim_in_filing": "Der Schriftsatz beschreibt Haupts Vorwurf an andere Parteien zum Ukraine-Krieg.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p578-b539",
+      "page_refs": [
+        578
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "539",
+          "viewer_page": 578
+        }
+      ],
+      "actors": [
+        {
+          "id": "klaus-herrmann",
+          "kind": "person",
+          "name": "Klaus Herrmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "klaus-herrmann-facebook-2023-10-29",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "klaus-herrmann",
+          "title": "Facebook-Eintrag vom 29.10.2023",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-10-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Die größte Gefahr für unsere freiheitliche, demokratische Grundordnung und damit für unser Staatswesen stellt die deutsche Ampelregierung mit Ministern wie Faeser dar. In einem Staat wie der DDR dürfte dieser Frau eine steile Karriere sicher sein. Das Bundeskanzler Scholz an Faeser als Innenministerin festhält, läßt nichts Gutes erahnen. Ein freiheitliches, demokratisches und den Bürger als absoluten Souverän anerkennendes Deutschland garantiert nur die AfD.“",
+      "claim_in_filing": "Der Schriftsatz zitiert Herrmanns Äußerung zur Bundesregierung und AfD.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p581-b580",
+      "page_refs": [
+        581
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "580",
+          "viewer_page": 581
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-jacobi",
+          "kind": "person",
+          "name": "Fabian Jacobi",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-landesverband-nrw",
+          "kind": "organization",
+          "name": "AfD Landesverband NRW",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "fabian-jacobi-youtube-2025-01-04",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-landesverband-nrw",
+          "title": "Bewerbungsrede um Listenplatz bei Bundestagswahl 2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-04",
+          "accessed_on": "2025-02-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Eine Regierung mit einer Innenministerin mit Antifa-Hintergrund, die das Beamtenrecht zerstört, um politisch missliebige Beamte leichthin aus dem Dienst entfernen zu können und so Regierungskonformität zu erzwingen. Eine Regierung, die ihren Geheimdienst ausbaut in Richtung einer Art Neostasi.“",
+      "claim_in_filing": "Der Schriftsatz zitiert Jacobi aus einer Bewerbungsrede.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p582-b734",
+      "page_refs": [
+        582
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "734",
+          "viewer_page": 582
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-jacobi",
+          "kind": "person",
+          "name": "Fabian Jacobi",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "fabian-jacobi-x-2025-11-17",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-jacobi",
+          "title": "Tweet vom 17.11.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-17",
+          "accessed_on": "2026-02-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Selbsternannte Exklusiv-Demokraten (SED) machen aus der Demokratie eine Farce. Der dabei angerichtete Flurschaden ist ihnen offenbar gleichgültig.“",
+      "claim_in_filing": "Der Schriftsatz zitiert Jacobis Reaktion auf die geplante Abwahl einer AfD-Vize-Bürgermeisterin.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes Agent, bildbasierte Erstprüfung Part 7",
+      "notes": "Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Publikationsdatum ist kein belegtes Ereignisdatum."
+    },
+    {
+      "id": "filing-p584-b544",
+      "page_refs": [
+        584
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "544",
+          "viewer_page": 584
+        }
+      ],
+      "actors": [
+        {
+          "id": "delia-klages",
+          "kind": "person",
+          "name": "Delia Klages",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p584-b544",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "delia-klages",
+          "title": "Facebook-Eintrag von Delia Klages vom 29.01.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-29",
+          "accessed_on": "2025-07-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Leider konnte das Altparteien-Kartell einen weiteren AfD Landrat verhindern.",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung zur Niederlage des AfD-Kandidaten bei der Landratsstichwahl an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Wortlaut und Beleg nur im Schriftsatzbild geprüft; Originalpost nicht unabhängig überprüft."
+    },
+    {
+      "id": "filing-p585-b568",
+      "page_refs": [
+        585
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "568",
+          "viewer_page": 585
+        }
+      ],
+      "actors": [
+        {
+          "id": "joern-koenig",
+          "kind": "person",
+          "name": "Jörn König",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p585-b568",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "joern-koenig",
+          "title": "Facebook-Eintrag von Jörn König vom 09.11.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-11-09",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Parteitaktik vor Gemeinwohl, so kennen wir das Kartell.",
+      "claim_in_filing": "Der Schriftsatz führt Königs Aussage über ein politisches Kartell an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Nur Bild- und Belegprüfung im Schriftsatz; kein unabhängiger Zugriff auf den Facebook-Eintrag."
+    },
+    {
+      "id": "filing-p589-b558",
+      "page_refs": [
+        589
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "558",
+          "viewer_page": 589
+        }
+      ],
+      "actors": [
+        {
+          "id": "harald-laatsch",
+          "kind": "person",
+          "name": "Harald Laatsch",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p589-b558",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "harald-laatsch",
+          "title": "Tweet von Harald Laatsch vom 21.07.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-07-21",
+          "accessed_on": "2024-07-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es gibt keine Gewaltenteilung mehr in Deutschland, es gibt eine Gewaltenkoppelung. In einem Selbst referentiellen System spielt man sich gegenseitig Scheinargumente zu, um die AfD auszugrenzen und ganz offen Wahlen zu manipulieren. SPD Ministerium und VS arbeiten Hand in Hand. Medien liefern diffamierende Berichte und grenzen die Inhalte der AfD aus.",
+      "claim_in_filing": "Der Schriftsatz zitiert Laatschs Behauptung über Gewaltenteilung und institutionelle Zusammenarbeit gegen die AfD.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Im Schriftsatzbild geprüfter Tweet-Wortlaut; Tweet selbst nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p592-b550",
+      "page_refs": [
+        592
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "550",
+          "viewer_page": 592
+        }
+      ],
+      "actors": [
+        {
+          "id": "stefan-marzischewski-drewes",
+          "kind": "person",
+          "name": "Stefan Marzischewski-Drewes",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p592-b550",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "stefan-marzischewski-drewes",
+          "title": "Facebook-Eintrag von Stefan Marzischewski-Drewes vom 16.03.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-16",
+          "accessed_on": "2024-08-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Keine DDR 2.0. Meinungsfreiheit für alle! Es kann mittlerweile jeden von uns treffen!",
+      "claim_in_filing": "Der Schriftsatz ordnet die Äußerung einer Verunglimpfung anderer Parteien zu und behandelt eine spätere Partei- und Fraktionszugehörigkeit gesondert.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Bildprüfung der gedruckten Äußerung und Belegzeile, nicht der Originalquelle."
+    },
+    {
+      "id": "filing-p593-b203",
+      "page_refs": [
+        592,
+        593
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung Stand Januar 2024",
+          "collection_date": null,
+          "beleg_number": "203",
+          "viewer_page": 593
+        }
+      ],
+      "actors": [
+        {
+          "id": "matthias-moosdorf",
+          "kind": "person",
+          "name": "Matthias Moosdorf",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p593-b203",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "matthias-moosdorf",
+          "title": "Facebook-Eintrag von Matthias Moosdorf vom 21.11.2023",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-11-21",
+          "accessed_on": "2023-11-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das wahre Zerstörungswerk besorgten seit 2021 Leute, die mit dem Terminus von Anton Hofreiter am treffendsten beschrieben werden können, als ‚eine Bande von Vaterlandsverrätern.‘ […] Dass diese Regierung eine von strukturellen Verfassungsbrechern ist, haben wir nun amtlich. […] Was tun? Die logischste Folge wäre sofortiger Rücktritt nebst Anklage gegen alle Beteiligten wegen diverser Verfehlungen im Amt und Aburteilung.",
+      "claim_in_filing": "Der Schriftsatz führt Moosdorfs Äußerung über Regierung und beteiligte Personen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Zitatseite 592, Belegseite 593; kein eigenständiger Originalpost-Abgleich. Die Sammlung nennt nur Stand Januar 2024, kein exaktes Sammlungsdatum."
+    },
+    {
+      "id": "filing-p594-b198",
+      "page_refs": [
+        594
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "198",
+          "viewer_page": 594
+        }
+      ],
+      "actors": [
+        {
+          "id": "ringo-muehlmann",
+          "kind": "person",
+          "name": "Ringo Mühlmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p594-b198",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ringo-muehlmann",
+          "title": "Facebook-Eintrag von Ringo Mühlmann vom 13.08.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-13",
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Vorwand, um das #Altparteienkartell noch ein paar Jahre länger an der Macht zu halten - auf Kosten von Rechtsstaat und Demokratie.",
+      "claim_in_filing": "Der Schriftsatz zitiert Mühlmanns Formulierung zum Altparteienkartell.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Nur gedruckter Auszug im Schriftsatz und Belegzeile geprüft; Originaleintrag nicht unabhängig überprüft."
+    },
+    {
+      "id": "filing-p595-b223",
+      "page_refs": [
+        594,
+        595
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "223",
+          "viewer_page": 595
+        }
+      ],
+      "actors": [
+        {
+          "id": "benjamin-nolte",
+          "kind": "person",
+          "name": "Benjamin Nolte",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p595-b223",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "benjamin-nolte",
+          "title": "Tweet von Benjamin Nolte vom 03.10.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-03",
+          "accessed_on": "2025-10-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "1989 fiel die Mauer und die Menschen warfen das Joch der Unterdrückung ab und kämpften für ihre Freiheit. Heute bedrängen uns die Kartellparteien mit Bevormundung, Überwachung und einer Politik, die Deutschland fremden Interessen opfert. Die Bürger erheben ihre Stimmen gegen die Einheitspartei, die uns mit ihrer ‚Brandmauer‘ ausgrenzt und spaltet",
+      "claim_in_filing": "Der Schriftsatz wertet Noltes Tweet als Vergleich mit DDR-Unterdrückung und führt dessen Wortlaut an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "OCR-Batch 007 Part 8 Erstprüfung",
+      "notes": "Zitatseite 594 und Belegseite 595 bildgeprüft; Schlusspunkt steht im Schriftsatz nach dem äußeren Schlusszeichen. Kein Original-Tweet-Abgleich."
+    },
+    {
+      "id": "filing-p596-b584",
+      "page_refs": [
+        596
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "584",
+          "viewer_page": 596
+        }
+      ],
+      "actors": [
+        {
+          "id": "anna-rathert",
+          "kind": "person",
+          "name": "Anna Rathert",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-landesverband-nrw",
+          "kind": "organization",
+          "name": "AfD Landesverband NRW",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p596-b584",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-landesverband-nrw",
+          "title": "Bewerbungsrede um Kandidatur bei der Bundestagswahl 2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-11",
+          "accessed_on": "2025-02-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie tief, wie tief sind wir nur gesunken von einer stolzen Industrienation, vom Land der Dichter, Denker und Erfinder, zu einem Volk von Gejagten im eigenen Land. Gejagt von regierenden Politikern, die keine Kritik an ihrer für uns lebensgefährlichen Politik vertragen und gejagt von denen, die diese Regierung ins Land lässt, denen sie unser Vermögen überträgt und an die sie unsere Staatsbürgerschaft verscherbelt. [...] Als Tochter einer Frau, die im Stasi-Gefängnis Hohenschönhausen inhaftiert war, weiß ich, Widerstand erfordert nicht nur Mut. Er kann auch hohe persönliche Risiken mit sich bringen. Mit diesem Wissen bin ich aufgewachsen und mit diesem Wissen trete ich an, weil ich mein Vaterland liebe und auf diese Art des politischen Kampfes vorbereitet bin.",
+      "claim_in_filing": "Der Schriftsatz zitiert Anna Rathert aus einer Bewerbungsrede in einem YouTube-Video.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich Part 9",
+      "notes": "Gedruckter vollständiger Auszug mit interner Auslassung bildgeprüft; Redeereignis nicht aus Uploaddatum datiert. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p599-b659",
+      "page_refs": [
+        599
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "659",
+          "viewer_page": 599
+        }
+      ],
+      "actors": [
+        {
+          "id": "dimitri-schulz",
+          "kind": "person",
+          "name": "Dimitri Schulz",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p599-b659",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "dimitri-schulz",
+          "title": "Facebook-Eintrag von Dimitri Schulz (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-17",
+          "accessed_on": "2025-07-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Am 17. Juni 1953 sagten einfache Menschen in der DDR: Es reicht! Sie protestierten gegen Bevormundung, Planwirtschaft und staatliche Repression. Heute? Wer ähnliche Entwicklungen kritisiert – sei es Gleichschaltung, Zensur oder politische Willkür – wird vom Staat ins Visier genommen. Der Unterschied zu damals? Die Methoden sind subtiler. Der Geist der Unterdrückung bleibt. Wir vergessen den Mut von 1953 nicht – und wir verschweigen auch 2025 nicht, was falsch läuft.",
+      "claim_in_filing": "Der Schriftsatz ordnet Dimitri Schulz diese Passage eines Facebook-Eintrags zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich Part 9",
+      "notes": "Wortlaut und Beleg im Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft. Daten nur aus der Belegzeile."
+    },
+    {
+      "id": "filing-p600-b166",
+      "page_refs": [
+        599,
+        600
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "166",
+          "viewer_page": 600
+        }
+      ],
+      "actors": [
+        {
+          "id": "dario-seifert",
+          "kind": "person",
+          "name": "Dario Seifert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p600-b166",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "dario-seifert",
+          "title": "Facebook-Eintrag von Dario Seifert (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-22",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Undemokratisches Kartell verhindert Wahl von AfD-Ausschussvorsitzenden [...] Ein klar abgesprochener Schulterschluss der Altparteien, die mit ihrer Verweigerungshaltung das Parlament zur Bühne ihres Machtkartells machen.",
+      "claim_in_filing": "Der Schriftsatz ordnet Dario Seifert diese Passage eines Facebook-Eintrags zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich Part 9",
+      "notes": "Wortlaut und Beleg im Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft. Daten nur aus der Belegzeile."
+    },
+    {
+      "id": "filing-p601-b552",
+      "page_refs": [
+        601
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "552",
+          "viewer_page": 601
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p601-b552",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Eintrag von Martin Sichert (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-07",
+          "accessed_on": "2025-08-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Rein ‚zufällig‘ sind nun einige hundert(!) Polizeibeamte unter Rechtsextremismusverdacht gekommen. Manche sollen sogar ‚Verschwörungstheoretiker‘ sein. Machen wir uns nichts vor: diese Beamten sind einfach nicht links(radikal) genug und das wird ihnen nun zum Verhängnis. Faeser betreibt in feinster sozialistischer Manier eine politische Säuberung der Polizei, das Ziel: DDR 2.0",
+      "claim_in_filing": "Der Schriftsatz ordnet Martin Sichert diese Passage eines Facebook-Eintrags zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich Part 9",
+      "notes": "Wortlaut und Beleg im Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft. Daten nur aus der Belegzeile."
+    },
+    {
+      "id": "filing-p602-b603",
+      "page_refs": [
+        602
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "603",
+          "viewer_page": 602
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p602-b603",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Eintrag von Martin Sichert (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-12",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das Polit-Kartell der Altparteien missachtet Demokratie und Wählerwillen und lobt sich gegenseitig nach oben. Das werden wir nicht hinnehmen und auch nicht tatenlos dabei zusehen!",
+      "claim_in_filing": "Der Schriftsatz ordnet Martin Sichert diese Passage eines Facebook-Eintrags zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich Part 9",
+      "notes": "Wortlaut und Beleg im Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft. Daten nur aus der Belegzeile."
+    },
+    {
+      "id": "filing-p606-b536",
+      "page_refs": [
+        606
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "536",
+          "viewer_page": 606
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p606-b536",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Facebook-Eintrag von Thorsten Weiß (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-07-18",
+          "accessed_on": "2023-07-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Je mehr die Ampel-Regierung an Zuspruch verliert, desto mehr fallen die Hemmungen und sozialistische Handschrift ihrer Politik wird immer deutlicher. Man scheut sich dabei nicht mehr, offensichtliche Anleihen bei der DDR zu nehmen.",
+      "claim_in_filing": "Der Schriftsatz ordnet Thorsten Weiß diese Passage eines Facebook-Eintrags zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Bildabgleich Part 9",
+      "notes": "Wortlaut und Beleg im Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft. Daten nur aus der Belegzeile."
+    },
+    {
+      "id": "afd-cloppenburg-vechta-facebook-2024-09-28-b566",
+      "page_refs": [
+        613
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "566",
+          "viewer_page": 613
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-cloppenburg-vechta",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Cloppenburg-Vechta",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-cloppenburg-vechta-facebook-2024-09-28",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-cloppenburg-vechta",
+          "title": "Facebook-Eintrag zur Landtagswahl Thüringen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-28",
+          "accessed_on": "2025-06-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-09-28",
+      "occurred_end": "2024-09-28",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Thüringen haben die Kartellparteien heute die Demokratie abgeschafft! Wahlsieger erhält durch CDU Kungeleien keinen Vizepräsidenten!",
+      "claim_in_filing": "Der Schriftsatz führt den Satz als Facebook-Eintrag des Kreisverbands an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Wortlaut samt Schreibweise Kungeleien bildgeprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p464-b236",
+      "page_refs": [
+        464
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "236",
+          "viewer_page": 464
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "name": "Deutschland Kurier",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "deutschland-kurier-heinz-youtube-2025-12-04",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "Remigration ist kein Tabu – sondern ein Versprechen!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-04",
+          "accessed_on": "2025-12-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Erstmal zum Islam. Ich glaube, dass er inkompatibel mit der deutschen Seele ist. Ich glaube, wir Deutschen haben mit dem Islam fast nichts gemein. Die Verbreitung des Islams, wie sie jetzt so propagiert wird, komischerweise auch entgegen dieser ganzen LGBTQ-Rechte, wo keiner aufschreit, also dass es dann plötzlich gegen Schwule und so weiter geht, das scheint die Linken da nicht zu stören. Ich glaube, es passt einfach nicht zur deutschen Seele, der Islam. Ich glaube, nicht nur das, sondern auch die Kriminalitätsraten, die mit Migration aus islamischen Ländern einhergehen, ich glaube, da gibt es keine andere Möglichkeit als die Remigration. Wir sind mittlerweile an einem Punkt, an einem Punkt der Zahlen der Migranten und der Zahlen der Kriminalität, die wirklich explodiert auf unseren Straßen, dass eine Remigration alternativlos sein wird.",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung von Patrick Heinz unter Beleg 236 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Der Schriftsatz nennt ein Interview bei Deutschland Kurier; das 04.12.2025 ist Video-/Publikationsdatum, nicht unabhängig Rededatum. Video nicht geprüft. Nur die Schriftsatzabbildung geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-bw-wahlprogramm-2026-beleg-795",
+      "page_refs": [
+        515,
+        516
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "795",
+          "viewer_page": 516
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-baden-wuerttemberg",
+          "kind": "organization",
+          "name": "AfD Baden-Württemberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        },
+        {
+          "id": "ueberwachung",
+          "label": "Überwachung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bw-landtagswahlprogramm-2026",
+          "type": "party-document",
+          "platform": "www.afd-bw.de",
+          "publisher_actor_id": "afd-baden-wuerttemberg",
+          "title": "Wahlprogramm zur Landtagswahl 2026 in Baden-Württemberg",
+          "identifier": "S. 46",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-02-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Tendenz zur Etablierung einer juristischen Kategorie des Denk- und Meinungsverbrechens muss ein Riegel vorgeschoben werden. Nicht nur öffentliche Meinungsäußerungen sind dabei vor dem Zugriff politisierter Strafverfolgungsbehörden zu schützen. Auch in die private Kommunikation unserer Bürger wollen EU und Altparteien nun durch Überwachung, Kontrolle und Zensur eingreifen. Dieser totalitären Dystopie – sie bedeutet das Ende jeglicher bürgerlichen Freiheit – wird sich die AfD entschieden entgegenstellen! […] Die ‚Corona-Krise‘ und ihre Folgen spalten noch immer die Gesellschaft. Die zum Teil totalitären Maßnahmen, angefangen vom Mundschutz bis hin zum Lockdown mit Schulschließungen, Zwangsisolierungen, indirektem Impfzwang mit massiven Repressionen gegen ‚Verweigerer‘ usw., haben in vielen Biografien tiefe Spuren hinterlassen. […] Mittlerweile haben sich viele als ‚Verschwörungstheorien‘ diffamierte Bedenken als völlig zutreffend herausgestellt.",
+      "claim_in_filing": "Der Schriftsatz führt das Wahlprogramm der AfD Baden-Württemberg als Beispiel für Angriffe auf das Konzept der wehrhaften Demokratie an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Vollständiger zusammenhängender Druckzitatblock auf Bildseiten 515–516; Beleg oben auf 516. Nur Schriftsatzbild, nicht Originalprogramm oder Website unabhängig geprüft. 2026 bezeichnet die Wahl, nicht ein belegtes Publikationsdatum."
+    },
+    {
+      "id": "martin-hess-facebook-2025-03-25-beleg-611",
+      "page_refs": [
+        517
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "611",
+          "viewer_page": 517
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-hess",
+          "kind": "person",
+          "name": "Martin Hess",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "martin-hess-facebook-2025-03-25",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-hess",
+          "title": "Facebook-Eintrag vom 25.03.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-25",
+          "accessed_on": "2025-09-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Bundestag ist längst zum machtpolitischen Spielfeld der Altparteien verkommen. Was wir hier erleben, ist nichts anderes als ein offener Angriff auf unsere Demokratie. Die Kartellparteien stellen ihre antidemokratische Haltung inzwischen ganz offen und völlig schamlos zur Schau. Ihr Ziel ist klar: Die AfD als stärkste Oppositionskraft mit allen Mitteln aus dem parlamentarischen Betrieb auszuschließen. Doch dieser Angriff richtet sich nicht nur gegen uns, sondern gegen die zehn Millionen Bürger, die uns gewählt haben. Dieses schmutzige Spiel schwächt das Vertrauen in unsere staatlichen Institutionen und beschädigt unsere Demokratie. Wir lassen uns jedoch davon nicht einschüchtern. denn nur uns geht es um unser Land und die Bevölkerung.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen Facebook-Eintrag von Martin Hess zu den Altparteien und der Demokratie.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Vollständiger Block und Beleg direkt auf Bildseite 517; das kleingeschriebene 'denn' steht im Druck. Originalpost und Identität nicht unabhängig geprüft."
+    },
+    {
+      "id": "marc-bernhard-tweet-2025-09-22-beleg-218",
+      "page_refs": [
+        518
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "218",
+          "viewer_page": 518
+        }
+      ],
+      "actors": [
+        {
+          "id": "marc-bernhard",
+          "kind": "person",
+          "name": "Marc Bernhard",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "marc-bernhard-x-2025-09-22",
+          "type": "social-post",
+          "platform": "X (als Tweet bezeichnet)",
+          "publisher_actor_id": "marc-bernhard",
+          "title": "Tweet zur Bürgermeisterwahl (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-22",
+          "accessed_on": "2025-09-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bürgermeisterwahl nach DDR Tradition: In Ludwigshafen siegt ‚Unsere Demokratie™‘ […] Unser Kandidat wurde ja durch das linke Kartell antidemokratisch ausgeschlossen. […] Das ganze Schauspiel erinnert fatal an DDR-Zeiten. Wie es sich für ein totalitäres Regime gehört, gibt es dabei nicht nur Planwirtschaft in der Ökonomie, sondern auch bei den Wahlergebnissen. Willkommen bei ‚Unserer Demokratie™‘!",
+      "claim_in_filing": "Der Schriftsatz zitiert Marc Bernhard zum Ausschluss eines Kandidaten bei einer Bürgermeisterwahl und verweist auf Beleg 218.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Vollständiges, von den angrenzenden Bernhard-Zitaten abgegrenztes Druckzitat auf 518; die gedruckten Auslassungen bleiben erhalten. Tweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "rolf-wiedenhaupt-instagram-2025-10-23-beleg-717",
+      "page_refs": [
+        521
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "717",
+          "viewer_page": 521
+        }
+      ],
+      "actors": [
+        {
+          "id": "rolf-wiedenhaupt",
+          "kind": "person",
+          "name": "Rolf Wiedenhaupt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "rolf-wiedenhaupt-instagram-2025-10-23",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "rolf-wiedenhaupt",
+          "title": "Instagram-Kommentar vom 23.10.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-23",
+          "accessed_on": "2025-10-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "logische Folge einer Politik, die den Meinungskorridor immer weiter verengt, Angst schürt und Bürger zur Selbstzensur erziehen will.",
+      "claim_in_filing": "Der Schriftsatz schreibt Rolf Wiedenhaupt einen Kommentar zu einem Hausdurchsuchungsfall zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Nur das eingerückte vollständige Kommentarzitat vor Beleg 717, nicht die anschließende anwaltliche Bewertung. Originalkommentar nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-brandenburg-tweet-2025-08-02-beleg-673",
+      "page_refs": [
+        522
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "673",
+          "viewer_page": 522
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-brandenburg",
+          "kind": "organization",
+          "name": "AfD Brandenburg",
+          "role": "attributed_author"
+        },
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-brandenburg-x-2025-08-02",
+          "type": "social-post",
+          "platform": "X (als Tweet bezeichnet)",
+          "publisher_actor_id": "afd-brandenburg",
+          "title": "Tweet der AfD Brandenburg, von René Springer retweetet (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-02",
+          "accessed_on": "2025-08-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Millionen Menschen haben genug vom Parteienkartell – sie wollen echte Volksherrschaft. Doch wer das ausspricht, gilt für die Regierung als ‚rechtsextrem‘. Warum? Weil wahre Demokratie ihre Macht gefährdet. Dabei steht im Grundgesetz ausdrücklich: Alle Staatsgewalt geht vom Volke aus. Wir sagen: Nicht die Parteien sollen herrschen - sondern das Volk. Punkt. Für uns ist das: #ExtremNormal.",
+      "claim_in_filing": "Der Schriftsatz gibt einen von René Springer retweeteten Beitrag der AfD Brandenburg wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Originalautor laut Seitenbild AfD Brandenburg; Springer nur als Retweeter bezeichnet. Bild und Beleg auf 522; Originaltweet/Retweet nicht unabhängig geprüft. Datum des Tweets laut Beleg, Retweet-Zeitpunkt nicht separat belegt."
+    },
+    {
+      "id": "afd-brandenburg-tweet-2025-08-25-beleg-689",
+      "page_refs": [
+        523
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "689",
+          "viewer_page": 523
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-brandenburg",
+          "kind": "organization",
+          "name": "AfD Brandenburg",
+          "role": "attributed_author"
+        },
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-brandenburg-x-2025-08-25",
+          "type": "social-post",
+          "platform": "X (als Tweet bezeichnet)",
+          "publisher_actor_id": "afd-brandenburg",
+          "title": "Tweet der AfD Brandenburg, von René Springer retweetet (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-25",
+          "accessed_on": "2025-10-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Antwort der Altparteien? Diffamierung, Gesinnungsdiktatur und der Vorwurf ‚rechtsextrem‘.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen von René Springer retweeteten Beitrag der AfD Brandenburg.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Zitierter Originalautor laut Schriftsatz AfD Brandenburg, Springer Retweeter; das Zitat auf 523 ist von den angrenzenden Belegen 686 und 700 getrennt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "hans-christoph-berndt-instagram-2025-08-13-beleg-680",
+      "page_refs": [
+        525
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "680",
+          "viewer_page": 525
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hans-christoph-berndt-instagram-2025-08-13",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "hans-christoph-berndt",
+          "title": "Instagram-Story vom 13.08.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-13",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "34 Jahre nach der Wende wird die BRD mehr und mehr zur Fortsetzung der DDR […] mit raffinierteren Mitteln, aber mit primitiverem Personal.",
+      "claim_in_filing": "Der Schriftsatz schreibt Hans-Christoph Berndt den Vergleich mit der DDR in einer Instagram-Story zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 3, 16.12.2026",
+      "notes": "Zitat und Beleg auf 525 bildgeprüft; Original-Story nicht unabhängig geprüft. Getrennt von dem nachfolgenden Redezitat mit Beleg 727."
+    },
+    {
+      "id": "leif-erik-holm-facebook-2025-11-28-beleg-169",
+      "page_refs": [
+        531
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "169",
+          "viewer_page": 531
+        }
+      ],
+      "actors": [
+        {
+          "id": "leif-erik-holm",
+          "kind": "person",
+          "name": "Leif-Erik Holm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "leif-erik-holm-facebook-2025-11-28",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "leif-erik-holm",
+          "title": "Facebook-Eintrag vom 28.11.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-28",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und das Denunziantentum greift weiter um sich. Linksextreme ‚NGO’s wie Campact, mindestens indirekt auch durch unsere Steuern finanziert, bedrängen jetzt Unternehmen, sie müssten sich gegen die #AfD bekennen. Kenne ich als Ossi alles aus SED-Tagen. Ekelhafte Methoden, die einer Diktatur würdig sind. Und die Kartellparteien schweigen dazu. Bezeichnend",
+      "claim_in_filing": "Der Schriftsatz führt Holms Facebook-Aussage über Organisationen und die Kartellparteien an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "Vollständiger gedruckter Block auf 531; typografische Anführungszeichen sind nicht Teil des Quote-Felds. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "martin-renner-facebook-2024-11-27-beleg-258",
+      "page_refs": [
+        539
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "258",
+          "viewer_page": 539
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-renner",
+          "kind": "person",
+          "name": "Martin Renner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "martin-renner-facebook-2024-11-27",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-renner",
+          "title": "Facebook-Eintrag vom 27.11.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-11-27",
+          "accessed_on": "2026-09-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie kann es sein, dass diese camouflierte grüne Kanzlerin derart enthusiastisch gefeiert und bejubelt wird? Nur, weil sie jetzt an die 600 Seiten über ihr schändliches und zerstörerisches politisches Lebenswerk zusammengeschmiert hat und das als historisches Erinnerungswerk an Millionen Treudoofe verkaufen will und wird. Eine in der marxistisch-leninistischen Herrschaftslehre bestens Ausgebildete und in der ehemals konservativ-freiheitlichen Bundesrepublik schamlos Platzierte. Diese Person, namens Angela M., liegt mittlerweile wie eine Grabplatte über Deutschland, über seiner Gesellschaft, über seiner Kultur und über seinem Recht. Sie hat – nur grottenschwer widerruflich – die Entwicklung unserer Wirtschafts-, Industrie- und Bildungsnation in ein deindustrialisiertes Kalifat betrieben. Und dann nennt diese Person ihre Memoiren auch noch verächtlich ‚Freiheit‘. Genug über diese Person geredet. Das einzige was ich noch sehen und hören will ist ein Foto mit ihr und mehreren Polizisten und der Satz und das Geräusch: ‚Sie sind verhaftet!‘ Und anschließend das Klicken der Handschellen.",
+      "claim_in_filing": "Der Schriftsatz gibt Renners Facebook-Kommentar zur Autobiografie von Angela Merkel wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "Gesamter Bildzitatblock bis vor Beleg 258; interne Einzelanführungen erhalten. Originalbeitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "sven-tritscher-afd-fraktion-nrw-facebook-2026-08-06-beleg-245",
+      "page_refs": [
+        540
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "245",
+          "viewer_page": 540
+        }
+      ],
+      "actors": [
+        {
+          "id": "sven-tritscher",
+          "kind": "person",
+          "name": "Sven Tritscher",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-landtagsfraktion-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Nordrhein-Westfalen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medien",
+          "label": "Medien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-fraktion-nrw-facebook-2026-08-06-beleg-245",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-landtagsfraktion-nordrhein-westfalen",
+          "title": "Facebook-Textbeitrag von Sven Tritscher vom 06.08.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-08-06",
+          "accessed_on": "2026-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Menschen sind nicht mehr bereit, Monat für Monat ein öffentlich-rechtliches Mediensystem zu finanzieren, das nichts anderes liefert als Werbung für ein Parteienkartell.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen von der Fraktion veröffentlichten Textbeitrag Sven Tritschers über öffentlich-rechtliche Medien.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "Autor und veröffentlichender Account getrennt; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "enxhi-seli-zacharias-facebook-2026-01-01-beleg-246",
+      "page_refs": [
+        541
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "246",
+          "viewer_page": 541
+        }
+      ],
+      "actors": [
+        {
+          "id": "enxhi-seli-zacharias",
+          "kind": "person",
+          "name": "Enxhi Seli-Zacharias",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "enxhi-seli-zacharias-facebook-2026-01-01",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "enxhi-seli-zacharias",
+          "title": "Facebook-Eintrag vom 01.01.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-01",
+          "accessed_on": "2026-01-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Liebe Freunde! […] Ich weiß, dass viele von Euch von einem politischen Engagement Abstand nehmen müssen, weil sie in unserer Fassadendemokratie umfassende Sanktionen zu befürchten haben. Auch an Euch will ich deutlich sagen: Ich habe mich selbst reflektiert und auch dahingehend meine Meinung angepasst. Ich habe von einigen Mitmenschen zu viel erwartet. Aber in diesem durch die Bolschewisten geschaffenen System der Angst können sich eben viele von Euch noch nicht öffentlich bekennen. Doch ihr - in den vielen Schaltstellen dieses Staates - ihr habt mich mit wichtigen Informationen versorgt. […] Daher müssen wir neben der Entschlossenheit im Kampf gegen den Zerfall unseres wunderbaren Deutschlands, die uns alle einen muss, einen Leitgedanken stets verinnerlichen: Die Feinde unserer Demokratie können wir am besten bekämpfen, in dem wir (noch) getrennt marschieren und vereint schlagen! Niemals das Ziel aus den Augen verlieren, liebe Freunde",
+      "claim_in_filing": "Der Schriftsatz zitiert Seli-Zacharias zu politischem Engagement und ihrer Vorstellung von Demokratie.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "Beide Auslassungsmarker und die im Druck stehende Schreibweise ‚in dem‘ beibehalten; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-rheinland-pfalz-facebook-2026-02-11-beleg-784",
+      "page_refs": [
+        542
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "784",
+          "viewer_page": 542
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-rheinland-pfalz",
+          "kind": "organization",
+          "name": "AfD Rheinland-Pfalz",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ueberwachung",
+          "label": "Überwachung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-rheinland-pfalz-facebook-2026-02-11",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-rheinland-pfalz",
+          "title": "Facebook-Eintrag vom 11.02.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-11",
+          "accessed_on": "2026-04-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie [Anm.: die CDU] wollen den totalen Überwachungsstaat. Unter dem Vorwand des Kinderschutzes fordern sie den digitalen Altersnachweis.",
+      "claim_in_filing": "Der Schriftsatz zitiert eine AfD-Rheinland-Pfalz-Aussage über Überwachung und digitalen Altersnachweis.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "[Anm.: die CDU] ist eine gedruckte redaktionelle Einfügung, kein gesichert originaler Postwortlaut. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "damian-lohr-facebook-2025-10-10-beleg-712",
+      "page_refs": [
+        543
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "712",
+          "viewer_page": 543
+        }
+      ],
+      "actors": [
+        {
+          "id": "damian-lohr",
+          "kind": "person",
+          "name": "Damian Lohr",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medien",
+          "label": "Medien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "damian-lohr-facebook-2025-10-10",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "damian-lohr",
+          "title": "Facebook-Eintrag vom 10.10.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-10",
+          "accessed_on": "2026-03-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Altparteien- und Medienkartell",
+      "claim_in_filing": "Der Schriftsatz führt eine Facebook-Bezeichnung Lohrs für Parteien und Medien an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "Nur dieser kurze vollständig gedruckte Ausdruck ist zitiert; keine weitere Rede erfunden. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-sachsen-facebook-2024-03-01-beleg-249",
+      "page_refs": [
+        549
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "249",
+          "viewer_page": 549
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen",
+          "kind": "organization",
+          "name": "AfD Sachsen",
+          "role": "attributed_author"
+        },
+        {
+          "id": "joerg-urban",
+          "kind": "person",
+          "name": "Jörg Urban",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "diktatur",
+          "label": "Diktatur"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-sachsen-facebook-2024-03-01",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-sachsen",
+          "title": "Facebook-Eintrag vom 01.03.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-01",
+          "accessed_on": "2026-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "DIKTATUR kommt – Auto, Impfen, Bezahlen! @Jörg Urban über orwellsche Zukunftspläne der Regierung.",
+      "claim_in_filing": "Der Schriftsatz führt einen Facebook-Text der AfD Sachsen zu angeblichen diktatorischen Zukunftsplänen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 5, 16.12.2026",
+      "notes": "Vollständiger gedruckter Block (2), nicht die getrennte Aussage (1). @Jörg Urban ist eine Erwähnung im Text und keine belegte Urheberschaft. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-sachsen-anhalt-programmentwurf-2026-01-23-beleg-265",
+      "page_refs": [
+        552
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "265",
+          "viewer_page": 552
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-sachsen-anhalt-regierungsprogramm-entwurf-2026-01-23",
+          "type": "party-document",
+          "platform": "POLITICO.eu",
+          "publisher_actor_id": null,
+          "title": "Entwurf des Regierungsprogramms der AfD Sachsen-Anhalt zur Landtagswahl 2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-25",
+          "accessed_on": "2026-01-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ausgehend vom Scheitern der Weimarer Republik sehen die Altparteien die größte Gefahr für die Demokratie darin, dass eine demokratiefeindliche Oppositionspartei von außen in den Staat eindringt. Sie sind jedoch blind für jene andere Möglichkeit, dass ein ursprünglich demokratischer Staat sich durch jahrzehntelange Fehlentwicklungen von innen heraus in einen totalitären Staat verwandelt. Genau dieser Gefahr aber stehen wir heute gegenüber. […] Vor diesem Hintergrund werden unliebsame Meinungen als vermeintlich undemokratisch diffamiert. […] Politische Korrektheit, Cancel Culture, Wokeness und die Gebote der Regenbogenideologie begründen eine regelrechte Gesinnungsdiktatur. Diese weiche Gesinnungsdiktatur, die mit informellem Druck arbeitet, ist gerade dabei, sich in eine harte Diktatur, die mit juristischer Repression vergeht, zu verwandeln. In der Corona-Krise haben wir gesehen, wie leichtfertig und mit welch schwachen Begründungen Grundrechte eingeschränkt werden konnten.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen Programmentwurf der AfD Sachsen-Anhalt zu Demokratie und Gesinnungsdiktatur.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 5, 16.12.2026",
+      "notes": "23.01.2026 ist das im Beleg genannte Entwurfsdatum; 25.01.2026 das Veröffentlichungsdatum bei POLITICO.eu. Der ungewöhnliche gedruckte Wortlaut ‚vergeht‘ wurde nicht stillschweigend korrigiert. Originaldokument nicht unabhängig geprüft."
+    },
+    {
+      "id": "bjoern-hoecke-sommerinterview-youtube-2025-08-21-beleg-199",
+      "page_refs": [
+        558
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "199",
+          "viewer_page": 558
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "oscaramfreitagtv",
+          "kind": "organization",
+          "name": "OscarAmFreitagTV",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        },
+        {
+          "id": "verfassungsschutz",
+          "label": "Verfassungsschutz"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bjoern-hoecke-sommerinterview-2025-08-21",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "oscaramfreitagtv",
+          "title": "Sommerinterview 2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-21",
+          "accessed_on": "2025-08-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es ist letztlich Ausfluss der Lageanalyse, dass diesem Land Thüringen, aber auch der Bundesrepublik Deutschland, letztlich eine klare Opposition abhandengekommen ist über Jahrzehnte parteipolitischer Landnahme in diesem Staat. Die Parteien haben sich diesen Staat zur Beute gemacht. Eine Opposition gab es lange nicht. Es gibt so etwas wie eine Kartellbildung der Altparteien, inhaltlich ununterscheidbar geworden. Die Medien haben sich, Sie nicht, und freie Medien gibt es Gott sei Dank weiterhin auch, aber auch die öffentlich-rechtlichen Medien sind jedenfalls die Klagen der Menschen draußen, haben sich mit den kartellierten Parteien letztlich auch ins Bett gelegt […] weil wir ein Parteienkartellsystem haben, das sich diesem Staat zur Beute gemacht hat, inklusive der hohen Gerichte. […] Denn dieser Verfassungsschutz, der gefährdet die Demokratie. Wir hatten schon mal eine Stasi und wir wollen keine Stasi 2.0.",
+      "claim_in_filing": "Der Schriftsatz zitiert Höcke aus einem Sommerinterview zu Parteien, Medien, Justiz und Verfassungsschutz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 5, 16.12.2026",
+      "notes": "21.08.2025 ist das Veröffentlichungsdatum des Videos; Interviewdatum nicht belegt. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "daniel-zerbin-facebook-2025-05-08",
+      "page_refs": [
+        608
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "637",
+          "viewer_page": 608
+        }
+      ],
+      "actors": [
+        {
+          "id": "daniel-zerbin",
+          "kind": "person",
+          "name": "Daniel Zerbin",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "daniel-zerbin-facebook-2025-05-08",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "daniel-zerbin",
+          "title": "Facebook-Eintrag über Kartellparteien (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-08",
+          "accessed_on": "2026-05-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kartellparteien, die uns mit Geheimdienstmethoden mundtot machen wollten.",
+      "claim_in_filing": "Der Schriftsatz führt den Ausdruck als Äußerung Daniel Zerbins an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Wortlaut und Beleg auf Bildseite 608 geprüft; vorherige Seite 607 enthält nur fremde Zitatblöcke; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-ortsv-altkreis-melsungen-facebook-2024-07-02",
+      "page_refs": [
+        609
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "557",
+          "viewer_page": 609
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-ortsv-altkreis-melsungen",
+          "kind": "organization",
+          "name": "AfD-Ortsverband Altkreis Melsungen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "state-hostility",
+          "label": "Staatsfeindliche Rhetorik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-ortsv-altkreis-melsungen-facebook-2024-07-02",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-ortsv-altkreis-melsungen",
+          "title": "Facebook-Eintrag über Staat und Bevölkerung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-07-02",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der deutsche Staat führt Krieg gegen die eigene Bevölkerung und die ausländischen Kriminellen sind seine Soldaten!",
+      "claim_in_filing": "Der Schriftsatz führt diesen Satz dem AfD-Ortsverband Altkreis Melsungen zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Beleg und Zitat auf Bildseite 609; Zugriffstag nicht angegeben; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-bitterfeld-wolfen-facebook-2025-03-25-b610",
+      "page_refs": [
+        610
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "610",
+          "viewer_page": 610
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bitterfeld-wolfen-facebook-2025-03-25",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag über Zensur (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-25",
+          "accessed_on": "2025-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Regierungspropaganda. Alles andere wird zensiert und unterdrückt. Willkommen in der DDR 2.0.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Äußerung dem Stadtverband zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Beleg 610 ist von dem auf der Folgeseite endenden Zitat zum Beleg 620 getrennt; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-bitterfeld-wolfen-facebook-2025-04-03-b620",
+      "page_refs": [
+        610,
+        611
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "620",
+          "viewer_page": 611
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bitterfeld-wolfen-facebook-2025-04-03",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag über DDR-Vergleich (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-03",
+          "accessed_on": "2025-04-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Methoden der #DDR sind zurück, wenn auch unter neuem Namen. Wer sich nicht den ‚politischen Vorgaben‘ anpasst, wird gesellschaftlich isoliert und beruflich zerstört. Ein System der Ausgrenzung, das nur allzu bekannt ist. Zusammengefasst: Der Übergang von der Ost-Diktatur zur Demokratie in Deutschland galt lange als Triumph der Freiheit. Doch was heute als ‚unsere Demokratie‘ verkauft wird, lässt sich nicht nur als fauliger Rückfall in autoritäre Strukturen beschreiben, es ist ein meisterhaft inszenierter Umstieg in eine Art DDR 2.0.",
+      "claim_in_filing": "Der Schriftsatz führt die auf zwei Seiten verteilte Äußerung des Stadtverbands an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Zitat beginnt Seite 610 und endet direkt vor Beleg 620 auf Seite 611. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-bitterfeld-wolfen-facebook-2025-11-19-b737",
+      "page_refs": [
+        612
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "737",
+          "viewer_page": 612
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bitterfeld-wolfen-facebook-2025-11-19",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag über historischen Vergleich (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-19",
+          "accessed_on": "2025-11-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das alles erinnert an längst überwunden geglaubte finstere Zeiten in #Deutschland. Androhung von Gewalt, Kontaktschuld, Sippenhaft, kauft und handelt nicht bei Juden. Leben im Verborgenen. Wann werden blaue Sterne an der Kleidung zur Pflicht?",
+      "claim_in_filing": "Der Schriftsatz schreibt dem Stadtverband einen Vergleich mit NS-Verfolgung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Aussage als Zitat innerhalb des Schriftsatzes geprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "fabian-kueble-x-2025-09-01-b698",
+      "page_refs": [
+        615
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "698",
+          "viewer_page": 615
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "state-hostility",
+          "label": "Staatsfeindliche Rhetorik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fabian-kueble-x-2025-09-01",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet zum Stasi-Vergleich (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-01",
+          "accessed_on": "2025-09-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich würde sowas nicht mit Bestimmtheit behaupten wollen. Fakt aber ist, dass ein solches agieren durchaus nicht unüblich ist für ein Stasi-System und die VS-Stasi in der Vergangenheit bereits nachweislich in die Ermordung von Menschen verwickelt war.",
+      "claim_in_filing": "Der Schriftsatz schreibt Küble die Behauptung über den Verfassungsschutz zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Wortlaut einschließlich Kleinschreibung von agieren auf Bildseite 615; vorherige Seite 614 enthält keine Passage für Beleg 698; Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-kreisverband-goslar-facebook-2024-11-20-b571",
+      "page_refs": [
+        616
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "571",
+          "viewer_page": 616
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-goslar",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Goslar",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-kreisverband-goslar-facebook-2024-11-20",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-goslar",
+          "title": "Facebook-Eintrag mit Netzfund zu den Grünen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-11-20",
+          "accessed_on": "2025-09-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Netzfund. Hier ein paar Erklärungen warum die Grünen so gefährlich sind: Die Grünen sind keine Demokraten, weil sie die Grundprinzipien der Demokratie untergraben und versuchen eine totalitäre Diktatur nach ihrer Vorstellung zu errichten. […] Die Grünen unterdrücken jedoch jegliche kritischen Stimmen und schränken die Pressefreiheit massiv ein. Medien werden zu Propagandainstrumenten der Regierung, sodass keine unabhängigen Informationen mehr verbreitet werden. 4. Einsatz von Angst und Einschüchterung: Demokratische Regierungen basieren auf der Zustimmung der Bürger, während die Grünen ihre Macht auf Angst und Unterdrückung aufbauen. Der Geheimdienst, der Verfassungsschutz und ‚Organisationen‘ wie die #Antifa schüchtern die Bevölkerung ein und sorgen dafür, dass jede Form des Widerstands gegen die Regierung im Keim erstickt wird.",
+      "claim_in_filing": "Der Schriftsatz führt den als Netzfund bezeichneten Text beim Facebook-Eintrag des Kreisverbands an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Publisher ist der Kreisverband; ursprünglicher Autor des als Netzfund bezeichneten Textes bleibt unbekannt. Interne Auslassung im Schriftsatz gedruckt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-kassel-stadt-facebook-2023-04-12-b530",
+      "page_refs": [
+        617
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "530",
+          "viewer_page": 617
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kassel-stadt",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Kassel-Stadt",
+          "role": "publisher",
+          "aliases": [
+            "AfD Kassel-Stadt"
+          ]
+        },
+        {
+          "id": "klaus-schwab",
+          "kind": "person",
+          "name": "Klaus Schwab",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-kassel-stadt-facebook-2023-04-12",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kassel-stadt",
+          "title": "Facebook-Fotomontage mit zugeschriebenem Schwab-Zitat (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-04-12",
+          "accessed_on": "2023-06-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Mit Hilfe Eurer eigenen Politiker, die uns gehorchen, werden wir über euch herrschen!",
+      "claim_in_filing": "Der Schriftsatz beschreibt eine Fotomontage, die Klaus Schwab das Zitat in den Mund legt, nicht eine verifizierte Äußerung Schwabs.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 10",
+      "notes": "Bildseite 617 und vorherige Seite 616 geprüft; dort kein Text zu Beleg 530. Schwab ist Motiv/zugeschriebene Figur der Fotomontage, nicht als Originalsprecher belegt; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "joerg-urban-youtube-2024-05-04-beleg-251",
+      "page_refs": [
+        550
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "251",
+          "viewer_page": 550
+        }
+      ],
+      "actors": [
+        {
+          "id": "joerg-urban",
+          "kind": "person",
+          "name": "Jörg Urban",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "verfassungsschutz",
+          "label": "Verfassungsschutz"
+        }
+      ],
+      "sources": [
+        {
+          "id": "joerg-urban-youtube-afd-sachsen-dresden-2024-05-04",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Videobeitrag auf ‚AfD in Sachsen und Dresden – Die Dokumentation‘ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-04",
+          "accessed_on": "2026-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und wir wollen insbesondere, wir wollen insbesondere diesen Faeser-Haldenwang-Überwachungsstaat abschaffen. Wir wollen ein freies Land sein mit Meinungsfreiheit für alle Bürger ohne Wenn und Aber. Liebe Freunde, liebe Gäste, wie Sie oder Ihr alle mitbekommen habt, schießt derzeit der missbrauchte Rest unseres Rechtsstaates aus allen Rohren auf unsere Partei. In diesem Jahr, in diesem Jahr sind Wahlen und der politisch-mediale Komplex hat Angst, diese Beutegemeinschaft hat Angst vor unserem Erfolg. So große Angst, so große Angst, dass keine Lüge zu groß ist, keine Kampagne zu schmutzig und keine Hetze zu durchsichtig. Hauptsache, man kann uns irgendwie schaden. […] Es gab aber noch weitere von den Medien gezündete Blindgänger gegen unsere AfD. Alice Weidel, unsere Bundessprecherin, soll bei ihrer Doktorarbeit geschummelt haben. Unsere EU-Spitzenkandidaten sollen angeblich von Russen bestochen worden sein. Alles erstunken und erlogen, um uns als AfD in diesem Jahr Schaden zuzufügen. Und nun, ganz aktuell, soll es ein chinesischer Spion sein. Die nächste Schmutzkampagne. Und wieder, wie schon bei Korrektiv, hat der Verfassungsschutz seine Finger im Spiel. Bespitzelung, Diffamierung, Zersetzung, das kennen wir doch irgendwoher hier im Osten. Stasi 2.0, sage ich da. Erich Mielke lässt grüßen",
+      "claim_in_filing": "Der Schriftsatz zitiert Urban aus einem Videobeitrag zur AfD, den Medien und dem Verfassungsschutz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 5, 16.12.2026",
+      "notes": "04.05.2024 ist das im Beleg genannte Veröffentlichungsdatum des YouTube-Videos, nicht das gesicherte Rededatum. Originallink und Videoinhalt nicht unabhängig geprüft."
+    },
+    {
+      "id": "oliver-kirchner-facebook-2025-12-25-beleg-760",
+      "page_refs": [
+        553
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "760",
+          "viewer_page": 553
+        }
+      ],
+      "actors": [
+        {
+          "id": "oliver-kirchner",
+          "kind": "person",
+          "name": "Oliver Kirchner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "oliver-kirchner-facebook-2025-12-25",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "oliver-kirchner",
+          "title": "Facebook-Eintrag vom 25.12.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-25",
+          "accessed_on": "2025-12-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Hoffentlich sind diese Altparteien hier bald weg. Jeder hat am 06.09.2026 die Chance, eine Alternative zu der Einheitsfront hier in unserem Bundesland zu wählen!",
+      "claim_in_filing": "Der Schriftsatz zitiert Kirchner zu einer Wahlalternative in Sachsen-Anhalt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 5, 16.12.2026",
+      "notes": "06.09.2026 ist das im Zitat genannte künftige Wahldatum, nicht das Datum des Facebook-Eintrags. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p563-b598",
+      "page_refs": [
+        563
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "598",
+          "viewer_page": 563
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p563-b598",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Redebeitrag in Reutlingen",
+          "identifier": "Kanal: Björn Höcke",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-28",
+          "accessed_on": "2026-03-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-28",
+      "occurred_end": "2026-02-28",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wer hat denn die Meinungsfreiheit durch den Gesinnungsdruck so eingeschränkt auf informelle Art und Weise? Und wer hat eskortiert, beziehungsweise wer hat das Ganze auch noch so betrieben im Namen der Regierenden? Das sind die Medien, das sind die Kartellparteien gewesen, nicht die AfD. […] Wer hat die Corona-Politik durchgedrückt? Ohne Tatsachengrundlage, das wissen wir heute, wir wussten es als AfD von Anfang an, ohne Tatsachengrundlage Grund- und Freiheitsrechte ausgehebelt. Das war eine Diktatur und nichts anderes. Eine Diktatur! […] Wir haben weisungsgebundene Staatsanwaltschaften, die politische Prozesse aufzäumen. Wir haben politische Prozesse, nicht nur mein Prozess, weil ich denke jetzt an den Rollator-Putsch-Prozess. Alte Leute, die sich vielleicht in gewisser Weise mit kruden Theorien auseinandergesetzt haben, die aber doch niemals in der Lage gewesen wären, einen Putsch in der Bundesrepublik Deutschland aufzusetzen. Die sitzen seit fast vier Jahren in Untersuchungshaft. Einige sind schon gestorben. Oder die sächsischen Separatisten. Ich war bei der jungen Frau eines derjenigen, eines jungen Mannes, der einsitzt. Seit zwei Jahren sitzen die in Untersuchungshaft, weil sie sich Gedanken gemacht haben, wie sie vielleicht überleben, wenn dieser Staat zusammenbricht. […] Ist das Rechtsstaat? Nein, liebe Freunde, das ist kein Rechtsstaat. Das ist Willkür. Das ist Willkür. Und diese politischen Prozesse müssen aufgearbeitet werden, genau wie nach dem Ende der DDR.",
+      "claim_in_filing": "Der Schriftsatz schreibt den gedruckten Text Björn Höcke zu und nennt Beleg Nr. 598.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstprüfung ocr-batch-007-100 part-6",
+      "notes": "Zitat vollständig auf S. 563; S. 562 enthält nur die zugehörige Einleitung und einen anderen Beleg. Druckauslassungen beibehalten. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p621-b555",
+      "page_refs": [
+        621
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "555",
+          "viewer_page": 621
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-osterholz-verden",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Osterholz-Verden",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p621-b555",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-osterholz-verden",
+          "title": "Facebook-Eintrag von AfD Osterholz-Verden (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-20",
+          "accessed_on": "2025-06-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diese Einheitsfronten bilden sich überall. Die Blockparteien zünden Deutschland gerade an und behaupten dann, die AfD ist wieder schuld. Jedem sollte klar sein, wer nicht AfD wählt, bekommt automatisch die Grünen!",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 555 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Vollständiger Einzelblock auf S. 621; das anschließende Wort „Blockparteien“ gehört zu Beleg 569. Nur das Schriftsatzbild geprüft; Originalbeitrag nicht unabhängig geprüft. Gedruckte Kurzform: AfD Osterholz-Verden; kanonischer öffentlicher Name übernommen."
+    },
+    {
+      "id": "filing-p625-b542",
+      "page_refs": [
+        625
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "542",
+          "viewer_page": 625
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kv-wolfsburg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wolfsburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p625-b542",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-wolfsburg",
+          "title": "Facebook-Eintrag von AfD-Kreisverband Wolfsburg (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-08",
+          "accessed_on": "2025-09-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Darf es eine Diktatur sein, um die Demokratie zu schützen? So oder so ähnlich ticken die Altparteien. Demokratie erkennen sie nur bei sich und nie bei anderen, dabei handeln sie genau entgegen dem, was eine Demokratie ausmacht!",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 542 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Vollständiger Einzelblock auf S. 625; weiterer Wolfsburger Beitrag darunter ist ein anderer Beleg. Nur das Schriftsatzbild geprüft; Originalbeitrag nicht unabhängig geprüft. Gedruckter Kreisverband Wolfsburg hat die öffentliche ID afd-kv-wolfsburg; AfD Wolfsburg aus Beleg 605 nicht gleichgesetzt."
+    },
+    {
+      "id": "filing-p627-b625",
+      "page_refs": [
+        627
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "625",
+          "viewer_page": 627
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kv-wolfsburg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wolfsburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p627-b625",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-wolfsburg",
+          "title": "Facebook-Eintrag von AfD-Kreisverband Wolfsburg (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-12",
+          "accessed_on": "2025-05-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die AfD wird zu stark, daher will man uns über die gelenkten Justiz und den hörigen Verfassungsschutz einfach verbieten. Den Bürgern wird auf diesem Wege die Möglichkeit genommen, eine andere Politik zu wählen. Sowas machen Diktaturen.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 625 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Vollständiger Einzelblock auf S. 627; der nachfolgende längere Beitrag vom 20.06.2025 ist getrennt. Nur das Schriftsatzbild geprüft; Originalbeitrag nicht unabhängig geprüft. Gedruckter Kreisverband Wolfsburg hat die öffentliche ID afd-kv-wolfsburg; AfD Wolfsburg aus Beleg 605 nicht gleichgesetzt."
+    },
+    {
+      "id": "filing-p636-b267",
+      "page_refs": [
+        636
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "267",
+          "viewer_page": 636
+        }
+      ],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker",
+          "aliases": [
+            "Weidel"
+          ]
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p636-b267",
+          "type": "interview",
+          "platform": "bild.de",
+          "publisher_actor_id": null,
+          "title": "Die AfD-Chefin im BILD-Interview. Weidel gesteht einen großen Fehler",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-16",
+          "accessed_on": "2026-11-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Also Björn Höcke und ich, wir verstehen uns sehr gut und wir haben uns über die Jahre kennengelernt. Ich glaube, der Parteiausschluss war damals völlig überzogen. Fehler kann jeder machen.",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung unter Beleg 267 zur innerparteilichen Auseinandersetzung an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale bildbasierte Erstprüfung, Part 2",
+      "notes": "Wortlaut und Beleg nur am Schriftsatzbild geprüft; Originalmedium nicht unabhängig verifiziert. Veröffentlichungsdatum ist kein belegtes Äußerungsdatum."
+    },
+    {
+      "id": "filing-p68-b6",
+      "page_refs": [
+        68
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "6",
+          "viewer_page": 68
+        }
+      ],
+      "actors": [
+        {
+          "id": "dennis-hohloch",
+          "kind": "person",
+          "name": "Dennis Hohloch",
+          "role": "speaker"
+        },
+        {
+          "id": "der-spiegel",
+          "kind": "organization",
+          "name": "DER SPIEGEL",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p68-b6",
+          "type": "press",
+          "platform": "spiegel.de",
+          "publisher_actor_id": "der-spiegel",
+          "title": "Bundeskongress der „Generation Deutschland“ in Magdeburg: Die Möchtegern-Kaderschmiede der AfD",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-08-30",
+          "accessed_on": "2026-09-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-08-29",
+      "occurred_end": "2026-08-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland braucht keine 80 Millionen, es kann auch mit 60 Millionen gut leben – und wir brauchen diese Zuwanderung nicht.",
+      "claim_in_filing": "Der Schriftsatz schreibt Hohloch eine Aussage über Bevölkerungszahl und Zuwanderung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstprüfung, ocr-batch-008-300 Part 6",
+      "notes": "Schriftsatz S. 68 datiert Hohlochs Rede auf den 29.08.2026 in Magdeburg; SPIEGEL-Sekundärbeleg vom 30.08.2026, abgerufen am 01.09.2026. Rede und Artikel nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p104-b112",
+      "page_refs": [
+        104
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "112",
+          "viewer_page": 104
+        }
+      ],
+      "actors": [
+        {
+          "id": "wendelin-fessl",
+          "kind": "person",
+          "name": "Wendelin Fessl",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "wendelin-fessl-instagram-2026-08-05",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "wendelin-fessl",
+          "title": "Instagram-Story zum Demonstrationszug in Schwerin",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-08-05",
+          "accessed_on": "2026-08-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Immer noch die Jugend, die vorangeht!",
+      "claim_in_filing": "Der Schriftsatz deutet Fessls Wortlaut als Bekräftigung des JA-Mottos.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildbasierte Erstprüfung, 2026-12-16",
+      "notes": "Nur der kurze im Fließtext direkt zitierte Bildtext; keine weitergehenden Inhalte der Story behauptet. Fließtext sagt Instagram-Eintrag, Belegzeile Instagram-Story. Originalquelle und Kontext nicht unabhängig geprüft. Das Publikationsdatum 05.08.2026 der Story ist kein gesondert belegtes Ereignisdatum."
+    },
+    {
+      "id": "tobias-teich-facebook-2026-01-05",
+      "page_refs": [
+        219
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "763",
+          "viewer_page": 219
+        }
+      ],
+      "actors": [
+        {
+          "id": "tobias-teich",
+          "kind": "person",
+          "name": "Tobias Teich",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "tobias-teich-facebook-2026-01-05",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "tobias-teich",
+          "title": "Facebook-Grafik zu Luxushotels (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-05",
+          "accessed_on": "2026-01-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kostenlose Luxushotels für Migranten (Deutsche zahlen nach Stromausfall, 70€ für Not-Zimmer)",
+      "claim_in_filing": "Der Schriftsatz ordnet diesen gedruckten Text dem Beleg Nr. 763 zu; Sprecher und weiterverbreitendes Konto sind gemäß Belegkontext zu unterscheiden.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Bildgrafik und Beleg 763 auf S. 219; Grafikwörter vollständig gelesen, anwaltliche Behauptung zur Unterbringung ist kein Zitat. Factchecks auf S. 220 sind Schriftsatzkommentar, nicht Bestandteil des Posts. Nur die Schriftsatzreproduktion bildgeprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert."
+    },
+    {
+      "id": "christian-wirth-facebook-2026-01-01",
+      "page_refs": [
+        222
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "344",
+          "viewer_page": 222
+        }
+      ],
+      "actors": [
+        {
+          "id": "christian-wirth",
+          "kind": "person",
+          "name": "Christian Wirth",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "christian-wirth-facebook-2026-01-01",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "christian-wirth",
+          "title": "Facebook-Eintrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-01",
+          "accessed_on": "2026-01-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sylvester findet in den Städten ohne Frauen statt. Die Gewalt ist migrantisch, muslimisch, stammt aus arabischen Ländern. Es dauert nicht mehr lange und wir haben Zustände wie in Frankreich. Der Mob plündert, brandschatzt und zeigt offen seine Missachtung gegenüber Einheimischen.",
+      "claim_in_filing": "Der Schriftsatz ordnet diesen gedruckten Text dem Beleg Nr. 344 zu; Sprecher und weiterverbreitendes Konto sind gemäß Belegkontext zu unterscheiden.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Beleg 344 vollständig auf S. 222, eigenständiger Facebook-Text Wirths; getrennt von Beleg 337 und Beleg 684. Nur die Schriftsatzreproduktion bildgeprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert."
+    },
+    {
+      "id": "alexander-toepfer-instagram-2026-03-16",
+      "page_refs": [
+        227
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "168",
+          "viewer_page": 227
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-toepfer",
+          "kind": "person",
+          "name": "Alexander Töpfer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "alexander-toepfer-instagram-2026-03-16",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "alexander-toepfer",
+          "title": "Instagram-Eintrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-16",
+          "accessed_on": "2026-03-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir distanzieren uns nicht, weder von Remigration noch von Martin Sellner.",
+      "claim_in_filing": "Der Schriftsatz ordnet diesen gedruckten Text dem Beleg Nr. 168 zu; Sprecher und weiterverbreitendes Konto sind gemäß Belegkontext zu unterscheiden.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Beleg 168 auf S. 227 ist eigener Instagram-Eintrag Töpfers; nicht die vorherige Story Beleg 94. Nur die Schriftsatzreproduktion bildgeprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert."
+    },
+    {
+      "id": "afd-hannover-stadt-facebook-2023-03-23",
+      "page_refs": [
+        230
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "2",
+          "viewer_page": 230
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hannover-stadt",
+          "kind": "organization",
+          "name": "AfD Hannover-Stadt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-hannover-stadt-facebook-2023-03-23",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-hannover-stadt",
+          "title": "Facebook-Weiterverbreitung eines Heimatkurier-Videos (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-03-23",
+          "accessed_on": "2025-02-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das Video ist kein Einzelfall: Es bietet einen Einblick in den grausamen Alltag von deutschen Kindern und Jugendlichen in Gegenden, wo der Bevölkerungsaustausch weit fortgeschritten ist – eine schonungslose Analyse",
+      "claim_in_filing": "Der Schriftsatz ordnet diesen gedruckten Text dem Beleg Nr. 2 zu; Sprecher und weiterverbreitendes Konto sind gemäß Belegkontext zu unterscheiden.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Beleg 2 vollständig auf S. 230: Facebook-Weiterverbreitung eines Heimatkurier-Videos, aber gedrucktes „Dazu hieß es“ ist Begleittext des AfD-Accounts; Video nicht unabhängig geprüft. Nur die Schriftsatzreproduktion bildgeprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p266-b143-headline",
+      "page_refs": [
+        266
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "143",
+          "viewer_page": 266
+        }
+      ],
+      "actors": [
+        {
+          "id": "gd-schleswig-holstein",
+          "kind": "organization",
+          "name": "GD Schleswig-Holstein",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-gd-schleswig-holstein-x-video-2026-02-06",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": "gd-schleswig-holstein",
+          "title": "Videobeitrag der GD Schleswig-Holstein auf X (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-06",
+          "accessed_on": "2026-02-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Für ein Deutschland, in dem der Sonnenbrand die einzige Sorge ist, die man hat.",
+      "claim_in_filing": "Der Schriftsatz führt die Überschrift des von GD Schleswig-Holstein veröffentlichten X-Videobeitrags unter Beleg 143 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Vollständig gedruckte Überschrift des Videobeitrags, nicht gesprochener Text, grafische Videoeinblendung oder redaktionelle Übersetzung; GD SH ist im Schriftsatz Veröffentlichende. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p303-b311",
+      "page_refs": [
+        303
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "311",
+          "viewer_page": 303
+        }
+      ],
+      "actors": [
+        {
+          "id": "ruben-rupp",
+          "kind": "person",
+          "name": "Ruben Rupp",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ruben-rupp-facebook-2025-09-16",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ruben-rupp",
+          "title": "Facebook-Eintrag vom 16.09.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-16",
+          "accessed_on": "2026-03-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Multikulturelle Gesellschaften sind extrem instabil und multikriminell. Migration ist keine Bereicherung, weil sie die Kriminalität steigert, das gesellschaftliche Vertrauen zerstört und unsere Städte zu Kriminalitätshotspots macht.",
+      "claim_in_filing": "Der Schriftsatz führt Rupps pauschale Verbindung von Migration und Kriminalität an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildbasierte Erstprüfung Part 15",
+      "notes": "Vollständiger im Schriftsatz gedruckter Block; Originalpost nicht unabhängig überprüft."
+    },
+    {
+      "id": "filing-p307-b45",
+      "page_refs": [
+        307
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "45",
+          "viewer_page": 307
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-berlin",
+          "kind": "organization",
+          "name": "AfD Berlin",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-berlin-facebook-2025-02-11-beleg-45",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-berlin",
+          "title": "Geteilter Beitrag von Thorsten Weiß (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-11",
+          "accessed_on": "2025-02-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das #TeamRemigration war am Samstag wieder unter dem Motto ‚Remigration statt Integration – Der Abschiebeflieger wartet schon‘ auf der Straße. Nur die AfD ist der Garant für eine echte Migrationswende. Nur mit uns wird es millionenfache Remigration geben",
+      "claim_in_filing": "Der Schriftsatz deutet die geteilte Forderung nach millionenfacher Remigration als Ablehnung der Integration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildbasierte Erstprüfung Part 15",
+      "notes": "Thorsten Weiß ist laut Schriftsatz Urheber des geteilten Beitrags; Veröffentlichungsdatum der Originalfassung unbekannt. AfD Berlin ist Publisher des belegten Facebook-Eintrags. Originalpost nicht unabhängig überprüft."
+    },
+    {
+      "id": "afd-hamburg-facebook-2025-05-26",
+      "page_refs": [
+        314
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "72",
+          "viewer_page": 314
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hamburg",
+          "kind": "organization",
+          "name": "AfD Hamburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-hamburg-facebook-2025-05-26",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-hamburg",
+          "title": "Facebook-Eintrag zu Einwanderung und Messern (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-26",
+          "accessed_on": "2026-02-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Massen-Einwanderung = Messer-Einwanderung",
+      "claim_in_filing": "Der Schriftsatz führt diese Gleichsetzung als Äußerung der AfD Hamburg an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 16, 2026-12-16",
+      "notes": "Nur Abdruck im Schriftsatz und Beleg geprüft; Facebook-Original und Urheberschaft nicht unabhängig geprüft. Umgebende anwaltliche Bewertung nicht als Zitat übernommen."
+    },
+    {
+      "id": "pierre-lamely-facebook-2025-05-23",
+      "page_refs": [
+        318
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "70",
+          "viewer_page": 318
+        }
+      ],
+      "actors": [
+        {
+          "id": "pierre-lamely",
+          "kind": "person",
+          "name": "Pierre Lamely",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "pierre-lamely-facebook-2025-05-23",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "pierre-lamely",
+          "title": "Facebook-Eintrag zu Messergewalt und Migration (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-23",
+          "accessed_on": "2025-10-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Messer. Männer. Migration. […] Nicht die Messer sind das Problem. Die Menschen, die es in der Hand haben, sind das Problem. Auch Du weißt es: Mit der illegalen Massenmigration steigt die Kriminalität. Das ist keine Hetze. Das sind Fakten. Ausländer v.a. aus Syrien oder Afghanistan sind bei Gewaltverbrechen als Tatverdächtige massiv überrepräsentiert. […] Wir haben ein Problem mit jungen Männern, die nicht westlich sozialisiert sind. Diese jungen Männer, die mit Messern durch unsere Straßen ziehen, kommen aus Kulturen, in denen Gewalt oft als Stärke gilt, in denen ein Messer nicht nur eine Waffe, sondern auch ein Symbol von Macht ist. Sie bringen diese Mentalität in unsere Städte und Dörfer, in unsere Schulen und Schwimmbäder. Die Messer sind scharf, aber die Menschen, die sie tragen, sind abgestumpft. […] Der Gewöhnungseffekt an die neue Messer-Realität scheint einzutreten. Daran aber dürfen wir uns nicht gewöhnen. Wir dürfen nicht zulassen, dass Messergewalt zur ‚neuen Normalität‘ wird",
+      "claim_in_filing": "Der Schriftsatz führt Lamelys Facebook-Äußerung als pauschale Zuschreibung von Gewalttätigkeit gegenüber Migranten an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 16, 2026-12-16",
+      "notes": "Gesamter gedruckter Block mit internen Auslassungen; Bildprüfung belegt nur den Schriftsatzabdruck, nicht das Facebook-Original oder Tatsachenbehauptungen."
+    },
+    {
+      "id": "filing-p497-b685",
+      "page_refs": [
+        497
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "685",
+          "viewer_page": 497
+        }
+      ],
+      "actors": [
+        {
+          "id": "beatrix-von-storch",
+          "kind": "person",
+          "name": "Beatrix von Storch",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie-und-meinungsfreiheit",
+          "label": "Demokratie und Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p497-b685",
+          "type": "social-post",
+          "platform": "X/Twitter",
+          "publisher_actor_id": "beatrix-von-storch",
+          "title": "Tweet von Beatrix von Storch vom 21.08.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-21",
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Apparatschik-Partei SPD schafft lieber die Demokratie ab als ihre Pfründe aufzugeben oder endlich Politik für das deutsche Volk zu machen.",
+      "claim_in_filing": "Der Schriftsatz führt den Demokratie-Vorwurf gegen die SPD als Beispiel für die Delegitimierung anderer Parteien an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes image review part 21",
+      "notes": "Nicht mit der nachfolgenden, separat belegten Bundestagsrede von Storch zusammengezogen. Tweet-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p513-b745",
+      "page_refs": [
+        513
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "745",
+          "viewer_page": 513
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-jungbluth",
+          "kind": "person",
+          "name": "Alexander Jungbluth",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie-und-meinungsfreiheit",
+          "label": "Demokratie und Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p513-b745",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "alexander-jungbluth",
+          "title": "Facebook-Eintrag von Alexander Jungbluth vom 26.11.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-26",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die deutsche Demokratie wird von den Altparteien sukzessive ausgehöhlt: Wahlen werden rückgängig gemacht, unliebsame Kandidaten aussortiert. Echte Demokratie wird es nur mit der AfD geben!",
+      "claim_in_filing": "Der Schriftsatz wertet den Beitrag als Absprechen der demokratischen Natur anderer Parteien.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes image review part 21",
+      "notes": "Nicht mit dem Videobeitrag Beleg 662 auf S. 512–513 verwechseln. Facebook-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "bjoern-hoecke-facebook-2025-11-24",
+      "page_refs": [
+        563
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "744",
+          "viewer_page": 563
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bjoern-hoecke-facebook-2025-11-24",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Facebook-Eintrag über Regierung und internationale Institutionen (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-24",
+          "accessed_on": "2025-11-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "[...] daß wir eine Regierung haben, die konsequent eine Politik gegen das eigene Volk betreibt – und zwar so beharrlich, daß inzwischen fremde Staatschefs mehr Mitgefühl für die Deutschen empfinden, als diejenigen, die dafür gewählt wurden, Schaden vom deutschen Volk abzuwenden. Den Betroffenen selbst scheint es unmöglich, diese Politik abzuwählen: Die Agenda der Massenzuwanderung wird von allen Parteien weiter betrieben und die einzige Partei, die sich dagegen auflehnt wird mit staatlicher Repression verfolgt. Tatsächlich ist aber bereits diese von den Kartellparteien exekutierte Agenda ein Verstoß gegen das völkerrechtliche Interventionsverbot: Sie wird von überstaatlichen Institutionen vorgegeben, die von keinem deutschen Bürger demokratisch dazu legitimiert wurden: Vom UNHCR, von der EU-Kommission und von einem undurchsichtigen Geflecht von internationalen Stiftungen und NGOs. Deutsche Politiker sind allerdings die eifrigsten Erfüllungsgehilfen dieser Pläne",
+      "claim_in_filing": "Der Schriftsatz wertet die Äußerung als Unterstellung einer gegen das eigene Volk gerichteten Politik und illegitimer Absprachen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 24, 2026-12-16",
+      "notes": "Wortlaut einschließlich initialer gedruckter Auslassung, Schlusspunkt des gedruckten Blocks nicht innerhalb der abschließenden Anführung; Facebook-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "alexander-arpaschi-x-2026-01-06",
+      "page_refs": [
+        569
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "764",
+          "viewer_page": 569
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-arpaschi",
+          "kind": "person",
+          "name": "Alexander Arpaschi",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "alexander-arpaschi-x-2026-01-06",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "alexander-arpaschi",
+          "title": "Tweet über Kartellparteien (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-06",
+          "accessed_on": "2026-01-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Kartellparteien müssen weg! Warum? Weil sie es nicht können. Sie lösen keine Probleme, sie schaffen nur welche!",
+      "claim_in_filing": "Der Schriftsatz führt Arpaschis Tweet als Verunglimpfung anderer Parteien an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 24, 2026-12-16",
+      "notes": "Tweet-Datum gemäß Beleg; Originaltweet und Urheberschaft nicht unabhängig geprüft."
+    },
+    {
+      "id": "rene-bochmann-facebook-2025-11-08",
+      "page_refs": [
+        571
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "254",
+          "viewer_page": 571
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-bochmann",
+          "kind": "person",
+          "name": "René Bochmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "rene-bochmann-facebook-2025-11-08",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "rene-bochmann",
+          "title": "Facebook-Eintrag mit der Bezeichnung ‚Kartellparteien‘ (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-08",
+          "accessed_on": "2026-02-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kartellparteien",
+      "claim_in_filing": "Der Schriftsatz führt dieses einzelne Wort als Bochmann zugeschriebene Bezeichnung an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 24, 2026-12-16",
+      "notes": "Nur das im Schriftsatz abgedruckte isolierte Wort, kein vollständiger Originalbeitrag und keine unabhängige Bestätigung des Posts."
     }
   ]
 }

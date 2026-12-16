@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "batch_id": "ocr-batch-008-300-release-2",
+  "entries": [
+    {
+      "candidate_id": "page-621-ref-555-03",
+      "evidence_id": "filing-p621-b555",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "d69c726c594fb4746fb7fc1fd2bb1dcb90112a68a42c0d0212062c40185171d6",
+      "page_refs": [
+        621
+      ],
+      "image_sha256_by_page": {
+        "621": "9478a1b842c3cd5e932bd26e59c7b7bde6ab0434012713cfbb2c6ac81fca8f0b"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-625-ref-542-02",
+      "evidence_id": "filing-p625-b542",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "a03e6afcc9546b1014c8c1ed82323314466a610670cbad0c5ab040cb6318bec6",
+      "page_refs": [
+        625
+      ],
+      "image_sha256_by_page": {
+        "625": "0b6f3447e8edd695fa321e7ceeadaa2bc2801a7105fbc45efe9828327eb7d723"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-627-ref-625-01",
+      "evidence_id": "filing-p627-b625",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "d7bd0ad6509d12ee973cb57664eb9d3a4802094ab59375c2017e7c520a3c7dfe",
+      "page_refs": [
+        627
+      ],
+      "image_sha256_by_page": {
+        "627": "0ec5c328185eabae50a8a28d8befa9a09544e718a926c4c08c0280d9ccd15052"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-636-ref-267-01",
+      "evidence_id": "filing-p636-b267",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "4ff77f3d8effd0b4339df62f1e776e071273792a3c57e50996a5b9892feeef16",
+      "page_refs": [
+        636
+      ],
+      "image_sha256_by_page": {
+        "636": "9ee266bd45fd0ac48ada674b65dd4eee10b53b5ed405b23d974a1d431aa3852f"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-068-ref-6-02",
+      "evidence_id": "filing-p68-b6",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "6481b4ef0283231040b2b82093694e705c2e8b39e2920a53dfed4e9d777fba54",
+      "page_refs": [
+        68
+      ],
+      "image_sha256_by_page": {
+        "68": "fb74f5ea752be815a22446be8d52368a239bdbd2f9503a6e46734f66c046abd0"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-104-ref-112-02",
+      "evidence_id": "filing-p104-b112",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "33efc1da9f7ebeb93c1e58ca3011e9ca4e064d0a082cfd81c7718bf2908ce81c",
+      "page_refs": [
+        104
+      ],
+      "image_sha256_by_page": {
+        "104": "b96ad5be4f367ad4a8b040c3d42009bc9f8832f5e40b29022cb97e1d5c7310b4"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-219-ref-763-02",
+      "evidence_id": "tobias-teich-facebook-2026-01-05",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "a9c63e47e3961a6fb25c6384d3ebe673c49e3678867b0e57c8a6de41a64f9764",
+      "page_refs": [
+        219
+      ],
+      "image_sha256_by_page": {
+        "219": "2f921cb0a41fa1e803f8a2865ff244cff62064f635af30de843e1871cec6b60f"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-222-ref-344-03",
+      "evidence_id": "christian-wirth-facebook-2026-01-01",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "0c9b5949e0894f051db67d5d0300923052fd08f692ea9b521243018823c9c310",
+      "page_refs": [
+        222
+      ],
+      "image_sha256_by_page": {
+        "222": "c90b740575cc58baf99d9f6bdf1145b49544a0b56eef0d12bff8b98bac28384f"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-227-ref-168-04",
+      "evidence_id": "alexander-toepfer-instagram-2026-03-16",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "9b2eb71f401baf260f225461f82f65fcd9227774ecfa291045f20f4dc77db99f",
+      "page_refs": [
+        227
+      ],
+      "image_sha256_by_page": {
+        "227": "0210cd24449f60420ddbf10603a1f3baaa8ff90d611655a69e7aef3184c868fa"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-230-ref-2-01",
+      "evidence_id": "afd-hannover-stadt-facebook-2023-03-23",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "63416a21c4055b68b00417bd257c6ee15d23de8335779e2257fda9830e6305f4",
+      "page_refs": [
+        230
+      ],
+      "image_sha256_by_page": {
+        "230": "fc078be5d54f6be6cb9f0866620a16be7b56ab21eb9a5c99b42e68ed2d314ed1"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-266-ref-143-01",
+      "evidence_id": "filing-p266-b143-headline",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "2461be2b128cf9459c3a78f912bde1dc7443bc136483e1918a55f08136492f54",
+      "page_refs": [
+        266
+      ],
+      "image_sha256_by_page": {
+        "266": "0f0ca92574a896754791c6363a3c329b49082499c0209973c57d5b05cebd2fbf"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-303-ref-311-03",
+      "evidence_id": "filing-p303-b311",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "1cba3fe9604c8e0ca3a0720367f3d46e0673df5ea25651711f82c11d717e7263",
+      "page_refs": [
+        303
+      ],
+      "image_sha256_by_page": {
+        "303": "4b13fe93617eeb21867eca28c71466e3126658352ce65261de1dbbd5cb8fbfe1"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-307-ref-45-02",
+      "evidence_id": "filing-p307-b45",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "512fbef019ad4fee66f7f74cda58a3137ceff79e05dc77c8d18e670007005b8e",
+      "page_refs": [
+        307
+      ],
+      "image_sha256_by_page": {
+        "307": "dadb691a5a415a030ebe19824e6c941c2cad863576aa1562c0fcf71078be66f1"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-314-ref-72-03",
+      "evidence_id": "afd-hamburg-facebook-2025-05-26",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "93370707dad83b2ff91661b8f437a58e6ee8177379d3c80b68746bb9d3f9d78f",
+      "page_refs": [
+        314
+      ],
+      "image_sha256_by_page": {
+        "314": "a377259a7c344f777de74af88cabd9aadd6dbeecc15fdb0818fdb85320a81b19"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-318-ref-70-01",
+      "evidence_id": "pierre-lamely-facebook-2025-05-23",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "f3151f4fc794196a6af446cebc08b8b2b454eeac3cc036fd9edade2277d279db",
+      "page_refs": [
+        318
+      ],
+      "image_sha256_by_page": {
+        "318": "c39b4259d908900388ab5a683a2b59abd35a7617c01e8aa3cd5c15495444d54a"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-497-ref-685-02",
+      "evidence_id": "filing-p497-b685",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "b5bb24c3105c32a87f83746a5cbe9fb953f1d3a356e0c6a55d7b3bf3c999ef9b",
+      "page_refs": [
+        497
+      ],
+      "image_sha256_by_page": {
+        "497": "961b8942df230aeae29364e3469be79fe2fcf224500cc67ee66c95fa7be3646b"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-513-ref-745-02",
+      "evidence_id": "filing-p513-b745",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "1e911415f54febab7cb356d81514d4dc4aa35b05ca834dfbf31efb944558dd7e",
+      "page_refs": [
+        513
+      ],
+      "image_sha256_by_page": {
+        "513": "c4639fe6ab5cb8be17a39eb75f3db04ec610d4dd3b7cbb3cd74608ae20d7860c"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-563-ref-744-02",
+      "evidence_id": "bjoern-hoecke-facebook-2025-11-24",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "fc9548b1ce96614b4cad17be81ca8676db883e3f99873c7c34ecd2e94d283854",
+      "page_refs": [
+        563
+      ],
+      "image_sha256_by_page": {
+        "563": "909b4676bac819eab136ce5865228a3786c6a1c2ca7171d7c85e6619b42fb7ac"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-569-ref-764-01",
+      "evidence_id": "alexander-arpaschi-x-2026-01-06",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "9e5987be1781fbab2f8ec24ae33f1e1dbd6c1d89fbc03e82352a718854474cf3",
+      "page_refs": [
+        569
+      ],
+      "image_sha256_by_page": {
+        "569": "b9ffc0dd88f50d1134fc9f0b9062d2aed8c935ab92e201b2c612d232cb84aac3"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    },
+    {
+      "candidate_id": "page-571-ref-254-03",
+      "evidence_id": "rene-bochmann-facebook-2025-11-08",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "quote_sha256": "e3bc0931fcf13c65900009ad082f2d6c64826f0ed1de4906fa01b2d2df687aae",
+      "page_refs": [
+        571
+      ],
+      "image_sha256_by_page": {
+        "571": "de119f1ee0a31324f6b43c44b7c9e3ca08c5d9ed3f7f809ed1f091713e357d12"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false
+    }
+  ]
+}

@@ -1,0 +1,1796 @@
+{
+  "schema_version": 1,
+  "batch_id": "ocr-batch-007-100",
+  "entries": [
+    {
+      "candidate_id": "page-458-ref-418-01",
+      "viewer_page": 458,
+      "beleg_number": "418",
+      "image_sha256": "1c9fb8d6e48168c4363039f24d2716b74befa78417f36a382256541d3d9c289a",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p458-b418",
+      "new_evidence_entry": true,
+      "quote_sha256": "ac52d3fbe2f1be890c11697ec76302d2701e0a66f2064f4b959b9978f8b82990",
+      "page_refs": [
+        458
+      ],
+      "image_sha256_by_page": {
+        "458": "1c9fb8d6e48168c4363039f24d2716b74befa78417f36a382256541d3d9c289a"
+      }
+    },
+    {
+      "candidate_id": "page-459-ref-281-01",
+      "viewer_page": 459,
+      "beleg_number": "281",
+      "image_sha256": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p459-b281",
+      "new_evidence_entry": true,
+      "quote_sha256": "516b3a319cf51d9e071f0ae0d4d8a86d807dd08ce90754e841f9bc13cba8b0e5",
+      "page_refs": [
+        459
+      ],
+      "image_sha256_by_page": {
+        "459": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba"
+      }
+    },
+    {
+      "candidate_id": "page-460-ref-412-02",
+      "viewer_page": 460,
+      "beleg_number": "412",
+      "image_sha256": "f9dd7cba433a39d1b1722d722bd86dab0a0921f03c9943a4f9e2a305e59cb4a5",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p460-b412",
+      "new_evidence_entry": true,
+      "quote_sha256": "a7083b908f1bfdd0c619bf2a29f502a22b46a04a26e11c272c5ec52e67d0b967",
+      "page_refs": [
+        460
+      ],
+      "image_sha256_by_page": {
+        "460": "f9dd7cba433a39d1b1722d722bd86dab0a0921f03c9943a4f9e2a305e59cb4a5"
+      }
+    },
+    {
+      "candidate_id": "page-462-ref-410-01",
+      "viewer_page": 462,
+      "beleg_number": "410",
+      "image_sha256": "79d67aa8cbc75afeeb49c087e3d8542d399beab4aca2e34bdfaa65a539dc0408",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p462-b410",
+      "new_evidence_entry": true,
+      "quote_sha256": "ce1776970dbe76beb6e40e209c73614b2a5a8664020813091e0361ded65ad4e3",
+      "page_refs": [
+        461,
+        462
+      ],
+      "image_sha256_by_page": {
+        "461": "396722ed5d397f887de1517730a21becf9d0afc8e99b4e67f1388b681855ebbc",
+        "462": "79d67aa8cbc75afeeb49c087e3d8542d399beab4aca2e34bdfaa65a539dc0408"
+      }
+    },
+    {
+      "candidate_id": "page-463-ref-270-02",
+      "viewer_page": 463,
+      "beleg_number": "270",
+      "image_sha256": "1bf91bab661054583d2c425665af559251a74f79b3a8924971a00049efe094ae",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-464-ref-236-02",
+      "viewer_page": 464,
+      "beleg_number": "236",
+      "image_sha256": "001c5bee89e25e974f3a7f30ffc119f179a7caf585f5ec4541e33762d7975553",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "filing-p464-b236",
+      "new_evidence_entry": true,
+      "quote_sha256": "b6eb7780dde0dcf430df4f8937911bad0bf761193b6394ba41869894d756b4f7",
+      "page_refs": [
+        464
+      ],
+      "image_sha256_by_page": {
+        "464": "001c5bee89e25e974f3a7f30ffc119f179a7caf585f5ec4541e33762d7975553"
+      }
+    },
+    {
+      "candidate_id": "page-483-ref-182-01",
+      "viewer_page": 483,
+      "beleg_number": "182",
+      "image_sha256": "b11308e00543bd6930d4c827328f4475cddfda8bc7a3c9f66588cf1cb8ae053b",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p483-b182",
+      "new_evidence_entry": true,
+      "quote_sha256": "df0fc36398367c058a9d4d4b5ace94a25ce41b17b4e0e2c6547dd007e2653bdc",
+      "page_refs": [
+        483
+      ],
+      "image_sha256_by_page": {
+        "483": "b11308e00543bd6930d4c827328f4475cddfda8bc7a3c9f66588cf1cb8ae053b"
+      }
+    },
+    {
+      "candidate_id": "page-495-ref-237-01",
+      "viewer_page": 495,
+      "beleg_number": "237",
+      "image_sha256": "92b39f4d1df8a5a77cbaaa243ff3ba788f18a6a5dfddc91998941a9197ca35bc",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-496-ref-238-01",
+      "viewer_page": 496,
+      "beleg_number": "238",
+      "image_sha256": "f001bc626cbc3795f7bd8161428cb97ba6bb788a892945a3d88ba8fc83f5f446",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-497-ref-241-01",
+      "viewer_page": 497,
+      "beleg_number": "241",
+      "image_sha256": "961b8942df230aeae29364e3469be79fe2fcf224500cc67ee66c95fa7be3646b",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p497-b241",
+      "new_evidence_entry": true,
+      "quote_sha256": "e5a67b5cd7524be70903039b49c487f9144a8ed886415b52a6f703d90c25ca2b",
+      "page_refs": [
+        497
+      ],
+      "image_sha256_by_page": {
+        "497": "961b8942df230aeae29364e3469be79fe2fcf224500cc67ee66c95fa7be3646b"
+      }
+    },
+    {
+      "candidate_id": "page-500-ref-183-01",
+      "viewer_page": 500,
+      "beleg_number": "183",
+      "image_sha256": "5469c7985c0a3cac68be6ca6d942a70b195f2093070f380623fa845dab86642d",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p500-b183",
+      "new_evidence_entry": true,
+      "quote_sha256": "cbef1a12b1b874814ef64289bea4ff01d5f3e9f67ee540c68534cd623307dd7f",
+      "page_refs": [
+        500
+      ],
+      "image_sha256_by_page": {
+        "500": "5469c7985c0a3cac68be6ca6d942a70b195f2093070f380623fa845dab86642d"
+      }
+    },
+    {
+      "candidate_id": "page-501-ref-257-02",
+      "viewer_page": 501,
+      "beleg_number": "257",
+      "image_sha256": "9ad824bfa90c29e1641d20b292b7f43f5d2273cc330cc500eca20f034eefb08e",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p501-b257",
+      "new_evidence_entry": true,
+      "quote_sha256": "808a8c6e1ec040f7ff183bf638240eb7358299d6fbdd156783a5085b8f6fa213",
+      "page_refs": [
+        501
+      ],
+      "image_sha256_by_page": {
+        "501": "9ad824bfa90c29e1641d20b292b7f43f5d2273cc330cc500eca20f034eefb08e"
+      }
+    },
+    {
+      "candidate_id": "page-502-ref-259-01",
+      "viewer_page": 502,
+      "beleg_number": "259",
+      "image_sha256": "e906009ffd171ac3ef133e722d6223595a00acbdc2d4cf51f9bb6e07e35b6499",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p502-b259",
+      "new_evidence_entry": true,
+      "quote_sha256": "477afb0b0adaaa6483cb78ffe6f822bff314edec400b13efa2b043587626c669",
+      "page_refs": [
+        502
+      ],
+      "image_sha256_by_page": {
+        "502": "e906009ffd171ac3ef133e722d6223595a00acbdc2d4cf51f9bb6e07e35b6499"
+      }
+    },
+    {
+      "candidate_id": "page-507-ref-165-01",
+      "viewer_page": 507,
+      "beleg_number": "165",
+      "image_sha256": "072c4c9b8142bc83bd24c8d0588ba34053b654e9256054826dd8989d8cf43dce",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-508-ref-202-01",
+      "viewer_page": 508,
+      "beleg_number": "202",
+      "image_sha256": "e9469dfc3d0e0e1528cdfc255f73aa23d1abf67b8b7a3da86aa3c95580e46380",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p508-b202",
+      "new_evidence_entry": true,
+      "quote_sha256": "9962e1778e6dfb53991e7d1a05ecd94dcc0cc176d605c18fac0970adc5b6c3ea",
+      "page_refs": [
+        508
+      ],
+      "image_sha256_by_page": {
+        "508": "e9469dfc3d0e0e1528cdfc255f73aa23d1abf67b8b7a3da86aa3c95580e46380"
+      }
+    },
+    {
+      "candidate_id": "page-509-ref-804-01",
+      "viewer_page": 509,
+      "beleg_number": "804",
+      "image_sha256": "b1e0d199202f66a7efb22e7628d2efd0db4eda06fd04096f297bbf7a3845920a",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "merge_existing",
+      "evidence_id": "filing-p291-b804",
+      "new_evidence_entry": false,
+      "quote_sha256": "c799916ffdb2b00ac90a04f02b715a237207be1519b297de14be244a44075f37",
+      "page_refs": [
+        291,
+        509
+      ],
+      "image_sha256_by_page": {
+        "291": "54f8f5d2d11723929367daafdeebf436401cf057074a6c3357368b4139426ad9",
+        "509": "b1e0d199202f66a7efb22e7628d2efd0db4eda06fd04096f297bbf7a3845920a"
+      }
+    },
+    {
+      "candidate_id": "page-511-ref-163-02",
+      "viewer_page": 511,
+      "beleg_number": "163",
+      "image_sha256": "486df77ba87a226a6086a38aa8f3125e62df07789f6bdf924ec80632efaa7f86",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p511-b163-second-quote",
+      "new_evidence_entry": true,
+      "quote_sha256": "c1218eddf928488988ec793adf2d949c145c4c4db0cd9bab388d763009c7b875",
+      "page_refs": [
+        511
+      ],
+      "image_sha256_by_page": {
+        "511": "486df77ba87a226a6086a38aa8f3125e62df07789f6bdf924ec80632efaa7f86"
+      }
+    },
+    {
+      "candidate_id": "page-512-ref-201-03",
+      "viewer_page": 512,
+      "beleg_number": "201",
+      "image_sha256": "267630e2c9c736d53817ba43a08dbc50dfe02a4a6712f94f51b2d3cbd8f87b23",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-513-ref-662-01",
+      "viewer_page": 513,
+      "beleg_number": "662",
+      "image_sha256": "c4639fe6ab5cb8be17a39eb75f3db04ec610d4dd3b7cbb3cd74608ae20d7860c",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p513-b662",
+      "new_evidence_entry": true,
+      "quote_sha256": "2e8ec9ba035fd373ff0d9728ec06e62f299158e21abd82a14091cde57f3cf708",
+      "page_refs": [
+        512,
+        513
+      ],
+      "image_sha256_by_page": {
+        "512": "267630e2c9c736d53817ba43a08dbc50dfe02a4a6712f94f51b2d3cbd8f87b23",
+        "513": "c4639fe6ab5cb8be17a39eb75f3db04ec610d4dd3b7cbb3cd74608ae20d7860c"
+      }
+    },
+    {
+      "candidate_id": "page-514-ref-616-01",
+      "viewer_page": 514,
+      "beleg_number": "616",
+      "image_sha256": "d2bfb2bb9411407bd85872764937f5253d7e85add0bdec7ddf6824dfc5a04ed4",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-516-ref-795-01",
+      "viewer_page": 516,
+      "beleg_number": "795",
+      "image_sha256": "d768a91926ca0445ce17eda7c3fb11bf22409362f4e761788a72671cffb526c4",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-bw-wahlprogramm-2026-beleg-795",
+      "new_evidence_entry": true,
+      "quote_sha256": "b21014256ff7ba23379a21d99e41bd5a4c1f71af21e496845d4768cb7243f5a9",
+      "page_refs": [
+        515,
+        516
+      ],
+      "image_sha256_by_page": {
+        "515": "e0012e95e3b0a8a1de94b04e945102f9a71e1d3c1286557998522019572f1cdc",
+        "516": "d768a91926ca0445ce17eda7c3fb11bf22409362f4e761788a72671cffb526c4"
+      }
+    },
+    {
+      "candidate_id": "page-517-ref-611-02",
+      "viewer_page": 517,
+      "beleg_number": "611",
+      "image_sha256": "52ad9166c5bb8995440d67d6077c03a2d4dcc489527de1858bc58329ec104255",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "martin-hess-facebook-2025-03-25-beleg-611",
+      "new_evidence_entry": true,
+      "quote_sha256": "34cc00f930c26e999b3de94c5b48204577d57a1d54936af9a9f2e87c147efe13",
+      "page_refs": [
+        517
+      ],
+      "image_sha256_by_page": {
+        "517": "52ad9166c5bb8995440d67d6077c03a2d4dcc489527de1858bc58329ec104255"
+      }
+    },
+    {
+      "candidate_id": "page-518-ref-218-02",
+      "viewer_page": 518,
+      "beleg_number": "218",
+      "image_sha256": "6afc473daccc802e1eab8e71b6fdcd54dd7ae03949bbc4d2cd548ffe5123095b",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "marc-bernhard-tweet-2025-09-22-beleg-218",
+      "new_evidence_entry": true,
+      "quote_sha256": "658c4e60187be45634250e7380ff0f11c6942cafc828e8472969e2e7ba69f28b",
+      "page_refs": [
+        518
+      ],
+      "image_sha256_by_page": {
+        "518": "6afc473daccc802e1eab8e71b6fdcd54dd7ae03949bbc4d2cd548ffe5123095b"
+      }
+    },
+    {
+      "candidate_id": "page-521-ref-717-01",
+      "viewer_page": 521,
+      "beleg_number": "717",
+      "image_sha256": "07632353d7a106cf2b5a6b9b7ad654f97b39e315e5b1c94f08d6d19688b5a09a",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "rolf-wiedenhaupt-instagram-2025-10-23-beleg-717",
+      "new_evidence_entry": true,
+      "quote_sha256": "2f2e55f3e495026d178775e0694021cb48b6575115b21b389192f67d56e5e264",
+      "page_refs": [
+        521
+      ],
+      "image_sha256_by_page": {
+        "521": "07632353d7a106cf2b5a6b9b7ad654f97b39e315e5b1c94f08d6d19688b5a09a"
+      }
+    },
+    {
+      "candidate_id": "page-522-ref-673-02",
+      "viewer_page": 522,
+      "beleg_number": "673",
+      "image_sha256": "a3feb4517f850adcabd931d324e961a6404f04758b73af2bc5b7736dd02d11c6",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-brandenburg-tweet-2025-08-02-beleg-673",
+      "new_evidence_entry": true,
+      "quote_sha256": "2fd8a943265887249ee4049b0b63fda7617fd5c622094dd16a603883906910f0",
+      "page_refs": [
+        522
+      ],
+      "image_sha256_by_page": {
+        "522": "a3feb4517f850adcabd931d324e961a6404f04758b73af2bc5b7736dd02d11c6"
+      }
+    },
+    {
+      "candidate_id": "page-523-ref-689-01",
+      "viewer_page": 523,
+      "beleg_number": "689",
+      "image_sha256": "b62138ebdf7e3f391ab3f3bd46c930038c408bb7deed3f4628835cf22f69128b",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-brandenburg-tweet-2025-08-25-beleg-689",
+      "new_evidence_entry": true,
+      "quote_sha256": "913a9e119acbab0670d7db42422c9d6015918452dc8935f0aacc06a22e075408",
+      "page_refs": [
+        523
+      ],
+      "image_sha256_by_page": {
+        "523": "b62138ebdf7e3f391ab3f3bd46c930038c408bb7deed3f4628835cf22f69128b"
+      }
+    },
+    {
+      "candidate_id": "page-524-ref-102-01",
+      "viewer_page": 524,
+      "beleg_number": "102",
+      "image_sha256": "b1a4dcc5f9c193ac5292a7ad79533e0b1c9d232b5dca577cd0c3d53600968945",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "rene-springer-winterfest-2025-02-15-beleg-102",
+      "new_evidence_entry": true,
+      "quote_sha256": "387b8020de0372c71a1ad7517b796adb700e3b09ae9e684de7e7f2a1fc45f15a",
+      "page_refs": [
+        523,
+        524
+      ],
+      "image_sha256_by_page": {
+        "523": "b62138ebdf7e3f391ab3f3bd46c930038c408bb7deed3f4628835cf22f69128b",
+        "524": "b1a4dcc5f9c193ac5292a7ad79533e0b1c9d232b5dca577cd0c3d53600968945"
+      }
+    },
+    {
+      "candidate_id": "page-525-ref-680-01",
+      "viewer_page": 525,
+      "beleg_number": "680",
+      "image_sha256": "be4985c9caf3c46973492b180927a0ad25f891ce12dd96cdea3a8f6a36ae5769",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "hans-christoph-berndt-instagram-2025-08-13-beleg-680",
+      "new_evidence_entry": true,
+      "quote_sha256": "f314b9b7c1944e67183377fe20e74da7e0f4f420fda4c10c90010cb20e403ece",
+      "page_refs": [
+        525
+      ],
+      "image_sha256_by_page": {
+        "525": "be4985c9caf3c46973492b180927a0ad25f891ce12dd96cdea3a8f6a36ae5769"
+      }
+    },
+    {
+      "candidate_id": "page-527-ref-234-01",
+      "viewer_page": 527,
+      "beleg_number": "234",
+      "image_sha256": "59b533519f215ba6152454c4736a4a8df70bbdb52a6d9bef7acc6aab29a34d53",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-528-ref-175-02",
+      "viewer_page": 528,
+      "beleg_number": "175",
+      "image_sha256": "b0fa02cd8ae5e23ed80b013fcda6c58683f467112dbfe0d3922d6de91b1312cf",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-529-ref-161-01",
+      "viewer_page": 529,
+      "beleg_number": "161",
+      "image_sha256": "2965bc193859b37a46a55ad973c97bf3cd78bc2b609d87fc6add6b3cc9982242",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-530-ref-159-02",
+      "viewer_page": 530,
+      "beleg_number": "159",
+      "image_sha256": "4110be6390cc56563fd720d80d3da2cf40e88dbdfdaa5a4f2a6d353ffbb3be80",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-531-ref-169-04",
+      "viewer_page": 531,
+      "beleg_number": "169",
+      "image_sha256": "c55664b863fde8053478d0e9372c82d6811c2fe549ef44467df0ea916d0e98ad",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "leif-erik-holm-facebook-2025-11-28-beleg-169",
+      "new_evidence_entry": true,
+      "quote_sha256": "2d66e1d2a39d94ee2944ff975328d338d74686b6e253620a392ccf84edf5af55",
+      "page_refs": [
+        531
+      ],
+      "image_sha256_by_page": {
+        "531": "c55664b863fde8053478d0e9372c82d6811c2fe549ef44467df0ea916d0e98ad"
+      }
+    },
+    {
+      "candidate_id": "page-538-ref-532-01",
+      "viewer_page": 538,
+      "beleg_number": "532",
+      "image_sha256": "95ba3a8a32afe3bcb6142fd05c30eae55768c89392f1b25e534ac49c538801b4",
+      "first_decision": "evidence_ready",
+      "independent_qc": "adjust",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-539-ref-258-01",
+      "viewer_page": 539,
+      "beleg_number": "258",
+      "image_sha256": "dd2cb9ec84d1a0f55b4b61d2bbc603ef2acd4dbcf829f48e79d6d00b76efd409",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "martin-renner-facebook-2024-11-27-beleg-258",
+      "new_evidence_entry": true,
+      "quote_sha256": "b6d822f398d2d6916504253df140fb25b8da25438869d303a570d06214d603e4",
+      "page_refs": [
+        539
+      ],
+      "image_sha256_by_page": {
+        "539": "dd2cb9ec84d1a0f55b4b61d2bbc603ef2acd4dbcf829f48e79d6d00b76efd409"
+      }
+    },
+    {
+      "candidate_id": "page-540-ref-245-02",
+      "viewer_page": 540,
+      "beleg_number": "245",
+      "image_sha256": "f23d5a2f9d675171ff304291037ce2186abaa51dd5611f0794132eba051938e4",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "sven-tritscher-afd-fraktion-nrw-facebook-2026-08-06-beleg-245",
+      "new_evidence_entry": true,
+      "quote_sha256": "42a599fbd88655bcd06f461dd3d4b7ac4b6b033df5812ef524d41808907e2510",
+      "page_refs": [
+        540
+      ],
+      "image_sha256_by_page": {
+        "540": "f23d5a2f9d675171ff304291037ce2186abaa51dd5611f0794132eba051938e4"
+      }
+    },
+    {
+      "candidate_id": "page-541-ref-246-02",
+      "viewer_page": 541,
+      "beleg_number": "246",
+      "image_sha256": "860de17e0522e23cdca713768ad93ab7a929562362218495be02627941e94103",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "enxhi-seli-zacharias-facebook-2026-01-01-beleg-246",
+      "new_evidence_entry": true,
+      "quote_sha256": "182063e41f1f68c046fafea18a2670cdad5107810c5b0157276878ba1210d3c6",
+      "page_refs": [
+        541
+      ],
+      "image_sha256_by_page": {
+        "541": "860de17e0522e23cdca713768ad93ab7a929562362218495be02627941e94103"
+      }
+    },
+    {
+      "candidate_id": "page-542-ref-784-02",
+      "viewer_page": 542,
+      "beleg_number": "784",
+      "image_sha256": "c621c8f30e992a89e3f2c34e4e810a7ea29b593bc673b3813bbf0c68aa6f4711",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-rheinland-pfalz-facebook-2026-02-11-beleg-784",
+      "new_evidence_entry": true,
+      "quote_sha256": "17dc860e1f34122e01ba8827701c74755acb131c7abb00cbc3c02dac65da2ea7",
+      "page_refs": [
+        542
+      ],
+      "image_sha256_by_page": {
+        "542": "c621c8f30e992a89e3f2c34e4e810a7ea29b593bc673b3813bbf0c68aa6f4711"
+      }
+    },
+    {
+      "candidate_id": "page-543-ref-712-01",
+      "viewer_page": 543,
+      "beleg_number": "712",
+      "image_sha256": "966f1e94ce2623361bc9cf018b6b5236b17df675b78c2e3dcf756bebf7c4b6e3",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "damian-lohr-facebook-2025-10-10-beleg-712",
+      "new_evidence_entry": true,
+      "quote_sha256": "16541c52e546ce3a333dce26c9d85b874fd50761514af4dd507524a7071c53ba",
+      "page_refs": [
+        543
+      ],
+      "image_sha256_by_page": {
+        "543": "966f1e94ce2623361bc9cf018b6b5236b17df675b78c2e3dcf756bebf7c4b6e3"
+      }
+    },
+    {
+      "candidate_id": "page-544-ref-579-02",
+      "viewer_page": 544,
+      "beleg_number": "579",
+      "image_sha256": "df8c43ce7e50e9c54fbbea4460e425180630d8ae61c4e3f6c6eea0fb2b60e0fd",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-545-ref-630-02",
+      "viewer_page": 545,
+      "beleg_number": "630",
+      "image_sha256": "348700a2dfedba2f12b6b747c81353dc4e290c9b3859e6f27306c36b7166b8a6",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-546-ref-248-01",
+      "viewer_page": 546,
+      "beleg_number": "248",
+      "image_sha256": "3e5bab741c776970ade540dcbaa8d986d5ee49f0751c3d577bf3278fc680567e",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "adjust",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-547-ref-663-02",
+      "viewer_page": 547,
+      "beleg_number": "663",
+      "image_sha256": "dca941c3749cc694415719752a59fa4b9d4bdda272d7bf35280b177c98f4d22a",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-548-ref-581-01",
+      "viewer_page": 548,
+      "beleg_number": "581",
+      "image_sha256": "307deb074c03b860b75d538f1a1989a383c6a0224c765bebfed3baa810a5d651",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-549-ref-249-04",
+      "viewer_page": 549,
+      "beleg_number": "249",
+      "image_sha256": "9a0185f453154f2cfa747ec987148072cd900c9be917b08a3dabd4635ee6b7d1",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-sachsen-facebook-2024-03-01-beleg-249",
+      "new_evidence_entry": true,
+      "quote_sha256": "799452e7020448fc97395ffb3a4ae3a9bfc72624769a8b68e7a4074d47169913",
+      "page_refs": [
+        549
+      ],
+      "image_sha256_by_page": {
+        "549": "9a0185f453154f2cfa747ec987148072cd900c9be917b08a3dabd4635ee6b7d1"
+      }
+    },
+    {
+      "candidate_id": "page-550-ref-251-01",
+      "viewer_page": 550,
+      "beleg_number": "251",
+      "image_sha256": "910ab504d959e2430912d3e39165fe485b690f7b219955b557e48a670c5ddbf3",
+      "first_decision": "evidence_ready",
+      "independent_qc": "adjust",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_qc",
+      "evidence_id": "joerg-urban-youtube-2024-05-04-beleg-251",
+      "new_evidence_entry": true,
+      "quote_sha256": "c10b4b7abacee98029f493f0e030b982f5fd67cbae095bfabe144b07093b3eef",
+      "page_refs": [
+        550
+      ],
+      "image_sha256_by_page": {
+        "550": "910ab504d959e2430912d3e39165fe485b690f7b219955b557e48a670c5ddbf3"
+      }
+    },
+    {
+      "candidate_id": "page-552-ref-265-02",
+      "viewer_page": 552,
+      "beleg_number": "265",
+      "image_sha256": "75ed8662363deff728a01c09279bb703d85e700d72a7bf3cbbcd89e65dbcc870",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-sachsen-anhalt-programmentwurf-2026-01-23-beleg-265",
+      "new_evidence_entry": true,
+      "quote_sha256": "00e259f263c1fe8c1621967806cf7582916b97f7d5eaf188660cbca78e0e28e0",
+      "page_refs": [
+        552
+      ],
+      "image_sha256_by_page": {
+        "552": "75ed8662363deff728a01c09279bb703d85e700d72a7bf3cbbcd89e65dbcc870"
+      }
+    },
+    {
+      "candidate_id": "page-553-ref-760-02",
+      "viewer_page": 553,
+      "beleg_number": "760",
+      "image_sha256": "0470cd1bf1887dbb9cee606d156c42623cfb9268dacdd8a2123cdb4cb7bedcd7",
+      "first_decision": "evidence_ready",
+      "independent_qc": "adjust",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_qc",
+      "evidence_id": "oliver-kirchner-facebook-2025-12-25-beleg-760",
+      "new_evidence_entry": true,
+      "quote_sha256": "65dc40addd1bacc806f695c3cbbb56036f3d725880f0b953c30578115fea0d5c",
+      "page_refs": [
+        553
+      ],
+      "image_sha256_by_page": {
+        "553": "0470cd1bf1887dbb9cee606d156c42623cfb9268dacdd8a2123cdb4cb7bedcd7"
+      }
+    },
+    {
+      "candidate_id": "page-554-ref-240-02",
+      "viewer_page": 554,
+      "beleg_number": "240",
+      "image_sha256": "ff6ab46b9dd70699f917e250ee02a4de27f06cd37894dcdd1b588eeeb09480f7",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-558-ref-199-02",
+      "viewer_page": 558,
+      "beleg_number": "199",
+      "image_sha256": "150969cca5c84efde8237b87f156c7173f8ef9d73392c54b9e83400a121bed8c",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "bjoern-hoecke-sommerinterview-youtube-2025-08-21-beleg-199",
+      "new_evidence_entry": true,
+      "quote_sha256": "2fe04b7c36e3195186f0e879ea5684e5594504ea0ca953646f1905cf99c3239d",
+      "page_refs": [
+        558
+      ],
+      "image_sha256_by_page": {
+        "558": "150969cca5c84efde8237b87f156c7173f8ef9d73392c54b9e83400a121bed8c"
+      }
+    },
+    {
+      "candidate_id": "page-560-ref-211-01",
+      "viewer_page": 560,
+      "beleg_number": "211",
+      "image_sha256": "7a7f1a5749522c3e01b60cb8bfbacbfdb50e5d32666f88bceb15eaa2f1dd040f",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-561-ref-233-01",
+      "viewer_page": 561,
+      "beleg_number": "233",
+      "image_sha256": "3d60bcd01a9eb55dbec61415ae2034b1d1584c25d15e93b8907cc4d882ac6de0",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p561-b233",
+      "new_evidence_entry": true,
+      "quote_sha256": "1e2c63aad951ffa24a456328566ee465b19a47e82fb690a8f6c162990b2bc4ff",
+      "page_refs": [
+        561
+      ],
+      "image_sha256_by_page": {
+        "561": "3d60bcd01a9eb55dbec61415ae2034b1d1584c25d15e93b8907cc4d882ac6de0"
+      }
+    },
+    {
+      "candidate_id": "page-563-ref-598-01",
+      "viewer_page": 563,
+      "beleg_number": "598",
+      "image_sha256": "909b4676bac819eab136ce5865228a3786c6a1c2ca7171d7c85e6619b42fb7ac",
+      "first_decision": "evidence_ready",
+      "independent_qc": "adjust",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_qc",
+      "evidence_id": "filing-p563-b598",
+      "new_evidence_entry": true,
+      "quote_sha256": "829b96358f1e99d6a8847b4bb565190cf07b4a5ebb463dfe4ba1d1da00c4d207",
+      "page_refs": [
+        563
+      ],
+      "image_sha256_by_page": {
+        "563": "909b4676bac819eab136ce5865228a3786c6a1c2ca7171d7c85e6619b42fb7ac"
+      }
+    },
+    {
+      "candidate_id": "page-564-ref-770-01",
+      "viewer_page": 564,
+      "beleg_number": "770",
+      "image_sha256": "74cecbbd07c71bb9d973cd5e70fa548ac58f86dd89ec9d1b61f099aab18dfb91",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-565-ref-787-01",
+      "viewer_page": 565,
+      "beleg_number": "787",
+      "image_sha256": "ceb1bc3b013be67d71f1353842907e438157a3636a3234a15765eb93e6fe77a4",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-566-ref-814-01",
+      "viewer_page": 566,
+      "beleg_number": "814",
+      "image_sha256": "678a0b130c0e942006870f163fa6c2f6f1a156144ddbb0885040e23073c58509",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-567-ref-182-02",
+      "viewer_page": 567,
+      "beleg_number": "182",
+      "image_sha256": "f3248ab2c8d789126c4f92b75aa9e0c7126b9ba36262036675da63672c0b5171",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-568-ref-739-02",
+      "viewer_page": 568,
+      "beleg_number": "739",
+      "image_sha256": "6f15636b4e922aab4ccfe350bb5ceda29052c6728384856765b948a6a1ddcd65",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p568-b739",
+      "new_evidence_entry": true,
+      "quote_sha256": "f75d3c8af7a11d5314aae5aaeba8eafb35a432a1a2f08a756ee33cc69ec4ce83",
+      "page_refs": [
+        568
+      ],
+      "image_sha256_by_page": {
+        "568": "6f15636b4e922aab4ccfe350bb5ceda29052c6728384856765b948a6a1ddcd65"
+      }
+    },
+    {
+      "candidate_id": "page-569-ref-627-03",
+      "viewer_page": 569,
+      "beleg_number": "627",
+      "image_sha256": "b9ffc0dd88f50d1134fc9f0b9062d2aed8c935ab92e201b2c612d232cb84aac3",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p569-b627",
+      "new_evidence_entry": true,
+      "quote_sha256": "fe87e8465fe7744b5d5908d6e0fcc1371e99a7f857721b2b477ca39a38c11526",
+      "page_refs": [
+        569
+      ],
+      "image_sha256_by_page": {
+        "569": "b9ffc0dd88f50d1134fc9f0b9062d2aed8c935ab92e201b2c612d232cb84aac3"
+      }
+    },
+    {
+      "candidate_id": "page-570-ref-168-02",
+      "viewer_page": 570,
+      "beleg_number": "168",
+      "image_sha256": "6666a5eff9cdf9ff49f6f1ed6c970008b8b673740796a6d2319e0f3cd5dd71bb",
+      "first_decision": "evidence_ready",
+      "independent_qc": "adjust",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-571-ref-210-01",
+      "viewer_page": 571,
+      "beleg_number": "210",
+      "image_sha256": "de119f1ee0a31324f6b43c44b7c9e3ca08c5d9ed3f7f809ed1f091713e357d12",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p571-b210",
+      "new_evidence_entry": true,
+      "quote_sha256": "b7815b59de086728d61cd29113079788b26d397571d22c19e2335238f6e167a0",
+      "page_refs": [
+        570,
+        571
+      ],
+      "image_sha256_by_page": {
+        "570": "6666a5eff9cdf9ff49f6f1ed6c970008b8b673740796a6d2319e0f3cd5dd71bb",
+        "571": "de119f1ee0a31324f6b43c44b7c9e3ca08c5d9ed3f7f809ed1f091713e357d12"
+      }
+    },
+    {
+      "candidate_id": "page-572-ref-255-02",
+      "viewer_page": 572,
+      "beleg_number": "255",
+      "image_sha256": "943af9e2cc364f83132c0d6371d517746efca0f7e87da64b045a3dbaced91d5e",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p572-b255",
+      "new_evidence_entry": true,
+      "quote_sha256": "2e5a638d073992b67c813e8c41716b098e081329690192176ac4724327c21f1c",
+      "page_refs": [
+        572
+      ],
+      "image_sha256_by_page": {
+        "572": "943af9e2cc364f83132c0d6371d517746efca0f7e87da64b045a3dbaced91d5e"
+      }
+    },
+    {
+      "candidate_id": "page-574-ref-189-01",
+      "viewer_page": 574,
+      "beleg_number": "189",
+      "image_sha256": "d9df654687dc9d79e4325be85c7f9c1a5a345cbdcab6f946ad576cac0b35a93e",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-575-ref-256-01",
+      "viewer_page": 575,
+      "beleg_number": "256",
+      "image_sha256": "61452ac1cf7454be8d7116ada456e744d45ace5072db9dda3c04acdc1ff375ad",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p575-b256",
+      "new_evidence_entry": true,
+      "quote_sha256": "90628560d727af4fbf36438348014b83672a0405b8eb9bc8f40ef2f79273791f",
+      "page_refs": [
+        574,
+        575
+      ],
+      "image_sha256_by_page": {
+        "574": "d9df654687dc9d79e4325be85c7f9c1a5a345cbdcab6f946ad576cac0b35a93e",
+        "575": "61452ac1cf7454be8d7116ada456e744d45ace5072db9dda3c04acdc1ff375ad"
+      }
+    },
+    {
+      "candidate_id": "page-576-ref-562-03",
+      "viewer_page": 576,
+      "beleg_number": "562",
+      "image_sha256": "12e7d313cb73536c0e1704dbae58b7c2e56e5d660ea467ff6b39a5e1904a060b",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p576-b562",
+      "new_evidence_entry": true,
+      "quote_sha256": "c3f2b05799d85d07cd73f6fc3cb0d457ecc649fd1147d97dad540f0be7d78b28",
+      "page_refs": [
+        576
+      ],
+      "image_sha256_by_page": {
+        "576": "12e7d313cb73536c0e1704dbae58b7c2e56e5d660ea467ff6b39a5e1904a060b"
+      }
+    },
+    {
+      "candidate_id": "page-577-ref-597-02",
+      "viewer_page": 577,
+      "beleg_number": "597",
+      "image_sha256": "3139bf74a46636725508e5782b2dd9b34b6c6f2fb1ff07aa7af0ff9002606a2a",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p577-b597",
+      "new_evidence_entry": true,
+      "quote_sha256": "feb48c18ebc7fcb6df137a5608960724f7612ef293a1918d80646fcaac040483",
+      "page_refs": [
+        577
+      ],
+      "image_sha256_by_page": {
+        "577": "3139bf74a46636725508e5782b2dd9b34b6c6f2fb1ff07aa7af0ff9002606a2a"
+      }
+    },
+    {
+      "candidate_id": "page-578-ref-539-03",
+      "viewer_page": 578,
+      "beleg_number": "539",
+      "image_sha256": "1605c624314e8334784c30497227e476bd5660ae2f5f3490231d9cb5264d2bf0",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p578-b539",
+      "new_evidence_entry": true,
+      "quote_sha256": "8854fac3ed23fbf07f525e45789c43e01a34951d94f5ed59dceed83c71558f6f",
+      "page_refs": [
+        578
+      ],
+      "image_sha256_by_page": {
+        "578": "1605c624314e8334784c30497227e476bd5660ae2f5f3490231d9cb5264d2bf0"
+      }
+    },
+    {
+      "candidate_id": "page-580-ref-257-01",
+      "viewer_page": 580,
+      "beleg_number": "257",
+      "image_sha256": "e0d34d9ac7f7b5463608ffbcf785db9adaf447faaf4b3485a391686fc1dc743c",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-581-ref-580-01",
+      "viewer_page": 581,
+      "beleg_number": "580",
+      "image_sha256": "7444df7d35d71998645031ade9e451b32c101bd06f8481799e535c79a479cfb2",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p581-b580",
+      "new_evidence_entry": true,
+      "quote_sha256": "2a1f3dcff1740f58ac5dd52e44ef87d1060c05e49136fd4cab18592dce3decc9",
+      "page_refs": [
+        581
+      ],
+      "image_sha256_by_page": {
+        "581": "7444df7d35d71998645031ade9e451b32c101bd06f8481799e535c79a479cfb2"
+      }
+    },
+    {
+      "candidate_id": "page-582-ref-734-01",
+      "viewer_page": 582,
+      "beleg_number": "734",
+      "image_sha256": "785d37d629fd4e9362c2a025093d96b45982bce4f165b7298bf2b27dfdff89c3",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p582-b734",
+      "new_evidence_entry": true,
+      "quote_sha256": "5df100af351e8517ec111ce179780039fcf1014e3acc51f273ac0ff5629b4891",
+      "page_refs": [
+        582
+      ],
+      "image_sha256_by_page": {
+        "582": "785d37d629fd4e9362c2a025093d96b45982bce4f165b7298bf2b27dfdff89c3"
+      }
+    },
+    {
+      "candidate_id": "page-583-ref-601-01",
+      "viewer_page": 583,
+      "beleg_number": "601",
+      "image_sha256": "93b13fadb54833880b076cba17a18d1f6f59f3faa71c0f583c53a77032317ebe",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "hold",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-584-ref-544-01",
+      "viewer_page": 584,
+      "beleg_number": "544",
+      "image_sha256": "cc8aeb3d0d06974971cf1c3d7fe28a27f7b5f4b739a7af1dceab83b3ac14603c",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p584-b544",
+      "new_evidence_entry": true,
+      "quote_sha256": "882cf214d31972eb81c22f3f79aa44581d19ddac016b756e03208f3abe33d925",
+      "page_refs": [
+        584
+      ],
+      "image_sha256_by_page": {
+        "584": "cc8aeb3d0d06974971cf1c3d7fe28a27f7b5f4b739a7af1dceab83b3ac14603c"
+      }
+    },
+    {
+      "candidate_id": "page-585-ref-568-02",
+      "viewer_page": 585,
+      "beleg_number": "568",
+      "image_sha256": "85ae333c5e28112b4859dd5bde70a62ce63cd57ca0f5af08bfd667226488c308",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p585-b568",
+      "new_evidence_entry": true,
+      "quote_sha256": "84f1edbe5060cfed04f75c9f1cf46d49a5243e09c48f3bcaf8991b4417b892e3",
+      "page_refs": [
+        585
+      ],
+      "image_sha256_by_page": {
+        "585": "85ae333c5e28112b4859dd5bde70a62ce63cd57ca0f5af08bfd667226488c308"
+      }
+    },
+    {
+      "candidate_id": "page-586-ref-573-01",
+      "viewer_page": 586,
+      "beleg_number": "573",
+      "image_sha256": "10620793fab31c1e7f0e2c0117d91c39a215a19d8ab0401164afe7d5a134d8be",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "hold",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-589-ref-558-03",
+      "viewer_page": 589,
+      "beleg_number": "558",
+      "image_sha256": "6135c414f97bdad9b7dd68a4606be61e1b998173fe8a4099a838c9fd4856ef3a",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p589-b558",
+      "new_evidence_entry": true,
+      "quote_sha256": "d08f0f4dcd792ff922ee3dfa1c613a772af94a674d306c7e9ee1494bd5cab580",
+      "page_refs": [
+        589
+      ],
+      "image_sha256_by_page": {
+        "589": "6135c414f97bdad9b7dd68a4606be61e1b998173fe8a4099a838c9fd4856ef3a"
+      }
+    },
+    {
+      "candidate_id": "page-590-ref-621-02",
+      "viewer_page": 590,
+      "beleg_number": "621",
+      "image_sha256": "6d401d97ca0640efe2abcfe6d57eb1a39dc3c54d044f9b0c98a2af42261e74bf",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "hold",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-592-ref-550-03",
+      "viewer_page": 592,
+      "beleg_number": "550",
+      "image_sha256": "bcc72859dd66238f2673c5e0a7f74d29e5eff8aa9a1fc84c0f91e4abad1db476",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p592-b550",
+      "new_evidence_entry": true,
+      "quote_sha256": "d52a2547db36606e401e4d6b213cbfbf97ae1f9676418a7a31e84650b6fb14fd",
+      "page_refs": [
+        592
+      ],
+      "image_sha256_by_page": {
+        "592": "bcc72859dd66238f2673c5e0a7f74d29e5eff8aa9a1fc84c0f91e4abad1db476"
+      }
+    },
+    {
+      "candidate_id": "page-593-ref-203-01",
+      "viewer_page": 593,
+      "beleg_number": "203",
+      "image_sha256": "0cf6f5e2e6436b55919dba7f6c7948b1407c12242ad5fa46c6555eadf0cfb571",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p593-b203",
+      "new_evidence_entry": true,
+      "quote_sha256": "23bca5171d52d4979271ceaa661056201d1e3c6c97a55ccc45d7e54d566efb80",
+      "page_refs": [
+        592,
+        593
+      ],
+      "image_sha256_by_page": {
+        "592": "bcc72859dd66238f2673c5e0a7f74d29e5eff8aa9a1fc84c0f91e4abad1db476",
+        "593": "0cf6f5e2e6436b55919dba7f6c7948b1407c12242ad5fa46c6555eadf0cfb571"
+      }
+    },
+    {
+      "candidate_id": "page-594-ref-198-02",
+      "viewer_page": 594,
+      "beleg_number": "198",
+      "image_sha256": "7b4ed0b59b40a32fd688a4f573faf710ea608dc19dce374d8d2fd4c67219044f",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p594-b198",
+      "new_evidence_entry": true,
+      "quote_sha256": "4f5e97a1d123d70680bbc5ed5eaca767297410e357bfb591f3dad9ed9aced5dd",
+      "page_refs": [
+        594
+      ],
+      "image_sha256_by_page": {
+        "594": "7b4ed0b59b40a32fd688a4f573faf710ea608dc19dce374d8d2fd4c67219044f"
+      }
+    },
+    {
+      "candidate_id": "page-595-ref-223-01",
+      "viewer_page": 595,
+      "beleg_number": "223",
+      "image_sha256": "d8b5d34ab31cc048cc2cdd4e3ea6836b3da5f7afa945601f2f3108662bf1d161",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p595-b223",
+      "new_evidence_entry": true,
+      "quote_sha256": "da91081f65fbfa29aacb259ac6844ceabe698c9fc5c0689b592d920ce5f98794",
+      "page_refs": [
+        594,
+        595
+      ],
+      "image_sha256_by_page": {
+        "594": "7b4ed0b59b40a32fd688a4f573faf710ea608dc19dce374d8d2fd4c67219044f",
+        "595": "d8b5d34ab31cc048cc2cdd4e3ea6836b3da5f7afa945601f2f3108662bf1d161"
+      }
+    },
+    {
+      "candidate_id": "page-596-ref-584-01",
+      "viewer_page": 596,
+      "beleg_number": "584",
+      "image_sha256": "818c2cbdfd21e82754ce19f19ed0ebe0b194c6c842086577dd7076904c8d5a37",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p596-b584",
+      "new_evidence_entry": true,
+      "quote_sha256": "bca86dfb5b332081d4e7db1ae7f98a20e216c41e546e58584d27048332a39f4b",
+      "page_refs": [
+        596
+      ],
+      "image_sha256_by_page": {
+        "596": "818c2cbdfd21e82754ce19f19ed0ebe0b194c6c842086577dd7076904c8d5a37"
+      }
+    },
+    {
+      "candidate_id": "page-597-ref-156-03",
+      "viewer_page": 597,
+      "beleg_number": "156",
+      "image_sha256": "fc1eada437461dcaf6f4111523a94b6bd97c159094a297a51095b9ab8bd1486c",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-598-ref-608-02",
+      "viewer_page": 598,
+      "beleg_number": "608",
+      "image_sha256": "b7e1d179b2b0e2afd3ecfec6af4fa5b0943f6060077de362774cb6310ab50dc6",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-599-ref-659-02",
+      "viewer_page": 599,
+      "beleg_number": "659",
+      "image_sha256": "f9ed93335ee2783954f1a47ffafef8fabb597a61a078792fd02ed1783e73f3ae",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p599-b659",
+      "new_evidence_entry": true,
+      "quote_sha256": "31e597c25894c231442562efd799d3c0b057164f719164c9ae8ae876731e53e4",
+      "page_refs": [
+        599
+      ],
+      "image_sha256_by_page": {
+        "599": "f9ed93335ee2783954f1a47ffafef8fabb597a61a078792fd02ed1783e73f3ae"
+      }
+    },
+    {
+      "candidate_id": "page-600-ref-166-01",
+      "viewer_page": 600,
+      "beleg_number": "166",
+      "image_sha256": "3382572c132c8504c3b9fffcc54f027c26c3f57afc50552c2d3c12e470778c88",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p600-b166",
+      "new_evidence_entry": true,
+      "quote_sha256": "2922dbe670260044d90e272bae8d02cc83f2d849e871f943f674bdfa812048d1",
+      "page_refs": [
+        599,
+        600
+      ],
+      "image_sha256_by_page": {
+        "599": "f9ed93335ee2783954f1a47ffafef8fabb597a61a078792fd02ed1783e73f3ae",
+        "600": "3382572c132c8504c3b9fffcc54f027c26c3f57afc50552c2d3c12e470778c88"
+      }
+    },
+    {
+      "candidate_id": "page-601-ref-552-01",
+      "viewer_page": 601,
+      "beleg_number": "552",
+      "image_sha256": "1b587d0919b1967bce6019a6e2cb8442b9d0307011b17bfe79cf85293ce1ddcf",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p601-b552",
+      "new_evidence_entry": true,
+      "quote_sha256": "4d981797689aca5f0b41053abc6569d65e68ffa9611e69acf3317d704784e54c",
+      "page_refs": [
+        601
+      ],
+      "image_sha256_by_page": {
+        "601": "1b587d0919b1967bce6019a6e2cb8442b9d0307011b17bfe79cf85293ce1ddcf"
+      }
+    },
+    {
+      "candidate_id": "page-602-ref-603-01",
+      "viewer_page": 602,
+      "beleg_number": "603",
+      "image_sha256": "8eaf3b44b3818608795577a3f3b81b4914864c244211e5a4bd7e0f0537f7c122",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p602-b603",
+      "new_evidence_entry": true,
+      "quote_sha256": "1fb6fc4f451f379c3d4091f8612df06e2e57a6f137ceef0d8d9f20ec35b4f948",
+      "page_refs": [
+        602
+      ],
+      "image_sha256_by_page": {
+        "602": "8eaf3b44b3818608795577a3f3b81b4914864c244211e5a4bd7e0f0537f7c122"
+      }
+    },
+    {
+      "candidate_id": "page-604-ref-602-01",
+      "viewer_page": 604,
+      "beleg_number": "602",
+      "image_sha256": "06cabf2dffb953ff6701510b8c1a146db6fbd028460567fae55a28e702d88d3d",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-605-ref-679-01",
+      "viewer_page": 605,
+      "beleg_number": "679",
+      "image_sha256": "a4006cbfd01a275f4aacc109ed943198d98133dff1e8d0c8e3b7d959bac05a79",
+      "first_decision": "citation_only",
+      "independent_qc": "pass",
+      "public_status": "citation_checked",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-606-ref-536-02",
+      "viewer_page": 606,
+      "beleg_number": "536",
+      "image_sha256": "fb53ddd7da280374f4a31b5625635a6b835b21fa1d65ac5cf29ad6a766ed03a9",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "filing-p606-b536",
+      "new_evidence_entry": true,
+      "quote_sha256": "048a524af856ba61b48ce26f84fe89b7f0a228f8467c44582d0f96f1bdfc74fe",
+      "page_refs": [
+        606
+      ],
+      "image_sha256_by_page": {
+        "606": "fb53ddd7da280374f4a31b5625635a6b835b21fa1d65ac5cf29ad6a766ed03a9"
+      }
+    },
+    {
+      "candidate_id": "page-607-ref-337-02",
+      "viewer_page": 607,
+      "beleg_number": "337",
+      "image_sha256": "b7926cb3e866d190d78d16cc880e53e90d22dff61482efb812ea7474e3b82058",
+      "first_decision": "needs_adjudication",
+      "independent_qc": "pass",
+      "public_status": "needs_adjudication",
+      "release_path": null,
+      "evidence_id": null,
+      "new_evidence_entry": false,
+      "quote_sha256": null,
+      "page_refs": null,
+      "image_sha256_by_page": null
+    },
+    {
+      "candidate_id": "page-608-ref-637-01",
+      "viewer_page": 608,
+      "beleg_number": "637",
+      "image_sha256": "cd51f622740372e707773017144015d7fac6e0edebdb4285a9c375eabacafa6c",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "daniel-zerbin-facebook-2025-05-08",
+      "new_evidence_entry": true,
+      "quote_sha256": "ddfcc5f6a764de84ca9aad3314226eb4bacb3ff3f66b406d8b7d2abbf15abbc2",
+      "page_refs": [
+        608
+      ],
+      "image_sha256_by_page": {
+        "608": "cd51f622740372e707773017144015d7fac6e0edebdb4285a9c375eabacafa6c"
+      }
+    },
+    {
+      "candidate_id": "page-609-ref-557-01",
+      "viewer_page": 609,
+      "beleg_number": "557",
+      "image_sha256": "9de2e5a46be51295a4a7aded0a39f3f3671e4c3725ff383a92c99734d6a251f2",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-ortsv-altkreis-melsungen-facebook-2024-07-02",
+      "new_evidence_entry": true,
+      "quote_sha256": "07b4e538e1d6b6dca7de2288ffc785951a1d67e85dece88e79df0723035c7361",
+      "page_refs": [
+        609
+      ],
+      "image_sha256_by_page": {
+        "609": "9de2e5a46be51295a4a7aded0a39f3f3671e4c3725ff383a92c99734d6a251f2"
+      }
+    },
+    {
+      "candidate_id": "page-610-ref-610-03",
+      "viewer_page": 610,
+      "beleg_number": "610",
+      "image_sha256": "d2225cec1d8644d7519446b03fb43a174ddeae057993af40a1e773d86c3d39c4",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-bitterfeld-wolfen-facebook-2025-03-25-b610",
+      "new_evidence_entry": true,
+      "quote_sha256": "c30a4fa1b87c629687cced5b10a24d29076ded588f0d23fca52dd109c0445450",
+      "page_refs": [
+        610
+      ],
+      "image_sha256_by_page": {
+        "610": "d2225cec1d8644d7519446b03fb43a174ddeae057993af40a1e773d86c3d39c4"
+      }
+    },
+    {
+      "candidate_id": "page-611-ref-620-01",
+      "viewer_page": 611,
+      "beleg_number": "620",
+      "image_sha256": "44d10a4fc2a64f193ed37695ad9909d3d3f1b09f9ec7670eaeb431edda67cbb9",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-bitterfeld-wolfen-facebook-2025-04-03-b620",
+      "new_evidence_entry": true,
+      "quote_sha256": "8b2559ea953292c7f3c1be2b10a7e66c4c098791dec019e6b77e8cf816727373",
+      "page_refs": [
+        610,
+        611
+      ],
+      "image_sha256_by_page": {
+        "610": "d2225cec1d8644d7519446b03fb43a174ddeae057993af40a1e773d86c3d39c4",
+        "611": "44d10a4fc2a64f193ed37695ad9909d3d3f1b09f9ec7670eaeb431edda67cbb9"
+      }
+    },
+    {
+      "candidate_id": "page-612-ref-737-02",
+      "viewer_page": 612,
+      "beleg_number": "737",
+      "image_sha256": "daecfd2e58fbff66a38db638d6a5506d06747233cb7f7398805e3a569a801399",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-bitterfeld-wolfen-facebook-2025-11-19-b737",
+      "new_evidence_entry": true,
+      "quote_sha256": "c9eabd7a94f1b8475d8fcdf9ef8a6ab171c43525e809564d5d38e172c76475a1",
+      "page_refs": [
+        612
+      ],
+      "image_sha256_by_page": {
+        "612": "daecfd2e58fbff66a38db638d6a5506d06747233cb7f7398805e3a569a801399"
+      }
+    },
+    {
+      "candidate_id": "page-613-ref-566-01",
+      "viewer_page": 613,
+      "beleg_number": "566",
+      "image_sha256": "7be2eb4e88592a0ddf71ddc36c55272dc713946bf7a326b16bafe30e4865d8d2",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "first_gate",
+      "evidence_id": "afd-cloppenburg-vechta-facebook-2024-09-28-b566",
+      "new_evidence_entry": true,
+      "quote_sha256": "00cb55c10197d8cad7d423fef08f5f8db572a2f1c32fae09245121f46cd96489",
+      "page_refs": [
+        613
+      ],
+      "image_sha256_by_page": {
+        "613": "7be2eb4e88592a0ddf71ddc36c55272dc713946bf7a326b16bafe30e4865d8d2"
+      }
+    },
+    {
+      "candidate_id": "page-615-ref-698-01",
+      "viewer_page": 615,
+      "beleg_number": "698",
+      "image_sha256": "cb3d74530fd046356bba7d9ae30afb230e6d0621678460968c8ae394c6528805",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "fabian-kueble-x-2025-09-01-b698",
+      "new_evidence_entry": true,
+      "quote_sha256": "0841a54a84a53af1ffbc53b45240d87272eca1e99a832eb13df2a52332d7e1d2",
+      "page_refs": [
+        615
+      ],
+      "image_sha256_by_page": {
+        "615": "cb3d74530fd046356bba7d9ae30afb230e6d0621678460968c8ae394c6528805"
+      }
+    },
+    {
+      "candidate_id": "page-616-ref-571-05",
+      "viewer_page": 616,
+      "beleg_number": "571",
+      "image_sha256": "8b934355e2808164b0aafe677ed82032e6efde381bede787df0430f0ecf42d70",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-kreisverband-goslar-facebook-2024-11-20-b571",
+      "new_evidence_entry": true,
+      "quote_sha256": "cf201bafdc17383967f3a476d71eb8d4c4495f0a1c9ddcee13c596f9771eed70",
+      "page_refs": [
+        616
+      ],
+      "image_sha256_by_page": {
+        "616": "8b934355e2808164b0aafe677ed82032e6efde381bede787df0430f0ecf42d70"
+      }
+    },
+    {
+      "candidate_id": "page-617-ref-530-01",
+      "viewer_page": 617,
+      "beleg_number": "530",
+      "image_sha256": "055da9116b195c1c0a28e078da4a6bbd088ac525f3ecfff482e682bf1470c492",
+      "first_decision": "evidence_ready",
+      "independent_qc": "pass",
+      "public_status": "image_reviewed",
+      "release_path": "second_gate_corrected",
+      "evidence_id": "afd-kassel-stadt-facebook-2023-04-12-b530",
+      "new_evidence_entry": true,
+      "quote_sha256": "4727c29c9d06fed4fe658ce852b5d9c777d64f3faf883b2a9d36309f1e6f5b58",
+      "page_refs": [
+        617
+      ],
+      "image_sha256_by_page": {
+        "617": "055da9116b195c1c0a28e078da4a6bbd088ac525f3ecfff482e682bf1470c492"
+      }
+    }
+  ]
+}

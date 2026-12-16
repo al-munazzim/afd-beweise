@@ -2377,6 +2377,34 @@
       "method": "Private first image review, mechanical audit and independent WebP image QC for all 300 anchors; ID-level editorial release gate and separate QC for newly adjudicated quote. Only 97 complete, attributable filing excerpts published. All other checked anchors remain explicitly labeled; private draft quotes and hold reasons are not exported.",
       "caveat": "The review checks the printed filing images, not the underlying social posts, articles or videos. Distinct Beleg numbers do not establish distinct original sources. Earlier individual time measurements are not asserted as complete active review durations.",
       "audit_file": "data/ocr_batch_008_300_quote_audit.json"
+    },
+    {
+      "batch_id": "ocr-batch-007-100-release",
+      "reviewed_on": "2026-12-16",
+      "selected_anchor_count": 100,
+      "visually_decided_count": 100,
+      "mechanically_audited_count": 100,
+      "independent_image_qc_count": 100,
+      "new_evidence_entries": 66,
+      "merged_existing_citations": 1,
+      "primary_sources_independently_verified": 0,
+      "curated_statuses": {
+        "image_reviewed": 67,
+        "needs_adjudication": 21,
+        "citation_checked": 12
+      },
+      "audit_file": "data/ocr_batch_007_100_quote_audit.json",
+      "method": "Private image reviews and independent WebP QC; editorial gates, corrected-draft second QC and re-gate; one independently rechecked matching quotation merged as a new filing citation, not a second original source.",
+      "caveat": "The review checks filing images, not original social posts/articles/videos. Deferred draft quotation and detailed private reasons are not exported. Individual review durations are not asserted as complete active time."
+    },
+    {
+      "batch_id": "ocr-batch-008-300-release-2",
+      "reviewed_on": "2026-12-16",
+      "evidence_promoted": 20,
+      "primary_sources_independently_verified": 0,
+      "audit_file": "data/ocr_batch_008_300_release_2_quote_audit.json",
+      "method": "Twenty previously held batch-008 drafts corrected, independently rechecked at filing WebP, and re-approved by a separate editorial gate; historic first-release count remains 97.",
+      "caveat": "Filing-image verification only. Original sources not independently verified; other held batch-008 anchors remain held."
     }
   ]
 }
