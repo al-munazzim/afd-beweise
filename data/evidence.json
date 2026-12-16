@@ -4268,7 +4268,8 @@
     {
       "id": "christian-wirth-x-2025-12-08",
       "page_refs": [
-        222
+        222,
+        607
       ],
       "filing_citations": [
         {
@@ -4276,6 +4277,12 @@
           "collection_date": "2026-05-21",
           "beleg_number": "337",
           "viewer_page": 222
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "337",
+          "viewer_page": 607
         }
       ],
       "actors": [
@@ -4307,9 +4314,9 @@
           "verification": "filing_only"
         }
       ],
-      "occurred_start": "2025-12-08",
-      "occurred_end": "2025-12-08",
-      "date_precision": "day",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
       "date_basis": "attributed_in_filing",
       "quote": "Syrer und Afghanen sind hoch kriminell. Also schon konsequent, dass die Deutschlandhasser diese importieren und im Land lassen.",
       "claim_in_filing": "Der Schriftsatz schreibt die pauschalisierende Äußerung Christian Wirth zu (Beleg 337).",
@@ -21253,6 +21260,331 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung Part 24, 2026-12-16",
       "notes": "Nur das im Schriftsatz abgedruckte isolierte Wort, kein vollständiger Originalbeitrag und keine unabhängige Bestätigung des Posts."
+    },
+    {
+      "id": "filing-p459-b445",
+      "page_refs": [
+        459
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "445",
+          "viewer_page": 459
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p459-b445",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag des AfD-Stadtverbands Bitterfeld-Wolfen vom 25.09.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-25",
+          "accessed_on": "2025-10-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der nun oft benutzte Begriff ‚Femizid‘ ist ein linker Kampfbegriff, der diese eingewanderten #Ehrenmorde als gesamtgesellschaftliches Problem verharmlost. Für Frauen aus islamischen Ländern bringt das deutsche #Asylsystem keine Sicherheit. Rebellieren sie in #Deutschland gegen die in ihrer Kultur verankerten Unterdrückung der Frau, müssen sie sterben. Durch die Hand ihres Mannes, der damit seine Ehre wiederherstellt.",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung als Beispiel islam- und muslimfeindlicher Bekundungen auf lokaler AfD-Ebene an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes image review part 21",
+      "notes": "Nur Schriftsatzbild und Belegzuordnung geprüft; Facebook-Original nicht unabhängig geprüft. Der vorangehende Beleg 281 und folgende Beleg 447 sind separate Beiträge."
+    },
+    {
+      "id": "filing-p459-460-b464",
+      "page_refs": [
+        459,
+        460
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "464",
+          "viewer_page": 460
+        }
+      ],
+      "actors": [
+        {
+          "id": "michael-seyfert",
+          "kind": "person",
+          "name": "Michael Seyfert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p460-b464",
+          "type": "social-post",
+          "platform": "X/Twitter",
+          "publisher_actor_id": "michael-seyfert",
+          "title": "Tweet von Michael Seyfert vom 14.12.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-14",
+          "accessed_on": "2025-12-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "So etwas wie Islamismus gibt es gar nicht Es gibt nur den einen Islam. Das sagen Experten wie Erdogan, die iranischen Mullahs und die Kairoer Universität. Deswegen ist auch nicht ein herbeifantasierter Islamismus ein Integrationshindernis, sondern der Islam an sich.",
+      "claim_in_filing": "Der Schriftsatz führt Seyferts Gleichsetzung von Islam und Islamismus als Beispiel islamfeindlicher Bekundungen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes image review part 21",
+      "notes": "Zitat auf S. 459, Beleg am Anfang von S. 460. Die fehlende Interpunktion nach ‚gar nicht‘ entspricht dem gedruckten Text; Tweet-Original nicht unabhängig geprüft. Die im Schriftsatz genannte BVV-Mitgliedschaft ist nicht unabhängig verifiziert."
+    },
+    {
+      "id": "thomas-benninghaus-facebook-2025-08-04",
+      "page_refs": [
+        570
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "195",
+          "viewer_page": 570
+        }
+      ],
+      "actors": [
+        {
+          "id": "thomas-benninghaus",
+          "kind": "person",
+          "name": "Thomas Benninghaus",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "thomas-benninghaus-facebook-2025-08-04",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-benninghaus",
+          "title": "Facebook-Eintrag über ‚unsere Demokratie‘ (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-04",
+          "accessed_on": "2025-08-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Fazit: Der Faschismus ist tatsächlich wieder zurückgekommen und wird jetzt >>unsere<< Demokratie genannt.",
+      "claim_in_filing": "Der Schriftsatz schreibt Benninghaus die Gleichsetzung der gegenwärtigen Demokratie mit Faschismus zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 24, 2026-12-16",
+      "notes": "Die gedruckten doppelten Winkelzeichen um unsere beibehalten; Quelle nur im Schriftsatz bildgeprüft, nicht im Facebook-Original."
+    },
+    {
+      "id": "bernhard-cuerten-facebook-2025-03-01",
+      "page_refs": [
+        572
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "599",
+          "viewer_page": 572
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernhard-cuerten",
+          "kind": "person",
+          "name": "Bernhard Cürten",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medien",
+          "label": "Medien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bernhard-cuerten-facebook-2025-03-01",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bernhard-cuerten",
+          "title": "Facebook-Eintrag zur Mainzer Fernsehsitzung (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-01",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nach der Rede vom Till auf der Mainzer Fernsehsitzung ist es offensichtlich: Auch die ‚Fassenachtvin Meeenz‘ ist nur noch ein Instrument des zwangsfinanzierten Systemfunks, Herzlich willkommen in der bestgetarnten DDR 2.0 aller Zeiten. Schlaft weiter, liebe Genosse",
+      "claim_in_filing": "Der Schriftsatz führt die Äußerung als Gleichsetzung des öffentlich-rechtlichen Rundfunks mit DDR-Verhältnissen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 24, 2026-12-16",
+      "notes": "Ungewöhnliche Schreibweise ‚Fassenachtvin Meeenz‘ und singuläres ‚Genosse‘ wie im Schriftsatzbild gedruckt; Punkt nach dem schließenden äußeren Anführungszeichen. Facebook-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "rene-dierkes-x-2026-04-06",
+      "page_refs": [
+        574
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "809",
+          "viewer_page": 574
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ueberwachung",
+          "label": "Überwachung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "rene-dierkes-x-2026-04-06",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-dierkes",
+          "title": "Tweet zur schwarz-roten Koalition und DDR-Vergleich (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-06",
+          "accessed_on": "2026-04-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "[...] plant die schwarz-rote Koalition eine DDR 2.0 für männliche deutsche Staatsbürger. Kontrolliert die Grenzen und nicht euer Volk!",
+      "claim_in_filing": "Der Schriftsatz führt Dierkes' Tweet als Vergleich einer Koalitionspolitik mit der DDR an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung Part 24, 2026-12-16",
+      "notes": "Gedruckte Anfangsauslassung beibehalten; keine Gleichsetzung mit der separaten Parlamentsrede oder der Czuppon-Stelle. Tweet-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "renner-hersfeld-rotenburg-share-beleg-532",
+      "page_refs": [
+        538
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "532",
+          "viewer_page": 538
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-renner",
+          "kind": "person",
+          "name": "Martin Renner",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-kreisverband-hersfeld-rotenburg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Hersfeld-Rotenburg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-kv-hersfeld-rotenburg-facebook-2023-04-13-beleg-532",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-hersfeld-rotenburg",
+          "title": "Facebook-Übernahme eines Beitrags von Martin Renner durch den AfD-Kreisverband Hersfeld-Rotenburg am 13.04.2023 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-04-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie lange wollt Ihr die rechtsbrechenden Zerstörer unseres Landes, unserer Kultur und unseres früheren Wohlstandes und damit auch eures privaten Eigentums noch an der Macht lassen? […] wacht endlich auf und erkennt das unheilvolle Tun und Wirken unserer abgrundtief schlecht Regierenden. Diese haben nicht Euer und unser aller Wohlergehen im Sinn, sondern nur ihre jeweiligen individuellen monetären und ideologischen Zielsetzungen im Blick. Das Wohl der Bürger und die Interessen unseres Landes spielt für diese Regierungen gar keine Rolle.",
+      "claim_in_filing": "Der Schriftsatz schreibt Renner die Aussage zu und nennt eine Übernahme durch den AfD-Kreisverband Hersfeld-Rotenburg.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Isolierte Erstprüfung Part 4, 16.12.2026",
+      "notes": "Zitat ist Renner zugeordnet; der Beleg datiert nur die Übernahme durch den Kreisverband. Originalpost und Repost nicht unabhängig geprüft."
     }
   ]
 }

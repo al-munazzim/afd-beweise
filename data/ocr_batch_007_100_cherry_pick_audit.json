@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "batch_id": "ocr-batch-007-100-cherry-pick",
+  "entries": [
+    {
+      "candidate_id": "page-538-ref-532-01",
+      "evidence_id": "renner-hersfeld-rotenburg-share-beleg-532",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_date",
+      "quote_sha256": "4711bff3702be4ff7e2d52cff5758cd2e68158aeb8293911eb6b35ec9c0f6d41",
+      "page_refs": [
+        538
+      ],
+      "image_sha256_by_page": {
+        "538": "95ba3a8a32afe3bcb6142fd05c30eae55768c89392f1b25e534ac49c538801b4"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "c080032e8f8137e1587f711511d165b44f244086137dc7285b1562e017714069",
+      "new_evidence_entry": true
+    },
+    {
+      "candidate_id": "page-607-ref-337-02",
+      "evidence_id": "christian-wirth-x-2025-12-08",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "merge_existing",
+      "quote_sha256": "c26167291c2ac711116d68b98bfa34b926ebe99c0301d25b0a81695f5b4da548",
+      "page_refs": [
+        222,
+        607
+      ],
+      "image_sha256_by_page": {
+        "222": "c90b740575cc58baf99d9f6bdf1145b49544a0b56eef0d12bff8b98bac28384f",
+        "607": "b7926cb3e866d190d78d16cc880e53e90d22dff61482efb812ea7474e3b82058"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "d20b9eb7885b470429d3ec7670f9529e586fe58ebdc138050f33634e21d6a072",
+      "new_evidence_entry": false
+    }
+  ]
+}

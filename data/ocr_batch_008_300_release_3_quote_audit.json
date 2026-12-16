@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "batch_id": "ocr-batch-008-300-release-3",
+  "entries": [
+    {
+      "candidate_id": "page-459-ref-445-02",
+      "evidence_id": "filing-p459-b445",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_topic",
+      "quote_sha256": "1971cb5133b110b697e1b2af77e43419b8a345ee773613eb8026520baff8827d",
+      "page_refs": [
+        459
+      ],
+      "image_sha256_by_page": {
+        "459": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "9752945f05bf77d6044cfac18cf4264ab85a2ef929dfc7c07aac4161b2abbdbf"
+    },
+    {
+      "candidate_id": "page-460-ref-464-01",
+      "evidence_id": "filing-p459-460-b464",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_topic",
+      "quote_sha256": "eb3159f753f61f92c06d6c1afe71ebaeeb63e222cc0dd9289682050b192aa6e8",
+      "page_refs": [
+        459,
+        460
+      ],
+      "image_sha256_by_page": {
+        "459": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba",
+        "460": "f9dd7cba433a39d1b1722d722bd86dab0a0921f03c9943a4f9e2a305e59cb4a5"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "633fa05825ffbc40bfb54260300dac9db4db3f78ed9caf52a8ff4c2f45199f2a"
+    },
+    {
+      "candidate_id": "page-570-ref-195-03",
+      "evidence_id": "thomas-benninghaus-facebook-2025-08-04",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_topic",
+      "quote_sha256": "ef417ba4f5b8138ef61dde7f12ca4e52a911fc40de35d47ca7d279dae2c7c2de",
+      "page_refs": [
+        570
+      ],
+      "image_sha256_by_page": {
+        "570": "6666a5eff9cdf9ff49f6f1ed6c970008b8b673740796a6d2319e0f3cd5dd71bb"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "8b6e26171fb613a3e766459410ff7bbbd51a38b46c2157b0ac0e4cc31aa54524"
+    },
+    {
+      "candidate_id": "page-572-ref-599-03",
+      "evidence_id": "bernhard-cuerten-facebook-2025-03-01",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_topic",
+      "quote_sha256": "e929a73f4cae22874fae9e70867eea31a2dea39a25282b6dc1d6d7677c95cb4e",
+      "page_refs": [
+        572
+      ],
+      "image_sha256_by_page": {
+        "572": "943af9e2cc364f83132c0d6371d517746efca0f7e87da64b045a3dbaced91d5e"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "1856318871d439b23290446cd4f3572d9fd4fa529b647f79c0bf9c707260c6fc"
+    },
+    {
+      "candidate_id": "page-574-ref-809-03",
+      "evidence_id": "rene-dierkes-x-2026-04-06",
+      "prior_public_status": "needs_adjudication",
+      "public_status": "image_reviewed",
+      "release_path": "corrected_topic",
+      "quote_sha256": "22c2502674cd1ff8336fccaa3da0836ff485abf136f08f0b9cb464db44b82f10",
+      "page_refs": [
+        574
+      ],
+      "image_sha256_by_page": {
+        "574": "d9df654687dc9d79e4325be85c7f9c1a5a345cbdcab6f946ad576cac0b35a93e"
+      },
+      "second_image_qc": "pass",
+      "editorial_gate": "approve",
+      "primary_source_verified": false,
+      "approved_entry_sha256": "eee784835cb549a34f56d2002736110a46729206f0ec0e4f7d459d636827526a"
+    }
+  ]
+}

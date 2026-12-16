@@ -3111,10 +3111,8 @@
       "beleg_number": "532",
       "image_sha256": "95ba3a8a32afe3bcb6142fd05c30eae55768c89392f1b25e534ac49c538801b4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 532: AfD-Kreisverband Hersfeld- Rotenburg: Facebook-Eintrag vom 13.04.2023 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-539-ref-258-01",
@@ -3668,10 +3666,8 @@
       "beleg_number": "337",
       "image_sha256": "b7926cb3e866d190d78d16cc880e53e90d22dff61482efb812ea7474e3b82058",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 337: Wirth, Christian: Tweet vom 08.12.2025, abgerufen am 17.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-608-ref-637-01",
@@ -5805,10 +5801,8 @@
       "beleg_number": "445",
       "image_sha256": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 445: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 25.09.2025, abgerufen am 02.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-460-ref-464-01",
@@ -5816,10 +5810,8 @@
       "beleg_number": "464",
       "image_sha256": "f9dd7cba433a39d1b1722d722bd86dab0a0921f03c9943a4f9e2a305e59cb4a5",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 464: Seyfert, Michael: Tweet vom 14.12.2025, abgerufen am 15.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-463-ref-407-01",
@@ -6163,10 +6155,8 @@
       "beleg_number": "195",
       "image_sha256": "6666a5eff9cdf9ff49f6f1ed6c970008b8b673740796a6d2319e0f3cd5dd71bb",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 195: Benninghaus, Thomas: Face- book-Eintrag vom 04.08.2025, abgerufen am 13.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-571-ref-254-03",
@@ -6183,10 +6173,8 @@
       "beleg_number": "599",
       "image_sha256": "943af9e2cc364f83132c0d6371d517746efca0f7e87da64b045a3dbaced91d5e",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 599: Cürten, Bernhard: Facebook- Eintrag vom 01.03.2025, abgerufen am 21.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-574-ref-809-03",
@@ -6194,10 +6182,8 @@
       "beleg_number": "809",
       "image_sha256": "d9df654687dc9d79e4325be85c7f9c1a5a345cbdcab6f946ad576cac0b35a93e",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 809: Dierkes, Rene: Tweet vom 06.04.2026, abgerufen am 07.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-575-ref-811-02",

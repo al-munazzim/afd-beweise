@@ -2405,6 +2405,25 @@
       "audit_file": "data/ocr_batch_008_300_release_2_quote_audit.json",
       "method": "Twenty previously held batch-008 drafts corrected, independently rechecked at filing WebP, and re-approved by a separate editorial gate; historic first-release count remains 97.",
       "caveat": "Filing-image verification only. Original sources not independently verified; other held batch-008 anchors remain held."
+    },
+    {
+      "batch_id": "ocr-batch-007-100-cherry-pick",
+      "reviewed_on": "2026-12-16",
+      "new_evidence_entries": 1,
+      "merged_existing_citations": 1,
+      "primary_sources_independently_verified": 0,
+      "audit_file": "data/ocr_batch_007_100_cherry_pick_audit.json",
+      "method": "Selective corrected-date quote and corrected-date merge of duplicate printed quote, each independently rechecked at filing WebP and editorially approved.",
+      "caveat": "The original social posts were not independently verified. Earlier audits and review dates are preserved; the merge does not create a second quotation entry."
+    },
+    {
+      "batch_id": "ocr-batch-008-300-release-3",
+      "reviewed_on": "2026-12-16",
+      "evidence_promoted": 5,
+      "primary_sources_independently_verified": 0,
+      "audit_file": "data/ocr_batch_008_300_release_3_quote_audit.json",
+      "method": "Five corrected topic-ID drafts independently second-QC-checked at filing WebP and separately editorially approved.",
+      "caveat": "The filing images, not original social posts, were checked. Other held OCR anchors remain held."
     }
   ]
 }
