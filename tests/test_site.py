@@ -86,6 +86,26 @@ class SiteTests(unittest.TestCase):
         self.assertIn('required: true', form)
         self.assertIn('labels: ["bug"]', form)
 
+    def test_internal_page_viewer_uses_manifest_urls_and_bounded_neighbors(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        for field in ('page-viewer', 'viewer-title', 'viewer-image', 'viewer-prev', 'viewer-next',
+                      'viewer-close', 'viewer-zoom', 'viewer-source', 'viewer-status', 'viewer-scroll'):
+            self.assertIn(f'id="{field}"', html)
+        self.assertIn('<dialog id="page-viewer"', html)
+        self.assertIn("query('SELECT source_url AS url FROM pages WHERE page=?', [pageNumber])", js)
+        self.assertIn('const url = sourceLink(page);', js)
+        self.assertIn('pageNumber < 1 || pageNumber > totalPages', js)
+        self.assertIn('showViewerPage(viewerPage - 1)', js)
+        self.assertIn('showViewerPage(viewerPage + 1)', js)
+        self.assertIn('viewerButton(page.page, `Schriftsatz: Seite ${page.page}`)', js)
+        self.assertIn('viewerButton(page.page, `Seitenbild ${page.page}', js)
+        self.assertIn('viewerButton(row.page, `Seite ${row.page}', js)
+        self.assertIn("$('page-viewer').showModal()", js)
+        self.assertIn("$('viewer-source').href = url", js)
+        self.assertIn('viewerZoom === 1 ? 1.5', js)
+        self.assertNotIn('window.open(url', js)
+
     def test_site_script_url_is_content_versioned(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         match = re.search(r'<script src="site\.js\?v=([a-f0-9]{12})" defer>', html)

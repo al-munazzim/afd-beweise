@@ -8,6 +8,8 @@
   let entryOffset = 0;
   let hasCandidates = false;
   let hasProgress = false;
+  let viewerPage = 0;
+  let viewerZoom = 1;
   const batch = 24;
   const entryBatch = 24;
   const activeCandidates = "c.status IN ('ocr_unverified','citation_checked','needs_adjudication')";
@@ -44,6 +46,45 @@
     return a;
   }
 
+  function showViewerPage(pageNumber) {
+    if (!db || !Number.isInteger(pageNumber) || pageNumber < 1 || pageNumber > totalPages) return;
+    const [page] = query('SELECT source_url AS url FROM pages WHERE page=?', [pageNumber]);
+    const url = sourceLink(page);
+    if (!url) {
+      $('viewer-status').textContent = `Seite ${pageNumber}: kein gültiger Bildlink.`;
+      return;
+    }
+    viewerPage = pageNumber;
+    $('viewer-title').textContent = `Schriftsatz · Viewer-Seite ${viewerPage} von ${totalPages}`;
+    $('viewer-status').textContent = `Seite ${viewerPage} wird geladen …`;
+    $('viewer-prev').disabled = viewerPage === 1;
+    $('viewer-next').disabled = viewerPage === totalPages;
+    $('viewer-source').href = url;
+    const image = $('viewer-image');
+    image.alt = `Schriftsatzbild, Viewer-Seite ${viewerPage}`;
+    image.removeAttribute('src');
+    image.src = url;
+    $('viewer-scroll').scrollTo(0, 0);
+  }
+
+  function openViewer(pageNumber) {
+    if (!db || !Number.isInteger(pageNumber) || pageNumber < 1 || pageNumber > totalPages) return;
+    if (!$('page-viewer').open) {
+      viewerZoom = 1;
+      $('viewer-image').style.width = '100%';
+      $('viewer-zoom').textContent = 'Vergrößerung: 100 %';
+      $('page-viewer').showModal();
+    }
+    showViewerPage(pageNumber);
+  }
+
+  function viewerButton(pageNumber, label) {
+    const button = element('button', label, 'viewer-open');
+    button.type = 'button';
+    button.addEventListener('click', () => openViewer(pageNumber));
+    return button;
+  }
+
   function renderPages() {
     const rows = hasProgress
       ? query(`SELECT p.page, p.source_url AS url, p.sha256, pr.ocr_anchor_count, pr.indexed_ocr_count,
@@ -55,11 +96,7 @@
     for (const row of rows) {
       if (!sourceLink(row)) continue;
       const li = document.createElement('li');
-      const a = element('a', `Seite ${row.page}`);
-      a.href = row.url;
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      li.append(a);
+      li.append(viewerButton(row.page, `Seite ${row.page} im Seitenbrowser öffnen`));
       if (hasProgress) {
         li.append(element('small', `OCR-Anker: ${row.ocr_anchor_count ?? 0} · OCR-Hinweise indexiert: ${row.indexed_ocr_count ?? 0} · Fundstellen am Bild geprüft: ${row.image_checked_count ?? 0}`));
         li.append(element('small', row.full_review_status === 'complete' ? 'Gesamte Seite: vollständig geprüft' : 'Gesamte Seite: nicht vollständig geprüft'));
@@ -274,9 +311,7 @@
       const evidencePages = query('SELECT p.page,p.source_url AS url FROM evidence_pages ep JOIN pages p ON p.page=ep.page WHERE ep.evidence_id=? ORDER BY p.page', [row.id]);
       for (const page of evidencePages) {
         if (!sourceLink(page)) continue;
-        const a = element('a', `Schriftsatz: Seite ${page.page}`);
-        a.href = page.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        li.append(a, document.createTextNode(' '));
+        li.append(viewerButton(page.page, `Schriftsatz: Seite ${page.page}`), document.createTextNode(' '));
       }
       const firstCitation = citations[0];
       const reportPage = evidencePages.find(page => page.page === firstCitation?.viewer_page) || evidencePages[0];
@@ -297,9 +332,7 @@
       li.append(element('p', `Belegnummer laut OCR-Index: ${candidate.beleg_number || 'unbekannt'} · Dokumentseite: ${candidate.viewer_page}`, 'muted'));
       const [page] = query('SELECT page, source_url AS url FROM pages WHERE page=?', [candidate.viewer_page]);
       if (sourceLink(page)) {
-        const a = element('a', `Seitenbild ${page.page} zur eigenen Prüfung öffnen`);
-        a.href = page.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        li.append(a);
+        li.append(viewerButton(page.page, `Seitenbild ${page.page} zur eigenen Prüfung öffnen`));
       }
       li.append(reportLink({'anker-id': candidate.id, belegnummer: candidate.beleg_number,
         'viewer-seite': candidate.viewer_page, seitenbild: sourceLink(page)}));
@@ -318,15 +351,35 @@
   $('entry-next').addEventListener('click', () => { entryOffset += entryBatch; renderEntries(); $('entry-status').scrollIntoView(); });
   $('prev').addEventListener('click', () => { offset = Math.max(0, offset - batch); renderPages(); });
   $('next').addEventListener('click', () => { offset += batch; renderPages(); });
+  $('viewer-close').addEventListener('click', () => $('page-viewer').close());
+  $('viewer-prev').addEventListener('click', () => showViewerPage(viewerPage - 1));
+  $('viewer-next').addEventListener('click', () => showViewerPage(viewerPage + 1));
+  $('viewer-image').addEventListener('load', event => {
+    if (event.target.src === $('viewer-source').href) $('viewer-status').textContent = `Seite ${viewerPage} geladen. Bildnachbarseiten mit den Pfeiltasten oder Schaltflächen öffnen.`;
+  });
+  $('viewer-image').addEventListener('error', event => {
+    if (event.target.src === $('viewer-source').href) $('viewer-status').textContent = 'Seitenbild konnte nicht geladen werden. „Originalbild öffnen“ als Alternative verwenden.';
+  });
+  $('page-viewer').addEventListener('close', () => { $('viewer-image').removeAttribute('src'); viewerPage = 0; });
+  $('page-viewer').addEventListener('keydown', event => {
+    if (event.target.matches('input, textarea, select')) return;
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      showViewerPage(viewerPage + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
+  });
+  $('viewer-zoom').addEventListener('click', () => {
+    viewerZoom = viewerZoom === 1 ? 1.5 : viewerZoom === 1.5 ? 2 : 1;
+    $('viewer-image').style.width = `${viewerZoom * 100}%`;
+    $('viewer-zoom').textContent = `Vergrößerung: ${Math.round(viewerZoom * 100)} %`;
+  });
   $('open').addEventListener('click', () => {
     const number = Number($('page').value);
     if (!Number.isInteger(number) || number < 1 || number > totalPages || !db) {
       $('status').textContent = 'Bitte eine gültige Seitenzahl von 1 bis 682 eingeben.';
       return;
     }
-    const [row] = query('SELECT source_url AS url FROM pages WHERE page=?', [number]);
-    const url = sourceLink(row);
-    if (url) window.open(url, '_blank', 'noopener,noreferrer');
+    openViewer(number);
   });
   for (const id of ['search', 'review-status', 'actor', 'source-type', 'platform', 'publisher', 'topic', 'date-field', 'from-year', 'to-year']) {
     $(id).addEventListener(id === 'search' || id.endsWith('year') ? 'input' : 'change', () => { if (db) { entryOffset = 0; renderEntries(); } });
