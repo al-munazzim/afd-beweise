@@ -31,6 +31,29 @@ class CandidateWorkflowTests(unittest.TestCase):
         self.assertNotEqual(revisited[0]['id'], selected[0]['id'])
         self.assertEqual(len(third['entries']), 5)
 
+    def test_large_batch_reuses_page_only_after_spreading_over_distinct_pages(self):
+        rows = [
+            {'id': f'page-{page:03}-ref-{number}-01', 'viewer_page': page,
+             'cited_beleg_number': str(number), 'image_sha256': MANIFEST['pages'][page - 1]['sha256'],
+             'ocr_context': f'Beleg Nr. {number}: Schriftsatzquelle vom 01.01.2026'}
+            for page, number in [(100, 1), (100, 2), (101, 3)]
+        ]
+        _, selected = select(rows, {'entries': []}, {'entries': []},
+                             inventory_from_candidates(MANIFEST, rows), 3, 'three-anchors')
+        self.assertEqual([x['id'] for x in selected], [rows[0]['id'], rows[2]['id'], rows[1]['id']])
+        self.assertEqual(len({x['id'] for x in selected}), 3)
+
+    def test_large_batch_prefers_distinct_beleg_numbers_across_pages(self):
+        rows = [
+            {'id': f'page-{page:03}-ref-{number}-01', 'viewer_page': page,
+             'cited_beleg_number': str(number), 'image_sha256': MANIFEST['pages'][page - 1]['sha256'],
+             'ocr_context': f'Beleg Nr. {number}: Schriftsatzquelle vom 01.01.2026'}
+            for page, number in [(100, 1), (101, 1), (102, 2), (103, 3)]
+        ]
+        _, selected = select(rows, {'entries': []}, {'entries': []},
+                             inventory_from_candidates(MANIFEST, rows), 3, 'three-distinct-refs')
+        self.assertEqual([x['beleg_number'] for x in selected], ['1', '2', '3'])
+
     def test_ocr_excerpt_is_not_a_verified_quote(self):
         row = {'cited_beleg_number': '42', 'ocr_context': '„ein ungesichertes Zitat“\n\nBeleg Nr. 42: OCR-Quelle vom 01.01.2026, abgerufen am 02.01.2026'}
         excerpt = citation_excerpt(row)

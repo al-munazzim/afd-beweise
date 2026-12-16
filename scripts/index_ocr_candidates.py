@@ -81,19 +81,49 @@ def select(candidates, published, existing, inventory, count, batch_id, excluded
     available.sort(key=lambda t: (t[0], t[1], t[2]))
     new = []
     newly_used_pages = set()
+    used_beleg_numbers = set()
     for _, page, _, row, snippet in available:
-        if page in newly_used_pages:
-            continue  # spread this pilot over distinct pages
+        if page in newly_used_pages or row['cited_beleg_number'] in used_beleg_numbers:
+            continue  # prefer both distinct pages and distinct cited exhibit numbers
         new.append({'id': row['id'], 'viewer_page': page,
                     'beleg_number': row['cited_beleg_number'],
                     'image_sha256': row['image_sha256'],
                     'ocr_excerpt': snippet, 'status': 'ocr_unverified',
                     'batch_id': batch_id})
         newly_used_pages.add(page)
+        used_beleg_numbers.add(row['cited_beleg_number'])
         if len(new) == count:
             break
+    # A large batch can exhaust distinct eligible pages. First reuse pages
+    # with a different exhibit number; only then repeat exhibit numbers.
+    if len(new) < count:
+        used_ids = {row['id'] for row in new}
+        for _, page, _, row, snippet in available:
+            if row['id'] in used_ids or row['cited_beleg_number'] in used_beleg_numbers:
+                continue
+            new.append({'id': row['id'], 'viewer_page': page,
+                        'beleg_number': row['cited_beleg_number'],
+                        'image_sha256': row['image_sha256'],
+                        'ocr_excerpt': snippet, 'status': 'ocr_unverified',
+                        'batch_id': batch_id})
+            used_ids.add(row['id'])
+            used_beleg_numbers.add(row['cited_beleg_number'])
+            if len(new) == count:
+                break
+    if len(new) < count:
+        used_ids = {row['id'] for row in new}
+        for _, page, _, row, snippet in available:
+            if row['id'] in used_ids:
+                continue
+            new.append({'id': row['id'], 'viewer_page': page,
+                        'beleg_number': row['cited_beleg_number'],
+                        'image_sha256': row['image_sha256'],
+                        'ocr_excerpt': snippet, 'status': 'ocr_unverified',
+                        'batch_id': batch_id})
+            if len(new) == count:
+                break
     if len(new) != count:
-        raise ValueError(f'Only {len(new)} eligible new pages for requested {count}')
+        raise ValueError(f'Only {len(new)} eligible new anchors for requested {count}')
     return {'schema_version': 1, 'entries': existing['entries'] + new}, new
 
 
