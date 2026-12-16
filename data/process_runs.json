@@ -2348,6 +2348,35 @@
         }
       ],
       "caveat": "Sekunden sind die protokollierte individuelle Bildprüfzeit, nicht QC/Integration/Primärquellenprüfung; Teil 9 erfasste nur den zweiten Bilddurchgang pro Anker und unterschätzt Erstaufwand. 19 Mehrblock-/Provenienzfälle offen, sieben bloße Belegzeilen; keine Seite vollständig freigegeben."
+    },
+    {
+      "batch_id": "ocr-batch-008-300",
+      "reviewed_on": "2026-12-16",
+      "selected_anchor_count": 300,
+      "visually_decided_count": 300,
+      "mechanically_audited_count": 300,
+      "independent_image_qc_count": 300,
+      "first_pass_decisions": {
+        "evidence_ready": 189,
+        "citation_only": 68,
+        "needs_adjudication": 42,
+        "reject": 1
+      },
+      "independent_qc_verdicts": {
+        "pass": 291,
+        "adjust": 9
+      },
+      "curated_release_statuses": {
+        "image_reviewed": 97,
+        "needs_adjudication": 124,
+        "citation_checked": 78,
+        "rejected": 1
+      },
+      "evidence_promoted": 97,
+      "primary_sources_independently_verified": 0,
+      "method": "Private first image review, mechanical audit and independent WebP image QC for all 300 anchors; ID-level editorial release gate and separate QC for newly adjudicated quote. Only 97 complete, attributable filing excerpts published. All other checked anchors remain explicitly labeled; private draft quotes and hold reasons are not exported.",
+      "caveat": "The review checks the printed filing images, not the underlying social posts, articles or videos. Distinct Beleg numbers do not establish distinct original sources. Earlier individual time measurements are not asserted as complete active review durations.",
+      "audit_file": "data/ocr_batch_008_300_quote_audit.json"
     }
   ]
 }
