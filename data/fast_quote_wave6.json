@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds je Fundstelle; keine unabhängige Zweitprüfung. Der Geschwisterfall aus Welle 5 wurde zusammen mit dem getrennten Welle-6-Zitat veröffentlicht.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-227-ref-94-03",
+      "entry_id": "filing-p227-b94",
+      "viewer_page": 227,
+      "beleg_number": "94"
+    },
+    {
+      "candidate_id": "page-235-ref-172-01",
+      "entry_id": "filing-p234-235-b172",
+      "viewer_page": 235,
+      "beleg_number": "172"
+    },
+    {
+      "candidate_id": "page-278-ref-82-01",
+      "entry_id": "filing-p278-b82",
+      "viewer_page": 278,
+      "beleg_number": "82"
+    },
+    {
+      "candidate_id": "page-340-ref-262-01",
+      "entry_id": "filing-p340-b262",
+      "viewer_page": 340,
+      "beleg_number": "262"
+    },
+    {
+      "candidate_id": "page-363-ref-328-02",
+      "entry_id": "filing-p363-b328-kelch-caption",
+      "viewer_page": 363,
+      "beleg_number": "328"
+    },
+    {
+      "candidate_id": "page-383-ref-207-01",
+      "entry_id": "filing-p383-b207",
+      "viewer_page": 383,
+      "beleg_number": "207"
+    },
+    {
+      "candidate_id": "page-386-ref-292-02",
+      "entry_id": "filing-p386-b292",
+      "viewer_page": 386,
+      "beleg_number": "292"
+    },
+    {
+      "candidate_id": "page-392-ref-330-02",
+      "entry_id": "filing-p392-b330",
+      "viewer_page": 392,
+      "beleg_number": "330"
+    },
+    {
+      "candidate_id": "page-495-ref-237-01",
+      "entry_id": "filing-p495-b237-2026-02-brandner",
+      "viewer_page": 495,
+      "beleg_number": "237"
+    },
+    {
+      "candidate_id": "page-523-ref-700-02",
+      "entry_id": "filing-p523-b700-afd-brandenburg",
+      "viewer_page": 523,
+      "beleg_number": "700"
+    },
+    {
+      "candidate_id": "page-527-ref-801-02",
+      "entry_id": "filing-p527-b801-afd-bremen",
+      "viewer_page": 527,
+      "beleg_number": "801"
+    },
+    {
+      "candidate_id": "page-552-ref-708-01",
+      "entry_id": "filing-p552-b708",
+      "viewer_page": 552,
+      "beleg_number": "708"
+    },
+    {
+      "candidate_id": "page-589-ref-688-01",
+      "entry_id": "filing-p589-b688",
+      "viewer_page": 589,
+      "beleg_number": "688"
+    },
+    {
+      "candidate_id": "page-597-ref-740-01",
+      "entry_id": "filing-p597-b740",
+      "viewer_page": 597,
+      "beleg_number": "740"
+    },
+    {
+      "candidate_id": "page-601-ref-565-02",
+      "entry_id": "filing-p601-b565",
+      "viewer_page": 601,
+      "beleg_number": "565"
+    },
+    {
+      "candidate_id": "page-615-ref-711-02",
+      "entry_id": "filing-p615-b711",
+      "viewer_page": 615,
+      "beleg_number": "711"
+    },
+    {
+      "candidate_id": "page-624-ref-575-03",
+      "entry_id": "filing-p624-b575",
+      "viewer_page": 624,
+      "beleg_number": "575"
+    },
+    {
+      "candidate_id": "page-640-ref-281-01",
+      "entry_id": "filing-p639-640-b281",
+      "viewer_page": 640,
+      "beleg_number": "281"
+    },
+    {
+      "candidate_id": "page-495-ref-237-03",
+      "entry_id": "filing-p495-b237-2026-11-afd",
+      "viewer_page": 495,
+      "beleg_number": "237"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-248-ref-157-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-336-ref-209-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-348-ref-80-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-357-ref-202-03",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-375-ref-117-02",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-398-ref-69-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-404-ref-224-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-431-ref-229-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-443-ref-234-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-447-ref-471-02",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-457-ref-149-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-507-ref-165-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-545-ref-669-03",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-548-ref-581-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-566-ref-814-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-570-ref-168-02",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-586-ref-574-02",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-610-ref-697-01",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-672-ref-351-03",
+      "category": "Weitere Klärung am Schriftsatzbild erforderlich"
+    },
+    {
+      "candidate_id": "page-463-ref-270-02",
+      "category": "Akteur-ID mit abweichendem bestehendem Anzeigenamen; Identität offen"
+    }
+  ],
+  "already_covered": [
+    {
+      "candidate_id": "page-620-ref-559-02",
+      "category": "Lokaler Vorentwurf zu gleicher Quelle; nicht neu veröffentlicht"
+    },
+    {
+      "candidate_id": "page-626-ref-605-02",
+      "category": "Lokaler Vorentwurf zu gleicher Quelle; nicht neu veröffentlicht"
+    }
+  ]
+}

@@ -1606,10 +1606,8 @@
       "beleg_number": "82",
       "image_sha256": "2bda1aa39a6cd9f8262697d186cec05d3071dbbb78a58b23c1dd0f73b6fd0c9e",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 82: AfD Thiiringen: weiterverbrei- …",
-      "status": "citation_checked",
-      "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-003"
     },
     {
       "id": "page-279-ref-198-02",
@@ -2847,10 +2845,8 @@
       "beleg_number": "237",
       "image_sha256": "92b39f4d1df8a5a77cbaaa243ff3ba788f18a6a5dfddc91998941a9197ca35bc",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 237: AfD: „Stephan Brandner: …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-496-ref-238-01",
@@ -3924,10 +3920,8 @@
       "beleg_number": "281",
       "image_sha256": "5f3449d577766392b24e083f010affde3ff116abf5a6bf28a828ef50296799a6",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 281: Neue Osnabrücker Zeitung vom …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-641-ref-286-02",
@@ -4969,10 +4963,8 @@
       "beleg_number": "172",
       "image_sha256": "d30e12b691d243258111d23654aacefdbebfdf522ebdc79d93d79b8df59121e3",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 172: Weißheimer, Steven: Aussagen in einem Interview; veröffentlicht in: www.youtube.com am 21.04.2026, Ka- nal: „Björn Banane“, abgerufen am 23.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-238-ref-31-02",
@@ -5429,10 +5421,8 @@
       "beleg_number": "328",
       "image_sha256": "6f8677eb91e8e2f9f8dda8e67da0c5c15b786dca8cf0a77de5636cca4f96e283",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 328: Kelch, Ralf: Facebook-Eintrag vom 10.11.2025, abgerufen am 22.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-368-ref-268-03",
@@ -5496,10 +5486,8 @@
       "beleg_number": "207",
       "image_sha256": "3200fb80bac515fa8034697bfd6ead2f7bccd3b88d45d78053ff1117a6e5bc3f",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 207: Koch, Sebastian: Facebook- Eintrag vom 30.07.2024, abgerufen am 10.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-384-ref-312-02",
@@ -5529,10 +5517,8 @@
       "beleg_number": "292",
       "image_sha256": "761ca1a3cffdb1b552d7c8ff0abf532d7dbe4b415c9349fb78dce65c3acfbaf3",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 292: Seyfert, Michael: Tweet vom 16.08.2025, abgerufen am 18.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-388-ref-78-01",
@@ -5562,10 +5548,8 @@
       "beleg_number": "330",
       "image_sha256": "784360140b57ae1a8958c583af2bc87a07fff34d62618264781462a67d8fb24b",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 330: Kumpf, Ronny: Tweet vom 17.11.2025, abgerufen am 17.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-393-ref-384-02",
@@ -5791,10 +5775,8 @@
       "beleg_number": "237",
       "image_sha256": "92b39f4d1df8a5a77cbaaa243ff3ba788f18a6a5dfddc91998941a9197ca35bc",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 237: AfD: Facebook-Eintrag vom 21.01.2026, abgerufen am 12.08.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-496-ref-239-02",
@@ -5883,10 +5865,8 @@
       "beleg_number": "700",
       "image_sha256": "b62138ebdf7e3f391ab3f3bd46c930038c408bb7deed3f4628835cf22f69128b",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 700: Springer, Rene: Retweet eines Tweets vom 02.09.2025, abgerufen am 24.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-524-ref-675-02",
@@ -5912,10 +5892,8 @@
       "beleg_number": "801",
       "image_sha256": "59b533519f215ba6152454c4736a4a8df70bbdb52a6d9bef7acc6aab29a34d53",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 801: AfD Bremen: Tweet vom 17.03.2026, abgerufen am 31.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-529-ref-242-02",
@@ -6008,10 +5986,8 @@
       "beleg_number": "708",
       "image_sha256": "75ed8662363deff728a01c09279bb703d85e700d72a7bf3cbbcd89e65dbcc870",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 708: AfD-Landesverband Sachsen- Anhalt: Tweet vom 03.10.2025, abgerufen am 06.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-554-ref-246-03",
@@ -6278,10 +6254,8 @@
       "beleg_number": "740",
       "image_sha256": "fc1eada437461dcaf6f4111523a94b6bd97c159094a297a51095b9ab8bd1486c",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 740: Raue, Arne: Facebook-Eintrag vom 21.11.2025, abgerufen am 28.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-598-ref-766-01",
@@ -6320,10 +6294,8 @@
       "beleg_number": "565",
       "image_sha256": "1b587d0919b1967bce6019a6e2cb8442b9d0307011b17bfe79cf85293ce1ddcf",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 565: Sichert, Martin: Facebook- Eintrag vom 27.09.2024, abgerufen am 12.06.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-604-ref-679-03",
@@ -6411,10 +6383,8 @@
       "beleg_number": "711",
       "image_sha256": "cb3d74530fd046356bba7d9ae30afb230e6d0621678460968c8ae394c6528805",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 711: Küble, Fabian: Tweet vom 08.10.2025, abgerufen am 08.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-616-ref-665-04",
@@ -6531,10 +6501,8 @@
       "beleg_number": "575",
       "image_sha256": "42b76d331aa0c9d033f3eb64f8dc396cb8c3e7e3d01c7b0c2fb5aaddf3409ef4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 575: AfD-Kreisverband Wolfenbüt- tel: Facebook-Eintrag vom 14.12.2024, abgerufen am07.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-624-ref-618-02",
@@ -7161,10 +7129,8 @@
       "beleg_number": "94",
       "image_sha256": "0210cd24449f60420ddbf10603a1f3baaa8ff90d611655a69e7aef3184c868fa",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 94: Töpfer, Alexander: Instagram- Story vom 20.08.2025, abgerufen am 21.08.2025 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-230-ref-86-04",
@@ -7336,10 +7302,8 @@
       "beleg_number": "262",
       "image_sha256": "c491790f6f36d2466d884a6b1976fb7e67a12f4d9f5658ea463ac9db8db7511a",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 262: Kirchner, Oliver: Facebook- Eintrag vom 02.06.2025, abgerufen am 03.06.2025 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-344-ref-234-03",
@@ -7800,10 +7764,8 @@
       "beleg_number": "688",
       "image_sha256": "6135c414f97bdad9b7dd68a4606be61e1b998173fe8a4099a838c9fd4856ef3a",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 688: Kotzian, Tom: Facebook-Ein- trag vom 23.08.2025, abgerufen am 22.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-590-ref-658-01",
