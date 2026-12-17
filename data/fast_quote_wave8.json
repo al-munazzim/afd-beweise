@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds als Fast-Pass; keine durchgängige unabhängige Zweitprüfung. Zwei wiederholte Belegzitate jeweils in einem Eintrag zusammengeführt.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-440-ref-233-02",
+      "entry_id": "filing-p440-b233-islam-programm"
+    },
+    {
+      "candidate_id": "page-448-ref-147-01",
+      "entry_id": "filing-p448-b147-brucker-video"
+    },
+    {
+      "candidate_id": "page-496-ref-238-01",
+      "entry_id": "filing-p496-b238-facebook-text"
+    },
+    {
+      "candidate_id": "page-531-ref-170-02",
+      "entry_id": "filing-p531-b170-holm-facebook"
+    },
+    {
+      "candidate_id": "page-448-ref-148-02",
+      "entry_id": "erhard-brucker-facebook-2025-11-22-beleg-148"
+    },
+    {
+      "candidate_id": "page-549-ref-664-03",
+      "entry_id": "filing-p549-b664"
+    },
+    {
+      "candidate_id": "page-667-ref-334-02",
+      "entry_id": "filing-p667-b334-banneraufschrift"
+    },
+    {
+      "candidate_id": "page-561-ref-728-02",
+      "entry_id": "bjoern-hoecke-deutschland-kurier-2025-11-09-beleg-728-landtag"
+    },
+    {
+      "candidate_id": "page-600-ref-546-02",
+      "entry_id": "filing-p600-b546"
+    },
+    {
+      "candidate_id": "page-608-ref-818-02",
+      "entry_id": "filing-p608-b818"
+    },
+    {
+      "candidate_id": "page-621-ref-596-01",
+      "entry_id": "filing-p621-b596"
+    },
+    {
+      "candidate_id": "page-463-ref-270-02",
+      "entry_id": "filing-p463-b270-kaiser-instagram"
+    },
+    {
+      "candidate_id": "page-399-ref-244-01",
+      "entry_id": "filing-p399-b244"
+    },
+    {
+      "candidate_id": "page-395-ref-559-02",
+      "entry_id": "filing-p395-b559"
+    },
+    {
+      "candidate_id": "page-401-ref-605-01",
+      "entry_id": "filing-p400-401-626-b605"
+    },
+    {
+      "candidate_id": "page-620-ref-559-02",
+      "entry_id": "filing-p395-b559"
+    },
+    {
+      "candidate_id": "page-626-ref-605-02",
+      "entry_id": "filing-p400-401-626-b605"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-586-ref-573-01",
+      "category": "Post- und Bildtext getrennt; Urheberschaft des Bildtextes offen"
+    }
+  ],
+  "metadata_correction": {
+    "entry_id": "filing-p399-b255",
+    "fields": [
+      "actors[0].name",
+      "sources[0].title"
+    ],
+    "old_spelling": "Marie-Thérése",
+    "new_spelling": "Marie-Thérèse"
+  }
+}

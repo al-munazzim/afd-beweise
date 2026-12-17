@@ -2633,10 +2633,10 @@
       "beleg_number": "233",
       "image_sha256": "ea7fda054446ed1dc2a86d319ea2203e63b6a5ee5341d636d473af73fe993038",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 233: „Regierungsprogramm der AfD Sachsen-Anhalt“, abrufbar unter https://afd-regierungsprogramm.de/ (Abruf vom 24.06.2026) …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-441-ref-309-01",
@@ -2691,10 +2691,10 @@
       "beleg_number": "147",
       "image_sha256": "dcb131b2453240be7f78229cf1d58d55418c4169dcf7f336a8779057d36de821",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 147: Brucker, Erhard: Videobeitrag; veröffentlicht in: Facebook-Eintrag vom 15.11.2025, Kanal: „Erhard Brucker MdB“, abgerufen am 02.12.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-449-ref-375-01",
@@ -2814,10 +2814,10 @@
       "beleg_number": "270",
       "image_sha256": "1bf91bab661054583d2c425665af559251a74f79b3a8924971a00049efe094ae",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 270: Kaiser, Marie-Therese: Insta- gram-Eintrag vom 11.03.2025, abgerufen am 11.03.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-464-ref-236-02",
@@ -2852,10 +2852,10 @@
       "beleg_number": "238",
       "image_sha256": "f001bc626cbc3795f7bd8161428cb97ba6bb788a892945a3d88ba8fc83f5f446",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 238: AfD: Facebook-Eintrag vom 28.04.2026, abgerufen am 12.08.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-497-ref-241-01",
@@ -3814,10 +3814,10 @@
       "beleg_number": "605",
       "image_sha256": "911a40b8d6b13800e500feb4c7d2af412a4995ff0eb3a89188f39886ec1e83c0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 605: AfD Wolfsburg: Facebook- Eintrag vom 16.03.2025, abgerufen am 15.05.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-627-ref-625-01",
@@ -5548,10 +5548,10 @@
       "beleg_number": "559",
       "image_sha256": "a61e8bb46a0202160aa008d464e8404922df64fffed01cdde7f34e80d87b459a",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 559: AfD Offenbach-Land: Face- book-Eintrag vom 29.07.2024 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-396-ref-189-03",
@@ -5568,10 +5568,10 @@
       "beleg_number": "244",
       "image_sha256": "02b3f21a4e903add737397d0aef18d89cc6cd11e56070bcb3521a6856c0170f7",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 244: Kaiser, Marie-Therese: Tweet vom 14.04.2025, abgerufen am 14.08.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-401-ref-219-03",
@@ -5673,10 +5673,10 @@
       "beleg_number": "148",
       "image_sha256": "dcb131b2453240be7f78229cf1d58d55418c4169dcf7f336a8779057d36de821",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 148: Brucker, Erhard: Facebook- Eintrag vom 22.11.2025, abgerufen am 24.11.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-449-ref-469-02",
@@ -5998,10 +5998,10 @@
       "beleg_number": "728",
       "image_sha256": "3d60bcd01a9eb55dbec61415ae2034b1d1584c25d15e93b8907cc4d882ac6de0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 728: Höcke, Björn: Aussage im In- terview mit dem Deutschland Kurier; veröffentlicht in: www.youtube.com am 09.11.2025, Kanal: „Deutschland Kurier“, abgerufen am 10.11.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-563-ref-744-02",
@@ -6257,10 +6257,10 @@
       "beleg_number": "546",
       "image_sha256": "3382572c132c8504c3b9fffcc54f027c26c3f57afc50552c2d3c12e470778c88",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 546: Sichert, Martin: Facebook- Eintrag vom 03.02.2024, abgerufen am 12.06.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-601-ref-565-02",
@@ -6315,10 +6315,10 @@
       "beleg_number": "818",
       "image_sha256": "cd51f622740372e707773017144015d7fac6e0edebdb4285a9c375eabacafa6c",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 818: AfD-Kreistagsfraktion Aichach-Friedberg, Facebook-Eintrag vom 18.08.2023, abgerufen am 14.04.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-610-ref-697-01",
@@ -6424,10 +6424,10 @@
       "beleg_number": "596",
       "image_sha256": "9478a1b842c3cd5e932bd26e59c7b7bde6ab0434012713cfbb2c6ac81fca8f0b",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 596: AfD Seligenstadt: Facebook- Eintrag vom 20.02.2025, abgerufen am 21.03.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-622-ref-577-01",
@@ -7455,10 +7455,10 @@
       "beleg_number": "605",
       "image_sha256": "5d84509a6264817d91ae14b6865437278dfa2004c6ff5abe4cda1f13539a2130",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 605: AfD Wolfsburg: Facebook- Eintrag vom 16.03.2025, abgerufen am 15.05.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-425-ref-444-02",
@@ -7847,10 +7847,10 @@
       "beleg_number": "559",
       "image_sha256": "ca5fad316f18a2bacbcb5e0c4755f9554072b64889fd16efe6389c867045e1c3",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 559: AfD Offenbach-Land: Face- book-Eintrag vom 29.07.2024 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-636-ref-268-02",
@@ -7997,10 +7997,10 @@
       "beleg_number": "334",
       "image_sha256": "9de0f15461cf5bd118be653380f4c61248b8d5b17eb8b30b163f473b15bcf03a",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 334: Teske, Robert: Telegram-Eintrag vom 04.05.2026, abgerufen am 04.05.2026 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-668-ref-336-02",
@@ -8440,10 +8440,10 @@
       "beleg_number": "664",
       "image_sha256": "9a0185f453154f2cfa747ec987148072cd900c9be917b08a3dabd4635ee6b7d1",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 664: Bollinger, Jan: geteilter Face- book-Eintrag vom 10.07.2025, abgerufen am 24.03.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-549-ref-773-02",
@@ -9146,10 +9146,10 @@
       "beleg_number": "170",
       "image_sha256": "c55664b863fde8053478d0e9372c82d6811c2fe549ef44467df0ea916d0e98ad",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 170: Holm, Leif-Erik: Facebook- Eintrag vom 25.05.2025, abgerufen am 09.02.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-541-ref-635-05",

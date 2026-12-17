@@ -22626,7 +22626,7 @@
         {
           "id": "marie-therese-kaiser",
           "kind": "person",
-          "name": "Marie-Thérése Kaiser",
+          "name": "Marie-Thérèse Kaiser",
           "role": "attributed_author"
         }
       ],
@@ -22637,7 +22637,7 @@
           "type": "social-post",
           "platform": "X",
           "publisher_actor_id": "marie-therese-kaiser",
-          "title": "Marie-Thérése Kaiser: Beleg 255 (beschreibender Titel)",
+          "title": "Marie-Thérèse Kaiser: Beleg 255 (beschreibender Titel)",
           "identifier": null,
           "url": null,
           "archive_url": null,
@@ -32094,6 +32094,821 @@
       "verification_status": "reviewed",
       "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
       "notes": "Nur die im anwaltlichen Satz auf S. 616 ausdrücklich abgesetzte Wortfolge, kein vollständig reproduzierter Tweet. Beleg 797 folgt unmittelbar; Beleg 754 davor und 800 danach sind getrennt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p440-b233-islam-programm",
+      "page_refs": [
+        440
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "233",
+          "viewer_page": 440
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-minarette",
+          "label": "Islam und Minarette"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-afd-sachsen-anhalt-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-sachsen-anhalt",
+          "title": "Regierungsprogramm der AfD-Sachsen-Anhalt",
+          "identifier": null,
+          "url": "https://afd-regierungsprogramm.de/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Islam gehört weder zu Deutschland noch zu Sachsen-Anhalt. Schließlich hat der Islam unsere Geschichte und Kultur nicht geprägt. Als politische Religion mit seinem archaischen Scharia-System und den darin enthaltenen Rechtsregeln ist er mit unserem abendländischen Staatsverständnis nicht vereinbar.\n\nDie Glaubens- und Gewissensfreiheit aus Art. 4 Abs. 1 Grundgesetz und die staatliche Gewährleistung einer ungestörten Religionsausübung aus Artikel 4 Absatz 2 Grundgesetz gelten zwar auch für Moslems, sind jedoch in den letzten Jahrzehnten durch fragwürdige Interpretation zu einem Supergrundrecht aufgebläht worden.\n\nDie AfD wird die Religionsfreiheit wieder auf angemessene Maßstäbe zurückführen. Die Religionsfreiheit zwingt die Deutschen nicht dazu, jeden Wunsch der Islamlobby zu erfüllen. Moscheen müssen nicht als orientalische Prunkbauten weithin erkennbar sein. Ein Muezzinruf ist zur Gewährleistung der freien Religionsausübung für Moslems nicht unabdingbar. Die AfD-Regierung wird alle Möglichkeiten ausschöpfen, den Einfluss dieser kulturfremden Religion in Sachsen-Anhalt zu beschränken, soweit dies rechtlich zulässig ist.",
+      "claim_in_filing": "Der Schriftsatz reproduziert einen Abschnitt des Regierungsprogramms zu Islam und Religionsfreiheit.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger dreiteiliger Auszug auf S. 440, Kapitel III.17 (‚Nein zu Muezzin und Minarett!‘). Der eigenständige Abschnitt auf S. 441 (Kapitel IV.31) ist nicht enthalten. Gleiche Programmquelle wie der andere öffentliche Programmauszug auf S. 167, aber anderer Wortlaut und anderer Beleg; Beleg 233 auf S. 561 gehört einer anderen Sammlung an. Originalprogramm nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p448-b147-brucker-video",
+      "page_refs": [
+        447,
+        448
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "147",
+          "viewer_page": 448
+        }
+      ],
+      "actors": [
+        {
+          "id": "erhard-brucker",
+          "kind": "person",
+          "name": "Erhard Brucker",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p448-b147-brucker-video",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "erhard-brucker",
+          "title": "Videobeitrag von Erhard Brucker, Facebook-Kanal Erhard Brucker MdB (beschreibender Titel)",
+          "identifier": "Kanal: Erhard Brucker MdB",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-15",
+          "accessed_on": "2025-12-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Dass diese No-Go-Area nur deswegen existiert, weil zu viele Muslime dort sind. Und dass ein Katholik eben auch statistisch weit, weit weniger dazu neigt, zu explodieren, als ein Muslim. Wir haben also das Problem auch der Detoniten, nicht nur der Schiiten oder Sunniten, sondern der Detoniten. [...] Wenn wir diese ganzen nutzlosen Kostgänger, die von unserer Gesellschaft eigentlich gar nichts halten, wieder endlich mal zurückführen in ihre Heimatländer, die sie da übrigens auch aufbauen können, die Leute werden teilweise ja auch wirklich gebraucht, dann haben wir eine Win-Win-Situation. [...] Jeder steuerzahlende Bürger, jeder, Sie, Sie, Sie alle, in dem Moment, wo wir diese ganzen Spezialisten wieder dorthin schicken, wo sie hingehören, nämlich in ihre islamischen, fundamentalistischen und steinzeitlichen Gottesstaaten, dann haben wir kein Problem mehr hier. Auch die Sicherheit wird komplett sich wieder normalisieren. Der Attentäter, der heißt meist nicht Josef, oder Markus, oder Thomas. Der Massenvergewaltiger heißt auch nicht Stefan, Christian oder sonst was, das sind Muslime. Und das ist jetzt keine pauschale Verunglimpfung, aber die Evidenz ist ganz eine andere und diese Leute müssen alle wieder zurück.",
+      "claim_in_filing": "Der Schriftsatz gibt eine Brucker zugeschriebene Äußerung aus einem Facebook-Videobeitrag wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Abgesetzter Wortlaut beginnt unten auf S. 447 in Unterpunkt (2), endet oben auf S. 448 vor dem Beleg 147; gedruckte Auslassungszeichen beibehalten. Unterpunkt (1)/Beleg 138 und Unterpunkt (3)/Beleg 148 sind getrennte Äußerungen. Datum ist Veröffentlichungsdatum des Facebook-Beitrags, kein nachgewiesenes Aufnahmedatum. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p496-b238-facebook-text",
+      "page_refs": [
+        496
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "238",
+          "viewer_page": 496
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p496-b238-afd-facebook",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag der AfD vom 28.04.2026 zu Untersuchungsausschüssen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-28",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "CDU, SPD & Grüne verhindern mit der Mehrheit des abgewählten Landtages Untersuchungsausschüsse der AfD - und nennen das ‚Verfassungsreform‘. Covid-Aufklärung wird so unmöglich. Jetzt die Demokratie retten: Petition unterschreiben & Grafiken teilen!",
+      "claim_in_filing": "Der Schriftsatz reproduziert einen Facebook-Text des AfD-Bundesverbands zur Untersuchungsausschuss-Debatte.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur der gesonderte Facebook-Text aus Unterpunkt (5); die danach eigens eingeführte Beschriftung der Grafik ist ein zweiter, hier nicht erfasster Wortlaut unter derselben Belegzeile. Beleg 239 unter (6) und öffentlicher Beleg 238 auf S. 511 aus anderer Sammlung sind getrennt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p531-b170-holm-facebook",
+      "page_refs": [
+        531
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "170",
+          "viewer_page": 531
+        }
+      ],
+      "actors": [
+        {
+          "id": "leif-erik-holm",
+          "kind": "person",
+          "name": "Leif-Erik Holm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p531-b170-holm-facebook",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "leif-erik-holm",
+          "title": "Facebook-Eintrag von Leif-Erik Holm zur AfD-Fraktion (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-25",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Dies wird der AfD von den Kartellparteien aller Couleur konsequent verwehrt. Erneut haben wir im Bundestag keinen Vizepräsidenten, erneut leiten wir keine Ausschüsse, und jetzt wird die 151 Abgeordnete starke AfD-Fraktion auch noch in einen viel zu kleinen Raum gepfercht. [...] Auf den zweiten zeigt dies doch so offensichtlich wie nie, wie die angeblichen Demokraten in Wirklichkeit ticken: Demokratie interessiert sie nur so lange, wie sie ihnen nützt. Bei Nachteilen werden tausend Gründe gefunden, warum jahrzehntealte Regeln plötzlich nicht mehr gelten. Pseudo-Demokraten! [...] Deshalb muss man dem Parteien-Kartell von SPD, Union, Grünen und Linken fast dankbar sein, dass es in der Saal-Frage seine Maske so deutlich hat fallen lassen.",
+      "claim_in_filing": "Der Schriftsatz reproduziert eine Leif-Erik Holm zugeschriebene Facebook-Äußerung zur parlamentarischen Behandlung der AfD-Fraktion.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Eigenständiger abgesetzter Wortlaut unter Holm-Unterpunkt (1), unmittelbar vor Beleg 170; Gerichtsentscheidungen danach sind Schriftsatzkommentar, Unterpunkt (2)/Beleg 188 und Beleg 169 sind andere Beiträge. Die Belegzeile druckt Abruf 09.02.2025 vor Veröffentlichung 25.05.2025; daher Abrufdatum nicht als verlässlich übernommen. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "erhard-brucker-facebook-2025-11-22-beleg-148",
+      "page_refs": [
+        448
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "148",
+          "viewer_page": 448
+        }
+      ],
+      "actors": [
+        {
+          "id": "erhard-brucker",
+          "kind": "person",
+          "name": "Erhard Brucker",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "erhard-brucker-facebook-2025-11-22",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "erhard-brucker",
+          "title": "Facebook-Eintrag vom 22.11.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-22",
+          "accessed_on": "2025-11-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das gleiche passiert in Europa und Amerika. Jeden Tag, jeden Augenblick. Deswegen muss die #Rückwanderung eingeleitet werden. Und wenn das #Remigration heißen soll, dann heißt es eben Remigration. Am einfachsten geht das durch den systematischen Entzug der aus unseren Steuermitteln bezahlten gegenleistungslosen Hilfsgelder und der Korrektur der dazu geschaffenen Gesetze.",
+      "claim_in_filing": "Der Schriftsatz führt Bruckers Facebook-Beitrag als Forderung nach Remigration von Musliminnen und Muslimen an; der hier abgegrenzte Absatz ist sein eigener Kommentar nach einem wiedergegebenen Fremdzitat.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur Bruckers eigener Absatz auf S. 448 unter Materialsammlung 13.02.2026 Beleg 148; das vorangestellte, Brigitte Gabriel zugeschriebene Zitat und Bruckers Einleitung sind nicht Teil dieses Zitats. Beleg 147 davor und 150 danach sind andere Quellen. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p549-b664",
+      "page_refs": [
+        549
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "664",
+          "viewer_page": 549
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-bollinger",
+          "kind": "person",
+          "name": "Jan Bollinger",
+          "role": "publisher"
+        },
+        {
+          "id": "afd-landtagsfraktion-rheinland-pfalz",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Rheinland-Pfalz",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "jan-bollinger-geteilter-facebook-eintrag-2025-07-10",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-bollinger",
+          "title": "Von Jan Bollinger geteilter Facebook-Eintrag vom 10.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-10",
+          "accessed_on": "2026-03-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Gesinnungsdiktatur",
+      "claim_in_filing": "Der Schriftsatz druckt unter der Überschrift AfD-Landtagsfraktion Rheinland-Pfalz diese einzelne Wortäußerung und verweist auf einen von Jan Bollinger geteilten Facebook-Eintrag.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Kurzzitat auf S. 549 direkt vor Materialsammlung 21.05.2026 Beleg 664. Bollinger ist laut Beleg Teilender, nicht nachgewiesener Urheber; auch die Abschnittsüberschrift belegt die Originalpost-Autorschaft nicht. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p667-b334-banneraufschrift",
+      "page_refs": [
+        667
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "334",
+          "viewer_page": 667
+        }
+      ],
+      "actors": [
+        {
+          "id": "robert-teske",
+          "kind": "person",
+          "name": "Robert Teske",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "robert-teske-telegram-2026-05-04",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "robert-teske",
+          "title": "Telegram-Eintrag als Beleg für Banneraufschrift (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-04",
+          "accessed_on": "2026-05-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "EHRENMÄNNER. Diese fünf Männer und die ESN-Fraktion im EU-Parlament unterstützen das Jungeuropa-Verlagstreffen 2026 finanziell. Vielen Dank!",
+      "claim_in_filing": "Der Schriftsatz gibt die Aufschrift eines aufgehängten Dankesbanners über eine behauptete finanzielle Unterstützung des Jungeuropa-Verlagstreffens 2026 wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Wortlaut ausdrücklich als Banneraufschrift bezeichnet, nicht als eigene Äußerung oder Urheberschaft Teskes. Belegkonvolut 27.11.2026 Beleg 334 nennt seinen Telegram-Eintrag als dokumentierende Quelle; Beleg 333 davor betrifft Philip Steins Rede. Originalpost und Urheberschaft des Banners nicht unabhängig geprüft."
+    },
+    {
+      "id": "bjoern-hoecke-deutschland-kurier-2025-11-09-beleg-728-landtag",
+      "page_refs": [
+        561
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "728",
+          "viewer_page": 561
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bjoern-hoecke-deutschland-kurier-interview-youtube-2025-11-09-beleg-728",
+          "type": "interview",
+          "platform": "YouTube / Deutschland Kurier",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "Interview mit dem Deutschland Kurier (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-09",
+          "accessed_on": "2025-11-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir haben ja bei der konstituierenden Sitzung im Thüringer Landtag leider die Erfahrung machen müssen, dass der Landtagsdirektor sehr aktiv im Sinne des Establishments gegen unseren Alterspräsidenten in die Sitzungsleitung eingegriffen hat. Also wir sind da auch in großer Sorge. Und das alles vor dem Hintergrund, dass eigentlich der Grundkonsens in einer parlamentarischen Demokratie sein muss, dass aus Regierung Opposition und aus Opposition Regierung werden können muss, wenn der Souverän das durch Wahlen möchte und herbeiführt. Aber dieser Grundkonsens der parlamentarischen Demokratie ist meiner Meinung nach vom Establishment von den führenden Kartellparteipolitikern aufgekündigt worden. Wir hatten hier im Landtag schon die O-Töne, die verdichtet zusammengefasst in dem Tenor abgegeben worden wurden: ‚Ihr werdet niemals regieren‘. [...] dass das Establishment, dass die dysfunktional gewordene Elite, dass das Parteienkartell auch noch andere Instrumente in der Hand hat oder einsetzen wird, wenn wir in Regierungsverantwortung kommen.",
+      "claim_in_filing": "Der Schriftsatz führt diese Passage über die konstituierende Sitzung des Thüringer Landtags als Höckes Vorwurf an, führende Kartellparteipolitiker hätten den Grundkonsens der parlamentarischen Demokratie aufgekündigt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur der eigenständige Interviewblock (11), Zeitfenster 35:50–37:00 auf S. 561, unter Materialsammlung 21.05.2026 Beleg 728. Block (10), 25:22–26:55, gehört zum selben Beleg, ist aber eine separate Interviewstelle mit zwischengeschalteter Interviewer-Einlassung und hier ausdrücklich nicht mitaufgenommen; AUF1/233 davor separat. 09.11.2025 ist Veröffentlichungs-, nicht gesichertes Interview-/Ereignisdatum; Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p600-b546",
+      "page_refs": [
+        600
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "546",
+          "viewer_page": 600
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "martin-sichert-facebook-2024-02-03-beleg-546",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Eintrag vom 03.02.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-02-03",
+          "accessed_on": "2025-06-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "wie Regierung, Kartellparteien und ihre Vorfeld-Organisationen zusammenarbeiten",
+      "claim_in_filing": "Der Schriftsatz führt unter Beleg 546 ein kurzes, Sichert zugeschriebenes Fragment über die Zusammenarbeit von Regierung, Parteien und Vorfeld-Organisationen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur das im Schriftsatz abgedruckte Fragment, nicht der gesamte Originalpost. Wortlaut und Beleg am Seitenbild geprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p608-b818",
+      "page_refs": [
+        608
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "818",
+          "viewer_page": 608
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreistagsfraktion-aichach-friedberg",
+          "kind": "organization",
+          "name": "AfD-Kreistagsfraktion Aichach-Friedberg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-kreistagsfraktion-aichach-friedberg-facebook-2023-08-18",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreistagsfraktion-aichach-friedberg",
+          "title": "Facebook-Eintrag vom 18.08.2023 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-08-18",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir wollen doch alle Realisten sein!",
+      "claim_in_filing": "Der Schriftsatz schreibt der Kreistagsfraktion einen eigenen Kommentar zum zuvor zitierten Spruch zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur der ausdrücklich der Fraktion zugeschriebene Kommentar, nicht der vorangestellte Spruch oder das folgende Gerichtszitat. Am Seitenbild geprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p621-b596",
+      "page_refs": [
+        620,
+        621
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "596",
+          "viewer_page": 621
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-offenbach-land",
+          "kind": "organization",
+          "name": "AfD Offenbach-Land",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-seligenstadt",
+          "kind": "organization",
+          "name": "AfD Seligenstadt",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-seligenstadt-facebook-share-2025-02-20-beleg-596",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-seligenstadt",
+          "title": "Geteilter Facebook-Beitrag vom 20.02.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-20",
+          "accessed_on": "2025-03-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "-Ich wähle niemanden, unter dessen Regierung die komplette Justiz, also auch alle Gerichte, gleichgeschaltet wurden und auf Anordnung der Regierung urteilen. Kurz gesagt: Ich wähle keine faschistischen, antidemokratischen Parteien wie SPD, CDU/CSU und Grüne. Ich verachte euch für eure Menschenverbrechen, die ihr begangen habt und immer noch begeht. Ihr könnt nichts tun und nichts sagen, damit ich euch jemals wieder wähle, und ich werde nie vergessen und verzeihen. Ich will, dass ihr alle den Rest eures Lebens im Gefängnis verbringt.",
+      "claim_in_filing": "Der Schriftsatz ordnet den Wortlaut einem Beitrag im Abschnitt AfD-Kreisverband Offenbach-Land zu und berichtet, dass AfD Seligenstadt ihn später teilte und sich zu eigen machte.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Zitat erstreckt sich über S. 620–621; Beleg 596 steht nach dem Hinweis auf das Teilen durch AfD Seligenstadt. Offenbach-Land ist die Zuschreibung des Schriftsatzes, Seligenstadt der teilende Account; kein eigenes Seligenstadt-Originalzitat behauptet. Originalpost, Urheber und Share nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p463-b270-kaiser-instagram",
+      "page_refs": [
+        463
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "270",
+          "viewer_page": 463
+        }
+      ],
+      "actors": [
+        {
+          "id": "marie-therese-kaiser",
+          "kind": "person",
+          "name": "Marie-Thérèse Kaiser",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p463-b270-kaiser-instagram",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "marie-therese-kaiser",
+          "title": "Instagram-Beitrag mit Flughafen-Landebahn (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-11",
+          "accessed_on": "2025-03-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "RAMADAN-BELEUCHTUNG AfD-EDITION",
+      "claim_in_filing": "Der Schriftsatz gibt eine Beschriftung zu einem Instagram-Beitrag von Marie-Thérèse Kaiser mit beleuchteter Flughafen-Landebahn wieder und deutet diese als implizite Forderung nach Abschiebung von Menschen muslimischen Glaubens.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 462–464",
+      "notes": "Vollständiger kurzer Beschriftungsblock und Beleg 270 auf S. 463; davor anderer Kreisverband/Beleg 235, danach Schneider/Beleg 111. Die Deutung ist ausschließlich die des Schriftsatzes. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p399-b244",
+      "page_refs": [
+        399
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "244",
+          "viewer_page": 399
+        }
+      ],
+      "actors": [
+        {
+          "id": "marie-therese-kaiser",
+          "kind": "person",
+          "name": "Marie-Thérèse Kaiser",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p399-b244",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "marie-therese-kaiser",
+          "title": "Tweet von Marie-Thérèse Kaiser vom 14.04.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-14",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Na wenn das so ist, dann können doch noch mehr herkommen, um Kinder abzuschlachten und Frauen zu vergewaltigen.",
+      "claim_in_filing": "Der Schriftsatz zitiert Kaisers Tweet zu der Fluchtgeschichte eines Syrers.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 B: lokale WebP-Bildprüfung",
+      "notes": "Eigener abgeschlossener Block S. 399, Beleg 244; Beleg 255 ist ein anderer Tweet derselben Person, Beleg 198 gehört zu Seligenstadt/Aichach-Friedberg. Publikationsdatum nicht als separates Ereignisdatum angesetzt; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p395-b559",
+      "page_refs": [
+        395,
+        620
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "559",
+          "viewer_page": 395
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "559",
+          "viewer_page": 620
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-offenbach-land",
+          "kind": "organization",
+          "name": "AfD Offenbach-Land",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p395-b559",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-offenbach-land",
+          "title": "Facebook-Kommentar des AfD-Kreisverbands Offenbach-Land zu NIUS",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-07-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es ist gewollt! Wer millionenfache Einwanderung aus kulturfremden Kreisen zulässt und fördert, wollte genau dieses! Deutsche Städte und Gemeinden zu Schlachtfeldern werden lassen? Was die Politiker davon haben? Sie leben ihren Hass auf Deutschland aus, finanziert von Interessensgruppen! Nicht mehr, nicht weniger! Sehr simpel!",
+      "claim_in_filing": "Der Schriftsatz gibt den Kommentar des Kreisverbands zu einem NIUS-Beitrag wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Schriftsatzbildprüfung",
+      "notes": "Zitat und Beleg direkt an lokalen Schriftsatz-WebP geprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert. Identischer Kommentar erneut auf Seite 620 unter demselben Beleg 559; beide Fundstellen zusammengeführt. NIUS ist der kommentierte Beitrag, nicht Sprecher. Postdatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p400-401-626-b605",
+      "page_refs": [
+        400,
+        401,
+        626
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "605",
+          "viewer_page": 401
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "605",
+          "viewer_page": 626
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-wolfsburg",
+          "kind": "organization",
+          "name": "AfD Wolfsburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p401-b605",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-wolfsburg",
+          "title": "Facebook-Beitrag zu Einwanderung und Staatsausgaben (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-16",
+          "accessed_on": "2025-05-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Um die Schulden zurück zu zahlen, werden sie an das Vermögen der Menschen gehen. Häuser, Sparkonten. Alles, was sich für den Staat zu Geld machen lässt. Und während man die Deutschen plündert, holt man jedes Jahr eine halbe Million Einwanderer ins Land, viele davon Kopfabschneider und mit dem Auto in Menschenmengen-Fahrer und gibt ihnen alles, was sie wollen. Unterkunft, Essen, Trinken, Gesundheitsversorgung, … Bezahlen müssen das die, die ausgeplündert werden. Das ist staatlich verordneter, kollektiver Selbstmord! Der Suizid des deutschen Volkes, betrieben durch seine Politiker. Diese Leute hat der Wahnsinn gepackt und aus irgendeinem Grund verfällt das Volk in Agonie, in eine Angststarre und lässt die Wahnsinnigen gewähren. Es ist, als würde man Kaiser Nero achselzuckend dabei zusehen, wie er Rom abfackelt. Deutschland, wie wir es kennen, wird untergehen, wenn man die Verrückten an den Schalthebeln der Macht durch Wahlen nicht mehr los wird.",
+      "claim_in_filing": "Der Schriftsatz gibt einen Facebook-Text des AfD-Kreisverbands Wolfsburg unter Materialsammlung 21.05.2026, Beleg Nr. 605 wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Schriftsatzbildprüfung",
+      "notes": "Zitat und Beleg direkt an lokalen Schriftsatz-WebP geprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert. Seite 400 kürzerer Abdruck, Belegzeile folgt Seite 401; Seite 626 enthält denselben Text mit zusätzlichem Schluss und derselben Belegzeile. Ein Zitat mit beiden Zitationen, Postdatum kein Ereignisdatum."
     }
   ]
 }
