@@ -26510,6 +26510,60 @@
       "verification_status": "reviewed",
       "reviewer": "Privater Korrekturvorschlag aus Bildnachprüfung; unabhängige Zweit-QC ausstehend",
       "notes": "Derselbe vollständig gedruckte Originalsatz auf S. 160 und 185; die Quellenbezeichnungen unterscheiden Tweet und Retweet. Tweetdatum ist nicht zwingend Retweetdatum. Nur Schriftsatzbilder geprüft, Original-X-Posts nicht unabhängig verifiziert. Keine Freigabe ohne erneute unabhängige QC des exakten korrigierten Eintrags."
+    },
+    {
+      "id": "filing-p505-b242a-brandner-video",
+      "page_refs": [
+        504,
+        505
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "242a",
+          "viewer_page": 505
+        }
+      ],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "brandner-youtube-wir-brauchen-staatsanwaelte-b242a",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Stephan Brandner: Wir brauchen Staatsanwälte, die ermitteln und anklagen",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-11-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-29",
+      "occurred_end": "2024-06-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das sind alles Sachen, politische Vollversager ohne Ende auf der anderen Seite. […] Und dann kommen wir zu der Frage Lösungen und auch die haben wir. 2017, Bundestagswahl, mein Standardspruch war immer: Liebe Freunde, liebe Wähler, macht den Stimmzettel zum Haftbefehl für Angela Merkel. Das war 2017 das, was ich unters Volk getragen habe. Inzwischen würde ich das ausdehnen und würde sagen: Macht die Stimmzettel zu Haftbefehlen für diejenigen, die verantwortlich sind für diesen unterirdischen Zustand unseres Landes, für die Spaltung der Gesellschaft, für die Verschleuderung von Steuermilliarden. Die müssen angeklagt werden von Staatsanwälten, die unabhängig sind, weshalb wir für die Entpolitisierung der Justiz eintreten. Wir brauchen Staatsanwälte, die ermitteln und anklagen und diejenigen, die unser Land runtergewirtschaftet haben, vor Gericht stellen. Und da brauchen wir Richter, die dann auch verurteilen, ganz rechtsstaatlich wird das bei uns zugehen. […] Die Partei der Verfassungsbrecher sind die anderen, wir nicht. […] Die anderen sind die Parteien des Pessimismus, sie hassen Deutschland, sie hassen die Freiheit und sie hassen die Grundrechte",
+      "claim_in_filing": "Der Schriftsatz ordnet die Rede Stephan Brandner auf dem AfD-Bundesparteitag in Essen am 29.06.2024 zu und belegt den wiedergegebenen Wortlaut unter Belegkonvolut 27.11.2026, Beleg Nr. 242a mit einem YouTube-Verweis.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung des Schriftsatzes und unabhängige Zweitprüfung, 17.12.2026",
+      "notes": "Vollständiger im Schriftsatz gedruckter Zitatblock in (4) auf Bildseite 504, mit gedruckten Auslassungen; Belegzeile auf 505. Die Rede wird im Schriftsatz ausdrücklich auf 29.06.2024 datiert. 23.11.2026 ist nur das Abrufdatum der YouTube-Quelle, weder Veröffentlichungs- noch Rededatum. Allgemeine YouTube-Domain ohne Video-ID, daher keine behauptete Original-URL oder Herausgeberidentität; Originalvideo nicht unabhängig geprüft. Item (5) ist ein anderer Bundestagsbeitrag und nicht Teil dieses Belegs."
     }
   ]
 }

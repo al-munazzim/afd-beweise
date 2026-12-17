@@ -2,6 +2,7 @@
 """Build the public SQLite index from reviewed evidence and labeled OCR anchors."""
 
 import argparse
+import hashlib
 from datetime import date
 import json
 from pathlib import Path
@@ -57,6 +58,8 @@ CREATE TABLE page_discovery_scans(page INTEGER PRIMARY KEY REFERENCES pages(page
                                   image_sha256 TEXT NOT NULL,
                                   status TEXT NOT NULL CHECK(status='image_sighted_for_anchor_discovery'),
                                   reviewer TEXT NOT NULL, reviewed_on TEXT NOT NULL, note TEXT NOT NULL);
+CREATE TABLE page_discovery_evidence(evidence_id TEXT PRIMARY KEY REFERENCES evidence(id),
+                                     citation_page INTEGER NOT NULL REFERENCES page_discovery_scans(page));
 CREATE INDEX filing_citations_by_number ON filing_citations(beleg_number);
 CREATE INDEX sources_by_platform ON sources(platform,id);
 CREATE INDEX sources_by_publisher ON sources(publisher_actor_id,id);
@@ -91,13 +94,72 @@ def insert_consistent(conn, table, columns, values, key):
         raise ValueError(f'Conflicting {table} definition for {key}')
 
 
+def canonical_hash(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False,
+                                    separators=(',', ':')).encode('utf-8')).hexdigest()
+
+
+def validate_page_discovery(conn, audit, entries, candidates, pages):
+    """Validate public provenance against actual entries, not private-review assertions."""
+    if not isinstance(audit, dict) or set(audit) != {'schema_version', 'entries'} or audit['schema_version'] != 1 or not isinstance(audit['entries'], list):
+        raise ValueError('Invalid page discovery audit')
+    by_id = {entry['id']: entry for entry in entries}
+    if len(by_id) != len(entries):
+        raise ValueError('Duplicate evidence ID')
+    seen = set()
+    approved_id = 'filing-p505-b242a-brandner-video'
+    approved_hash = 'c0f326f8a0f6e5eadaa673fc47579f3a1518a2ad0ac1ce1b6b9523910e0310f0'
+    # Frozen by the private integrator; public hashes alone do not prove private review.
+    approved_files = {
+        'decision_file_sha256': '13b224d91f066410c40ac86b01b926c1c163c429a64a558bc108de3b0295e4b3',
+        'qc_file_sha256': 'd192c0a210f4d4bc0c93e017863c9da6c324adb0e2faba2ac221f01bea51ce8c',
+        'gate_file_sha256': '1d8632f0da499bd8d42617f883b8e8059bb7c7ed3bdcbc4a9a1fa6a0ba280025',
+    }
+    if (approved_id in by_id) != bool(audit['entries']):
+        raise ValueError('Image-discovered evidence requires its public provenance audit')
+    required = {'entry_id', 'beleg_number_exact', 'provenance', 'heading_page', 'quote_page',
+                'citation_page', 'next_item_pages', 'image_sha256_by_page', 'entry_canonical_sha256',
+                'quote_utf8_sha256', 'decision_file_sha256', 'qc_file_sha256', 'gate_file_sha256',
+                'qc', 'gate', 'original_source_verification'}
+    for row in audit['entries']:
+        if not isinstance(row, dict) or set(row) != required:
+            raise ValueError('Invalid page discovery audit fields')
+        eid = row['entry_id']
+        if eid in seen or eid != approved_id or eid not in by_id:
+            raise ValueError('Duplicate or absent page discovery evidence ID')
+        seen.add(eid)
+        entry = by_id[eid]
+        if (row['provenance'] != 'image_discovery' or row['beleg_number_exact'] != '242a'
+                or (row['heading_page'], row['quote_page'], row['citation_page'], row['next_item_pages']) != (503, 504, 505, [505, 506])
+                or entry['page_refs'] != [504, 505] or len(entry['filing_citations']) != 1
+                or entry['filing_citations'][0]['viewer_page'] != 505
+                or entry['filing_citations'][0]['beleg_number'] != '242a'):
+            raise ValueError('Page discovery Beleg/page mismatch')
+        if (row['entry_canonical_sha256'] != approved_hash or row['entry_canonical_sha256'] != canonical_hash(entry)
+                or row['quote_utf8_sha256'] != hashlib.sha256(entry['quote'].encode('utf-8')).hexdigest()):
+            raise ValueError('Page discovery entry/quote hash mismatch')
+        if row['image_sha256_by_page'] != {str(p): pages[p - 1]['sha256'] for p in (503, 504, 505, 506)}:
+            raise ValueError('Page discovery image hash mismatch')
+        if (row['qc'] != 'pass' or row['gate'] != 'approve' or row['original_source_verification'] != 'filing_only'
+                or len(entry['sources']) != 1 or entry['sources'][0]['verification'] != 'filing_only'
+                or any(row[k] != value for k, value in approved_files.items())
+                or len(set(approved_files.values())) != 3):
+            raise ValueError('Page discovery provenance invalid')
+        if any(c['viewer_page'] == 505 and c['beleg_number'] == '242a' for c in candidates['entries']):
+            raise ValueError('Page discovery OCR candidate collision')
+        if not conn.execute('SELECT 1 FROM page_discovery_scans WHERE page=505').fetchone():
+            raise ValueError('Page discovery citation page missing scan')
+        conn.execute('INSERT INTO page_discovery_evidence VALUES (?,?)', (eid, 505))
+
+
 def populate(conn, manifest, evidence, candidates=None, inventory=None, page_reviews=None,
-             page_scans=None, page_scan_audit=None):
+             page_scans=None, page_scan_audit=None, page_discovery_audit=None):
     candidates = candidates or {'schema_version': 1, 'entries': []}
     inventory = inventory or {'schema_version': 1, 'pages': [{'page': p['page'], 'image_sha256': p['sha256'], 'ocr_anchor_count': 0} for p in manifest['pages']]}
     page_reviews = page_reviews or {'schema_version': 1, 'completed_pages': []}
     page_scans = page_scans if page_scans is not None else {'schema_version': 1, 'scans': []}
     page_scan_audit = page_scan_audit if page_scan_audit is not None else {'schema_version': 1, 'entries': []}
+    page_discovery_audit = page_discovery_audit if page_discovery_audit is not None else {'schema_version': 1, 'entries': []}
     pages = manifest['pages']
     if len(pages) != 682 or [row['page'] for row in pages] != list(range(1, 683)):
         raise ValueError('Expected exactly 682 ordered pages')
@@ -245,6 +307,7 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
         for topic in entry['topics']:
             insert_consistent(conn, 'topics', 'id,label', (topic['id'], topic['label']), topic['id'])
             conn.execute('INSERT INTO evidence_topics VALUES (?,?)', (eid, topic['id']))
+    validate_page_discovery(conn, page_discovery_audit, evidence['entries'], candidates, pages)
     seen_candidate_ids = set()
     for row in candidates['entries']:
         candidate_id, number = row['id'], row['viewer_page']
@@ -309,6 +372,7 @@ def main():
     parser.add_argument('--page-reviews', required=True, type=Path)
     parser.add_argument('--page-scans', type=Path, default=Path('data/page_scans.json'))
     parser.add_argument('--page-scan-audit', type=Path, default=Path('data/page_scan_pilot_20261217_audit.json'))
+    parser.add_argument('--page-discovery-audit', type=Path, default=Path('data/page_discovery_242a_quote_audit.json'))
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
@@ -318,13 +382,14 @@ def main():
     page_reviews = json.loads(args.page_reviews.read_text(encoding='utf-8'))
     page_scans = json.loads(args.page_scans.read_text(encoding='utf-8'))
     page_scan_audit = json.loads(args.page_scan_audit.read_text(encoding='utf-8'))
+    page_discovery_audit = json.loads(args.page_discovery_audit.read_text(encoding='utf-8'))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temp = args.output.with_suffix('.part.sqlite')
     temp.unlink(missing_ok=True)
     try:
         conn = sqlite3.connect(temp)
         try:
-            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews, page_scans, page_scan_audit)
+            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews, page_scans, page_scan_audit, page_discovery_audit)
             active_candidates = conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status IN ('ocr_unverified','citation_checked','needs_adjudication')").fetchone()[0]
         finally:
             conn.close()

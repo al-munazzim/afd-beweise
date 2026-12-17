@@ -98,6 +98,7 @@
         <div class="stats-grid">
           <section aria-label="Fundstellen"><h3>Fundstellen (Zitate)</h3><dl>
             <div><dt>Veröffentlicht, am Bild geprüft</dt><dd id="stat-evidence-total">–</dd></div>
+            <div><dt>davon durch Seitenbildsuche erschlossen</dt><dd id="stat-evidence-image-discovery">–</dd></div>
           </dl><details class="stat-help"><summary>Was zählt das?</summary><p>Ein Datensatz enthält einen dem Beleg zugeordneten Zitatblock laut Schriftsatz. Mehrere Blöcke können zum selben Beleg gehören. Die Originalposts und -videos wurden nicht unabhängig geprüft. Ein Teil der OCR-Anker führte zu diesen Fundstellen – nicht zusätzlich addieren.</p></details></section>
           <section aria-label="OCR-Anker"><h3>OCR-Anker (Belegverweise)</h3><dl>
             <div><dt>In allen Seitentexten erkannt</dt><dd id="stat-anchors-total">–</dd></div>
@@ -151,7 +152,7 @@
       <p class="eyebrow">02 / Seitenindex</p>
       <h2 id="pages-title">Dokumentseiten</h2>
       <p id="coverage-status" class="summary" role="status">Lade Seitenabdeckung …</p>
-      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; eine einzelne geprüfte Fundstelle reicht dafür nicht. Seiten öffnen im internen Bildbrowser mit Vor-/Zurück-Navigation; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=f3de59900d7c" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
+      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; eine einzelne geprüfte Fundstelle reicht dafür nicht. Seiten öffnen im internen Bildbrowser mit Vor-/Zurück-Navigation; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=9fd9f018d58f" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -178,6 +179,6 @@
   </dialog>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=38b2ebf0ff0e" defer></script>
+  <script src="site.js?v=6acbf303e45f" defer></script>
 </body>
 </html>

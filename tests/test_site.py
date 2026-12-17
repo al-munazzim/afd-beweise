@@ -7,6 +7,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class SiteTests(unittest.TestCase):
+    def test_image_discovery_stat_is_a_subset_of_evidence(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        self.assertIn('id="stat-evidence-image-discovery"', html)
+        self.assertIn('davon durch Seitenbildsuche erschlossen', html)
+        self.assertIn("setStat('stat-evidence-image-discovery', query('SELECT COUNT(*) AS n FROM page_discovery_evidence')[0].n)", js)
+        self.assertIn(r'(\d+[a-z]?)', js)
+
     def test_result_section_precedes_document_pages(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         self.assertLess(html.index('<section aria-labelledby="entries-title">'),

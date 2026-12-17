@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "entry_id": "filing-p505-b242a-brandner-video",
+      "beleg_number_exact": "242a",
+      "provenance": "image_discovery",
+      "heading_page": 503,
+      "quote_page": 504,
+      "citation_page": 505,
+      "next_item_pages": [
+        505,
+        506
+      ],
+      "image_sha256_by_page": {
+        "503": "9e36adbba5128f30dd49b0b34d2345bf492766038e6875d10f35439519abb291",
+        "504": "ddf508260e10bedff3e1411929880569d8b1a3a96476717a11156fab24180c50",
+        "505": "e5680e57838c0fe11678d3bbce134490baf32c2277e9ee10fa5df065626a9607",
+        "506": "3bf835122ac194e050ccf20c0920376ae2c8c1aa0cfa0063eb21feb956193ccf"
+      },
+      "entry_canonical_sha256": "c0f326f8a0f6e5eadaa673fc47579f3a1518a2ad0ac1ce1b6b9523910e0310f0",
+      "quote_utf8_sha256": "2fdcdb8d55ca4e455f8e682a9cd67d5d9008ae17d44acc41fa7ff213558bc40a",
+      "decision_file_sha256": "13b224d91f066410c40ac86b01b926c1c163c429a64a558bc108de3b0295e4b3",
+      "qc_file_sha256": "d192c0a210f4d4bc0c93e017863c9da6c324adb0e2faba2ac221f01bea51ce8c",
+      "gate_file_sha256": "1d8632f0da499bd8d42617f883b8e8059bb7c7ed3bdcbc4a9a1fa6a0ba280025",
+      "qc": "pass",
+      "gate": "approve",
+      "original_source_verification": "filing_only"
+    }
+  ]
+}
