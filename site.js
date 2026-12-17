@@ -386,7 +386,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=fd50ec443dbc').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=f3de59900d7c').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
@@ -406,6 +406,8 @@
     setStat('stat-pages-total', totalPages);
     setStat('stat-evidence-total', checked);
     setStat('stat-pages-with-evidence', query('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages')[0].n);
+    // The exported count includes only page scans matched to the public QC attestation at build time.
+    setStat('stat-pages-discovery-sighted', query('SELECT COUNT(*) AS n FROM page_discovery_scans')[0].n);
     if (hasCandidates) {
       setStat('stat-anchors-indexed', indexed);
       setStat('stat-anchors-promoted', counts.image_reviewed || 0);

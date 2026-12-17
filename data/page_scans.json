@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "scans": [
+    {
+      "page": 7,
+      "image_sha256": "f8852bbfffc04983ac17a8f9457fc7c56f667dbc69fe8efbb758be5321fc85db",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 12,
+      "image_sha256": "aab4c2f9788a80480c39e78619cecf318b005da98f8002f1bed8a35ea96f7dfa",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 19,
+      "image_sha256": "3afd86e69e6d07b7b42a5a0eb16d69d90a978128e9413d347e56b774ebf42d96",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 21,
+      "image_sha256": "e787cae87142c2e39773b792f7b113082a2b5bb377e9d13926b9c53490300b21",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 41,
+      "image_sha256": "c115888e71928f50233168e4a99aff20c345829844caf8e72747b894e2e1c1ba",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 43,
+      "image_sha256": "42eb39d7003559c821891f189dbd11952d8706ac33ef7f72538c554f048d4b01",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 46,
+      "image_sha256": "f523d56477bed4d23e0caa37e197906464eb803be79a1fb49aee84ef65fd36c8",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 48,
+      "image_sha256": "9b4bc38f766f5b57382fcff0d69dae8be8424e894529faf405c8674e416571d4",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 50,
+      "image_sha256": "41c97a2f55690c263b00ae984837fe6b997e6e59a859e6d45e3e99c583744c3e",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 51,
+      "image_sha256": "b419e7265c4461b6b870c45c0df7ae353e4a75fb321c693d61525f8fa8e9f693",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-c36f0d80",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 103,
+      "image_sha256": "05955074db26ed6d0495a6a97630c698f3d52d792beae5372f2ad3a0979e6264",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 108,
+      "image_sha256": "6fb1b90c4e6179093fa5c0c9956d11b281c2c8610f4f03d7d5bdde91f2e465ae",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 109,
+      "image_sha256": "768212d4062422a73c75049616cc2bf4c39c5caf7a9803927bc3c2e160871b9b",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 110,
+      "image_sha256": "65ce0fcf11176a90062059bc1cd76a2ffb7903ac83e714a1f68c86363158b391",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 111,
+      "image_sha256": "d12addd5349370ca2a39d6451f269653665bc9ea93dbe5ae14103aa1beebd69c",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 112,
+      "image_sha256": "05d3476fc941154a2394a6cfef4b69018ea8cfcc2f2f746dc27b670f6897857d",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 113,
+      "image_sha256": "c5e92abef8ab24247407f8e4b7eb499f723f1c101359b369287e8aeec8dfd1b7",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 114,
+      "image_sha256": "b2d3440bea3a69bb37d78703fd9173980e93c2e078d0d5e040507c73e860500e",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-4eaf5322",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 126,
+      "image_sha256": "150fb2d26a84aebaa23c8f8f7d4e131084787c4497ea5f7d7a3dbdd38d7b85e3",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 127,
+      "image_sha256": "46578b8da145518d400607137192f61f6bd2f29a092234c522c2e8049b36115f",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-1-35523377",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 154,
+      "image_sha256": "fc6bb758f269d50230fef11cf67ebde62b830a24f7702685c47603b8e1e235c7",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 155,
+      "image_sha256": "332b51e8f0b3f7469ca90f615e2a2a08276fb0d335bac01a22cede12cedf600b",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 166,
+      "image_sha256": "3fe081ddb2aede2d03508dac2084955e1d3bcf471cd4a1e8a630ea6a48fab08b",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 275,
+      "image_sha256": "9e7300101205cc8289072131acf750c492eca596b61abf3294b1af92efb123d9",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 276,
+      "image_sha256": "8c97cde9969f372854d387d4d2da2e1dec9140c43752cde829ad6a3a74b9a6e9",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 277,
+      "image_sha256": "16d6758e00d0dcc4c69d0286fc9570d68af195eb6340a95072c94169889eb084",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 302,
+      "image_sha256": "2aaaa45f804b7f90c0c46f310b4d0c4b82567153266fb42e221a08c2052043c5",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 305,
+      "image_sha256": "b86dcd1072f45803c9cfa83832ef7c717c707a1f4759e265f2d7e4409ba48ddb",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 322,
+      "image_sha256": "0ce968e2a576af1c218ea834d1cd9dcce41cf680c4b54e34a3d4a5d5bc166c3c",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 325,
+      "image_sha256": "1d056c35d4b050043cb5e22c45e8fd4f5af76d5285c789dafd96ceca748b6a03",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-2-78672dd9",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 326,
+      "image_sha256": "8f5aebe6762bc053be2875e34013cedbcfb376c3c8fac247657c7bd9e09e0ebd",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 407,
+      "image_sha256": "3462422ad3651aee622fc6cea96c7e7fbda771cef7cdf5d6bac08e77adbae2e4",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 467,
+      "image_sha256": "534319e1c63989eb9b16aefaac5683a1d2befc3ffe6eab3b83f28800a0d5514d",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 470,
+      "image_sha256": "ed39537356209be554d48bda6b8b495d82de309f41fd8c99bd45edf2dc09f69b",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 482,
+      "image_sha256": "62da42fc3ab466ddb5117fe299e92eeec5636f437e429cfb0945bc51b71f417c",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 486,
+      "image_sha256": "3e1670a41ddb6be1ce711fa122c5444fe697df38b17ea00ed82af1b35f53698d",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 489,
+      "image_sha256": "00e7fdbc7cc2bba0b1ac3ba0e2a4b3bd4a61ee55b60d12c96287eead96b46e3d",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 491,
+      "image_sha256": "524204d0626934f37d4dea63edee26333edb8c6c53b1339893064ee4755041d8",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 505,
+      "image_sha256": "e5680e57838c0fe11678d3bbce134490baf32c2277e9ee10fa5df065626a9607",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 506,
+      "image_sha256": "3bf835122ac194e050ccf20c0920376ae2c8c1aa0cfa0063eb21feb956193ccf",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-3-5211e53f",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 515,
+      "image_sha256": "e0012e95e3b0a8a1de94b04e945102f9a71e1d3c1286557998522019572f1cdc",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 520,
+      "image_sha256": "1083f78d3ad593a32f82e12ebbbd898114f41c4e39aa7105937b667e372d6a9e",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-0-4eaf5322",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 536,
+      "image_sha256": "e62cbec7752282805cffb86df7b567151cd091117845cb29371ccd57e74d5b1d",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 537,
+      "image_sha256": "a66757cc562521aa849a32d84bdc7927e921e117a6ec8bade869161054a7d02e",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 551,
+      "image_sha256": "950adf55674aa64cebfd35da0c078364e8c92717bb8429a41132bf93ec9d1317",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 556,
+      "image_sha256": "3f28b120806cb7e11be9f8444e61fa23eaf9ee8289fc507ba305d026047ba844",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 630,
+      "image_sha256": "33f0daf4122891e77bc58c26cf834f722cdc9ded66c026de39d13e902c582995",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 654,
+      "image_sha256": "2c566f703dc32f6f1f9de429affde6cd3347c6a954a012550657739a9278fade",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 655,
+      "image_sha256": "9eba040dd94d2df9b8db6882b63029732d6ca441a731d9aac67435f2662cf6d5",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    },
+    {
+      "page": 676,
+      "image_sha256": "3002bdc3f8ca6c4da7c67be6bd810551ae43c418ddbd8201ce1a6e9066a598b7",
+      "status": "image_sighted_for_anchor_discovery",
+      "reviewer": "sa-4-48a76632",
+      "reviewed_on": "2026-12-17",
+      "note": "Seite zur Ankersuche am Bild gesichtet."
+    }
+  ]
+}

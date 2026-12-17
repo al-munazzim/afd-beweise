@@ -53,6 +53,10 @@ CREATE TABLE page_progress(page INTEGER PRIMARY KEY REFERENCES pages(page),
                            indexed_ocr_count INTEGER NOT NULL CHECK(indexed_ocr_count>=0),
                            image_checked_count INTEGER NOT NULL CHECK(image_checked_count>=0),
                            full_review_status TEXT NOT NULL CHECK(full_review_status IN ('not_reviewed','complete')));
+CREATE TABLE page_discovery_scans(page INTEGER PRIMARY KEY REFERENCES pages(page),
+                                  image_sha256 TEXT NOT NULL,
+                                  status TEXT NOT NULL CHECK(status='image_sighted_for_anchor_discovery'),
+                                  reviewer TEXT NOT NULL, reviewed_on TEXT NOT NULL, note TEXT NOT NULL);
 CREATE INDEX filing_citations_by_number ON filing_citations(beleg_number);
 CREATE INDEX sources_by_platform ON sources(platform,id);
 CREATE INDEX sources_by_publisher ON sources(publisher_actor_id,id);
@@ -87,16 +91,19 @@ def insert_consistent(conn, table, columns, values, key):
         raise ValueError(f'Conflicting {table} definition for {key}')
 
 
-def populate(conn, manifest, evidence, candidates=None, inventory=None, page_reviews=None):
+def populate(conn, manifest, evidence, candidates=None, inventory=None, page_reviews=None,
+             page_scans=None, page_scan_audit=None):
     candidates = candidates or {'schema_version': 1, 'entries': []}
     inventory = inventory or {'schema_version': 1, 'pages': [{'page': p['page'], 'image_sha256': p['sha256'], 'ocr_anchor_count': 0} for p in manifest['pages']]}
     page_reviews = page_reviews or {'schema_version': 1, 'completed_pages': []}
+    page_scans = page_scans if page_scans is not None else {'schema_version': 1, 'scans': []}
+    page_scan_audit = page_scan_audit if page_scan_audit is not None else {'schema_version': 1, 'entries': []}
     pages = manifest['pages']
     if len(pages) != 682 or [row['page'] for row in pages] != list(range(1, 683)):
         raise ValueError('Expected exactly 682 ordered pages')
     if evidence['schema_version'] != 2 or manifest['schema_version'] != 1:
         raise ValueError('Unsupported schema version')
-    if candidates['schema_version'] != 1 or inventory['schema_version'] != 1 or page_reviews['schema_version'] != 1:
+    if candidates['schema_version'] != 1 or inventory['schema_version'] != 1 or page_reviews['schema_version'] != 1 or page_scans['schema_version'] != 1:
         raise ValueError('Unsupported workflow schema version')
     if len(inventory['pages']) != 682 or [r['page'] for r in inventory['pages']] != list(range(1, 683)):
         raise ValueError('OCR inventory must cover 682 ordered pages')
@@ -114,6 +121,62 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
         if not match or int(match.group(1)) != row['page'] or not HASH.fullmatch(row['sha256']):
             raise ValueError(f'Invalid page metadata: {row["page"]}')
         conn.execute('INSERT INTO pages VALUES (?, ?, ?)', (row['page'], row['url'], row['sha256']))
+    if set(page_scans) != {'schema_version', 'scans'} or not isinstance(page_scans['scans'], list):
+        raise ValueError('Invalid page scans document')
+    if (not isinstance(page_scan_audit, dict) or set(page_scan_audit) != {'schema_version', 'entries'}
+            or page_scan_audit['schema_version'] != 1 or not isinstance(page_scan_audit['entries'], list)):
+        raise ValueError('Invalid page scan audit document')
+    audited = {}
+    required_audit = {'page', 'image_sha256', 'first_pass_record_sha256', 'first_reviewer_handle',
+                      'qc_record_sha256', 'qc_reviewer_handle', 'qc'}
+    for record in page_scan_audit['entries']:
+        if not isinstance(record, dict) or not required_audit <= set(record) or set(record) - required_audit - {'corrected_record_sha256'}:
+            raise ValueError('Invalid page scan audit fields')
+        number = record['page']
+        if type(number) is not int or number not in range(1, 683) or number in audited:
+            raise ValueError(f'Invalid or duplicate page scan audit: {number}')
+        if (not isinstance(record['image_sha256'], str) or
+                record['image_sha256'] != pages[number - 1]['sha256']):
+            raise ValueError(f'Page scan audit image mismatch: {number}')
+        for field in ('first_pass_record_sha256', 'qc_record_sha256', 'corrected_record_sha256'):
+            if field in record and (not isinstance(record[field], str) or not HASH.fullmatch(record[field])):
+                raise ValueError(f'Invalid page scan audit hash: {number} / {field}')
+        for field in ('first_reviewer_handle', 'qc_reviewer_handle'):
+            handle = record[field]
+            if (not isinstance(handle, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{2,63}', handle)
+                    or handle.casefold() in {'qc', 'reviewer', 'bild-qc', 'unabhängige bild-qc'}):
+                raise ValueError(f'Invalid page scan audit reviewer handle: {number} / {field}')
+        if record['first_reviewer_handle'].casefold() == record['qc_reviewer_handle'].casefold() or record['qc'] != 'pass':
+            raise ValueError(f'Page scan audit requires independent QC pass: {number}')
+        audited[number] = record
+    scan_numbers = {row['page'] for row in page_scans['scans'] if isinstance(row, dict) and 'page' in row}
+    if scan_numbers != set(audited) or len(page_scans['scans']) != len(audited):
+        raise ValueError('Page scans and independent audit must match exactly')
+    seen_scans = set()
+    for row in page_scans['scans']:
+        if not isinstance(row, dict) or set(row) != {'page', 'image_sha256', 'status', 'reviewer', 'reviewed_on', 'note'}:
+            raise ValueError('Invalid page scan fields')
+        number = row['page']
+        if type(number) is not int or number not in range(1, 683) or number in seen_scans:
+            raise ValueError(f'Invalid or duplicate page scan: {number}')
+        seen_scans.add(number)
+        if row['image_sha256'] != pages[number - 1]['sha256'] or row['image_sha256'] != audited[number]['image_sha256']:
+            raise ValueError(f'Page scan image hash mismatch: {number}')
+        if row['status'] != 'image_sighted_for_anchor_discovery':
+            raise ValueError(f'Invalid page scan status: {number}')
+        if not isinstance(row['reviewer'], str) or not row['reviewer'].strip():
+            raise ValueError(f'Page scan needs independent reviewer: {number}')
+        if row['reviewer'] != audited[number]['qc_reviewer_handle']:
+            raise ValueError(f'Page scan reviewer must match independent QC handle: {number}')
+        if not isinstance(row['reviewed_on'], str) or not row['reviewed_on']:
+            raise ValueError(f'Page scan needs a date: {number}')
+        day(row['reviewed_on'])
+        note = row['note']
+        # Fixed public process note: free text could leak an unquoted private passage.
+        if note != 'Seite zur Ankersuche am Bild gesichtet.':
+            raise ValueError(f'Invalid public page scan note: {number}')
+        conn.execute('INSERT INTO page_discovery_scans VALUES (?,?,?,?,?,?)',
+                     (number, row['image_sha256'], row['status'], row['reviewer'].strip(), row['reviewed_on'], note.strip()))
     for entry in evidence['entries']:
         eid = entry['id']
         if entry['verification_status'] != 'reviewed':
@@ -244,6 +307,8 @@ def main():
     parser.add_argument('--candidates', required=True, type=Path)
     parser.add_argument('--inventory', required=True, type=Path)
     parser.add_argument('--page-reviews', required=True, type=Path)
+    parser.add_argument('--page-scans', type=Path, default=Path('data/page_scans.json'))
+    parser.add_argument('--page-scan-audit', type=Path, default=Path('data/page_scan_pilot_20261217_audit.json'))
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
@@ -251,13 +316,15 @@ def main():
     candidates = json.loads(args.candidates.read_text(encoding='utf-8'))
     inventory = json.loads(args.inventory.read_text(encoding='utf-8'))
     page_reviews = json.loads(args.page_reviews.read_text(encoding='utf-8'))
+    page_scans = json.loads(args.page_scans.read_text(encoding='utf-8'))
+    page_scan_audit = json.loads(args.page_scan_audit.read_text(encoding='utf-8'))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temp = args.output.with_suffix('.part.sqlite')
     temp.unlink(missing_ok=True)
     try:
         conn = sqlite3.connect(temp)
         try:
-            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews)
+            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews, page_scans, page_scan_audit)
             active_candidates = conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status IN ('ocr_unverified','citation_checked','needs_adjudication')").fetchone()[0]
         finally:
             conn.close()

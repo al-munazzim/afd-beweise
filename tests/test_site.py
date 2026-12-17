@@ -55,6 +55,16 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn('Auszug (nicht vollständiger Belegwortlaut)', js)
         self.assertIn('Zitat laut Schriftsatz', js)
 
+    def test_page_discovery_statistic_is_nonadditive_and_not_a_release(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        js = (ROOT / 'site.js').read_text(encoding='utf-8')
+        self.assertIn('Zur Ankersuche am Bild gesichtet', html)
+        self.assertIn('id="stat-pages-discovery-sighted"', html)
+        self.assertIn("setStat('stat-pages-discovery-sighted', query('SELECT COUNT(*) AS n FROM page_discovery_scans')[0].n)", js)
+        self.assertIn('nicht addieren', html)
+        self.assertIn('keine vollständige Seitenprüfung', html)
+        self.assertIn('keine Zitatfreigabe', html)
+
     def test_umlaut_search_uses_explicit_sqlite_casefold(self):
         js = (ROOT / 'site.js').read_text(encoding='utf-8')
         self.assertIn("'Ü', 'ü'", js)

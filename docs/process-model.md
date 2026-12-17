@@ -15,6 +15,8 @@ flowchart LR
     A[NIUS-Viewer<br/>682 Seitenbilder] --> B[Lokaler Download<br/>WebP-Seitenbilder]
     B --> C[data/pages.json<br/>Viewer-Seite, URL, Bildhash]
     B --> D[Lokales OCR<br/>682 Seitentexte]
+    B --> P[Privater seitenbasierter Sichtungspilot<br/>auch ohne OCR-Anker]
+    P -. erst nach unabhängiger Bild-QC .-> Q[data/page_scans.json<br/>bestätigte Bildsichtungen]
     D --> E[local/candidates.jsonl<br/>alle erkannten OCR-Anker]
     C --> E
     E --> F[data/ocr_inventory.json<br/>Ankerzahl je Seite]
@@ -27,6 +29,7 @@ flowchart LR
     F --> J
     G --> J
     K[data/page_reviews.json<br/>explizit abgeschlossene Seiten] --> J
+    Q --> J
     J --> L[data/afd.sqlite<br/>öffentliches Suchartefakt]
     L --> M[GitHub Pages<br/>Suche und Download]
     N[Originalpost oder Originalvideo] -. optionale separate Primärprüfung .-> H
@@ -67,6 +70,8 @@ stateDiagram-v2
 
 **Unabhängiger Seitenstatus:** Ein einzelner OCR-Anker oder ein bildgeprüfter Auszug bedeutet *nicht*, dass die gesamte Seite abgearbeitet ist. `page_progress` zeigt pro Seite Anzahl erkannter OCR-Anker, noch als OCR-Hinweis indexierter Anker (auch `citation_checked`/`needs_adjudication`) und Bezüge bildgeprüfter Fundstellen zu Seiten. Nur ein expliziter Eintrag mit Reviewer und Datum in `data/page_reviews.json` markiert eine **vollständig** geprüfte Seite (`full_review_status=complete`); der Build verbietet dies bei noch unentschiedenen bzw. offenen Zuordnungen auf dieser Seite. Aktuell sind **null** Seiten so als vollständig freigegeben. Eine Seite mit `ocr_anchor_count=0` ist ebenfalls **nicht** automatisch abgeschlossen.
 
+**Paralleler, bildbasierter Weg:** Der bisherige OCR-Anker-Workflow zählt einzelne erkannte Verweise und deren individuelle Entscheidungen. Der seitenbasierte Pilot wählt dagegen Seitenbilder unabhängig von OCR-Treffern und sucht dort mögliche Verweise. Der erste, privat anhand der WebP-Dateien und Manifest-Hashes abgeglichene Pilot hat **50 von 682 Seiten** zur Ankersuche gesichtet: 48 direkte unabhängige QC-Pässe und zwei nach Korrektur erneut unabhängig geprüfte Seiten (114, 520). **0 Seiten vollständig abgeschlossen; keine Zitatpromotion.** Ein neu bemerkter nummerierter Beleg 242a und unnummerierte Leads bleiben private Vorschläge, keine Änderung des OCR-Inventars. Die öffentliche Tabelle `page_discovery_scans` übernimmt nur Seiten mit separat unabhängig bestätigter Bildsichtung aus `data/page_scans.json`; die Quelle enthält nur separat im öffentlichen Audit attestierte QC-Pässe. Ein Sichtungsstatus (`image_sighted_for_anchor_discovery`) ist weder eine einzeln geprüfte Ankerentscheidung noch ein geprüftes Zitat oder eine vollständig geschlossene Seite. Beide Kohorten können dieselbe Seite enthalten: **nicht addieren**. Entdeckte Verweise bleiben zunächst privat und verändern das rohe OCR-Inventar nicht; vor einer öffentlichen Indexierung sind Identität/Dubletten, individueller Bildabgleich und quellspezifische Provenienz zu klären. Nur `data/page_reviews.json` erlaubt Vollseitenabschluss.
+
 ## Warum nicht einfach Seite für Seite?
 
 **OCR wird bereits Seite für Seite erzeugt und mit Viewer-Seiten verknüpft.** Die 50er-Auswahl war dagegen ein *Pilot für einen schnellen, ausdrücklich unvollständigen Suchindex*: Das Skript überspringt gespeicherte IDs und bereits bildgeprüfte Verweise derselben Seite/Belegnummer. Es priorisiert bislang nicht indexierte Seiten und nimmt innerhalb **eines Batches höchstens einen Anker je Seite**, damit 50 verschiedene Fundorte sichtbar und das Verfahren erprobt werden. Daher sind diese 50 Seiten **angefangen, nicht fertig**. Ein zweiter Anker auf derselben Seite kann später folgen; eine Seite ohne OCR-Anker erfordert trotzdem Prüfung, wenn Vollständigkeit das Ziel ist.
@@ -87,6 +92,8 @@ stateDiagram-v2
 | `data/ocr_batch_005_pilot10_quote_audit.json` | Ja | Kleiner v2-Pilot mit zehn neu ausgewählten OCR-Ankern: sechs Quote-Fundstellen freigegeben, vier getrennte Mehrblock-/Sprecherfälle offen; Bildseiten, Beleggrenzen und Quote-Hashes dokumentiert. |
 | `data/ocr_batch_006_100_quote_audit.json` | Ja | 100 weitere OCR-Anker einzeln und unabhängig bildgeprüft: 74 volle Zitatblöcke, 19 offene Fälle und sieben reine Belegzeilen; pro Freigabe Wortlaut- und Bildhash sowie Seiten. |
 | `data/page_reviews.json` | Ja | Explizite Vollseitenfreigaben; momentan leere Liste. |
+| `data/page_scans.json` | Ja | Nur anhand des separaten QC-Audits attestierte Seiten-Sichtungen zur Ankersuche; keine Zitate. |
+| `data/page_scan_pilot_20261217_audit.json` | Ja | Zitatfreier Nachweis je Seite/Bildhash mit SHA-256 der privaten Erstpass-, QC- und ggf. Korrekturdatei sowie unterschiedlichen Reviewer-Handles und `qc: pass`; der Build prüft Zuordnung und Form, **nicht** das Originalbild oder die privaten Dateien. |
 | `data/afd.sqlite` | Ja | Aus diesen Eingaben gebauter vollständiger öffentlicher DB-Download. |
 | `data/process_runs.json` | Ja | Messung der automatischen Auswahl sowie der ersten zehn, zweimal 30, des früheren 100er-Blocks, des v2-Zehner-Pilots und des neuen 100er-Blocks; dessen Teil 9 erfasst nur einen zweiten Bilddurchgang als Einzelprüfzeit. Keine Messung einer vollständigen Seiten- oder Primärquellenprüfung. |
 | `scripts/`, `prompts/`, `docs/`, `index.html`, `site.js`, `vendor/sql.js/` | Ja | Verfahren, Auftrag, Dokumentation und Website; die verwendete WASM-Bibliothek ist mit Lizenz eingecheckt. |

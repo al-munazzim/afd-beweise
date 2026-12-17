@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "page": 7,
+      "image_sha256": "f8852bbfffc04983ac17a8f9457fc7c56f667dbc69fe8efbb758be5321fc85db",
+      "first_pass_record_sha256": "ea91c74be2ac3ef4d0d321782d44e39df4732599e00a873e1d887365cb4e1247",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "115d9086297c857af2556d17e958197abf9249b25144394cb77084fc5ca482e7",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 12,
+      "image_sha256": "aab4c2f9788a80480c39e78619cecf318b005da98f8002f1bed8a35ea96f7dfa",
+      "first_pass_record_sha256": "e96d81e704ca612fa569a2146fb5fbc25fa81e491cb8d381bf6024b9bd54676d",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "bc6ef1a9d6ef195a610dbe8ecc6c517de0369f1bb2e8a763ea4192ebc9b42c9c",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 19,
+      "image_sha256": "3afd86e69e6d07b7b42a5a0eb16d69d90a978128e9413d347e56b774ebf42d96",
+      "first_pass_record_sha256": "4fc261b0608a92e8a47b0bdebe574f37c282ae63d56fa3374bef9472bf3c899d",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "631a2ee636e6edf1c1c441328f8362a7156119ce46c537058afdbc414b4a1e96",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 21,
+      "image_sha256": "e787cae87142c2e39773b792f7b113082a2b5bb377e9d13926b9c53490300b21",
+      "first_pass_record_sha256": "4734206d9dfd566480d921a5c122320e63e7a51396e6aaa6fc52906718584da8",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "9f8ae557ec4737e60eae91086df1445eaa053580b57858a6a2d87e13201d133f",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 41,
+      "image_sha256": "c115888e71928f50233168e4a99aff20c345829844caf8e72747b894e2e1c1ba",
+      "first_pass_record_sha256": "6a1c13c57c4fddf62f356db5e02464a6407584ed78efd999a71cb69e17cbbec1",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "49d3f7a1fce2b00835125d6bb61337c280e24bc756afaf581ffc31cf69cd7347",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 43,
+      "image_sha256": "42eb39d7003559c821891f189dbd11952d8706ac33ef7f72538c554f048d4b01",
+      "first_pass_record_sha256": "7bc57b67dd308258c470b12bd9a4dee3fb5982714fccea5d9278f934695615d4",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "7f4ffed339e9dce2b71ddccacd5e0194a20ce344e995723c6d7616f11c5849f8",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 46,
+      "image_sha256": "f523d56477bed4d23e0caa37e197906464eb803be79a1fb49aee84ef65fd36c8",
+      "first_pass_record_sha256": "4059f9033ffc4e27b036b9a89ebca96cb0acf23629be360e9fa30f05f5e895bc",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "4bd86af76a7d7f7e4ba7348b984bec8b0c51825251c1505d20e4fd4d404a7073",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 48,
+      "image_sha256": "9b4bc38f766f5b57382fcff0d69dae8be8424e894529faf405c8674e416571d4",
+      "first_pass_record_sha256": "ae6a5120fe1cec547102cf3b1aafe1c874e432000064b1e616ea1dbe86925ded",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "76bc1a609b360b8c39c401828bfe0e7fd4355131935607093c81c73d418b12d9",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 50,
+      "image_sha256": "41c97a2f55690c263b00ae984837fe6b997e6e59a859e6d45e3e99c583744c3e",
+      "first_pass_record_sha256": "e640613ff16e71abdb01e4203c37822fe3086b26758f4f25f2d71fbac4ae4f51",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "d52ce952cc03f1bc89bf1f3c15b927b28e47a4df4e9bee37bac0f0a3b2fad28d",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 51,
+      "image_sha256": "b419e7265c4461b6b870c45c0df7ae353e4a75fb321c693d61525f8fa8e9f693",
+      "first_pass_record_sha256": "f93e9edd7d099ab0b1f0212e62781e6315a19f9a6737ab6003845e658fd647d2",
+      "first_reviewer_handle": "sa-0-048fbf31",
+      "qc_record_sha256": "59c131991c689324474d1770cf8a354eeb49608a8beb1c22ca01eb2bac6734ae",
+      "qc_reviewer_handle": "sa-0-c36f0d80",
+      "qc": "pass"
+    },
+    {
+      "page": 103,
+      "image_sha256": "05955074db26ed6d0495a6a97630c698f3d52d792beae5372f2ad3a0979e6264",
+      "first_pass_record_sha256": "210b520e14f3dbe287170d590af27a2f143313ededa0c3fac4e339fc89cff845",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "7688a2eaef6b60c37652ed0cefa47efa1aa2c61bd7d2fd164cfe0e01baf25aae",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 108,
+      "image_sha256": "6fb1b90c4e6179093fa5c0c9956d11b281c2c8610f4f03d7d5bdde91f2e465ae",
+      "first_pass_record_sha256": "988fc4a71687c2875d5cb3fdaac464d3fb64e0747db0f02223d6e626cfb01f74",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "15ccd30cc6105afb6ece3b4762bb5275af6b72c7703a9da75c6a8fd62b6c9365",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 109,
+      "image_sha256": "768212d4062422a73c75049616cc2bf4c39c5caf7a9803927bc3c2e160871b9b",
+      "first_pass_record_sha256": "7ed60a3323bfb5ebdc114f71aa94b4d43ebc3441dfb91ee1279fd57abe211a4f",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "a4213011f411b4951b0c641fdd91f47a7ea4b1c8b088610ee35caf1dfc2750ad",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 110,
+      "image_sha256": "65ce0fcf11176a90062059bc1cd76a2ffb7903ac83e714a1f68c86363158b391",
+      "first_pass_record_sha256": "88185bea84e80416a7625a4158f2e9e432b6da29fb759f59b1d25e533f92ec47",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "0ebda9c58901046e01ad8b983b58dcc55f782860560b1eb4bb944dccaed77f24",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 111,
+      "image_sha256": "d12addd5349370ca2a39d6451f269653665bc9ea93dbe5ae14103aa1beebd69c",
+      "first_pass_record_sha256": "ddf96823a7f4a86cddb06f3bf1b27661c6fb9abc543895a8385a28361f2d2f3f",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "f36f475631fdccccbc990a6162d1c44cf107e53962c462bfdc6bad6d2fd68a9e",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 112,
+      "image_sha256": "05d3476fc941154a2394a6cfef4b69018ea8cfcc2f2f746dc27b670f6897857d",
+      "first_pass_record_sha256": "da3b7b23953ccdd4bf34bb3e64d1a32c1a0aeb6821e3f3fea31ac8251899fa36",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "9a815f27d23074755ad50783c2e90970be1c3eda2a509121f983b100e1e2c893",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 113,
+      "image_sha256": "c5e92abef8ab24247407f8e4b7eb499f723f1c101359b369287e8aeec8dfd1b7",
+      "first_pass_record_sha256": "910dde237a31a34ccb89e970bbb9b0a05912f762c819874c1ab92072836c0f4e",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "5ea2cf7614b9bde2a59fae9df50c16192dc3efa623d6fbe6cf274156c9572bd4",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 114,
+      "image_sha256": "b2d3440bea3a69bb37d78703fd9173980e93c2e078d0d5e040507c73e860500e",
+      "first_pass_record_sha256": "07c41f3f97cf0bbf05ab59bb456d3fcac5ef8f0a0e8dd2fc568154603a041ea6",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "75bbc854527b28966acf5026c3a90321c8ab130f4fcf7dd323f5b217dde96ed7",
+      "qc_reviewer_handle": "sa-0-4eaf5322",
+      "corrected_record_sha256": "0eda6882e86da0a05f70b3edbb15af30220d09eed6b3c5c4c7c28a61065c7748",
+      "qc": "pass"
+    },
+    {
+      "page": 126,
+      "image_sha256": "150fb2d26a84aebaa23c8f8f7d4e131084787c4497ea5f7d7a3dbdd38d7b85e3",
+      "first_pass_record_sha256": "0dabfd4e020c6b53a7495200039c8d3d7088749472ea24c78759cc66ba489ca0",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "834d74af935b234dd79598eca40ad05c42e29a22fe3fcd63199cc3c8e6cca799",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 127,
+      "image_sha256": "46578b8da145518d400607137192f61f6bd2f29a092234c522c2e8049b36115f",
+      "first_pass_record_sha256": "d6e701f64c850c13a7e35c47cc613c276b34a547b5cb5c132cad0e86277a98db",
+      "first_reviewer_handle": "sa-1-f43de176",
+      "qc_record_sha256": "4232ee2efc57a6a1ccd98b5a25a5bd2ab73a36583cbc88c83df8418bcdc8dfc7",
+      "qc_reviewer_handle": "sa-1-35523377",
+      "qc": "pass"
+    },
+    {
+      "page": 154,
+      "image_sha256": "fc6bb758f269d50230fef11cf67ebde62b830a24f7702685c47603b8e1e235c7",
+      "first_pass_record_sha256": "b7872e9232f25da442a1c5bc75d78b601bf780a4f25465b94775c905c8de2525",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "b826c0ff90831857763254e33485fac170a31e3695ae083f0d8a2f1487c8a017",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 155,
+      "image_sha256": "332b51e8f0b3f7469ca90f615e2a2a08276fb0d335bac01a22cede12cedf600b",
+      "first_pass_record_sha256": "d396823d52ac1381a18e4669f6309289545023d387920cde0e8d76b2338d9994",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "709bedd40b6362544e3f2ec9cdeebcc3b7217442409bcdaa3b6c23b3653d20fb",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 166,
+      "image_sha256": "3fe081ddb2aede2d03508dac2084955e1d3bcf471cd4a1e8a630ea6a48fab08b",
+      "first_pass_record_sha256": "948dca8dfa02f42b527f21f821bad38a25d35a17f44c63891dc595a03faf0488",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "779eaaaab14bf915029eee5417c7e08715b72237d18d95aaeb118a1bd14187d1",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 275,
+      "image_sha256": "9e7300101205cc8289072131acf750c492eca596b61abf3294b1af92efb123d9",
+      "first_pass_record_sha256": "a10d79cb37f1f3ee7bed9bb2a6c4e9c34b1afddbbe89d6d9e086285016699db7",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "1ee507c0e988f4baeac5042494d781bd1d7af8bbccfd699d5d9262b9654c5858",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 276,
+      "image_sha256": "8c97cde9969f372854d387d4d2da2e1dec9140c43752cde829ad6a3a74b9a6e9",
+      "first_pass_record_sha256": "fcf2f9309bd821a7a98742faf8f873737999b98274b88fce5cff93abbfb761c3",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "7677abad759e75ed1ad6f3af60744353fadf43eceed6e88ff9cc00aa8e8941b6",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 277,
+      "image_sha256": "16d6758e00d0dcc4c69d0286fc9570d68af195eb6340a95072c94169889eb084",
+      "first_pass_record_sha256": "8938e951933e32b3304234222a5ecb70d03387d219bc6f3e7dc4b95717315152",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "a82188572849cb5770070431320f91ef430f2bf04738b99fd181aa228a76a71a",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 302,
+      "image_sha256": "2aaaa45f804b7f90c0c46f310b4d0c4b82567153266fb42e221a08c2052043c5",
+      "first_pass_record_sha256": "09d2b79c7e8d672717e3069eac343bf8276da4dd430d9ff983d4f58bc9581bf8",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "fe7568fb455a94155c1640846405e2a987eb76813f15dd59f28199fa437f33de",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 305,
+      "image_sha256": "b86dcd1072f45803c9cfa83832ef7c717c707a1f4759e265f2d7e4409ba48ddb",
+      "first_pass_record_sha256": "b9eeb4e311b2a3b9d5e2948c36ae94182ef535771fbcd693041be1c922815fdb",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "3e8244a4233912611bd1700698d852e8c0802dc210d3183f8584582800166de6",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 322,
+      "image_sha256": "0ce968e2a576af1c218ea834d1cd9dcce41cf680c4b54e34a3d4a5d5bc166c3c",
+      "first_pass_record_sha256": "3e3b2ab38ccfa6153bd05a425893c6bc7585d23dc940e5bc0da5aaf61f4504e9",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "ad0298d16e6c27af61f91edc93dfbf8782355df6065f683e0b50198d368f0006",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 325,
+      "image_sha256": "1d056c35d4b050043cb5e22c45e8fd4f5af76d5285c789dafd96ceca748b6a03",
+      "first_pass_record_sha256": "500ddf4a1c441b04622976cf99d0ecdc594482bd4754b94d1ac1f4f94fca76db",
+      "first_reviewer_handle": "sa-2-97830ab3",
+      "qc_record_sha256": "4e92d1f2bfbd3b6d69ebe1990aaa98e311b21f95f9df64c252a9727f34921668",
+      "qc_reviewer_handle": "sa-2-78672dd9",
+      "qc": "pass"
+    },
+    {
+      "page": 326,
+      "image_sha256": "8f5aebe6762bc053be2875e34013cedbcfb376c3c8fac247657c7bd9e09e0ebd",
+      "first_pass_record_sha256": "a21dd0f47981f7478264c30e27feec7fa094b87690c7294a185937d15f0c0079",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "ce320be6df100da7f104eae26bb0c2f711d200485a4cf26f9e235ed0a8e6aa9b",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 407,
+      "image_sha256": "3462422ad3651aee622fc6cea96c7e7fbda771cef7cdf5d6bac08e77adbae2e4",
+      "first_pass_record_sha256": "a55b63dbc1a0d6cd2db87c14e3d9531d705071c4758b6007bee085f4fa4f325e",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "b55ab1e96b3832b30bf3151383c1d36fc45beb4042e41311eb2b2814cc074cf6",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 467,
+      "image_sha256": "534319e1c63989eb9b16aefaac5683a1d2befc3ffe6eab3b83f28800a0d5514d",
+      "first_pass_record_sha256": "d9e298b004d4c568fde3ac0eaf01d1da24d570b1ef6f29c409365cb0e69578dc",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "3766540fd63cc811a8dc0ca4ddd046b8fd0303d8ff7c2687019e8d755768871c",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 470,
+      "image_sha256": "ed39537356209be554d48bda6b8b495d82de309f41fd8c99bd45edf2dc09f69b",
+      "first_pass_record_sha256": "6e06ef0122d11ecf496ad309c09382994448e45cddd47028979536831c257085",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "82709838a72bedee740ed70aff63a0495aafe0f0d7883b2bc2392b80cecb8007",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 482,
+      "image_sha256": "62da42fc3ab466ddb5117fe299e92eeec5636f437e429cfb0945bc51b71f417c",
+      "first_pass_record_sha256": "4c3bafef9b9b77f454fd6a655de815359b565b120151e2d4430c1e3ef06900cd",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "ff133aa5a2f7a77d0cdbd12789df086c398961db616695656a03331ad8769b30",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 486,
+      "image_sha256": "3e1670a41ddb6be1ce711fa122c5444fe697df38b17ea00ed82af1b35f53698d",
+      "first_pass_record_sha256": "8fddc395a2058a2d4caccf94286a5c914eb2173d30a8195296f0050853768346",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "28b5e8b9c1e0763c93d4b3c03b5046990d9ae950089e02d26b08b53627aa1aad",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 489,
+      "image_sha256": "00e7fdbc7cc2bba0b1ac3ba0e2a4b3bd4a61ee55b60d12c96287eead96b46e3d",
+      "first_pass_record_sha256": "1277b56a85270b0cdb265089ba01bb14cd6aad2aa426b8aa27e142774057e302",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "cb801958757f6d5e951e6b4d62d9f0be44f94a65eab3b74b17abba072da4d3ab",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 491,
+      "image_sha256": "524204d0626934f37d4dea63edee26333edb8c6c53b1339893064ee4755041d8",
+      "first_pass_record_sha256": "7fd9c6f07a3c93effc46d94bec830c3e5b81873c214a172153a277abef65a243",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "65dab24db77a2e6fd82d9cf17f067e77993c2e598d860797fb3a15bc7af53cfe",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 505,
+      "image_sha256": "e5680e57838c0fe11678d3bbce134490baf32c2277e9ee10fa5df065626a9607",
+      "first_pass_record_sha256": "7efbdfabb01453569ec4a6bf95b245323d0bf088311f21c6be958c70ce36d5bf",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "98ab1f994876d5a5b088270d739fff1ea20c56fa6bfea0f89b73a8ccd5a2e919",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 506,
+      "image_sha256": "3bf835122ac194e050ccf20c0920376ae2c8c1aa0cfa0063eb21feb956193ccf",
+      "first_pass_record_sha256": "61d6edfa4677bcbb749a3dedf98b36632b7b59ec7f8d1eca53c78b59ffa59432",
+      "first_reviewer_handle": "sa-3-dd6b4172",
+      "qc_record_sha256": "6c728d0f6549b724383adc5ec0d38c8a7772f7551425edd879a4d0ca04283b68",
+      "qc_reviewer_handle": "sa-3-5211e53f",
+      "qc": "pass"
+    },
+    {
+      "page": 515,
+      "image_sha256": "e0012e95e3b0a8a1de94b04e945102f9a71e1d3c1286557998522019572f1cdc",
+      "first_pass_record_sha256": "a19604edc2ba56251964f45d0e12791fc642068c537f3d2f7c8be1710fd7ba98",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "d3d700f7d430f8cd5df57846870bd9b072529804c3d6c31f783c609c9d11ac5a",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 520,
+      "image_sha256": "1083f78d3ad593a32f82e12ebbbd898114f41c4e39aa7105937b667e372d6a9e",
+      "first_pass_record_sha256": "c3440cb6e891da760f2a0bb59a84680814b96d2c13a509ccd00a9429aeaf65ed",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "d2c67f019078662fa179eed8e2e386ee445b933976acf507d79e9c7094513a13",
+      "qc_reviewer_handle": "sa-0-4eaf5322",
+      "corrected_record_sha256": "b297826f926c6962576939afab3893edcdb9dd53adeb1f9935dd5a19000665c0",
+      "qc": "pass"
+    },
+    {
+      "page": 536,
+      "image_sha256": "e62cbec7752282805cffb86df7b567151cd091117845cb29371ccd57e74d5b1d",
+      "first_pass_record_sha256": "9cfc37825dcf76d247e60df9b0a6932ea6ebccabb4b7b87bcf2fa2c12005d0b9",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "4e72a844dfb09c5964f03191514e434e28b84d05c836c84307fa5b773b0f14a4",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 537,
+      "image_sha256": "a66757cc562521aa849a32d84bdc7927e921e117a6ec8bade869161054a7d02e",
+      "first_pass_record_sha256": "2c56be05baa77d292114c91e03d63b1b65225793b22e8986d3b4b2938c7c4893",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "808114b6d54e9ba6843cd846f244b85218e767e1bc0b336ce2fe576ac385e8a8",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 551,
+      "image_sha256": "950adf55674aa64cebfd35da0c078364e8c92717bb8429a41132bf93ec9d1317",
+      "first_pass_record_sha256": "38f07f8c08491ad3e6ac62ff8c4808a3305ac2cf74cb855a9eea8d8a5c0fed2e",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "cdba2d58f95e67603bffb748a405b4fa6786e3f8f627d3cda7e827c024dd4511",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 556,
+      "image_sha256": "3f28b120806cb7e11be9f8444e61fa23eaf9ee8289fc507ba305d026047ba844",
+      "first_pass_record_sha256": "39a5669514c65b9e617a7e089b83b42decf865d5b43427c95991d58a12d912a8",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "ebd4e5cfe96039ec7d2e57d1b7b4583d3fa9649f5e11ddf5bf81aca3839dcc10",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 630,
+      "image_sha256": "33f0daf4122891e77bc58c26cf834f722cdc9ded66c026de39d13e902c582995",
+      "first_pass_record_sha256": "826e016d9dcf609586dd45a108b7ed9916f9be04c59b1a3221cf248917f8c1ee",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "681280cff82cc5a21cd7e0123cff606924ea4f2247acbf694ecba17e08ee2900",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 654,
+      "image_sha256": "2c566f703dc32f6f1f9de429affde6cd3347c6a954a012550657739a9278fade",
+      "first_pass_record_sha256": "e94275b1d445daa81da0a0b25726d3a03c6a0b090d93da80687ae2485a663e25",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "ca0e5507d790a6ccf3c121c7fb0d1124bb648283e66ab735b1ae3b458650a6f2",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 655,
+      "image_sha256": "9eba040dd94d2df9b8db6882b63029732d6ca441a731d9aac67435f2662cf6d5",
+      "first_pass_record_sha256": "e13881d73e38e6aaa5ae1b835a1fbd5fbe6d6009410ab625e238f1a67ca410b0",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "7458fa671468f176e1f7c139390a93495b9a9f737f7e2f5cd43035bea968c124",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    },
+    {
+      "page": 676,
+      "image_sha256": "3002bdc3f8ca6c4da7c67be6bd810551ae43c418ddbd8201ce1a6e9066a598b7",
+      "first_pass_record_sha256": "e46bf89f88425add9bb76b5073ca0fb2c2e55ba1a917ebef703c3cd2fa0e4208",
+      "first_reviewer_handle": "sa-4-8f3aa327",
+      "qc_record_sha256": "d8dec81ea842b522c5d5a3a470eddfb4ab4b45bfe1842bafa7f9ac2897f9a7ee",
+      "qc_reviewer_handle": "sa-4-48a76632",
+      "qc": "pass"
+    }
+  ]
+}

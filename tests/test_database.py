@@ -76,6 +76,109 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0] - statuses['image_reviewed'], 33)
 
+    def test_public_page_sightings_are_exact_frozen_pilot_partition(self):
+        expected = [7, 12, 19, 21, 41, 43, 46, 48, 50, 51,
+                    103, 108, 109, 110, 111, 112, 113, 114, 126, 127,
+                    154, 155, 166, 275, 276, 277, 302, 305, 322, 325,
+                    326, 407, 467, 470, 482, 486, 489, 491, 505, 506,
+                    515, 520, 536, 537, 551, 556, 630, 654, 655, 676]
+        scans = json.loads((ROOT / 'data/page_scans.json').read_text(encoding='utf-8'))['scans']
+        audit = json.loads((ROOT / 'data/page_scan_pilot_20261217_audit.json').read_text(encoding='utf-8'))['entries']
+        self.assertEqual([r['page'] for r in scans], expected)
+        self.assertEqual([r['page'] for r in audit], expected)
+        self.assertEqual([r['page'] for r in audit if 'corrected_record_sha256' in r], [114, 520])
+        self.assertTrue(all(r['qc'] == 'pass' for r in audit))
+        with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
+            self.assertEqual([r[0] for r in db.execute('SELECT page FROM page_discovery_scans ORDER BY page')], expected)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
+
+    def test_public_page_sightings_match_exact_qc_audit_without_pinning_zero(self):
+        scans = json.loads((ROOT / 'data/page_scans.json').read_text(encoding='utf-8'))
+        audit = json.loads((ROOT / 'data/page_scan_pilot_20261217_audit.json').read_text(encoding='utf-8'))
+        self.assertEqual({(r['page'], r['image_sha256']) for r in scans['scans']},
+                         {(r['page'], r['image_sha256']) for r in audit['entries']})
+        with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
+            self.assertEqual(set(db.execute('SELECT page,image_sha256 FROM page_discovery_scans')),
+                             {(r['page'], r['image_sha256']) for r in audit['entries']})
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
+
+    def test_sighted_page_is_separate_from_ocr_inventory_and_full_completion(self):
+        scans = {'schema_version': 1, 'scans': [self.scan_row()]}
+        audit = {'schema_version': 1, 'entries': [self.audit_row()]}
+        with sqlite3.connect(':memory:') as db:
+            populate(db, MANIFEST, {'schema_version': 2, 'entries': []},
+                     page_scans=scans, page_scan_audit=audit)
+            self.assertEqual(db.execute('SELECT page,status,reviewer,reviewed_on FROM page_discovery_scans').fetchone(),
+                             (1, 'image_sighted_for_anchor_discovery', 'qc-reviewer-2', '2026-12-17'))
+            self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count),SUM(indexed_ocr_count) FROM page_progress').fetchone(), (0, 0))
+            self.assertEqual(db.execute("SELECT full_review_status FROM page_progress WHERE page=1").fetchone()[0], 'not_reviewed')
+
+    @staticmethod
+    def scan_row():
+        return {'page': 1, 'image_sha256': MANIFEST['pages'][0]['sha256'],
+                'status': 'image_sighted_for_anchor_discovery', 'reviewer': 'qc-reviewer-2',
+                'reviewed_on': '2026-12-17', 'note': 'Seite zur Ankersuche am Bild gesichtet.'}
+
+    @staticmethod
+    def audit_row():
+        return {'page': 1, 'image_sha256': MANIFEST['pages'][0]['sha256'],
+                'first_pass_record_sha256': 'a' * 64, 'first_reviewer_handle': 'first-reviewer-1',
+                'qc_record_sha256': 'b' * 64, 'qc_reviewer_handle': 'qc-reviewer-2', 'qc': 'pass'}
+
+    def test_page_scan_requires_independent_audit_not_bare_reviewer(self):
+        with sqlite3.connect(':memory:') as db, self.assertRaisesRegex(ValueError, 'audit'):
+            populate(db, MANIFEST, {'schema_version': 2, 'entries': []},
+                     page_scans={'schema_version': 1, 'scans': [{**self.scan_row(), 'reviewer': 'QC'}]})
+
+    def test_page_scan_audit_rejects_mismatches_and_fabricated_qc(self):
+        scan, audit = self.scan_row(), self.audit_row()
+        cases = [([scan], [], 'missing audit'), ([], [audit], 'orphan audit'),
+                 ([scan], [{**audit, 'image_sha256': '0'*64}], 'image mismatch'),
+                 ([scan], [audit, audit], 'duplicate audit'),
+                 ([scan], [{**audit, 'qc': 'hold'}], 'non-pass QC'),
+                 ([scan], [{**audit, 'qc_reviewer_handle': 'QC'}], 'generic QC'),
+                 ([scan], [{**audit, 'first_reviewer_handle': audit['qc_reviewer_handle']}], 'same reviewer'),
+                 ([scan], [{**audit, 'qc_record_sha256': 'x'*64}], 'invalid hash'),
+                 ([{**scan, 'reviewer': 'QC'}], [audit], 'reviewer mismatch'),
+                 ([scan], [{**audit, 'private_lead': 'not public'}], 'unexpected field')]
+        for rows, entries, reason in cases:
+            with self.subTest(reason=reason), sqlite3.connect(':memory:') as db:
+                with self.assertRaises((ValueError, KeyError, TypeError)):
+                    populate(db, MANIFEST, {'schema_version': 2, 'entries': []},
+                             page_scans={'schema_version': 1, 'scans': rows},
+                             page_scan_audit={'schema_version': 1, 'entries': entries})
+
+    def test_page_scan_corrected_record_hash_is_optional_but_validated(self):
+        audit = self.audit_row()
+        for correction in ('c'*64, None):
+            with sqlite3.connect(':memory:') as db:
+                entry = {**audit, 'corrected_record_sha256': correction} if correction else audit
+                populate(db, MANIFEST, {'schema_version': 2, 'entries': []},
+                         page_scans={'schema_version': 1, 'scans': [self.scan_row()]},
+                         page_scan_audit={'schema_version': 1, 'entries': [entry]})
+        with sqlite3.connect(':memory:') as db, self.assertRaises(ValueError):
+            populate(db, MANIFEST, {'schema_version': 2, 'entries': []},
+                     page_scans={'schema_version': 1, 'scans': [self.scan_row()]},
+                     page_scan_audit={'schema_version': 1, 'entries': [{**audit, 'corrected_record_sha256': 'bad'}]})
+
+    def test_page_sighting_rejects_unverified_or_sensitive_public_records(self):
+        valid = self.scan_row()
+        variants = [([valid, valid], 'duplicate'),
+                    ([{**valid, 'page': 683}], 'page'),
+                    ([{**valid, 'image_sha256': '0'*64}], 'hash'),
+                    ([{**valid, 'reviewer': '  '}], 'reviewer'),
+                    ([{**valid, 'reviewed_on': '2026-02-30'}], 'date'),
+                    ([{**valid, 'status': 'complete'}], 'status'),
+                    ([{**valid, 'note': 'Seite gesichtet; private Passage ohne Anführungszeichen'}], 'note_without_quotes'),
+                    ([{**valid, 'note': 'Zitat: „nicht freigegebener Wortlaut“'}], 'note'),
+                    ([{**valid, 'note': 'Beleg Nr. 74: private Textpassage'}], 'note')]
+        for rows, reason in variants:
+            with self.subTest(reason=reason), sqlite3.connect(':memory:') as db:
+                with self.assertRaises((ValueError, KeyError, TypeError)):
+                    populate(db, MANIFEST, {'schema_version': 2, 'entries': []},
+                             page_scans={'schema_version': 1, 'scans': rows},
+                             page_scan_audit={'schema_version': 1, 'entries': [self.audit_row()]})
+
     def test_second_review_batch_has_30_durable_nonduplicated_decisions(self):
         runs = json.loads((ROOT / 'data/process_runs.json').read_text(encoding='utf-8'))['runs']
         run = next(x for x in runs if x['batch_id'] == 'ocr-batch-002')
