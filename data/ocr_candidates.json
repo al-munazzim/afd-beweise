@@ -644,7 +644,7 @@
       "beleg_number": "82",
       "image_sha256": "d6cea212094616e1369bb4f4f187343031685d9c086fb3ad16715d478bc585d0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 82: Kotré, Lena: Video, veröffent- licht in: www.youtube.com am 10.08.2025, Kanal: „Lena Kotré“, abgerufen …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-002"
     },
     {
@@ -2203,10 +2203,8 @@
       "beleg_number": "117",
       "image_sha256": "5d4229d46f810b05a2bf0db3fbca0deda14628d6b5179cc0244e433778bea2b8",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 117: Schnurrbusch, Volker: Tweet vom 24.01.2026, abgerufen am 09.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-376-ref-204-01",
@@ -2436,10 +2434,8 @@
       "beleg_number": "224",
       "image_sha256": "1fded850e996b5eeee5dd8accda6b424da2d793f36cdcca4161e8ae7ad5e86ec",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 224 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-405-ref-225-01",
@@ -3461,10 +3457,8 @@
       "beleg_number": "573",
       "image_sha256": "10620793fab31c1e7f0e2c0117d91c39a215a19d8ab0401164afe7d5a134d8be",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 573: König, Jörn: Facebook-Eintrag vom 11.12.2024, abgerufen am 07.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-589-ref-558-03",
@@ -4984,10 +4978,8 @@
       "beleg_number": "152",
       "image_sha256": "1ae88ca462fc4ba43481cc3b53f493229d6ba123e198effd00606ae0fdda7d69",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 152: Jean-Pascal Hohm: „Gründung der AfD-Jugendorganisation live aus Gießen!“; veröffentlicht in www.y- outube.com am 29.11.2025, Kanal: „AfD TV“, abgerufen am 10.01.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-248-ref-158-02",
@@ -5187,10 +5179,8 @@
       "beleg_number": "85",
       "image_sha256": "b373ffab0fb4346efbc0fed65d1d42ae999520c4ff2fc576b1ba9509690a275d",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 85: Berndt, Hans-Christoph: Rede bei einer Kundgebung in Vetschau am 07.07.2025; veröffentlicht in: www.y- outube.com, Kanal: „Berlinchen Tinchen“ am 07.07.2025, abgerufen am 09.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-313-ref-79-02",
@@ -5609,10 +5599,8 @@
       "beleg_number": "231",
       "image_sha256": "ac9e884d116a9851ffb4c068f4a8e8bd8b2b867466d066988539953f6082609b",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 231: AfD Niedersachsen, Landeswahl- programm des Landesverbandes Niedersachsen der Alternative für Deutsch- land, abrufbar unter: https:/afd-niedersachsen.de/wp-content/uplo- ads/2022/08/AfD_Wahlprogramm_A4_NDS_2 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-441-ref-433-02",
@@ -6135,10 +6123,8 @@
       "beleg_number": "574",
       "image_sha256": "10620793fab31c1e7f0e2c0117d91c39a215a19d8ab0401164afe7d5a134d8be",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 574: König, Jörn; Facebook-Eintrag vom 12.12.2024, abgerufen am 07.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-589-ref-660-02",
@@ -8840,10 +8826,8 @@
       "beleg_number": "6",
       "image_sha256": "ca39553c995297cac54f47e436169191f1fc06683365cd3084eccde590c4956a",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 6: Drößler, Christopher: Rede in Sondershausen am 10.02.2025; veröffentlicht in: www.tiktok.com am 11.02.2025, Kanal: „christopher_droessler“, abgerufen am 07.04.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-208-ref-31-02",
@@ -9092,10 +9076,8 @@
       "beleg_number": "69",
       "image_sha256": "87128890fda4b2d71db3e51dc856e5beabfbb59946f3531ac0952776339c1b9d",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 69: Proß, Guntram: Retweet eines Tweets vom 26.06.2025, abgerufen am 24.02.2025.",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-443-ref-234-01",
@@ -9103,10 +9085,8 @@
       "beleg_number": "234",
       "image_sha256": "c211f04b48fc79c24b79a6bffa55b64d474f01d6730136e3d9092c08631a222c",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 234: Balten, Adam: Tweet: vom 03.08.2025, abgerufen am 17.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-531-ref-170-02",

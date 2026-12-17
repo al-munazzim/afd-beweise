@@ -58,6 +58,11 @@ class WaveOneReleaseTests(unittest.TestCase):
         original['actors'][0]['name'] = 'Marie-Thérése Kaiser'
         self.assertEqual(original['sources'][0]['title'], 'Marie-Thérèse Kaiser: Beleg 255 (beschreibender Titel)')
         original['sources'][0]['title'] = 'Marie-Thérése Kaiser: Beleg 255 (beschreibender Titel)'
+        # Restore the former ID only for the historical baseline digest.
+        drossler = next(e for e in old_evidence if e['id'] == 'filing-p203-b29')
+        self.assertEqual(drossler['actors'][0]['id'], 'christopher-droessler')
+        self.assertEqual(drossler['sources'][0]['publisher_actor_id'], 'christopher-droessler')
+        drossler['actors'][0]['id'] = drossler['sources'][0]['publisher_actor_id'] = 'christopher-drossler'
         wave2 = json.loads((ROOT / 'data/fast_quote_wave2.json').read_text())
         new_ids = {row['candidate_id'] for row in wave2['entries']}
         new_ids |= {row['candidate_id'] for row in json.loads(
@@ -72,15 +77,15 @@ class WaveOneReleaseTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave7.json').read_text())['entries']}
         wave8_ids = {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave8.json').read_text())['entries']}
-        pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json', 'fast_quote_wave10.json')
+        pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json', 'fast_quote_wave10.json', 'fast_quote_wave11.json')
                      for row in json.loads((ROOT / 'data' / name).read_text())['entries']}
         old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids | wave8_ids | pilot_ids]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
         self.assertEqual(digest(old_candidates),
-                         '4b9067a6950a9a4f543dcc1869aae82c2cb604129c906b24807ac94e632469cb')
-        self.assertEqual(len(old_candidates), 795)
-        self.assertEqual(len(evidence), 682)
+                         '90b6dfab6c87bd13424d1e0c1059c032558af28f9030bc952333d8bba5ce0fe9')
+        self.assertEqual(len(old_candidates), 784)
+        self.assertEqual(len(evidence), 712)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -112,7 +117,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 682)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 712)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich mit den Schriftsatz-Seitenbildern; Originalquellen nicht unabhängig geprüft.",
+  "original_source_verification": "filing_only",
+  "actor_id_correction": {
+    "entry_id": "filing-p203-b29",
+    "old_id": "christopher-drossler",
+    "new_id": "christopher-droessler"
+  },
+  "entries": [
+    {
+      "candidate_id": "page-146-ref-82-01",
+      "entry_ids": [
+        "filing-p146-b82"
+      ]
+    },
+    {
+      "candidate_id": "page-203-ref-6-02",
+      "entry_ids": [
+        "filing-p203-b6"
+      ]
+    },
+    {
+      "candidate_id": "page-245-ref-152-01",
+      "entry_ids": [
+        "filing-p245-b152"
+      ]
+    },
+    {
+      "candidate_id": "page-308-ref-85-03",
+      "entry_ids": [
+        "filing-p308-b85"
+      ]
+    },
+    {
+      "candidate_id": "page-433-ref-231-02",
+      "entry_ids": [
+        "filing-p433-b231"
+      ]
+    },
+    {
+      "candidate_id": "page-375-ref-117-02",
+      "entry_ids": [
+        "filing-p375-b117-grims",
+        "filing-p375-b117-schnurrbusch-comment"
+      ]
+    },
+    {
+      "candidate_id": "page-398-ref-69-01",
+      "entry_ids": [
+        "filing-p398-b69-iboe-english",
+        "filing-p398-b69-german-translation"
+      ]
+    },
+    {
+      "candidate_id": "page-404-ref-224-01",
+      "entry_ids": [
+        "filing-p404-b224-hoefner-item-01",
+        "filing-p404-b224-hoefner-item-02",
+        "filing-p404-b224-hoefner-item-03",
+        "filing-p404-b224-hoefner-item-04",
+        "filing-p404-b224-hoefner-item-05",
+        "filing-p404-b224-hoefner-item-06",
+        "filing-p404-b224-hoefner-item-07",
+        "filing-p404-b224-hoefner-item-08",
+        "filing-p404-b224-hoefner-item-09",
+        "filing-p404-b224-hoefner-item-10",
+        "filing-p404-b224-hoefner-item-11",
+        "filing-p404-b224-hoefner-item-12",
+        "filing-p404-b224-hoefner-item-13",
+        "filing-p404-b224-hoefner-item-14",
+        "filing-p404-b224-hoefner-item-15",
+        "filing-p404-b224-hoefner-item-16"
+      ]
+    },
+    {
+      "candidate_id": "page-443-ref-234-01",
+      "entry_ids": [
+        "filing-p443-b234-balten-reply"
+      ]
+    },
+    {
+      "candidate_id": "page-586-ref-573-01",
+      "entry_ids": [
+        "filing-p586-b573-post",
+        "filing-p586-b573-image"
+      ]
+    },
+    {
+      "candidate_id": "page-586-ref-574-02",
+      "entry_ids": [
+        "filing-p586-b574-post",
+        "filing-p586-b574-image"
+      ]
+    }
+  ]
+}

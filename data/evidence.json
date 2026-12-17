@@ -25080,7 +25080,7 @@
       ],
       "actors": [
         {
-          "id": "christopher-drossler",
+          "id": "christopher-droessler",
           "kind": "person",
           "name": "Christopher Drößler",
           "role": "attributed_author"
@@ -25092,7 +25092,7 @@
           "id": "source-p203-b29",
           "type": "social-post",
           "platform": "X",
-          "publisher_actor_id": "christopher-drossler",
+          "publisher_actor_id": "christopher-droessler",
           "title": "X-Beitrag von Christopher Drößler (beschreibender Titel)",
           "identifier": null,
           "url": null,
@@ -35128,6 +35128,1492 @@
       "verification_status": "reviewed",
       "reviewer": "Hermes filing-WebP image review",
       "notes": "Vollständiger gedruckter Block mit aufgelösten Zeilenumbrüchen; keine Zuschreibung einer Originalautorschaft an die teilende Organisation. Nr. 16(2)/Beleg 559 ist getrennt. Originalbeitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p146-b82",
+      "page_refs": [
+        146
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "82",
+          "viewer_page": 146
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "aliases": [],
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p146-b82",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "lena-kotre",
+          "title": "Video von Lena Kotré zur Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-10",
+          "accessed_on": "2025-08-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Aber noch schlimmer ist eine andere Statistik. In 50 Prozent aller Grundschulen in Oslo sind ungefähr die Hälfte der Schüler keine Norweger mehr. Zumindest die Norweger in Oslo sind dem Bevölkerungsaustausch voll ausgesetzt. Scheinbar ohne, dass deren Regierung etwas dagegen machen will. So wie bei uns in Deutschland ist auch in Norwegen die konsequente Remigration das beste Mittel, um ihr Land und Volk vor den negativen Folgen der nicht-europäischen Migration zu schützen. Glücklicherweise sind die Norweger nicht so überfremdet wie wir. Wenn deren Regierung es wollte, könnte die Remigration in Norwegen innerhalb weniger als drei Jahren abgeschlossen sein. Wir hingegen werden viel länger brauchen. […] Am Ende ist die Remigration, ob in Deutschland oder Norwegen, unvermeidlich.",
+      "claim_in_filing": "Der Schriftsatz schreibt Lena Kotré den vollständigen Oslo/Remigrations-Redeblock zu und führt Materialsammlung 21.05.2026, Beleg 82 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, Welle 11 A",
+      "notes": "Vollständiger (1)-Block auf Bildseite 146 samt gedruckter Auslassung […]; der anschließende (2)-Block ist eine andere Quelle (Plenarprotokoll auf S. 147). Video am 10.08.2025 veröffentlicht, kein belegtes Äußerungsdatum. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p203-b6",
+      "page_refs": [
+        203
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "6",
+          "viewer_page": 203
+        }
+      ],
+      "actors": [
+        {
+          "id": "christopher-droessler",
+          "kind": "person",
+          "name": "Christopher Drößler",
+          "aliases": [],
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p203-b6",
+          "type": "video",
+          "platform": "TikTok",
+          "publisher_actor_id": "christopher-droessler",
+          "title": "Rede in Sondershausen, veröffentlicht auf TikTok (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-11",
+          "accessed_on": "2025-04-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-02-10",
+      "occurred_end": "2025-02-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und diese Familie, Drößler, gehört zur deutschen Nation. Ich bin Deutscher und ich kann auch nichts anderes sein und ihr seid Deutsche und ihr könnt auch nichts anderes sein. Und ich kann nicht zum Standesamt gehen, ich kann da nicht einfach mein Geschlecht ändern, ich kann da nicht meinen Nachnamen ändern und ich kann auch nicht meine Nationalität ändern, wenn sie mir nicht passt, weil damit radiere ich meine Identität aus. Ich kann jetzt zwei Sachen machen. Ich kann jetzt meinen Namen, mein Geschlecht annehmen, ich kann meinen Nachnamen annehmen, ich kann meine Familie so wie sie ist annehmen und ich kann meine Nationalität als Deutscher annehmen. Ich kann sie ausfüllen, ich kann stolz darauf sein, das Beste daraus machen. Und das, was ich jetzt bin, auch in die Zukunft weitergeben. Damit wir als Deutsche, ich als Vertreter der Familie Drößler, auch in der Zukunft hier in der Region ein gutes Leben habe. Oder ich kann es ablehnen, wie die Linken und wie die Grünen. Was letztlich zur Selbstzerstörung, zum Untergang, zur Multikulturalisierung und zum Niedergang von ganz Deutschland führt. Und liebe Freunde, genau deswegen gibt es die AfD. Für Familie, Volk und Vaterland",
+      "claim_in_filing": "Der Schriftsatz ordnet die Rede Christopher Drößler in Sondershausen zu und druckt die Passage unter Beleg 6 ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Rede am 10.02.2025 laut Beleg; Veröffentlichung 11.02.2025 ist gesondert datiert. Originalvideo und Sprecheridentität nicht unabhängig überprüft. Wortlaut und zugehörige Belegzeile nur in der Schriftsatzreproduktion bildgeprüft; keine Originalquelle unabhängig geprüft."
+    },
+    {
+      "id": "filing-p245-b152",
+      "page_refs": [
+        245
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "152",
+          "viewer_page": 245
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "kind": "person",
+          "name": "Jean-Pascal Hohm",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-tv",
+          "kind": "organization",
+          "name": "AfD TV",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p245-b152",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-tv",
+          "title": "Gründung der AfD-Jugendorganisation live aus Gießen! – AfD TV",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-29",
+          "accessed_on": "2026-01-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und darum werden wir entschlossen streiten für eine echte Migrationswende, die dafür sorgt, dass Deutschland das Land und die Heimat der Deutschen bleibt",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Satz Jean-Pascal Hohms Bewerbungsrede zu und führt das AfD-TV-Video unter Belegkonvolut 27.11.2026, Beleg 152 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Korrekturentwurf Paket B: erneuter Bildabgleich",
+      "notes": "Vollständiger diesem Beleg zugeschriebener Satz auf Bildseite 245, Nachbarseiten 244/246 abgegrenzt. Belegzeile druckt Veröffentlichung 29.11.2025 und Abruf 10.01.2026; das Veröffentlichungsdatum ist kein gesondertes Ereignisdatum. Quelleninstanz für diesen Beleg getrennt von source-p249-b162 (anderer gedruckter Abruf). Originalvideo, Sprecheridentität und Quellkontext nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p308-b85",
+      "page_refs": [
+        308
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "85",
+          "viewer_page": 308
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p138-b34",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Rede in Vetschau (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-07",
+          "accessed_on": "2025-07-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-07",
+      "occurred_end": "2025-07-07",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Frage, wie gehen wir mit Konflikten um? Tragen wir sie in der Diskussion aus, meinetwegen auch vor Gericht, oder tragen wir sie mit Gewalt und mit dem Messer aus? Da waren wir in Deutschland als homogenes Volk auf einer Linie. Wir haben uns verstanden. Wir mussten nicht jedes Denkmal, jede Schule, jedes Krankenhaus und jede Rettungsstelle bewachen. [...] Und diese Grundlagen werden zunehmend zerstört durch die Politik der offenen Grenzen und durch die Einwanderung von Leuten, die eine andere Lebensart und eine andere Kultur und andere Werte haben. Es verträgt sich eben nicht. [...] In so einem Durcheinander, in einer Gesellschaft, in der es keine Homogenität gibt, sondern einen Krieg aller gegen alle, da muss der Staat mit eiserner Knute regieren. Aber ein solches Land und ein solches Leben wollen wir nicht. Wir wollen in Frieden und in Freiheit leben. [...] Und ich wiederhole, was Kalli [Anmerkung: Jean-Pascal Hohm] gesagt hat: Deutschland ist das Land der Deutschen. Und Deutschland soll das Land der Deutschen bleiben. Dafür stehen wir.",
+      "claim_in_filing": "Der Schriftsatz führt Berndts Rede über Homogenität und Zuwanderung an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, Welle 11 A",
+      "notes": "Vollständiger eigenständiger (2)-Redeblock auf S. 308, drei gedruckte Auslassungen und Binnenzuschreibung an Kalli [Anmerkung: Jean-Pascal Hohm] erhalten. Interview Beleg 62 davor und Beleg 399 auf S. 309 getrennt. Dieselbe Vetschau-Rede wie filing-p138-b34; dessen anders gesetzter Wortlaut ist keine Zitatdublette. Das Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p433-b231",
+      "page_refs": [
+        433
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "231",
+          "viewer_page": 433
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-niedersachsen",
+          "kind": "organization",
+          "name": "AfD Niedersachsen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p433-b231",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-niedersachsen",
+          "title": "Landeswahlprogramm des Landesverbandes Niedersachsen der Alternative für Deutschland",
+          "identifier": "S. 78, Nr. 238",
+          "url": "https://afd-niedersachsen.de/wp-content/uploads/2022/08/AfD_Wahlprogramm_A4_NDS_2022-07-30.pdf",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jegliche Staatsverträge mit den islamischen Verbänden wie in Hamburg lehnt die AfD Niedersachsen kategorisch ab.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen Satz aus dem Landeswahlprogramm der AfD Niedersachsen und führt Belegkonvolut 27.11.2026, Beleg 231, Programmseite 78, Nr. 238 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Korrekturentwurf Paket B: erneuter Bildabgleich",
+      "notes": "Zitat und Belegzeile auf Bildseite 433 gelesen, Seiten 432/434 auf Grenzen geprüft. Die Belegzeile nennt weder Veröffentlichungs- noch Abrufdatum. Die gedruckte PDF-URL ist ein Belegzitat, kein Beweis einer Original-PDF-Prüfung; die Jahreszahl 2022 im URL-Pfad ist kein bestätigtes Veröffentlichungsdatum. Zugriff 27.02.2026 aus source-afd-ni-wahlprogramm-2022 nicht auf diesen Beleg übertragen."
+    },
+    {
+      "id": "filing-p375-b117-grims",
+      "page_refs": [
+        375
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "117",
+          "viewer_page": 375
+        }
+      ],
+      "actors": [
+        {
+          "id": "branko-grims",
+          "kind": "person",
+          "name": "Branko Grims",
+          "role": "attributed_author"
+        },
+        {
+          "id": "volker-schnurrbusch",
+          "kind": "person",
+          "name": "Volker Schnurrbusch",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p375-b117-schnurrbusch-x",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "volker-schnurrbusch",
+          "title": "Schnurrbusch-Tweet mit zitiertem Grims-Text und eigenem Kommentar",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-24",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jeder illegale Migrant hat drei Grundrechte:\n1. Verhaftet zu werden\n2. Ein Gerichtsverfahren zu durchlaufen\n3. Abgeschoben zu werden!",
+      "claim_in_filing": "Der Schriftsatz zeigt, wie Schnurrbusch eine Branko Grims zugeschriebene Aussage auf X zitierte.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Grims-Wortlaut endet vor der gedruckten Zuschreibung „(Branko Grims, EVP)“; der folgende Satz ist Schnurrbuschs eigener Kommentar. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p375-b117-schnurrbusch-comment",
+      "page_refs": [
+        375
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "117",
+          "viewer_page": 375
+        }
+      ],
+      "actors": [
+        {
+          "id": "volker-schnurrbusch",
+          "kind": "person",
+          "name": "Volker Schnurrbusch",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p375-b117-schnurrbusch-x",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "volker-schnurrbusch",
+          "title": "Schnurrbusch-Tweet mit zitiertem Grims-Text und eigenem Kommentar",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-24",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Richtiges Statement -falsche Fraktion.",
+      "claim_in_filing": "Der Schriftsatz gibt Schnurrbuschs eigenen zustimmenden Kommentar unmittelbar nach dem Grims-Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Eigenständiger Kommentar im Tweet vom 24.01.2026; nicht Branko Grims zuschreiben. Der Bericht nach der Belegzeile gehört nicht zum Tweet. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p398-b69-iboe-english",
+      "page_refs": [
+        398
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "69",
+          "viewer_page": 398
+        }
+      ],
+      "actors": [
+        {
+          "id": "identitaere-bewegung-oesterreich",
+          "kind": "organization",
+          "name": "Identitäre Bewegung Österreich",
+          "role": "attributed_author"
+        },
+        {
+          "id": "guntram-pross",
+          "kind": "person",
+          "name": "Guntram Proß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p398-b69-iboe-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "guntram-pross",
+          "title": "Von Guntram Proß geteilter Beitrag der Identitären Bewegung Österreich",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "REMIGRATION IS UNSTOPPABLE. […] Remigration – now.",
+      "claim_in_filing": "Der Schriftsatz beschreibt einen von Guntram Proß geteilten Beitrag der Identitären Bewegung Österreich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Gedruckter Beleg nennt Retweet eines Tweets vom 26.06.2025, aber Abruf am 24.02.2025 (chronologisch widersprüchlich); Zugriffstag daher unbekannt. Das Datum belegt keinen eigenständigen Retweet-Zeitpunkt. Originalbeitrag nicht unabhängig geprüft. Englischer Originalwortlaut; deutsche Übersetzung separat."
+    },
+    {
+      "id": "filing-p398-b69-german-translation",
+      "page_refs": [
+        398
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "69",
+          "viewer_page": 398
+        }
+      ],
+      "actors": [
+        {
+          "id": "identitaere-bewegung-oesterreich",
+          "kind": "organization",
+          "name": "Identitäre Bewegung Österreich",
+          "role": "mentioned"
+        },
+        {
+          "id": "guntram-pross",
+          "kind": "person",
+          "name": "Guntram Proß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p398-b69-iboe-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "guntram-pross",
+          "title": "Von Guntram Proß geteilter Beitrag der Identitären Bewegung Österreich",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Remigration ist unaufhaltsam. […] Remigration – jetzt.",
+      "claim_in_filing": "Der Schriftsatz beschreibt einen von Guntram Proß geteilten Beitrag der Identitären Bewegung Österreich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Gedruckter Beleg nennt Retweet eines Tweets vom 26.06.2025, aber Abruf am 24.02.2025 (chronologisch widersprüchlich); Zugriffstag daher unbekannt. Das Datum belegt keinen eigenständigen Retweet-Zeitpunkt. Originalbeitrag nicht unabhängig geprüft. Im Schriftsatz als deutsche Übersetzung gekennzeichnet; Übersetzer nicht genannt, nicht als zweiter deutschsprachiger IBÖ-Originalpost behandeln."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-01",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-01",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 1 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Großer Austausch",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft. Zwei wörtliche Fragmente im ersten Stichpunkt; die redaktionelle Verknüpfung „falls es nicht zu einer … kommt“ ist nicht Teil des Zitats."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-02",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-02",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 2 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "rigorosen Remigration",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft. Zwei wörtliche Fragmente im ersten Stichpunkt; die redaktionelle Verknüpfung „falls es nicht zu einer … kommt“ ist nicht Teil des Zitats."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-03",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-03",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 3 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Millionenfach kulturfremde illegal hier rein zu lassen ist nicht nur Volksfeindlich",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-04",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-04",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 4 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "die Zukunft des deutschen Volkes […] kein Opfer zu groß",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft. Gedruckte Binnen-Anführungszeichen bzw. Auslassung unverändert belassen."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-05",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-05",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 5 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Millionen unqualifizierte Migranten mit zweistelligem IQ ins Land geholt",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-06",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-06",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 6 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‘Fachkräfte‘ aus Indien? Deutschland, Europa, ist für nahezu alle Erfindungen der Neuzeit verantwortlich! Wir SIND diese Fachkräfte! Was wir brauchen ist eine Kulturreformation von rechts und die rigorose Remigration.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft. Gedruckte Binnen-Anführungszeichen bzw. Auslassung unverändert belassen."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-07",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-07",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 7 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Drei deutsche U-16 Schüler. Mittelschule. In einer Klasse von 30 Schülern, sind sie die einzigen Deutschen. Rest Muslime.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-08",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-08",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 8 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "rigorose Remigration die einzige Zukunft für junge Deutsche",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-09",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-09",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 9 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Heute in NRW unterwegs. Ein wunderschönes Stück Deutschland. Bin nicht bereit es aufzugeben. NRW ist deutsch und muss deutsch bleiben. Wird deutsch bleiben.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-10",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-10",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 10 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Gigi D’Agostino Song beschallt uns.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-11",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-11",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 11 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Invasive stoppen! Invasive zerstören die Heimat.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-12",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-12",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 12 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Invasive stoppen! Invasive aus dem Land schaffen.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-13",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-13",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 13 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutsche gehen jeden Tag 40h arbeiten um für die Zahngesundheit von Ausländern zu zahlen. Das ist nicht normal.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-14",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-14",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 14 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "um Mohammed und Ali zu alimentieren.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft. Der vorangestellte Satz „Anreize für Vollzeitarbeit von Frauen dienten dazu“ ist redaktionelle Wiedergabe, nicht Teil des wörtlichen Zitats."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-15",
+      "page_refs": [
+        403,
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-15",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 15 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zeitreise. In eine BRD ohne Massenmigration. Für die Kinder von heute unvorstellbar. Dank der Verbrechen ihrer Elterngeneration.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p404-b224-hoefner-item-16",
+      "page_refs": [
+        404
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "224",
+          "viewer_page": 404
+        }
+      ],
+      "actors": [
+        {
+          "id": "andreas-hoefner",
+          "kind": "person",
+          "name": "Andreas Höfner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p404-b224-hoefner-item-16",
+          "type": "unknown",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Höfner zugeschriebene Einzelbekundung 16 im Sammelbeleg 224; ursprüngliche Quelle unbekannt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jungen Deutschen kann man nicht mehr erklären warum Bürgergeld Ali auf ihre Kosten im Park grillt, während sie 40h arbeiten müssen. Die Jugend wird aufbegehren. Die Jugend wird rechts.",
+      "claim_in_filing": "Der Schriftsatz führt diese Bekundung bzw. positive Bezugnahme unter Andreas Höfner als eigenen Stichpunkt an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Separater Stichpunkt im Sammelbeleg 224; ursprüngliche Einzelquelle, Plattform, Datum und Originalwortlaut nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p443-b234-balten-reply",
+      "page_refs": [
+        443
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "234",
+          "viewer_page": 443
+        }
+      ],
+      "actors": [
+        {
+          "id": "adam-balten",
+          "kind": "person",
+          "name": "Adam Balten",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "adam-balten-x-2025-08-03-beleg-234",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "adam-balten",
+          "title": "Tweet vom 03.08.2025 als Kommentar zu einem fremden Tweet (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-03",
+          "accessed_on": "2025-12-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Gut dass es keine Islamisierung gibt",
+      "claim_in_filing": "Der Schriftsatz bezeichnet Baltens Bemerkung zu einem als sarkastisch beschriebenen Tweet vom Vortag als ironisch gemeint und verweist auf seinen Tweet vom 03.08.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 442–444",
+      "notes": "Nur Baltens eigene kurze Bemerkung; der davor abgedruckte längere Tweet vom 02.08.2025 wird ihm nicht als Originaläußerung zugeschrieben. Wortlaut und Belegzeile auf S. 443 geprüft; Originaltweets nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p586-b573-post",
+      "page_refs": [
+        586
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "573",
+          "viewer_page": 586
+        }
+      ],
+      "actors": [
+        {
+          "id": "joern-koenig",
+          "kind": "person",
+          "name": "Jörn König",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "joern-koenig-facebook-2024-12-11-beleg-573",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "joern-koenig",
+          "title": "Facebook-Eintrag vom 11.12.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-11",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es ist ein bisschen wie in der die Nationale Front gegen die AFD. War doch zu erwarten, fast wie in der DDR, allerdings gab es da keine Alternative. Aber die Nationale Front will diese ja auch deshalb verbieten.... […] Warum eigentlich nicht gleich ein Einigungsparteitag aller vier Parteien (CDU, BSW, SPD und Linke) zur SED2.0? Noch eins wird deutlich: BSW gehört mit zum Kartell.",
+      "claim_in_filing": "Der Schriftsatz druckt unter König (3) Auszüge aus seinem Facebook-Beitrag und danach gesondert den Text eines beigefügten Bildes; Beleg 573 nennt den Eintrag vom 11.12.2024.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 585–587",
+      "notes": "Sämtliche vor der Bildtext-Einleitung gedruckten Postsegmente einschließlich der ausdrücklichen Druckauslassung; weder mit dem Bildtext noch mit dem Facebook-Eintrag vom Folgetag (Beleg 574) vermengt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p586-b573-image",
+      "page_refs": [
+        586
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "573",
+          "viewer_page": 586
+        }
+      ],
+      "actors": [
+        {
+          "id": "joern-koenig",
+          "kind": "person",
+          "name": "Jörn König",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "joern-koenig-facebook-2024-12-11-beleg-573",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "joern-koenig",
+          "title": "Facebook-Eintrag vom 11.12.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-11",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Thüringen: Blockpartei CDU arbeitet wieder mit der SED zusammen\nAlle Parteien arbeiten gegen die AfD zusammen! Die DDR ist wieder da: Eine Nationale Front aus CDU, BSW, SPD und Linke wählt Mett-Mario zum Ministerpräsidenten. Wählt die Kandidaten der Nationalen Front!",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut ausdrücklich als Text des Bildes an, das Königs Facebook-Beitrag begleitet; eine Urheberschaft Königs am Bildtext wird nicht behauptet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 585–587",
+      "notes": "Gesonderter vollständiger gedruckter Bildtext zum Beleg 573. König nur als Publisher des Beitrags mit beigefügtem Bild, nicht als Autor des Bildtextes erfasst. Bildoriginal und Urheberschaft nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p586-b574-post",
+      "page_refs": [
+        586
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "574",
+          "viewer_page": 586
+        }
+      ],
+      "actors": [
+        {
+          "id": "joern-koenig",
+          "kind": "person",
+          "name": "Jörn König",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "joern-koenig-facebook-2024-12-12-beleg-574",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "joern-koenig",
+          "title": "Facebook-Eintrag vom 12.12.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-12",
+          "accessed_on": "2025-07-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "++ Eine ganze Menge SED, Stasi und Antifa stecken in der ‚CDU-Regierung‘ ++ […] Die CDU legt sich mit überzeugten SEDlern, Stasi-Leuten und Antifanten ins Bett. Die CDU ist damit für Konservative nicht mehr wählbar.",
+      "claim_in_filing": "Der Schriftsatz druckt unter König (4) Auszüge eines weiteren Facebook-Beitrags und danach gesondert den Text des beigefügten Bildes; Beleg 574 nennt den Eintrag vom 12.12.2024.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 585–587",
+      "notes": "Beide vor der Bildtext-Einleitung gedruckten Postsegmente mit ausdrücklicher Druckauslassung. Eigenständiger Post, nicht Beleg 573; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p586-b574-image",
+      "page_refs": [
+        586
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "574",
+          "viewer_page": 586
+        }
+      ],
+      "actors": [
+        {
+          "id": "joern-koenig",
+          "kind": "person",
+          "name": "Jörn König",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "joern-koenig-facebook-2024-12-12-beleg-574",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "joern-koenig",
+          "title": "Facebook-Eintrag vom 12.12.2024 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-12",
+          "accessed_on": "2025-07-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die DDR ist wieder da. (Fast) alle Parteien im Parlament in einem Block. Thüringen: Blockpartei CDU regiert mit SED, Stasi und Antifa! Mett-Mario mit Plagiate-Zertifikat zum Ministerpräsidenten gewählt.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut ausdrücklich als Text des Bildes zum Facebook-Beitrag Königs vom 12.12.2024 an; eine Urheberschaft Königs am Bildtext ist nicht belegt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 585–587",
+      "notes": "Gesonderter vollständig gedruckter Bildtext zu Beleg 574. König nur als Publisher des Beitrags mit beigefügtem Bild, nicht als Autor des Bildtextes erfasst. Bildoriginal und Urheberschaft nicht unabhängig geprüft."
     }
   ]
 }
