@@ -2743,10 +2743,8 @@
       "beleg_number": "149",
       "image_sha256": "2e3b538c0a47ebc63b8aa7465d51d2c58fbc2cbb0cb3e8dc246e05ede8b33336",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 149: Schulz, Uwe: Facebook-Ein- …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-458-ref-418-01",
@@ -3281,10 +3279,8 @@
       "beleg_number": "814",
       "image_sha256": "678a0b130c0e942006870f163fa6c2f6f1a156144ddbb0885040e23073c58509",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 814: Höcke, Björn: Podcast-Inter- view bei „{ungeskriptet}“, veröffentlicht in: www.youtube.com am 29.04.2026, Kanal: „{ungeskriptet} by Ben“, abgerufen am 30.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-567-ref-182-02",

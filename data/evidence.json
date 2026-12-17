@@ -38273,6 +38273,159 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatzbild geprüft",
       "notes": "Ganzer eingerückter Facebook-Block e)(1) vor Beleg 79 auf Bildseite 313 geprüft; e)(2)/Beleg 285 ist ein anderer Tweet. Gedrucktes Abrufdatum 09.02.2025 liegt vor gedrucktem Postdatum 20.07.2025; printed retrieval date precedes post date; not adopted. Kein Ersatzdatum geschätzt. Originalbeitrag nicht unabhängig überprüft; Veröffentlichungsdatum nur nach Schriftsatz, kein eigenständiges Ereignisdatum."
+    },
+    {
+      "id": "filing-p457-b149",
+      "page_refs": [
+        456,
+        457
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "149",
+          "viewer_page": 457
+        }
+      ],
+      "actors": [
+        {
+          "id": "uwe-schulz",
+          "kind": "person",
+          "name": "Uwe Schulz",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p457-b149",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "uwe-schulz",
+          "title": "Facebook-Eintrag vom 12.12.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-12",
+          "accessed_on": "2025-12-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es sind erschreckende Bilder, die mit Weihnachten nicht mehr das Geringste zu tun haben. Am 2. Advent wurde der #WeihnachtsmarktBerlin zu einer syrischen Großdemonstration, bei der über 3.000 Menschen, die den Jahrestag des Sturzes von Assad ‚feierten‘. Auf dem #WeihnachtsmarktEssen waren es sogar mehr als 10.000 mit Palästinenser- u.a. Fahnen, Allahu-Akbar-Rufen, Ausrufen von Koranversen, Kampfgesängen, Siegesgeheul, Feuerwehrkörpern und Schreckschusspistolen. Bundesweit ‚durfte‘ man in #Leipzig, #Hamburg, #Mainz, #München und zahlreichen Städten Ähnliches erleben. Bereits vor einem Jahr, zum Sturz Assads, wurden viele #Weihnachtsmärkte von ‚feiernden‘ syrischen Horden heimgesucht. Jetzt haben ‚syrische Freudenfeiern‘ wieder einmal gezeigt, wie zugewanderte ‚Schutzsuchende‘ Deutschland als ihre Beute und Aufmarschgebiet betrachten. Die christliche Adventszeit und Weihnachten für islamistische Machtdemonstrationen zu missbrauchen, ist zutiefst respekt- und geschmacklos. Doch diese Klientel spuckt auf unsere Traditionen, handelt es sich doch um gezielte Machtdemonstrationen zum Zeichen islamischer Landnahme, bei denen die Traditionen der Einheimischen gezielt angegriffen werden. Wir fragen uns, warum sich diese Leute überhaupt noch in Deutschland aufhalten, nachdem ihr Feind Assad doch seit einem Jahr gestürzt ist? Warum sind sie nicht längst mit dem Wiederaufbau ihres Landes beschäftigt? Es ist nicht auszudenken, was passieren würde, wenn wir in deren Heimat an einem hohen muslimischen Feiertag vor einer Moschee ähnlich randalieren würden. Das Echo wäre mit Sicherheit ein anderes als bei uns! Mein Vorschlag: Wer den Sieg der Islamisten so begeistert feiert, kann es auch dort tun, wo er stattgefunden hat: in Syrien. Wenn wir in Regierungsverantwortung sind, werden wir diesen u.a. muslimischen Machtdemonstrationen und der Landnahme der Syrer und Palästinenser einen Riegel vorschieben. Respektlosigkeiten und Übergriffe der angeblichen ‚Schutzsuchenden‘ sind mittlerweile grenzenlos. Mit der #AfD wird keine Unterwerfung unter eine derartige Besatzermentalität stattfinden. Das Zauberwort heißt: Abschiebung! Raus aus der sozialen Hängematte in Deutschland und ab nach Syrien, Ärmel hochkrempeln und das eigene Land wieder aufbauen. #Syrer #Demos #FremdImEigenenLand #Provokation",
+      "claim_in_filing": "Der Schriftsatz reproduziert einen Uwe Schulz zugeschriebenen Facebook-Beitrag zu Weihnachtsmärkten und Migration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger diesem Beleg zugeordneter Facebook-Text auf S. 456, Belegzeile S. 457 bildgeprüft. Separater Text in beigefügter Grafik nicht in dieses Zitat übernommen; WDR/NDR sind Schriftsatzbelege. Nur Reproduktion im Schriftsatz geprüft; Originalpost nicht unabhängig verifiziert."
+    },
+    {
+      "id": "filing-p566-b814",
+      "page_refs": [
+        565,
+        566
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "814",
+          "viewer_page": 566
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p184-b174",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Podcast-Interview bei {ungeskriptet} (beschreibender Titel)",
+          "identifier": "Kanal: {ungeskriptet} by Ben",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-29",
+          "accessed_on": "2026-04-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir erkannten natürlich, dass diese Demokratie, dass die Bundesrepublik Deutschland eine Demokratie besonderen Typs ist. Also die Bundesrepublik Deutschland war damals vielleicht noch nicht so klar wie heute eine Demokratiesimulation. Heute sage ich Ihnen im Brustton Überzeugung als Oppositioneller, ich empfinde die Bundesrepublik Deutschland als Demokratiesimulation. [...] Und man erkannte die Macht der Medien, die wie gleichgeschaltet damals schon wirkten, jetzt nicht so krass wie, sagen wir mal nach der Wende 2015. Damals hatte man das zum ersten Mal, glaube ich, auch als unpolitischer Mensch wahrnehmen können, wie gleichgeschaltet unsere Medien eigentlich sind, wie stark dort eigentlich nur Regierungspropaganda gemacht wird und wie wenig alternative Meinungen zugelassen werden. [...] Es gibt den Begriff der Postdemokratie. Das heißt, die Demokratie wird der Fassade nach nur aufrechterhalten. Die Bürger dürfen alle vier, fünf Jahre wählen. Aber letztlich haben wir Mechanismen informeller Art, die bedeuten, dass wir eine gelenkte Demokratie haben. [...] Das sind keine deutschen Politiker, die deutsche Interessen vertreten, sondern die vertreten die Interessen ihrer Stichwortgeber. Davon bin ich überzeugt. [...] Ich habe trotzdem ein tief empfundenes Gerechtigkeitsgefühl und das, was mit dem Inlandsgeheimdienst gemacht wird, beziehungsweise was der Inlandsgeheimdienst macht, auch was eine politisierte Justiz mittlerweile in Deutschland macht. Ich denke an die Inhaftierung von mutigen Ärzten, die in der Corona-Zeit Widerstand geleistet haben, weil sie ihren hippokratischen Eid ernst genommen haben. Ich denke an Schauprozesse politischer Art, die geführt werden, Stichwort Sächsische Separatisten oder Rollatorputsch. Die älteren Herrschaften sitzen mittlerweile seit drei Jahren in Untersuchungshaft, weil sie irgendwie auf der Tastatur vielleicht mal ein paar spinnende Ideen ventiliert haben. [...] Die Machenschaften eines deformierten Rechtsstaates, der mittlerweile partiell ein Unrechtsstaat ist, müssen aufgearbeitet werden. Müssen rechtsstaatlich aufgearbeitet werden, die Machenschaften einer politischen Justiz müssen aufgearbeitet werden. [...] ich bin wegen eines Meinungsdelikts vorbestraft, das es in keinem anderen Land der Welt gibt, nach vorne gegangen ans Rednerpult und habe deutlich gemacht, dass das Urteil dieses Gerichtes weniger ein Zeichen dafür ist, dass ich kriminelle Energie habe, sondern dass wir eine politische Justiz haben und dass unsere Meinungsfreiheit existenziell gefährdet ist und mehr über den schlechten Zustand der Demokratie Auskunft gibt als über meine kriminelle Energie. [...] Also man kann als Oppositionspolitiker, der mit dieser politischen Justiz traktiert wird, keine freie Rede mehr halten. Man kann seine Muttersprache nicht mehr frei und frank gebrauchen, ohne Angst zu haben, dass mit den Möglichkeiten der Technik, die es heute gibt, irgendwelche Versatzstücke analysiert werden, dann auf irgendwelche Quellendokumente aus der Zeit des Dritten Reiches angelegt werden, um dann eine Strafanzeige zu kriegen oder einen Staatsanwalt zu motivieren, gegen einen strafrechtlich vorzugehen, weil man ja irgendwas gesagt hat, was schon mal in den zwölf Jahren auch gesagt worden ist. Es ist ein verrückter Zustand, ein geisteskranker Zustand. Und das ist diese Atmosphäre der Unfreiheit, wo ich sage, damit möchte ich nicht leben.",
+      "claim_in_filing": "Der Schriftsatz zitiert Höcke aus einem Podcast-Interview zur Demokratie und Justiz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz auf Bildseiten 565–566; Belegzeile auf 566. Derselbe Podcast ist bereits unter source-p184-b174 mit einer anderen Passage erfasst. Veröffentlichung kein gesichertes Gesprächsdatum; Originalpodcast nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p256-b175-pull-faktoren",
+      "page_refs": [
+        256,
+        257
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "175",
+          "viewer_page": 257
+        }
+      ],
+      "actors": [
+        {
+          "id": "helmut-strauf",
+          "kind": "person",
+          "name": "Helmut Strauf",
+          "role": "speaker"
+        },
+        {
+          "id": "realtalk-media",
+          "kind": "organization",
+          "name": "REALTALK MEDIA",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p257-b175",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "realtalk-media",
+          "title": "AfD Jugend vs. BSW Jugend – Das politische Duell, das viele verhindern wollten",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-15",
+          "accessed_on": "2026-05-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Also wie gesagt, Remigration heißt nicht nur Abschiebung, es heißt halt auch Pull-Faktoren abschaffen.",
+      "claim_in_filing": "Der Schriftsatz ordnet diese Äußerung in Abschnitt (6) Helmut Strauf im Gespräch mit dem BSW-Jugendbündnis zu und verweist nach dem mehrseitigen Gesprächsauszug auf Beleg 175.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Einzelbildprüfung Seiten 255–257",
+      "notes": "Eigenständiger Satz im länger gedruckten Gesprächsblock auf Bildseite 256; die zugehörige Belegzeile 175 steht erst auf Bildseite 257. Andere Passage desselben Gesprächs und derselben Belegzeile als filing-p257-b175; keine zweite OCR-Anker-Promotion. Originalvideo nicht unabhängig geprüft."
     }
   ]
 }

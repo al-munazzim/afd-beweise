@@ -19,10 +19,13 @@ class OcrTriageCloseoutTests(unittest.TestCase):
         candidates = load('ocr_candidates')['entries']
         evidence = load('evidence')['entries']
         inventory = load('ocr_inventory')
+        rescued = load('hold_rescue_release')['entries']
         self.assertEqual(len(evidence), current['findings'])
         self.assertEqual(len(candidates), current['selected_ocr_anchors'])
         self.assertEqual(dict(collections.Counter(row['status'] for row in candidates)),
                          current['ledger_statuses'])
+        # The private historical worklist is optional in a fresh clone; its public
+        # 455-ID status snapshot is checked against the exact released deltas below.
         self.assertEqual(sum(current['ledger_statuses'].values()), len(candidates))
         self.assertEqual(len(load('page_scans')['scans']), current['page_sightings'])
         self.assertEqual(len(load('page_reviews')['completed_pages']), current['fully_reviewed_pages'])
@@ -34,16 +37,38 @@ class OcrTriageCloseoutTests(unittest.TestCase):
         self.assertEqual(len(discovered), current['image_discovered_findings_in_findings'])
         self.assertTrue(all(row['entry_id'] in evidence_ids for row in discovered))
 
+        self.assertEqual(original['baseline_private_triage_verdicts'], {
+            'quote_candidate': 188, 'no_quote_valid': 188, 'needs_adjudication': 57,
+            'existing_evidence_duplicate': 11, 'ocr_false_positive': 5,
+            'citation_without_quote': 3, 'hold': 3})
         self.assertEqual(sum(original['baseline_private_triage_verdicts'].values()), original['total'])
+        self.assertEqual(original['total'], 455)
+        self.assertEqual(original['current_public_ledger_statuses'], {
+            'image_reviewed': 182, 'citation_checked': 231,
+            'needs_adjudication': 38, 'ocr_unverified': 2, 'rejected': 2})
         self.assertEqual(sum(original['current_public_ledger_statuses'].values()), original['total'])
+        self.assertEqual({row['candidate_id']: row['entry_id'] for row in rescued}, {
+            'page-457-ref-149-01': 'filing-p457-b149',
+            'page-566-ref-814-01': 'filing-p566-b814'})
+        historical_hold_ids = {row['candidate_id'] for row in load('final_quote_leads_release')['holds']}
+        self.assertTrue({row['candidate_id'] for row in rescued} <= historical_hold_ids)
+        self.assertTrue({row['candidate_id'] for row in rescued} <=
+                        {row['id'] for row in candidates if row['status'] == 'image_reviewed'})
+        self.assertEqual(original['current_public_ledger_statuses']['image_reviewed'] - len(rescued), 180)
+        self.assertEqual(original['current_public_ledger_statuses']['needs_adjudication'] + len(rescued), 40)
         for status, count in original['current_public_ledger_statuses'].items():
             self.assertLessEqual(count, current['ledger_statuses'][status])
         leads = original['quote_candidate_followup']
         self.assertEqual(leads['baseline'], original['baseline_private_triage_verdicts']['quote_candidate'])
         self.assertEqual(leads['public_image_reviewed'] + leads['not_promoted'], leads['baseline'])
         lead_release = load('final_quote_leads_release')
-        self.assertEqual((len(lead_release['holds']), len(lead_release['not_quote'])),
-                         (leads['specific_holds'], leads['not_quote_in_final_sweep']))
+        historical_holds = {row['candidate_id'] for row in lead_release['holds']}
+        rescued_ids = {row['candidate_id'] for row in rescued}
+        live_holds = historical_holds - rescued_ids
+        self.assertEqual(len(historical_holds), 23)  # immutable release snapshot
+        self.assertEqual(len(live_holds), leads['specific_holds'])
+        self.assertEqual(len(lead_release['not_quote']), leads['not_quote_in_final_sweep'])
+        self.assertEqual(leads['public_image_reviewed'], 166)
         self.assertEqual(leads['not_promoted'], leads['specific_holds'] + leads['not_quote_in_final_sweep'])
 
         adjudication = original['needs_adjudication_followup']
@@ -66,9 +91,12 @@ class OcrTriageCloseoutTests(unittest.TestCase):
             adjudication['existing_finding_citation_coverage'],
             adjudication['no_independent_full_printed_quote'],
             adjudication['specific_holds'])))
-        self.assertEqual(original['concrete_blocked_cases'], sum((
-            leads['specific_holds'], adjudication['specific_holds'],
-            original['other_baseline_holds'])))
+        adjudication_hold_ids = {row['candidate_id'] for wave in waves for row in wave['holds']}
+        self.assertEqual(len(adjudication_hold_ids), adjudication['specific_holds'])
+        self.assertFalse(live_holds & adjudication_hold_ids)
+        self.assertEqual(original['concrete_blocked_cases'],
+                         len(live_holds | adjudication_hold_ids) + original['other_baseline_holds'])
+        self.assertEqual(original['concrete_blocked_cases'], 44)
         by_id = {row['id']: row['status'] for row in candidates}
         self.assertTrue(all(by_id[row['candidate_id']] == 'image_reviewed' for row in promoted))
         self.assertTrue(all(by_id[row['candidate_id']] != 'image_reviewed'

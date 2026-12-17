@@ -13,17 +13,17 @@
       "hold": 3
     },
     "current_public_ledger_statuses": {
-      "image_reviewed": 180,
+      "image_reviewed": 182,
       "citation_checked": 231,
-      "needs_adjudication": 40,
-      "ocr_unverified": 2,
-      "rejected": 2
+      "rejected": 2,
+      "needs_adjudication": 38,
+      "ocr_unverified": 2
     },
     "quote_candidate_followup": {
       "baseline": 188,
-      "public_image_reviewed": 164,
-      "not_promoted": 24,
-      "specific_holds": 23,
+      "public_image_reviewed": 166,
+      "not_promoted": 22,
+      "specific_holds": 21,
       "not_quote_in_final_sweep": 1
     },
     "needs_adjudication_followup": {
@@ -35,18 +35,18 @@
       "specific_holds": 20
     },
     "other_baseline_holds": 3,
-    "concrete_blocked_cases": 46
+    "concrete_blocked_cases": 44
   },
   "current_public_inventory": {
-    "findings": 743,
+    "findings": 746,
     "selected_ocr_anchors": 940,
     "raw_ocr_anchors": 1117,
     "pages": 682,
     "ledger_statuses": {
-      "image_reviewed": 665,
+      "image_reviewed": 667,
       "citation_checked": 231,
-      "needs_adjudication": 40,
       "ocr_unverified": 2,
+      "needs_adjudication": 38,
       "rejected": 2
     },
     "page_sightings": 50,
@@ -58,7 +58,8 @@
     "Die 57 ursprünglich offenen Zuordnungen wurden in getrennten öffentlichen Freigaben entschieden; 15 Anker ergaben 22 neue Fundstellen, ein weiterer deckt einen bestehenden Eintrag ab. Konkrete Holds bleiben offen.",
     "citation_checked bestätigt eine am Bild geprüfte Belegzeile oder ein fehlendes eigenständiges vollständiges Druckzitat im bearbeiteten Fall; es widerlegt kein mögliches Zitat in einer nicht separat geprüften Originalquelle.",
     "OCR-Ankerstatus und Fundstellen sind überlappende, nicht addierbare Einheiten: Ein Anker kann mehrere Fundstellen tragen; eine Fundstelle kann mehrere Belege haben.",
-    "Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen. Die bildentdeckte Fundstelle ist bereits in den 743 enthalten.",
-    "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 46 konkret blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen."
+    "Zwei im historischen Zitat-Leads-Release als Hold geführte IDs wurden später als Fundstellen freigegeben; der historische Release-Schnappschuss bleibt mit 23 Holds unverändert. Ein weiterer nummerierter Seitenfund zu Beleg 175 teilt Quelle und Beleg mit einem bestehenden Eintrag und erzeugt keinen neuen OCR-Anker.",
+    "Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen. Die bildentdeckte Fundstelle ist bereits in den 746 enthalten.",
+    "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 44 konkret blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen."
   ]
 }

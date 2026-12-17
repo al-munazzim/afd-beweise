@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "method": "Schriftsatz-WebP-Bildprüfung; zwei frühere Holds als neue Fundstellen freigegeben",
+  "original_source_verification": "filing_only",
+  "historical_release_sha256": "0905e1270a54ea6229dc1a3ea794194fa419378ac7156b557344a3314d246b85",
+  "entries": [
+    {
+      "candidate_id": "page-457-ref-149-01",
+      "entry_id": "filing-p457-b149",
+      "disposition": "new_finding",
+      "citation_page": 457,
+      "beleg_number": "149",
+      "page_refs": [
+        456,
+        457
+      ],
+      "image_pages": [
+        455,
+        456,
+        457,
+        458
+      ],
+      "image_sha256_by_page": {
+        "455": "f2e3e5948f280e4bc21c4d599548b08104270e1cf110ec81b6ed6aae28521df8",
+        "456": "9eb71307cb42b0dd183498a09c65458df9eb7b8a09420af4ead0fd49c0d02984",
+        "457": "2e3b538c0a47ebc63b8aa7465d51d2c58fbc2cbb0cb3e8dc246e05ede8b33336",
+        "458": "1c9fb8d6e48168c4363039f24d2716b74befa78417f36a382256541d3d9c289a"
+      },
+      "quote_sha256": "19dc951a45eec630ba40292b913c1cddfcdfe344fb17b66cf9b1d05bb8348065"
+    },
+    {
+      "candidate_id": "page-566-ref-814-01",
+      "entry_id": "filing-p566-b814",
+      "disposition": "new_finding",
+      "citation_page": 566,
+      "beleg_number": "814",
+      "page_refs": [
+        565,
+        566
+      ],
+      "image_pages": [
+        565,
+        566,
+        567
+      ],
+      "image_sha256_by_page": {
+        "565": "ceb1bc3b013be67d71f1353842907e438157a3636a3234a15765eb93e6fe77a4",
+        "566": "678a0b130c0e942006870f163fa6c2f6f1a156144ddbb0885040e23073c58509",
+        "567": "f3248ab2c8d789126c4f92b75aa9e0c7126b9ba36262036675da63672c0b5171"
+      },
+      "quote_sha256": "73adb35e4516b4cc65a73d2e0cc82605e8093d4fa730e6b578a66a15c04d19a5"
+    }
+  ]
+}

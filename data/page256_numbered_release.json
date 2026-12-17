@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "method": "Einzelbildprüfung der Schriftsatzseiten 255–257; eigenständige Fundstelle zum gedruckten Beleg 175 ohne zusätzlichen OCR-Anker",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "entry_id": "filing-p256-b175-pull-faktoren",
+      "candidate_id": "page-257-ref-175-01",
+      "disposition": "new_finding_shared_source_and_citation",
+      "citation_page": 257,
+      "beleg_number": "175",
+      "page_refs": [
+        256,
+        257
+      ],
+      "image_pages": [
+        255,
+        256,
+        257
+      ],
+      "image_sha256_by_page": {
+        "255": "118d29ab66e63852510807e7c98bed6c98adee3b7ef3946964526dd4e92c12bb",
+        "256": "a810acb8eb2d592b02c674fe88f4caf23739eee6fb87533f6ae401cbfdeb17e7",
+        "257": "33db5bc3a95b54068c077e8f7e126bd429eafcbd25a254c474634cc7e0ad27bf"
+      },
+      "quote_sha256": "8d2972c6def62d5bce0ce8cafbc1b86c79b94a5ce0fa4d2d3c239ef169dd9576"
+    }
+  ]
+}
