@@ -565,7 +565,7 @@
       "beleg_number": "122",
       "image_sha256": "e087489d20030abd49aac1247097729a6dda44f3bde63effcae66efb74d12e99",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 122: Schmid, Franz: Tweet vom 15.07.2023, abgerufen am 22.05.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-002"
     },
     {
@@ -4273,10 +4273,8 @@
       "beleg_number": "47",
       "image_sha256": "5a0b20a39cabba19801bd76ad23ed98640b7ad70b5092d49cb97956e34d8eb50",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 47: AfD OV Neu-Isenburg: Face- book-Eintrag vom 22.02.2025, abgerufen am 20.03.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-063-ref-365-03",
@@ -5315,10 +5313,8 @@
       "beleg_number": "332",
       "image_sha256": "3904ef4dbfb7c23e53fbb779c23805b30fee6006861397f9df94e58de3ede92d",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 332: Bollinger, Jan: Facebook-Ein- trag vom 25.11.2025, abgerufen am 24.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-332-ref-218-01",
@@ -5496,10 +5492,8 @@
       "beleg_number": "301",
       "image_sha256": "7bfd9d833900e6fceea08fca221bcf420b3c84676e7b6b2cf8fd0134f3a39d1e",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 301 Najafi, Omid: Tweet vom 03.09.2025, abgerufen am 05.09.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-372-ref-276-03",
@@ -5507,10 +5501,8 @@
       "beleg_number": "276",
       "image_sha256": "0d29ca3d428b65105dae91001c3464d1404464e492c57334f2a8439e5bc57d3a",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 276: Raue, Arne: Facebook-Eintrag vom 03.07.2025, abgerufen am 18.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-379-ref-73-02",
@@ -5529,10 +5521,8 @@
       "beleg_number": "198",
       "image_sha256": "e3d00e0c0090845b4bef8d11648e1bdfae1f16f3f8f959fe82704625a7abf0c3",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 198: AfD-Kreisverband Aichach- Friedberg: Facebook-Eintrag vom 13.01.2024, abgerufen am 14.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-383-ref-207-01",
@@ -5661,10 +5651,8 @@
       "beleg_number": "219",
       "image_sha256": "5d84509a6264817d91ae14b6865437278dfa2004c6ff5abe4cda1f13539a2130",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 219: Engelhardt, Eric: Tweet vom 01.03.2025, abgerufen am 04.03.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-402-ref-221-02",
@@ -6287,10 +6275,8 @@
       "beleg_number": "653",
       "image_sha256": "6d401d97ca0640efe2abcfe6d57eb1a39dc3c54d044f9b0c98a2af42261e74bf",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 653: Lindemann, Gunnar: Face- book-Eintrag vom 24.05.2025, abgerufen am 26.05.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-592-ref-771-02",
@@ -7027,10 +7013,8 @@
       "beleg_number": "48",
       "image_sha256": "13ffb1e862dee0cebb425d49138bacfa2945600a9e51454853d3e6c1d052c6c6",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 48: Berndt, Hans-Christoph: Rede- beiträge auf dem COMPACT-Sommerfest in Stößen (ST); veröffentlicht in: www.youtube.com am 09.08.2025, Kanal: „Weichreite TV“, abgerufen am 11.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-157-ref-99-02",

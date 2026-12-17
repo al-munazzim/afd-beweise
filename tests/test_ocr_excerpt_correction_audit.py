@@ -14,6 +14,7 @@ BASELINE_COMMIT = '455fb24c9adc9db4425b3a981d9954ddb9a558bc'
 ENTRY_DIGEST = '2161fea2d2acfc51cadecbbe3da422b8903f680d9a89c752a32157159755bdff'
 OTHER_ROWS_DIGEST = '0870e3a21c01631e17d354254b1c64551606abf50c762426122cce3ca9559e56'
 CORRECTED_ROWS_METADATA_DIGEST = '1be066ff1dc279b359c7166c87c7823a0a66f04e910d1462d737aa4f5ce5d880'
+OTHER_ROWS_AFTER_WAVE_ONE_DIGEST = '9b19c5c133f68e856bd63a1e3a39f9815ba5a8a752706fe1b465bf9080db8f54'
 IDS = {
     'page-055-ref-42-01', 'page-141-ref-14-01', 'page-177-ref-286-01',
     'page-209-ref-28-02', 'page-351-ref-58-01', 'page-447-ref-471-01',
@@ -61,8 +62,12 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
         self.assertEqual(len(ledger), 940)
         self.assertEqual(len({row['id'] for row in ledger}), len(ledger))
         by_id = {row['id']: row for row in ledger}
-        self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in IDS])),
-                         OTHER_ROWS_DIGEST)
+        promoted = {row['candidate_id'] for row in json.loads(
+            (ROOT / 'data/no_quote_promotion_wave1_release_audit.json').read_text())['entries']}
+        self.assertEqual(len(promoted), 9)
+        self.assertTrue(promoted.isdisjoint(IDS))
+        self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in IDS | promoted])),
+                         OTHER_ROWS_AFTER_WAVE_ONE_DIGEST)
         self.assertEqual(digest(canonical([{key: value for key, value in row.items()
                                             if key != 'ocr_excerpt'}
                                            for row in ledger if row['id'] in IDS])),

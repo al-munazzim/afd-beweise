@@ -26564,6 +26564,453 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung des Schriftsatzes und unabhängige Zweitprüfung, 17.12.2026",
       "notes": "Vollständiger im Schriftsatz gedruckter Zitatblock in (4) auf Bildseite 504, mit gedruckten Auslassungen; Belegzeile auf 505. Die Rede wird im Schriftsatz ausdrücklich auf 29.06.2024 datiert. 23.11.2026 ist nur das Abrufdatum der YouTube-Quelle, weder Veröffentlichungs- noch Rededatum. Allgemeine YouTube-Domain ohne Video-ID, daher keine behauptete Original-URL oder Herausgeberidentität; Originalvideo nicht unabhängig geprüft. Item (5) ist ein anderer Bundestagsbeitrag und nicht Teil dieses Belegs."
+    },
+    {
+      "id": "filing-p62-b47",
+      "page_refs": [
+        62
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "47",
+          "viewer_page": 62
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-ov-neu-isenburg",
+          "kind": "organization",
+          "name": "AfD OV Neu-Isenburg",
+          "aliases": [],
+          "role": "publisher"
+        },
+        {
+          "id": "afd-offenbach-land",
+          "kind": "organization",
+          "name": "AfD Offenbach-Land",
+          "aliases": [],
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p62-b47",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-ov-neu-isenburg",
+          "title": "Geteilter Facebook-Eintrag vom 22.02.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-22",
+          "accessed_on": "2025-03-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wer sichere Grenzen, sichere Innenstädte und millionenfache Remigration will, wer Deutschland liebt und eine lebenswerte Zukunft für sich und seine Kinder möchte, wählt morgen #AfD!",
+      "claim_in_filing": "Der Schriftsatz führt einen von AfD OV Neu-Isenburg geteilten Facebook-Eintrag der AfD Offenbach-Land als Beleg 47 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: WebP-Bildprüfung 2026-12-17",
+      "notes": "Laut Einleitung teilt Neu-Isenburg einen Facebook-Eintrag von AfD Offenbach-Land vom selben Tag; der Beleg nennt den Neu-Isenburg-Eintrag. Urheberschaft des geteilten Wortlauts nicht unabhängig festgestellt. Wortlaut und zugehörige Belegzeile nur in der Schriftsatzreproduktion bildgeprüft; keine Originalquelle unabhängig geprüft."
+    },
+    {
+      "id": "filing-p371-b301",
+      "page_refs": [
+        371
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "301",
+          "viewer_page": 371
+        }
+      ],
+      "actors": [
+        {
+          "id": "omid-najafi",
+          "kind": "person",
+          "name": "Omid Najafi",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p371-b301",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "omid-najafi",
+          "title": "Tweet vom 03.09.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-03",
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Schwarz auf weiß. Für jeden sichtbar und nachvollziehbar. Sie lassen die Mörder auf euch und eure Kinder los. Sie decken die Mörder.",
+      "claim_in_filing": "Der Schriftsatz druckt einen Omid Najafi zugeschriebenen Tweet unter Beleg 301 ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: WebP-Bildprüfung 2026-12-17",
+      "notes": "Beleg 295 auf derselben Seite ist ein anderer Tweet vom 26.08.2025; die Passage von Beleg 301 ist vollständig auf Seite 371. Wortlaut und zugehörige Belegzeile nur in der Schriftsatzreproduktion bildgeprüft; keine Originalquelle unabhängig geprüft."
+    },
+    {
+      "id": "filing-p401-b219",
+      "page_refs": [
+        401
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "219",
+          "viewer_page": 401
+        }
+      ],
+      "actors": [
+        {
+          "id": "eric-engelhardt",
+          "kind": "person",
+          "name": "Eric Engelhardt",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p401-b219",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "eric-engelhardt",
+          "title": "Tweet vom 01.03.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-01",
+          "accessed_on": "2025-03-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jemand bricht in deine Wohnung ein, verletzt deine Mutter und du sagst zum Einbrecher: ‚Du siehst aber traumatisiert aus. Hier, nimm noch etwas Geld.‘ Das ist die Realität in Deutschland. Millionen brechen in dein Land ein, verletzen Deutsche und du bezahlst sie noch. Die politische Elite führt einen Kampf gegen das eigene Volk. Sie wollen, dass unser Land ruiniert, unsere Sicherheit zerstört und unsere Identität vernichtet wird. Das lassen wir nicht zu. Deutschland ist unsere Heimat, eine Heimat, die es nicht nochmal gibt. Deswegen wehren wir uns dagegen, damit auch deine Mutter wieder sicher leben kann.",
+      "claim_in_filing": "Der Schriftsatz druckt einen Eric Engelhardt zugeschriebenen Tweet unter Beleg 219 ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: WebP-Bildprüfung 2026-12-17",
+      "notes": "Beleg 218 auf derselben Seite ist ein Instagram-Eintrag vom 14.08.2024, Beleg 219 ein eigenständiger Tweet. Wortlaut und zugehörige Belegzeile nur in der Schriftsatzreproduktion bildgeprüft; keine Originalquelle unabhängig geprüft."
+    },
+    {
+      "id": "filing-p133-b122",
+      "page_refs": [
+        133
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "122",
+          "viewer_page": 133
+        }
+      ],
+      "actors": [
+        {
+          "id": "franz-schmid",
+          "kind": "person",
+          "name": "Franz Schmid",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p133-b122",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "franz-schmid",
+          "title": "Tweet von Franz Schmid vom 15.07.2023 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-07-15",
+          "accessed_on": "2026-05-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es waren Türken. Ein Stück Papier und deutsche Kreißsäle machen einen nicht zum Deutschen!",
+      "claim_in_filing": "Der Schriftsatz schreibt Franz Schmid einen Tweet vom 15.07.2023 zu und führt ihn im Belegkonvolut vom 27.11.2026 unter Beleg 122 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf Paket B: Bildabgleich",
+      "notes": "Vollständiger diesem Beleg zugeschriebener Zitatblock auf Bildseite 133 gelesen; Nachbarseiten 132 und 134 nur Grenzprüfung. Datierung des Tweets ist keine unabhängig belegte Datierung eines gesonderten Ereignisses. Originalpost und Identität nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p372-b276",
+      "page_refs": [
+        372
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "276",
+          "viewer_page": 372
+        }
+      ],
+      "actors": [
+        {
+          "id": "arne-raue",
+          "kind": "person",
+          "name": "Arne Raue",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p372-b276",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "arne-raue",
+          "title": "Facebook-Eintrag von Arne Raue vom 03.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-03",
+          "accessed_on": "2026-03-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wann war der Moment, als die Menschen in unserem Land anfingen zu degenerieren? Also im Freibad Jüterbog jedenfalls wurde erstmals der Wachschutz gebraucht, als junge Migranten meinten, es gebe für sie keine Regeln.",
+      "claim_in_filing": "Der Schriftsatz druckt unter Arne Raue einen Facebook-Eintrag vom 03.07.2025 ab und ordnet ihn Materialsammlung 21.05.2026, Beleg 276 zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf Paket B: Bildabgleich",
+      "notes": "Eigenständiger in Anführungszeichen gesetzter Satzblock (2) auf Bildseite 372; Nachbarseiten 371/373 geprüft. Die Formulierung 'wurde erstmals' liefert ohne weitere belegte Datierung kein separates Ereignisdatum. Originalpost und Accountidentität nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p138-b48",
+      "page_refs": [
+        138
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "48",
+          "viewer_page": 138
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p138-b48",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Redebeiträge auf dem COMPACT-Sommerfest in Stößen (ST), Kanal Weichreite TV (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-09",
+          "accessed_on": "2025-08-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir wollen, dass Deutschland bleibt. Wir lieben unser Deutschland und wir machen Politik für Deutschland und die Deutschen. Das ist unsere historische Aufgabe. […] Und wenn ich beim Verfassungsschutzbericht des Bundes und wahrscheinlich auch bei dem in Brandenburg dutzende Male vorkomme, weil ich gesagt habe: ‚Deutschland ist das Land der Deutschen und Deutschland soll das Land der Deutschen bleiben.‘ Dann sage ich, liebe Freunde: Für diesen Satz werde ich mich nicht schämen, ich werde von diesem Satz kein Wort und keinen Buchstaben zurücknehmen. […] Wir haben als Deutsche eine Verpflichtung, dafür zu sorgen, dass die nachfolgenden Generationen hier als Deutsche ihre Heimat haben und dass sie sich nicht zugewanderten Leuten unterwerfen müssen in Speisung, in Kleidung und in Sittung. Das ist Deutschland und das soll Deutschland bleiben. Das ist unser Auftrag und diesen Auftrag werden wir erfüllen.",
+      "claim_in_filing": "Der Schriftsatz führt Berndts Redebeitrag als Beleg Nr. 48 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: erneute WebP-Bildprüfung",
+      "notes": "Vollständiger im Schriftsatz vor Beleg 48 gedruckter Zitatblock auf S. 138; Beleg 34 darunter ist eine separate Rede. YouTube-Kanal Weichreite TV ist nicht als Sprecher oder gesicherte Actor-ID modelliert. Veröffentlicht 09.08.2025; Datum des Redebeitrags im Bild nicht belegt. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p331-b332",
+      "page_refs": [
+        331
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "332",
+          "viewer_page": 331
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-bollinger",
+          "kind": "person",
+          "name": "Jan Bollinger",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p331-b332",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-bollinger",
+          "title": "Facebook-Eintrag von Jan Bollinger (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-25",
+          "accessed_on": "2026-03-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland war sicher. Unsere Frauen waren geschützt durch unsere Werte und unseren Rechtsstaat. Doch die jahrzehntelang verantwortungslose Migrationspolitik der Altparteien hat diese Sicherheit dramatisch zerstört. Wir erleben eine besorgniserregende Umkehr der Entwicklung, manifestiert in:\n• Massivste Übergriffe und Gruppenkriminalität im öffentlichen Raum.\n• Importierte Gewalt und tief sitzende Frauenverachtung aus fremden Kulturen.\n• Zwangsprostitution, Clankriminalität und religiös begründete Unterdrückung.\n• Gewalt im familiären Umfeld aufgrund archaischer Normen.",
+      "claim_in_filing": "Der Schriftsatz führt Bollingers Facebook-Beitrag im Abschnitt zu Migrations- und Gewaltdarstellungen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: erneute WebP-Bildprüfung",
+      "notes": "Vollständiger Zitatblock einschließlich vier gedruckter Aufzählungspunkte vor Beleg 332 auf S. 331; Beleg 216 und folgende Münzenmaier-Belege sind getrennt. Veröffentlichungsdatum ist kein belegtes gesondertes Ereignisdatum; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p382-b198",
+      "page_refs": [
+        382
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "198",
+          "viewer_page": 382
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-aichach-friedberg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Aichach-Friedberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p382-b198",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-aichach-friedberg",
+          "title": "Facebook-Kommentar des AfD-Kreisverbands Aichach-Friedberg zu einem Bild (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-13",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Uns (der AfD) muß man diese massenhafte, verhängnisvolle Einwanderung nicht verzeihen wir sind seit unserem Start dagegen, wir werden für Schutz unserer Grenzen sorgen, und für Remigration (dazu brauchen wir kein Geheimtreffen und keinen Geheimplan, das steht in unserem Programm).",
+      "claim_in_filing": "Der Schriftsatz schreibt dem AfD-Kreisverband Aichach-Friedberg den Kommentar zu einem Facebook-Bild zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: erneute WebP-Bildprüfung",
+      "notes": "Kommentar als eigener Zitatgegenstand vor Beleg 198 auf S. 382; Beleg 196 gehört zum vorherigen Post über eine Bootsbezeichnung. Bildunterschrift „Unsere Enkel werden uns das nie verzeihen“ ist nicht Teil dieses Kommentars. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p590-b653",
+      "page_refs": [
+        590
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "653",
+          "viewer_page": 590
+        }
+      ],
+      "actors": [
+        {
+          "id": "gunnar-lindemann",
+          "kind": "person",
+          "name": "Gunnar Lindemann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p590-b653",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "gunnar-lindemann",
+          "title": "Facebook-Eintrag von Gunnar Lindemann (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-24",
+          "accessed_on": "2025-05-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Justiz, Altparteien und eine gleichgeschaltete Presse scheinen Hand in Hand zu arbeiten, um die Bürger einzuschüchtern.",
+      "claim_in_filing": "Der Schriftsatz führt Lindemanns Facebook-Beitrag als Beleg Nr. 653 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Erstentwurf: erneute WebP-Bildprüfung",
+      "notes": "Eigenständiger Ein-Satz-Block in (2) vor Beleg 653 auf S. 590; (1) Beleg 621 und (3) Beleg 693 sind andere Quellen. Postdatum nicht als Datum eines separaten Ereignisses übernommen; Originalpost nicht unabhängig geprüft."
     }
   ]
 }
