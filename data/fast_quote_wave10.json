@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich mit den Schriftsatz-Seitenbildern; Originalquellen nicht unabhängig geprüft.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-100-ref-102-01",
+      "entry_ids": [
+        "filing-p100-b102-hohm"
+      ]
+    },
+    {
+      "candidate_id": "page-177-ref-286-01",
+      "entry_ids": [
+        "filing-p177-b286-hoecke"
+      ]
+    },
+    {
+      "candidate_id": "page-180-ref-85-03",
+      "entry_ids": [
+        "filing-p180-b85-hoecke"
+      ]
+    },
+    {
+      "candidate_id": "page-195-ref-36-02",
+      "entry_ids": [
+        "filing-p195-b36-baum"
+      ]
+    },
+    {
+      "candidate_id": "page-248-ref-159-03",
+      "entry_ids": [
+        "filing-p248-b159-heinz-answer-1",
+        "filing-p248-b159-heinz-answer-2"
+      ]
+    },
+    {
+      "candidate_id": "page-363-ref-387-03",
+      "entry_ids": [
+        "filing-p363-b387-kelch-shared-song-2026-03-25"
+      ]
+    },
+    {
+      "candidate_id": "page-426-ref-228-01",
+      "entry_ids": [
+        "filing-p426-b228-program-s40",
+        "filing-p426-b228-program-s41-term",
+        "filing-p426-b228-program-s41-goal",
+        "filing-p426-b228-program-s42-minarets",
+        "filing-p426-b228-program-s42-demonstration",
+        "filing-p426-b228-program-s91"
+      ]
+    },
+    {
+      "candidate_id": "page-512-ref-691-02",
+      "entry_ids": [
+        "filing-p512-b691-b201"
+      ]
+    },
+    {
+      "candidate_id": "page-529-ref-161-01",
+      "entry_ids": [
+        "filing-p529-b161"
+      ]
+    },
+    {
+      "candidate_id": "page-620-ref-537-01",
+      "entry_ids": [
+        "filing-p620-b537"
+      ]
+    },
+    {
+      "candidate_id": "page-512-ref-201-03",
+      "entry_ids": [
+        "filing-p512-b691-b201"
+      ],
+      "disposition": "already_covered"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-353-ref-345-03",
+      "category": "Zuschreibung ungeklärt; keine Freigabe"
+    }
+  ]
+}

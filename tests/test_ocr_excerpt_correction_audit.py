@@ -84,15 +84,17 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave7.json').read_text())['entries']}
         wave8 = {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave8.json').read_text())['entries']}
-        pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json')
+        wave10_ids = {row['candidate_id'] for row in json.loads(
+            (ROOT / 'data/fast_quote_wave10.json').read_text())['entries']}
+        pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json', 'fast_quote_wave10.json')
                      for row in json.loads((ROOT / 'data' / name).read_text())['entries']}
         self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in
                          IDS | promoted | wave2 | wave3 | wave4 | wave5 | wave6 | wave7 | wave8 | pilot_ids])),
-                         'dc3ababa6cf7ddcce165353b1bfaeb6ee27f381fa4a10a91eadd4c4b63525b05')
+                         '39d2d041bbcd8e77e9374593da9dcc09c4638a80a15ef234edbb81430098785c')
         self.assertEqual(digest(canonical([{key: value for key, value in row.items()
                                             if key != 'ocr_excerpt'}
-                                           for row in ledger if row['id'] in IDS])),
-                         CORRECTED_ROWS_METADATA_DIGEST)
+                                           for row in ledger if row['id'] in IDS - wave10_ids])),
+                         'bdf5bde5137128995615c9963d911ab988e142bf873d9555658cc069dd9e705c')
         statuses = []
         for item in entries:
             self.assertEqual(set(item), {'id', 'old_excerpt_sha256', 'new_excerpt_sha256',
@@ -103,7 +105,7 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
             self.assertNotEqual(item['old_excerpt_sha256'], item['new_excerpt_sha256'])
             self.assertEqual(digest(row['ocr_excerpt'].encode('utf-8')),
                              item['new_excerpt_sha256'])
-            self.assertEqual(row['status'], item['original_status'])
+            self.assertEqual(row['status'], 'image_reviewed' if item['id'] in wave10_ids else item['original_status'])
             self.assertEqual(row['image_sha256'], item['image_sha256'])
         self.assertEqual(statuses.count('citation_checked'), 9)
         self.assertEqual(statuses.count('needs_adjudication'), 2)

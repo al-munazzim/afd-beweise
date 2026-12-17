@@ -34237,6 +34237,897 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatz-WebP-Bildprüfung",
       "notes": "Eigener, mit „Höcke“ etikettierter Zitatblock auf Seite 348; Videoeinführung auf Seite 347. Der vorangehende Haseloff-Block ist eine getrennte Stimme aus demselben Video und Beleg; Beleg 87 auf Seite 349 gehört zu einer anderen Erklärung. Aufnahmedatum unbekannt; Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p100-b102-hohm",
+      "page_refs": [
+        99,
+        100
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "102",
+          "viewer_page": 100
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "kind": "person",
+          "name": "Jean-Pascal Hohm",
+          "role": "speaker"
+        },
+        {
+          "id": "rbb24",
+          "kind": "organization",
+          "name": "RBB24",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p100-b102",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "rbb24",
+          "title": "Neue AfD-Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-29",
+          "accessed_on": "2026-01-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die neue Jugendorganisation wird diszipliniert auftreten. Sie ist sich ihrem Kernauftrag bewusst, Kaderschmiede für die Mutterpartei zu sein. Das Ziel ist es, die Mutterpartei, die AfD, immer stärker zu machen. Und wir werden dabei aber an unseren Inhalten nicht von dem abweichen, was wir seit Jahren fordern. […]. Wir sind nicht inhaltlich radikal, wir sind grundsätzlich, weil grundsätzlich etwas schiefläuft in diesem Land",
+      "claim_in_filing": "Der Schriftsatz gibt eine Äußerung Jean-Pascal Hohms aus einem RBB-Interview auf dem Gründungskongress der Generation Deutschland wieder (Belegkonvolut 27.11.2026, Beleg 102).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Einleitung auf S. 99, vollständiger Hohm-Zitatblock und Beleg 102 auf S. 100; die Auslassung […] ist im Schriftsatz gedruckt. Die nachfolgenden Schmid-Zitate gehören zu Beleg 103 bzw. 104. Veröffentlichungsdatum des RBB24-Videos ist kein Interviewdatum; Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p177-b286-hoecke",
+      "page_refs": [
+        177
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "286",
+          "viewer_page": 177
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "attributed_author"
+        },
+        {
+          "id": "torsten-czuppon",
+          "kind": "person",
+          "name": "Torsten Czuppon",
+          "role": "publisher"
+        },
+        {
+          "id": "afd-fraktion-thueringen",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Thüringer Landtag",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p177-b286-czuppon",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "torsten-czuppon",
+          "title": "Czuppons Facebook-Eintrag vom 31.07.2025 mit Höcke-Kommentar (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-31",
+          "accessed_on": "2025-08-13",
+          "verification": "filing_only"
+        },
+        {
+          "id": "source-p177-b286-afd-fraktion",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-fraktion-thueringen",
+          "title": "Videobeitrag im Facebook-Eintrag vom 31.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-31",
+          "accessed_on": "2025-08-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Vor zehn Jahren öffnete die CDU-Bundeskanzlerin Angela Merkel die deutschen Grenzen. Es begann etwas, was der Politikwissenschaftler Yascha Mounk als ‚historisches Experiment‘ bezeichnete. [Es folgt ein Einspieler des Gesamtzitats Mounks: ‚Und dass wir hier ein historisch einzigartiges Experiment wagen. Und zwar eine monoethnische, monokulturelle Demokratie in eine multiethnische zu verwandeln.‘] Dieses Experiment ist krachend gescheitert. Unsere innere Sicherheit zerfällt, unsere sozialen Sicherungssysteme sind der Plünderung anheimgegeben. 2015 war Erfurt noch eine deutsche Stadt, heute ist Erfurt eine multikulturalisierte Stadt. Wir von der AfD wollen dieses Experiment beenden. Sofort.",
+      "claim_in_filing": "Der Schriftsatz schreibt den Kommentar Björn Höcke zu und bezeichnet die AfD-Fraktion im Thüringer Landtag und Torsten Czuppon als Verbreiter am 31.07.2025; darunter folgen zwei getrennte Quellenzeilen mit derselben Belegnummer 286.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Vollständiger eingerückter Block unter (2) auf S. 177. Der eckig geklammerte Mounk-Einspieler ist im Schriftsatz als Einspieler im Höcke-Kommentar markiert, nicht als eigene Höcke-Urheberschaft. Beide gedruckten Nr.-286-Quellenzeilen gehören zu diesem Block; Czuppon und AfD-Fraktion sind Verbreiter, nicht der zugeschriebene Kommentarurheber. Vorheriger Beleg 4 und nachfolgender Benninghaus-Abschnitt (3) ausgeschlossen. Originalposts und Video nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p180-b85-hoecke",
+      "page_refs": [
+        180
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "85",
+          "viewer_page": 180
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p180-b85",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Sommerinterview Björn Höcke, YouTube-Kanal DanielEbertTV",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-16",
+          "accessed_on": "2025-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie brauchen ein Minimum, auch an kultureller ethnischer Homogenität, Sie brauchen das, was nicht diskutiert werden muss, was einfach selbstverständlich ist, das trägt den demokratischen Rechtsstaat. Und ich sehe immer weniger Selbstverständlichkeiten, ich sehe immer mehr belastende Heterogenität.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Äußerung Björn Höcke und einem Sommerinterview zu; die Einleitung nennt den 11.08.2025 (Materialsammlung 21.05.2026, Beleg 85).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Geschlossener Block unter (9) vor Beleg 85 auf S. 180; die vorangehende Gedenkrede gehört zu Beleg 40, der Seitenanfang zu Beleg 25 und S. 181 zu anderen Belegen. Im Schriftsatz steht Interviewbezug 11.08.2025, YouTube-Veröffentlichung 16.08.2025 und Zugriff 12.08.2025: der gedruckte Zugriff liegt vor der gedruckten Veröffentlichung; nicht korrigiert oder als unabhängig verifizierte Chronologie ausgegeben. Kanal DanielEbertTV ist genannt, aber dessen rechtliche Publisher-Identität nicht überprüft; Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p195-b36-baum",
+      "page_refs": [
+        195
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "36",
+          "viewer_page": 195
+        }
+      ],
+      "actors": [
+        {
+          "id": "christina-baum",
+          "kind": "person",
+          "name": "Christina Baum",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p195-b36",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Interview im Regionalfernsehen Harz, YouTube-Kanal RFHaktuell",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-21",
+          "accessed_on": "2025-11-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Also ich finde meine Aussagen überhaupt nicht krass. Ich finde sie einfach ehrlich. Ich sage das, was ich denke. […] Alle Aussagen, die ich jemals getätigt habe, zu denen stehe ich bis heute und ich finde die auch nicht krass. Ich finde sie, wie ich nochmal, ich wiederhole mich vielleicht, einfach nur ehrlich. […] Ich sprach vom schleichenden Genozid am deutschen Volk durch die Einwanderungspolitik der Grünen",
+      "claim_in_filing": "Der Schriftsatz schreibt diese Äußerung Christina Baum in einem Interview beim Regionalfernsehen Harz zu (Materialsammlung 13.02.2026, Beleg 36).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Vollständiger Block unter (4) auf S. 195 vor Beleg 36; gedruckte Auslassungen […] übernommen. Beleg 33 davor gehört zum Telegram-Abschnitt (3), Beleg 141 nach (6) zur anderen Telegram-Äußerung über S. 196. Der Schriftsatz nennt Interviewdatum 08.11.2025, aber YouTube-Veröffentlichung 21.08.2025; dieser Widerspruch bleibt explizit und ungeklärt, kein Interviewdatum als Ereignisdatum gesetzt. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p248-b159-heinz-answer-1",
+      "page_refs": [
+        248
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "159",
+          "viewer_page": 248
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "patrick-heinz-spiegel-tv-youtube-2025-11-27-b159",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Wir erzählen ALLES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV",
+          "identifier": null,
+          "url": "https://www.youtube.com",
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": "2025-11-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Eben nur diese, die eine Doppelstaatsangehörigkeit haben und sich im Rahmen von Erschleichung zum Beispiel der deutschen Staatsbürgerschaft oder anderer Straftaten dann eben strafbar machen. Diesen kann man dann die deutsche Staatsangehörigkeit entziehen und sollte man auch entziehen, das ist geltendes Recht. Ansonsten müsste ich mich ja, da ich auch selber einen polnischen Hintergrund habe, selber abschieben. Also das wäre Hanebüchen, wenn ich dafür einstehen würde.",
+      "claim_in_filing": "Der Schriftsatz zitiert die erste Antwort von Patrick Heinz im SPIEGEL-TV-Interview vom 27.11.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 248, Punkt (3), Beleg 159: Nur die ausdrücklich „Patrick Heinz:“ zugeschriebene Antwort; SPIEGEL-TV-Fragen und gedruckte Auslassung zwischen den Antworten nicht Teil des Wortlauts. S. 249 beginnt Beleg 160. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p248-b159-heinz-answer-2",
+      "page_refs": [
+        248
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "159",
+          "viewer_page": 248
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "patrick-heinz-spiegel-tv-youtube-2025-11-27-b159",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Wir erzählen ALLES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV",
+          "identifier": null,
+          "url": "https://www.youtube.com",
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": "2025-11-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir stehen natürlich dazu, dass es ein autochthones deutsches Volk gibt und dass es ein ethnisches Volk gibt, was ja auch die Grundlage für ein Staatsvolk ist.",
+      "claim_in_filing": "Der Schriftsatz zitiert eine zweite, separat gedruckte Antwort von Patrick Heinz zu seinem Volksbegriff.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 248, Punkt (3), Beleg 159: Nur die ausdrücklich „Patrick Heinz:“ zugeschriebene Antwort; SPIEGEL-TV-Fragen und gedruckte Auslassung zwischen den Antworten nicht Teil des Wortlauts. S. 249 beginnt Beleg 160. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p363-b387-kelch-shared-song-2026-03-25",
+      "page_refs": [
+        363,
+        364
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "387",
+          "viewer_page": 363
+        }
+      ],
+      "actors": [
+        {
+          "id": "ralf-kelch",
+          "kind": "person",
+          "name": "Ralf Kelch",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ralf-kelch-facebook-2026-03-25-b387",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Geteiltes YouTube-Musikvideo „Ich bin Deutscher, verdammt“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-25",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only"
+        },
+        {
+          "id": "jiy-east-side-thema-youtube-2026-02-09-b387",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Ich bin Deutscher, verdammt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-09",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich bin Deutscher, verdammt! Und ich liebe mein Land. Bin aufgewachsen nur mit Schwarz-Rot-Gold. Diese Regierung hab ich nicht gewollt. Jetzt ist es anders, wir sind bald die Minderheit. Das Land geflutet mit Menschen aus einer andern Zeit. Da, wo Gewalt die Straßen dominiert, das wird jetzt hier bei uns integriert. Ein Volk voll Hass und Wut gegen unser Denken soll hier bei uns das Stadtbild lenken. Der Deutsche wird langsam hier zur Minderheit, wenn früh am Morgen der Muezzin vom Turm nach unten schreit.",
+      "claim_in_filing": "Der Schriftsatz gibt den Text eines von Ralf Kelch am 25.03.2026 auf Facebook geteilten YouTube-Musikvideos wieder; Kelch ist nicht als Liedtexter belegt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Liedtext auf S. 363 vollständig vor Beleg 387; dessen YouTube-Kanal „Jjy_East_Side - Thema“ und Veröffentlichungsdatum 09.02.2026 stehen als Fortsetzung der Belegzeile oben S. 364. Kanalname belegt nicht die Urheberschaft. Belege 325 und 328 gehören anderen Blöcken. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p426-b228-program-s40",
+      "page_refs": [
+        426
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "228",
+          "viewer_page": 426
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-politik",
+          "label": "Islam und Politik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "der Schutz unserer Werteordnung vor weiter fortschreitender Islamisierung […] unerlässlich",
+      "claim_in_filing": "Der Schriftsatz gibt eine Formulierung aus dem AfD-Bayern-Landtagswahlprogramm 2023 auf Programmseite 40 als wörtliches Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 426, Punkt (1), Beleg 228: einzeln gedrucktes Programmfragment; Programmseitenzahl steht unmittelbar bei der Passage. Der kommunale Text unten auf S. 426/S. 427 gehört zu Materialsammlung Beleg 451, nicht hierzu. Die kürzere Teilphrase „Schutz unserer Werteordnung vor weiter fortschreitender Islamisierung“ ist bereits als afd-bayern-landtagswahlprogramm-2023-heimat-separate-12 unter Beleg 121/S. 132 erfasst; hier zusätzliche Druckgrenzen samt Auslassung, vor Publikation Zusammenführung/Erweiterung prüfen. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p426-b228-program-s41-term",
+      "page_refs": [
+        426
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "228",
+          "viewer_page": 426
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-politik",
+          "label": "Islam und Politik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "politische Islam",
+      "claim_in_filing": "Der Schriftsatz gibt eine Formulierung aus dem AfD-Bayern-Landtagswahlprogramm 2023 auf Programmseite 41 als wörtliches Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 426, Punkt (1), Beleg 228: einzeln gedrucktes Programmfragment; Programmseitenzahl steht unmittelbar bei der Passage. Der kommunale Text unten auf S. 426/S. 427 gehört zu Materialsammlung Beleg 451, nicht hierzu. Die Wendung erscheint mehrfach als eigener kurzer Anführungsblock im Einleitungssatz zum längeren S.-41-Zitat. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p426-b228-program-s41-goal",
+      "page_refs": [
+        426
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "228",
+          "viewer_page": 426
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-politik",
+          "label": "Islam und Politik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "das Ziel, Regeln in unsere Gesellschaft einzuführen, die staatliches Handeln unter ein religiöses Primat stellen, die Gleichberechtigung von Mann und Frau sowie die Selbstbestimmung des Einzelnen ablehnen",
+      "claim_in_filing": "Der Schriftsatz gibt eine Formulierung aus dem AfD-Bayern-Landtagswahlprogramm 2023 auf Programmseite 41 als wörtliches Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 426, Punkt (1), Beleg 228: einzeln gedrucktes Programmfragment; Programmseitenzahl steht unmittelbar bei der Passage. Der kommunale Text unten auf S. 426/S. 427 gehört zu Materialsammlung Beleg 451, nicht hierzu. Nicht mit dem davor getrennt zitierten Ausdruck „politische Islam“ zu einem Originalsatz verbinden. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p426-b228-program-s42-minarets",
+      "page_refs": [
+        426
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "228",
+          "viewer_page": 426
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-minarette",
+          "label": "Islam und Minarette"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bau von Minaretten",
+      "claim_in_filing": "Der Schriftsatz gibt eine Formulierung aus dem AfD-Bayern-Landtagswahlprogramm 2023 auf Programmseite 42 als wörtliches Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 426, Punkt (1), Beleg 228: einzeln gedrucktes Programmfragment; Programmseitenzahl steht unmittelbar bei der Passage. Der kommunale Text unten auf S. 426/S. 427 gehört zu Materialsammlung Beleg 451, nicht hierzu. Wörtlicher Ausdruck vor dem nicht als Zitat gesetzten „werde“. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p426-b228-program-s42-demonstration",
+      "page_refs": [
+        426
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "228",
+          "viewer_page": 426
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-minarette",
+          "label": "Islam und Minarette"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "als Machtdemonstration eines politischen Islams",
+      "claim_in_filing": "Der Schriftsatz gibt eine Formulierung aus dem AfD-Bayern-Landtagswahlprogramm 2023 auf Programmseite 42 als wörtliches Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 426, Punkt (1), Beleg 228: einzeln gedrucktes Programmfragment; Programmseitenzahl steht unmittelbar bei der Passage. Der kommunale Text unten auf S. 426/S. 427 gehört zu Materialsammlung Beleg 451, nicht hierzu. Gesonderter Anführungsblock nach dem redaktionellen Wort „werde“. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p426-b228-program-s91",
+      "page_refs": [
+        426
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "228",
+          "viewer_page": 426
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-minarette",
+          "label": "Islam und Minarette"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-bayern-landtagswahlprogramm-2023",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Mit Sicherheit für Bayern. Programm der Alternative für Deutschland für die Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afdbayern.de/landtagswahl-2023/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "als Herrschaftszeichen einer totalitären Ideologie nicht nach Bayern",
+      "claim_in_filing": "Der Schriftsatz gibt eine Formulierung aus dem AfD-Bayern-Landtagswahlprogramm 2023 auf Programmseite 91 als wörtliches Zitat wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 426, Punkt (1), Beleg 228: einzeln gedrucktes Programmfragment; Programmseitenzahl steht unmittelbar bei der Passage. Der kommunale Text unten auf S. 426/S. 427 gehört zu Materialsammlung Beleg 451, nicht hierzu. Gesonderter Anführungsblock; „Minarette gehörten“ davor ist redaktionelle Einbettung. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p512-b691-b201",
+      "page_refs": [
+        512
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "691",
+          "viewer_page": 512
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "201",
+          "viewer_page": 512
+        }
+      ],
+      "actors": [
+        {
+          "id": "stefan-moeller",
+          "kind": "person",
+          "name": "Stefan Möller",
+          "role": "attributed_author"
+        },
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "role": "publisher"
+        },
+        {
+          "id": "torben-braga",
+          "kind": "person",
+          "name": "Torben Braga",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p512-b691-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-springer",
+          "title": "Retweet eines Tweets von Stefan Möller vom 25.08.2025 durch René Springer (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-25",
+          "accessed_on": "2025-10-24",
+          "verification": "filing_only"
+        },
+        {
+          "id": "source-p512-b201-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "torben-braga",
+          "title": "Retweet desselben Tweets von Stefan Möller durch Torben Braga (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-25",
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Auch das OVG will den Gesinnungsstaat, indem die herrschenden Parteien bestimmen, mit welchen Aussagen man nicht mehr an Wahlen teilnehmen darf. Das ist keine Demokratie mehr. Wir leben in einer DDR mit Bananen.",
+      "claim_in_filing": "Der Schriftsatz druckt nach Storchs Beleg 683 einen gesonderten OVG-Block und berichtet anschließend, Springer und Braga hätten Möllers Beitrag vom 25.08.2025 retweetet und sich zu eigen gemacht; die Belege 691 und 201 nennen ihre Retweets.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes filing-WebP image review",
+      "notes": "Ein gedruckter gemeinsamer Wortlaut vor zwei Retweet-Belegen; Möller nach der Textfolge als ursprünglicher Autor zugeschrieben, Springer und Braga nur Weiterverbreiter, keine zwei eigenen Äußerungen. Originaltweets und Retweets nicht unabhängig geprüft. Beleg 683 davor und Beleg 215 danach sind andere Blöcke."
+    },
+    {
+      "id": "filing-p529-b161",
+      "page_refs": [
+        529
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "161",
+          "viewer_page": 529
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-wolf",
+          "kind": "person",
+          "name": "Alexander Wolf",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p529-b161",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "alexander-wolf",
+          "title": "Facebook-Eintrag von Alexander Wolf vom 05.05.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-05",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Erich Mielke und Erich Honecker würden stolz auf Nancy Faeser sein! […] Ist das nicht DDR 2.0? Wenn eine Regierung kurz vor ihrem Abgang versucht, eine demokratisch gewählte Oppositionspartei mit geheimen Gutachten und staatlicher Macht zu diskreditieren, dann hat sie das demokratische Spielfeld verlassen. Tino Chrupalla bringt es auf den Punkt: ‚Erich Mielke und Erich Honecker würden stolz auf Nancy Faeser sein‘.",
+      "claim_in_filing": "Der Schriftsatz zitiert unter Wolf (1) einen Facebook-Eintrag und beschreibt anschließend eine Bildmontage mit der Aufschrift „Aus dem gleichen Holz“.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes filing-WebP image review",
+      "notes": "Wortlaut einschließlich gedruckter Auslassung und innerem Chrupalla-Zitat; letzteres ist im Wolf-Post Chrupalla zugeschrieben, nicht als eigener Chrupalla-Post geprüft. Bildmontage-Aufschrift ist Kontext, kein zweiter vollständiger Zitatblock. Facebook-Original und Montage nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p620-b537",
+      "page_refs": [
+        619,
+        620
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "537",
+          "viewer_page": 620
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-offenbach-land",
+          "kind": "organization",
+          "name": "AfD Offenbach-Land",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p620-b537",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-offenbach-land",
+          "title": "Von AfD Offenbach-Land geteilter Facebook-Beitrag vom 21.08.2023 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-08-21",
+          "accessed_on": "2023-09-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Schaut Euch die Selbstverständlichkeit an mit der sie Euer Geld nehmen. Sie sehen sich nicht als Eure Angestellten, sondern Euch als ihre Leibeigenen. Sie sehen Euch immer noch als Untertanen, wie vor hunderten von Jahren, gleichzeitig dienen sie sich selbst dem globalen Großkapital als Untertanen an. Das Ganze ist seit Jahrhunderten ein Feudalsystem, in der neueren Zeit gewürzt mit ein bisschen Demokratie-Show um Mitsprache zu simulieren. Die Werkzeuge der Manipulation sind feingliedriger geworden, aber der Anspruch, sich die Menschheit Untertan zu machen und für sich schuften zu lassen, hat sich nicht geändert. Man setzt seltener Gewalt ein, solange man es nicht muss; man hat Strukturen und Prozesse entwickelt die suggerieren, dass die Meinung einer Handvoll die ‚öffentliche Meinung‘ ist; zudem ‚vergisst‘ man einfach, die Bevölkerung in fundamentale, überlebenswichtige Entscheidungen einzubeziehen. Und man hat gelernt, kritische Menschen, die allzu vehement darauf hinweisen, systematisch zu zersetzen, auszuschließen, was in einer arbeitsteiligen, von anderen abhängigen Gesellschaft einer Tötung gleichkommt. Die wirklich großen Entscheidungen, die Höhe des Steueraufkommens, der Migration, der Geldmenge, die Entscheidung Kriege zu führen, in denen ihr sterben dürft, wie weit eure Kritik daran gehen darf, bevor ihr ein Paria werdet, entscheidet nicht ihr. Sondern ein kleiner Club aus Feudalherren und ihre Funktionseliten. Denn bei den großen Entscheidungen sind sich alle genehmigten Medien, Parteien und Wirtschaftsführer einig, auf Linie gebracht. Alternativlos. Wir sind längst nicht mehr der Souverän, die Herrscher über unser eigenes Land; vielleicht waren wir es nie. Was keine Rechtfertigung für das Nichtstun gegen diese Besatzung ist. Wir entscheiden uns jeden Tag neu. Dafür, sich im Trott mitzubewegen; - oder dagegen.",
+      "claim_in_filing": "Der Schriftsatz berichtet, AfD Offenbach-Land habe diesen Facebook-Beitrag vom 21.08.2023 geteilt und sich zu eigen gemacht; der lange Zitatblock beginnt auf S. 619 und endet vor Beleg 537 auf S. 620.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Hermes filing-WebP image review",
+      "notes": "Vollständiger gedruckter Block mit aufgelösten Zeilenumbrüchen; keine Zuschreibung einer Originalautorschaft an die teilende Organisation. Nr. 16(2)/Beleg 559 ist getrennt. Originalbeitrag nicht unabhängig geprüft."
     }
   ]
 }

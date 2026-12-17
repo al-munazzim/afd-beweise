@@ -41,16 +41,69 @@ class DatabaseTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave8.json').read_text())['entries']}
 
     @staticmethod
+    def wave10_ids():
+        return {r['candidate_id'] for r in json.loads(
+            (ROOT / 'data/fast_quote_wave10.json').read_text())['entries']}
+
+    @staticmethod
     def multiquote_ids():
         return {r['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json')
                 for r in json.loads((ROOT / 'data' / name).read_text())['entries']}
+
+    def test_wave10_exact_16_findings_11_promotions_and_hold(self):
+        release = json.loads((ROOT / 'data/fast_quote_wave10.json').read_text())
+        evidence = json.loads((ROOT / 'data/evidence.json').read_text())['entries']
+        candidates = json.loads((ROOT / 'data/ocr_candidates.json').read_text())['entries']
+        rows = release['entries']
+        promoted = {row['candidate_id'] for row in rows}
+        ids = [eid for row in rows for eid in row['entry_ids'] if row.get('disposition') != 'already_covered']
+        canonical = lambda obj: hashlib.sha256(json.dumps(
+            obj, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+        self.assertEqual((len(rows), len(promoted), len(ids), len(set(ids))), (11, 11, 16, 16))
+        self.assertEqual(ids, [e['id'] for e in evidence[666:]])
+        self.assertEqual(canonical(evidence[:666]),
+                         '82e83f9539bfc20a7b00b6eb227aa7067d4716569600eb01a6c168b256a736b3')
+        unchanged = [c for c in candidates if c['id'] not in promoted]
+        self.assertEqual((len(unchanged), canonical(unchanged)),
+                         (929, 'c7bf2b90bff1d5ab98b33ab3d1af84e59818ed4da8a9bd0c946af7d67d13cf43'))
+        self.assertEqual(release['original_source_verification'], 'filing_only')
+        self.assertNotIn('local/', json.dumps(release))
+        self.assertNotIn('"quote"', json.dumps(release))
+        self.assertEqual(release['holds'],
+                         [{'candidate_id': 'page-353-ref-345-03', 'category': 'Zuschreibung ungeklärt; keine Freigabe'}])
+        covered = next(row for row in rows if row['candidate_id'] == 'page-512-ref-201-03')
+        self.assertEqual((covered['disposition'], covered['entry_ids']),
+                         ('already_covered', ['filing-p512-b691-b201']))
+        merged = next(e for e in evidence if e['id'] == 'filing-p512-b691-b201')
+        self.assertEqual({(c['viewer_page'], c['beleg_number']) for c in merged['filing_citations']},
+                         {(512, '691'), (512, '201')})
+        old = next(e for e in evidence[:666] if e['id'] == 'afd-bayern-landtagswahlprogramm-2023-heimat-separate-12')
+        six = [e for e in evidence[666:] if e['id'].startswith('filing-p426-b228-program-')]
+        self.assertEqual(len(six), 6)
+        self.assertEqual({s['id'] for e in six for s in e['sources']},
+                         {'afd-bayern-landtagswahlprogramm-2023'})
+        self.assertEqual([c['beleg_number'] for c in old['filing_citations']], ['121'])
+        self.assertNotEqual(old['quote'], six[0]['quote'])
+        with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
+            self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
+            self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
+            for row in rows:
+                self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
+                                            (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))
+                for eid in row['entry_ids']:
+                    entry = next(e for e in evidence[666:] if e['id'] == eid)
+                    self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (eid,)).fetchone(),
+                                     (entry['quote'],))
+                    self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
+            self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
+                                        ('page-353-ref-345-03',)).fetchone(), ('citation_checked',))
 
     def test_multiquote_pilot_maps_six_anchors_to_fourteen_distinct_findings(self):
         release = json.loads((ROOT / 'data/multiquote_pilot_release.json').read_text())
         entries = json.loads((ROOT / 'data/evidence.json').read_text())['entries']
         candidates = {c['id']: c for c in json.loads((ROOT / 'data/ocr_candidates.json').read_text())['entries']}
         rows = release['entries']
-        self.assertEqual(len(entries), 666)
+        self.assertEqual(len(entries), 682)
         self.assertEqual(len(rows), 6)
         self.assertEqual([len(r['entry_ids']) for r in rows], [2, 2, 2, 2, 3, 3])
         ids = [eid for row in rows for eid in row['entry_ids']]
@@ -62,8 +115,9 @@ class DatabaseTests(unittest.TestCase):
                          '276531a9f5db95a2d4a57e02e8f03f6f5f6e56eae41491587971f4d6cbbba3d7')
         all_candidates = json.loads((ROOT / 'data/ocr_candidates.json').read_text())['entries']
         self.assertEqual(len(all_candidates), 940)
-        self.assertEqual(canonical([c for c in all_candidates if c['id'] not in self.multiquote_ids()]),
-                         '85a2f3cdcb90531ab24ef9569c5eb9492f59f8fc57ac324f4f2c076d61ac3bae')
+        self.assertEqual(len([c for c in all_candidates if c['id'] not in self.multiquote_ids() | self.wave10_ids()]), 918)
+        self.assertEqual(canonical([c for c in all_candidates if c['id'] not in self.multiquote_ids() | self.wave10_ids()]),
+                         '51af8fc3372832d424ea4ffaadcad60572866206855ff1d5323f172f24363871')
         self.assertEqual(release['original_source_verification'], 'filing_only')
         self.assertNotIn('quote', json.dumps(release).lower())
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
@@ -94,16 +148,16 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual([len(r['entry_ids']) for r in rows], [2, 2, 3, 3, 2])
         ids = [eid for r in rows for eid in r['entry_ids']]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(ids, [e['id'] for e in entries[654:]])
-        self.assertEqual(len({e['quote'] for e in entries[654:]}), 12)
+        self.assertEqual(ids, [e['id'] for e in entries[654:666]])
+        self.assertEqual(len({e['quote'] for e in entries[654:666]}), 12)
         canonical = lambda obj: hashlib.sha256(json.dumps(
             obj, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
         self.assertEqual(canonical(entries[:654]),
                          'b146eb6c62d5a8ff28e362c6598710122653006fdf083a0cb7d2ebdae3e94edf')
-        untouched = [c for c in candidates.values() if c['id'] not in {r['candidate_id'] for r in rows}]
-        self.assertEqual(len(untouched), 935)
+        untouched = [c for c in candidates.values() if c['id'] not in {r['candidate_id'] for r in rows} | self.wave10_ids()]
+        self.assertEqual(len(untouched), 924)
         self.assertEqual(canonical(untouched),
-                         '812d1a4bad1c93047644ffbdec44b9bb0b4c6ca2ff2e45dbe8b0fb556773c3f7')
+                         'a69b42c077c3a83c129bb30b70fb1cf3c58a8e1ddbcdb2f9aca90e18ae139231')
         self.assertEqual(release['original_source_verification'], 'filing_only')
         self.assertNotIn('quote', json.dumps(release).lower())
         self.assertNotIn('local/', json.dumps(release))
@@ -120,7 +174,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed',))
                 for eid in row['entry_ids']:
-                    e = next(e for e in entries[654:] if e['id'] == eid)
+                    e = next(e for e in entries[654:666] if e['id'] == eid)
                     self.assertTrue(all(s['verification'] == 'filing_only' for s in e['sources']))
                     self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (eid,)).fetchone(),
                                      (e['quote'],))
@@ -186,7 +240,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (entry['id'],)).fetchone()[0], entry['quote'])
                 self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
             for row in log['holds']:
-                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids():
+                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertNotEqual(candidates[row['candidate_id']]['status'], 'image_reviewed')
         hannover = next(e for e in evidence[604:625] if e['id'] == 'filing-p230-b86')
         self.assertEqual(next(a['name'] for a in hannover['actors'] if a['id'] == 'afd-hannover-stadt'),
@@ -214,7 +268,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (entry['id'],)).fetchone()[0], entry['quote'])
                 self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
             for row in log['holds'] + log['already_covered']:
-                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids():
+                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertNotEqual(candidates[row['candidate_id']]['status'], 'image_reviewed')
 
     def test_fast_quote_wave5_exact_delta_and_holds(self):
@@ -241,7 +295,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (entry['id'],)).fetchone()[0], entry['quote'])
                 self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
             for row in log['holds']:
-                if row['candidate_id'] in self.wave8_ids() | self.multiquote_ids() | {'page-495-ref-237-03'}:
+                if row['candidate_id'] in self.wave8_ids() | self.multiquote_ids() | self.wave10_ids() | {'page-495-ref-237-03'}:
                     self.assertEqual(candidates[row['candidate_id']]['status'], 'image_reviewed')  # resolved in wave 6
                 else:
                     self.assertNotEqual(candidates[row['candidate_id']]['status'], 'image_reviewed')
@@ -266,7 +320,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (entry['id'],)).fetchone()[0], entry['quote'])
                 self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
             for row in log['holds']:
-                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids():
+                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertNotEqual(candidates[row['candidate_id']]['status'], 'image_reviewed')
 
     def test_fast_quote_wave3_exact_delta_and_holds(self):
@@ -288,7 +342,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertEqual(db.execute('SELECT quote FROM evidence WHERE id=?', (entry['id'],)).fetchone()[0], entry['quote'])
                 self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
             for row in log['holds']:
-                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids():
+                if row['candidate_id'] not in self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertNotEqual(candidates[row['candidate_id']]['status'], 'image_reviewed')
 
     def test_fast_quote_wave2_exact_delta_and_holds(self):
@@ -327,7 +381,7 @@ class DatabaseTests(unittest.TestCase):
                      json.loads((ROOT / 'data/page_scan_pilot_20261217_audit.json').read_text()), audit)
             self.assertEqual(db.execute('SELECT evidence_id,citation_page FROM page_discovery_evidence').fetchall(),
                              [('filing-p505-b242a-brandner-video', 505)])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 666)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 940)
 
     def test_image_discovery_rejects_tampering_and_collision(self):
@@ -365,19 +419,19 @@ class DatabaseTests(unittest.TestCase):
         with sqlite3.connect(uri, uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('SELECT COUNT(*) FROM pages').fetchone()[0], 682)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 666)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_discovery_evidence').fetchone()[0], 1)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'ocr_unverified': 3, 'citation_checked': 234, 'needs_adjudication': 82,
-                              'image_reviewed': 619, 'rejected': 2})
+                             {'ocr_unverified': 3, 'citation_checked': 231, 'needs_adjudication': 74,
+                              'image_reviewed': 630, 'rejected': 2})
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_progress').fetchone()[0], 682)
             self.assertEqual(db.execute('SELECT SUM(ocr_anchor_count) FROM page_progress').fetchone()[0], 1117)
-            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 319)
-            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 768)
+            self.assertEqual(db.execute('SELECT SUM(indexed_ocr_count) FROM page_progress').fetchone()[0], 308)
+            self.assertEqual(db.execute('SELECT SUM(image_checked_count) FROM page_progress').fetchone()[0], 787)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 616)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 673)
-            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 392)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM sources').fetchone()[0], 628)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM filing_citations').fetchone()[0], 690)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 393)
             self.assertEqual(db.execute("SELECT id FROM evidence WHERE id='stendal-facebook-2025-06-04'").fetchone()[0], 'stendal-facebook-2025-06-04')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
             self.assertEqual([x[0] for x in db.execute('SELECT page FROM pages ORDER BY page')], list(range(1, 683)))
@@ -402,7 +456,7 @@ class DatabaseTests(unittest.TestCase):
                 self.assertIsNotNone(status, row['candidate_id'])
                 expected = {'evidence_ready': 'image_reviewed', 'citation_only': 'citation_checked',
                             'needs_adjudication': 'needs_adjudication'}[row['decision']]
-                self.assertEqual(status[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() else expected), row['candidate_id'])
+                self.assertEqual(status[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids() else expected), row['candidate_id'])
 
     def test_statistics_partition_pages_and_anchors_without_claiming_full_review(self):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
@@ -420,9 +474,9 @@ class DatabaseTests(unittest.TestCase):
                                  ('image_reviewed', 'citation_checked', 'needs_adjudication', 'rejected')), 937)
             self.assertEqual(db.execute("""SELECT COUNT(DISTINCT viewer_page) FROM ocr_candidates
                 WHERE status IN ('image_reviewed','citation_checked','needs_adjudication','rejected')""").fetchone()[0], 434)
-            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 392)
+            self.assertEqual(db.execute('SELECT COUNT(DISTINCT page) FROM evidence_pages').fetchone()[0], 393)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0] - statuses['image_reviewed'], 47)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0] - statuses['image_reviewed'], 52)
 
     def test_public_page_sightings_are_exact_frozen_pilot_partition(self):
         expected = [7, 12, 19, 21, 41, 43, 46, 48, 50, 51,
@@ -549,8 +603,8 @@ class DatabaseTests(unittest.TestCase):
                                        (row['candidate_id'],)).fetchone()
                 expected = {'evidence_ready': 'image_reviewed', 'citation_only': 'citation_checked',
                             'needs_adjudication': 'needs_adjudication'}[row['decision']]
-                self.assertEqual(candidate[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() else expected), row['candidate_id'])
-                if expected != 'image_reviewed' and row['candidate_id'] not in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids():
+                self.assertEqual(candidate[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids() else expected), row['candidate_id'])
+                if expected != 'image_reviewed' and row['candidate_id'] not in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertTrue(candidate[1])
                     self.assertEqual(candidate[2], '2026-12-15')
 
@@ -576,8 +630,8 @@ class DatabaseTests(unittest.TestCase):
                                        (row['candidate_id'],)).fetchone()
                 expected = {'evidence_ready': 'image_reviewed', 'citation_only': 'citation_checked',
                             'needs_adjudication': 'needs_adjudication'}[row['decision']]
-                self.assertEqual(candidate[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() else expected), row['candidate_id'])
-                if expected != 'image_reviewed' and row['candidate_id'] not in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids():
+                self.assertEqual(candidate[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids() else expected), row['candidate_id'])
+                if expected != 'image_reviewed' and row['candidate_id'] not in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertTrue(candidate[1])
                     self.assertEqual(candidate[2], '2026-12-15')
 
@@ -606,8 +660,8 @@ class DatabaseTests(unittest.TestCase):
                 self.assertIsNotNone(candidate, row['candidate_id'])
                 expected = {'evidence_ready': 'image_reviewed', 'citation_only': 'citation_checked',
                             'needs_adjudication': 'needs_adjudication', 'reject': 'rejected'}[row['decision']]
-                self.assertEqual(candidate[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() else expected), row['candidate_id'])
-                if expected in ('citation_checked', 'needs_adjudication') and row['candidate_id'] not in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids():
+                self.assertEqual(candidate[0], ('image_reviewed' if row['candidate_id'] in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids() else expected), row['candidate_id'])
+                if expected in ('citation_checked', 'needs_adjudication') and row['candidate_id'] not in self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                     self.assertTrue(candidate[1])
                     self.assertEqual(candidate[2], '2026-12-15')
                 if expected == 'rejected':
@@ -640,8 +694,8 @@ class DatabaseTests(unittest.TestCase):
                 if row['decision'] == 'evidence_ready':
                     self.assertEqual(candidate, ('image_reviewed', None, None))
                 else:
-                    self.assertEqual(candidate[0], 'image_reviewed' if row['candidate_id'] in self.wave4_ids() | self.multiquote_ids() else 'needs_adjudication')
-                    if row['candidate_id'] in self.wave4_ids() | self.multiquote_ids():
+                    self.assertEqual(candidate[0], 'image_reviewed' if row['candidate_id'] in self.wave4_ids() | self.multiquote_ids() | self.wave10_ids() else 'needs_adjudication')
+                    if row['candidate_id'] in self.wave4_ids() | self.multiquote_ids() | self.wave10_ids():
                         self.assertEqual(candidate[1:], (None, None))
                         continue
                     self.assertTrue(candidate[1].startswith('Am Seitenbild geprüft;'))
@@ -682,9 +736,9 @@ class DatabaseTests(unittest.TestCase):
                     self.assertIsNone(row['evidence_id'])
                     wave2 = {x['candidate_id'] for x in json.loads(
                         (ROOT/'data/fast_quote_wave2.json').read_text())['entries']}
-                    self.assertEqual(candidate[0], 'image_reviewed' if row['candidate_id'] in wave2 | self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() else
+                    self.assertEqual(candidate[0], 'image_reviewed' if row['candidate_id'] in wave2 | self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids() else
                                      {'citation_only':'citation_checked', 'needs_adjudication':'needs_adjudication'}[row['decision']])
-                    if row['candidate_id'] in wave2 | self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids():
+                    if row['candidate_id'] in wave2 | self.wave3_ids() | self.wave4_ids() | self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                         self.assertEqual(candidate[1:], (None, None))
                         continue
                     self.assertTrue(candidate[1].startswith(
@@ -763,7 +817,7 @@ class DatabaseTests(unittest.TestCase):
                 wave |= self.wave7_ids()
                 wave |= self.wave8_ids()
                 wave |= self.multiquote_ids()
-                self.assertEqual(status[0], 'image_reviewed' if row['candidate_id'] in wave else row['public_status'], row['candidate_id'])
+                self.assertEqual(status[0], 'image_reviewed' if row['candidate_id'] in wave | self.wave10_ids() else row['public_status'], row['candidate_id'])
                 self.assertEqual(row['evidence_id'] is not None, row['public_status']=='image_reviewed')
                 if row['release_gate'] in ('hold','merge_existing'):
                     self.assertIsNone(row['evidence_id'])
@@ -790,7 +844,7 @@ class DatabaseTests(unittest.TestCase):
                     self.assertIsNone(row['page_refs'])
                     self.assertIsNone(row['image_sha256_by_page'])
                     if row['public_status'] in ('citation_checked', 'needs_adjudication'):
-                        if row['candidate_id'] in wave | self.multiquote_ids():
+                        if row['candidate_id'] in wave | self.multiquote_ids() | self.wave10_ids():
                             self.assertEqual(status[1:], (None, None))
                         else:
                             self.assertTrue(status[1])
@@ -831,7 +885,7 @@ class DatabaseTests(unittest.TestCase):
                                      ('needs_adjudication','image_reviewed'))
                     self.assertEqual(status,('image_reviewed',None,None))
                     continue
-                self.assertEqual(status[0], 'image_reviewed' if row['candidate_id'] in self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids()
+                self.assertEqual(status[0], 'image_reviewed' if row['candidate_id'] in self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids()
                                  else row['public_status'])
                 self.assertEqual(row['evidence_id'] is not None, row['public_status']=='image_reviewed')
                 if row['evidence_id']:
@@ -846,7 +900,7 @@ class DatabaseTests(unittest.TestCase):
                     self.assertFalse(row['new_evidence_entry'])
                     self.assertIsNone(row['quote_sha256'])
                     self.assertIsNone(row['page_refs'])
-                    if row['candidate_id'] in self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids():
+                    if row['candidate_id'] in self.wave5_ids() | self.wave6_ids() | self.wave7_ids() | self.wave8_ids() | self.multiquote_ids() | self.wave10_ids():
                         self.assertEqual(status[1:], (None, None))
                         continue
                     self.assertTrue(status[1]); self.assertNotIn('„',status[1])
@@ -940,7 +994,7 @@ class DatabaseTests(unittest.TestCase):
                 wave |= self.wave7_ids()
                 wave |= self.wave8_ids()
                 wave |= self.multiquote_ids()
-                self.assertEqual(c[0], 'image_reviewed' if row['candidate_id'] in delta or row['candidate_id'] in wave else row['public_status'])
+                self.assertEqual(c[0], 'image_reviewed' if row['candidate_id'] in delta or row['candidate_id'] in wave or row['candidate_id'] in self.wave10_ids() else row['public_status'])
                 if row['public_status']=='image_reviewed':
                     e=evidence[row['evidence_id']]
                     self.assertEqual(c[1:],(None,None))
@@ -961,7 +1015,7 @@ class DatabaseTests(unittest.TestCase):
                     self.assertIsNone(row['approved_entry_sha256'])
                     self.assertIsNone(row['page_refs'])
                     self.assertIsNone(row['image_sha256_by_page'])
-                    if row['candidate_id'] in delta or row['candidate_id'] in wave:
+                    if row['candidate_id'] in delta or row['candidate_id'] in wave or row['candidate_id'] in self.wave10_ids():
                         self.assertEqual(c[1:], (None, None))
                     else:
                         self.assertTrue(c[1] and c[2])
@@ -1044,7 +1098,7 @@ class DatabaseTests(unittest.TestCase):
         followup = json.loads((ROOT/'data/ocr_batch_009_250_followup_quote_audit.json').read_text())['entries']
         followup_crossing = {x['evidence_id'] for x in followup if len(x['page_refs']) > 1}
         discovery = {r['entry_id'] for r in json.loads((ROOT/'data/page_discovery_242a_quote_audit.json').read_text())['entries']}
-        self.assertEqual(new_crossing - {eid for row in json.loads((ROOT/'data/multiquote_pilot_release.json').read_text())['entries'] for eid in row['entry_ids']} - eighth_crossing - seventh_crossing - merged_crossing - cherry_crossing - ninth_crossing - followup_crossing - discovery - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave2.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave3.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave4.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave5.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave6.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave7.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave8.json').read_text())['entries']},
+        self.assertEqual(new_crossing - {eid for row in json.loads((ROOT/'data/multiquote_pilot_release.json').read_text())['entries'] for eid in row['entry_ids']} - eighth_crossing - seventh_crossing - merged_crossing - cherry_crossing - ninth_crossing - followup_crossing - discovery - {eid for row in json.loads((ROOT/'data/fast_quote_wave10.json').read_text())['entries'] for eid in row['entry_ids']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave2.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave3.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave4.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave5.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave6.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave7.json').read_text())['entries']} - {r['entry_id'] for r in json.loads((ROOT/'data/fast_quote_wave8.json').read_text())['entries']},
                          {'filing-p315-b74','christoph-grimm-facebook-2026-01-17',
                                         'christopher-droessler-facebook-2026-02-12','filing-p349-b87',
                                         'filing-p389-b185','filing-p395-b232','filing-p419-b112',
@@ -1148,7 +1202,9 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(len(covered), len(set(covered)))
         covered += [eid for row in json.loads((ROOT/'data/multiquote_pilot_release.json').read_text())['entries'] for eid in row['entry_ids']]
         covered += [eid for row in json.loads((ROOT/'data/multiquote_wave9_release.json').read_text())['entries'] for eid in row['entry_ids']]
-        self.assertEqual(len(covered), 666)
+        covered += [eid for row in json.loads((ROOT/'data/fast_quote_wave10.json').read_text())['entries']
+                    for eid in row['entry_ids'] if row.get('disposition') != 'already_covered']
+        self.assertEqual(len(covered), 682)
         self.assertEqual(len(covered), len(set(covered)))
         self.assertEqual(set(covered), set(evidence))
         for row in remaining:
@@ -1280,11 +1336,11 @@ class DatabaseTests(unittest.TestCase):
             self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
                 SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
                 WHERE es.evidence_id=e.id AND s.platform='Facebook' AND s.type='social-post'
-                AND s.published_on >= '2024-01-01')""").fetchone()[0], 218)
+                AND s.published_on >= '2024-01-01')""").fetchone()[0], 221)
             self.assertEqual(db.execute("""SELECT COUNT(*) FROM evidence e WHERE EXISTS (
                 SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
-                WHERE es.evidence_id=e.id AND s.published_on >= '2024-01-01')""").fetchone()[0], 556)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence WHERE occurred_start IS NULL').fetchone()[0], 538)
+                WHERE es.evidence_id=e.id AND s.published_on >= '2024-01-01')""").fetchone()[0], 565)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence WHERE occurred_start IS NULL').fetchone()[0], 554)
 
     def test_timeline_distribution_for_both_date_meanings(self):
         uri = f'file:{ROOT / "data/afd.sqlite"}?mode=ro'
@@ -1294,12 +1350,12 @@ class DatabaseTests(unittest.TestCase):
             source_rows = db.execute(f'SELECT {source_year} AS year, COUNT(*) FROM evidence e GROUP BY year').fetchall()
             event_rows = db.execute("""SELECT substr(e.occurred_start, 1, 4) AS year, COUNT(*)
                 FROM evidence e GROUP BY year""").fetchall()
-            self.assertEqual(dict(source_rows), {None:73,'2017':1,'2019':1,'2021':1,'2022':2,'2023':32,
-                                                 '2024':55,'2025':358,'2026':143})
-            self.assertEqual(dict(event_rows), {None:538,'2022':1,'2023':12,'2024':13,
+            self.assertEqual(dict(source_rows), {None:79,'2017':1,'2019':1,'2021':1,'2022':2,'2023':33,
+                                                 '2024':55,'2025':366,'2026':144})
+            self.assertEqual(dict(event_rows), {None:554,'2022':1,'2023':12,'2024':13,
                                                 '2025':58,'2026':44})
-            self.assertEqual(sum(count for _, count in source_rows), 666)
-            self.assertEqual(sum(count for _, count in event_rows), 666)
+            self.assertEqual(sum(count for _, count in source_rows), 682)
+            self.assertEqual(sum(count for _, count in event_rows), 682)
 
     def test_candidate_anchor_is_not_an_attributed_evidence_claim(self):
         page = MANIFEST['pages'][51]

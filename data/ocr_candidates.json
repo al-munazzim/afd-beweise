@@ -431,10 +431,8 @@
       "beleg_number": "102",
       "image_sha256": "f2df2247ee6163b583ce8beb51b11c6403e1e9421965747bc963a17da400610d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 102: Jean-Pascal Hohm: „Neue AfD- Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung“, veröffentlicht in www.youtube.com am 29.11.2025, Kanal: „RBB24“, abge- rufen am 22.01.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-001"
     },
     {
       "id": "page-101-ref-106-01",
@@ -840,10 +838,8 @@
       "beleg_number": "286",
       "image_sha256": "db5c7cc3f6627059468adbd7fffb107c3bdc501e1fc025a801b0d7a53228ff65",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 286: Czuppon, Torsten: Facebook- Eintrag vom 31.07.2025, abgerufen am 13.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-003"
     },
     {
       "id": "page-178-ref-11-01",
@@ -2507,10 +2503,8 @@
       "beleg_number": "228",
       "image_sha256": "99802d497fde178a8590f9cded32b7fb4fffdec57cb88625685500634485e64d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 228: AfD Bayern: „Mit Sicherheit für …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-427-ref-451-01",
@@ -2927,10 +2921,8 @@
       "beleg_number": "201",
       "image_sha256": "267630e2c9c736d53817ba43a08dbc50dfe02a4a6712f94f51b2d3cbd8f87b23",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 201: Braga, Torben: Retweet eines Tweets vom 25.08.2025, abgerufen am 05.09.2025 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-513-ref-662-01",
@@ -3052,10 +3044,8 @@
       "beleg_number": "161",
       "image_sha256": "2965bc193859b37a46a55ad973c97bf3cd78bc2b609d87fc6add6b3cc9982242",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 161: Wolf, Alexander: Facebook- Eintrag vom 05.05.2025, abgerufen am 09.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-530-ref-159-02",
@@ -3744,10 +3734,8 @@
       "beleg_number": "537",
       "image_sha256": "ca5fad316f18a2bacbcb5e0c4755f9554072b64889fd16efe6389c867045e1c3",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 537: AfD Offenbach-Land: Face- book-Eintrag vom 21.08.2023, abgerufen am 01.09.2023 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-621-ref-555-03",
@@ -4713,10 +4701,8 @@
       "beleg_number": "36",
       "image_sha256": "98052ec3569785cfb9a649367b7dccc25e33e9345523ae7bbce3a069fe636677",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 36: Baum, Christina: Interview im Regionalfernsehen Harz am 08.11.2025; veröffentlicht in: www.youtube.com am 21.08.2025, Kanal: „RFHaktuell“, abgerufen am 11.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-196-ref-282-02",
@@ -6946,10 +6932,8 @@
       "beleg_number": "85",
       "image_sha256": "9ae01a5f2ca6d35152957fa6853f4e056f8a065398a1ee8649dcf95419a7fcea",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 85: Höcke, Björn: Sommerinter- view, veröffentlicht in: www.youtube.com am 16.08.2025, Kanal: „DanielE- bertTV“, abgerufen am 12.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-185-ref-138-04",
@@ -7131,10 +7115,8 @@
       "beleg_number": "159",
       "image_sha256": "949f40224e52174aa64c27515b092d9d380fbcff5a65bc78600d327528a87a52",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 159: Patrick Heinz: „Wir erzählen AL- LES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV“, veröffentlicht in: www.youtube.com am 27.11.2025, Kanal: „Matthias Hel- ferich MdB“, abgerufen am 27.1 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-251-ref-167-03",
@@ -7358,10 +7340,8 @@
       "beleg_number": "387",
       "image_sha256": "6f8677eb91e8e2f9f8dda8e67da0c5c15b786dca8cf0a77de5636cca4f96e283",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 387: Kelch, Ralf: Facebook-Eintrag vom 25.03.2026, abgerufen am 22.04.2026. Musikvideo; veröffentlicht in: …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-368-ref-259-01",
@@ -7510,10 +7490,8 @@
       "beleg_number": "691",
       "image_sha256": "267630e2c9c736d53817ba43a08dbc50dfe02a4a6712f94f51b2d3cbd8f87b23",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 691: Springer, René: Retweet eines Tweets vom 25.08.2025, abgerufen am 24.10.2025 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-514-ref-671-03",
