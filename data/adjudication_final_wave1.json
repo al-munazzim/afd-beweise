@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-439-ref-436-01",
+      "entry_ids": [
+        "filing-p438-b436-hoechst-comment",
+        "filing-p438-b436-graphic"
+      ]
+    },
+    {
+      "candidate_id": "page-099-ref-98-01",
+      "entry_ids": [
+        "filing-p098-b98-heinz-answer-1",
+        "filing-p098-b98-heinz-answer-2",
+        "filing-p098-b98-heinz-answer-3",
+        "filing-p098-b98-heinz-answer-4"
+      ]
+    },
+    {
+      "candidate_id": "page-104-ref-111-01",
+      "entry_ids": [
+        "filing-p103-b111-hohm",
+        "filing-p103-b111-tschich"
+      ]
+    },
+    {
+      "candidate_id": "page-252-ref-170-03",
+      "entry_ids": [
+        "filing-p252-b170-strauf-initial",
+        "filing-p252-b170-krah-reply",
+        "filing-p252-b170-strauf-final"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-574-ref-189-01",
+      "category": "Unklare Sprecherzuordnung im Video; keine Zitatfreigabe"
+    }
+  ]
+}

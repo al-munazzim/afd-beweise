@@ -37133,6 +37133,577 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatz-WebP-Bildprüfung",
       "notes": "Eigenständiger vollständiger Kommentar auf S. 610 vor Beleg 697, nicht der geteilte Tweet auf S. 609; eigentümliche Grammatik und Druckschreibweise beibehalten. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p438-b436-hoechst-comment",
+      "page_refs": [
+        438,
+        439
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "436",
+          "viewer_page": 439
+        }
+      ],
+      "actors": [
+        {
+          "id": "nicole-hoechst",
+          "kind": "person",
+          "name": "Nicole Höchst",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "nicole-hoechst-facebook-2025-08-17",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "nicole-hoechst",
+          "title": "Facebook-Eintrag vom 17.08.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-17",
+          "accessed_on": "2025-08-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Unsere deutsche Zukunft? Wer weiß das schon?",
+      "claim_in_filing": "Der Schriftsatz führt den Kommentar zum Facebook-Eintrag von Nicole Höchst an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Nur der im Fließtext als Kommentar wiedergegebene Wortlaut; die beigefügte Grafik ist ein getrennter Bildtext. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p438-b436-graphic",
+      "page_refs": [
+        438,
+        439
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "436",
+          "viewer_page": 439
+        }
+      ],
+      "actors": [
+        {
+          "id": "nicole-hoechst",
+          "kind": "person",
+          "name": "Nicole Höchst",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "nicole-hoechst-facebook-2025-08-17",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "nicole-hoechst",
+          "title": "Facebook-Eintrag vom 17.08.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-17",
+          "accessed_on": "2025-08-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "OMAS GEGEN RECHTS IM JAHRE 2035",
+      "claim_in_filing": "Der Schriftsatz deutet die im Facebook-Eintrag abgebildete Grafik als ironische Zukunftsdarstellung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Eigenständiger Bildtext der mit Nicole Höchst/AfD signierten und ihrem Eintrag zugeordneten Grafik; keine Zuschreibung als von ihr gesprochener oder persönlich verfasster Satz. Die zusätzliche Jahreszahl 2035 oben im Bild wird nicht zur Wortlautzeile verdoppelt. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p098-b98-heinz-answer-1",
+      "page_refs": [
+        98,
+        99
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "98",
+          "viewer_page": 99
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "patrick-heinz-spiegel-tv-youtube-2025-11-27-b159",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Wir erzählen ALLES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV",
+          "identifier": null,
+          "url": "https://www.youtube.com",
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": "2025-11-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "War sie nicht.",
+      "claim_in_filing": "Der Schriftsatz zitiert Patrick Heinz im SPIEGEL-TV-Interview zur Jungen Alternative und Generation Deutschland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Ein einzelner ausdrücklich mit „Patrick Heinz:“ markierter Sprecherturn auf Seite 98; die Fragen von „Spiegel TV“ und die weiteren Heinz-Antworten sind getrennt. Beleg 98 folgt auf Seite 99. Die Belegzeile bezeichnet die Veröffentlichung über den Kanal Matthias Helferich MdB; daraus wird keine eigenständige Primärquellenprüfung oder redaktionelle Sprecherzuschreibung abgeleitet. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p098-b98-heinz-answer-2",
+      "page_refs": [
+        98,
+        99
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "98",
+          "viewer_page": 99
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "patrick-heinz-spiegel-tv-youtube-2025-11-27-b159",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Wir erzählen ALLES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV",
+          "identifier": null,
+          "url": "https://www.youtube.com",
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": "2025-11-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nein.",
+      "claim_in_filing": "Der Schriftsatz zitiert Patrick Heinz im SPIEGEL-TV-Interview zur Jungen Alternative und Generation Deutschland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Ein einzelner ausdrücklich mit „Patrick Heinz:“ markierter Sprecherturn auf Seite 98; die Fragen von „Spiegel TV“ und die weiteren Heinz-Antworten sind getrennt. Beleg 98 folgt auf Seite 99. Die Belegzeile bezeichnet die Veröffentlichung über den Kanal Matthias Helferich MdB; daraus wird keine eigenständige Primärquellenprüfung oder redaktionelle Sprecherzuschreibung abgeleitet. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p098-b98-heinz-answer-3",
+      "page_refs": [
+        98,
+        99
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "98",
+          "viewer_page": 99
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "patrick-heinz-spiegel-tv-youtube-2025-11-27-b159",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Wir erzählen ALLES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV",
+          "identifier": null,
+          "url": "https://www.youtube.com",
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": "2025-11-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich möchte, dass die Grundsätzlichkeit der Jungen Alternative mit den besseren Strukturen und der Einbettung in die Partei weiterlebt.",
+      "claim_in_filing": "Der Schriftsatz zitiert Patrick Heinz im SPIEGEL-TV-Interview zur Jungen Alternative und Generation Deutschland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Ein einzelner ausdrücklich mit „Patrick Heinz:“ markierter Sprecherturn auf Seite 98; die Fragen von „Spiegel TV“ und die weiteren Heinz-Antworten sind getrennt. Beleg 98 folgt auf Seite 99. Die Belegzeile bezeichnet die Veröffentlichung über den Kanal Matthias Helferich MdB; daraus wird keine eigenständige Primärquellenprüfung oder redaktionelle Sprecherzuschreibung abgeleitet. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p098-b98-heinz-answer-4",
+      "page_refs": [
+        98,
+        99
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "98",
+          "viewer_page": 99
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "patrick-heinz-spiegel-tv-youtube-2025-11-27-b159",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Wir erzählen ALLES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV",
+          "identifier": null,
+          "url": "https://www.youtube.com",
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": "2025-11-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich denke, dass der jetzige Kurs der richtige ist.",
+      "claim_in_filing": "Der Schriftsatz zitiert Patrick Heinz im SPIEGEL-TV-Interview zur Jungen Alternative und Generation Deutschland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Ein einzelner ausdrücklich mit „Patrick Heinz:“ markierter Sprecherturn auf Seite 98; die Fragen von „Spiegel TV“ und die weiteren Heinz-Antworten sind getrennt. Beleg 98 folgt auf Seite 99. Die Belegzeile bezeichnet die Veröffentlichung über den Kanal Matthias Helferich MdB; daraus wird keine eigenständige Primärquellenprüfung oder redaktionelle Sprecherzuschreibung abgeleitet. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p103-b111-hohm",
+      "page_refs": [
+        103,
+        104
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "111",
+          "viewer_page": 104
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "kind": "person",
+          "name": "Jean-Pascal Hohm",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "weichreite-tv-uncut-youtube-2026-08-01-b111",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Generation Deutschland & Widersetzen Gegendemos Schwerin 1.8.26",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-08-01",
+          "accessed_on": "2026-11-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und liebe Freunde, wir werden uns dieses Land zurückholen, da bin ich ganz optimistisch. Wir werden dafür sorgen, dass wir als Deutsche in unserer angestammten Heimat in Freiheit, Sicherheit und Wohlstand leben können. Darunter, liebe Freunde, machen wir’s nicht.",
+      "claim_in_filing": "Der Schriftsatz druckt einen Redenauszug von Jean-Pascal Hohm zur Demonstration in Schwerin.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Nur der ausdrücklich als Auszug aus Hohms Rede bezeichnete Zitatblock auf Seite 103; die Video-Belegzeile 111 folgt auf Seite 104. Demonstrationsrufe und weitere Redner bleiben getrennt. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p103-b111-tschich",
+      "page_refs": [
+        103,
+        104
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "111",
+          "viewer_page": 104
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-tschich",
+          "kind": "person",
+          "name": "Alexander Tschich",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "weichreite-tv-uncut-youtube-2026-08-01-b111",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Generation Deutschland & Widersetzen Gegendemos Schwerin 1.8.26",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-08-01",
+          "accessed_on": "2026-11-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir sollen (…) die tödlichen Folgen der Massenmigration ertragen.",
+      "claim_in_filing": "Der Schriftsatz druckt einen getrennten Redenauszug von Alexander Tschich zur Demonstration in Schwerin.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Nur der ausdrücklich als Auszug aus Tschichs Rede bezeichnete Zitatblock auf Seite 103; gedruckte Auslassung beibehalten, Video-Belegzeile 111 auf Seite 104. Demonstrationsrufe und Hohms Rede bleiben getrennt. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "page_refs": [
+        252
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "170",
+          "viewer_page": 252
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung der Seiten 251–253",
+      "notes": "Wortlaut und Sprecherwechsel direkt am Seitenbild geprüft; die Belegzeile gilt gemeinsam für drei getrennte Tweet-Turns. Die beiden Tweet-Daten sind im Beleg nicht einzeln zugeordnet. Originaltweets und Accountidentität nicht unabhängig geprüft.",
+      "id": "filing-p252-b170-strauf-initial",
+      "actors": [
+        {
+          "id": "helmut-strauf",
+          "kind": "person",
+          "name": "Helmut Strauf",
+          "role": "attributed_author"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p252-b170-strauf-initial",
+          "type": "social-post",
+          "platform": null,
+          "publisher_actor_id": "helmut-strauf",
+          "title": "Straufs erste Antwort im Tweet-Austausch (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-03-19",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Nun gerade in der heutigen Zeit muss man anerkennen, dass mehr dazu gehört deutsch zu sein, als der Besitz der Ausweisdokumente der BRD. Kultur, Sprache, das deutsche Volk ist eine Jahrhunderte alte Schicksalsgemeinschaft, die durch mehr begründet ist als Papier.",
+      "claim_in_filing": "Der Schriftsatz gibt im Tweet-Austausch Straufs Antwort auf eine Aussage von Markus Frohnmaier wieder."
+    },
+    {
+      "page_refs": [
+        252
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "170",
+          "viewer_page": 252
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung der Seiten 251–253",
+      "notes": "Wortlaut und Sprecherwechsel direkt am Seitenbild geprüft; die Belegzeile gilt gemeinsam für drei getrennte Tweet-Turns. Die beiden Tweet-Daten sind im Beleg nicht einzeln zugeordnet. Originaltweets und Accountidentität nicht unabhängig geprüft.",
+      "id": "filing-p252-b170-krah-reply",
+      "actors": [
+        {
+          "id": "maximilian-krah",
+          "kind": "person",
+          "name": "Maximilian Krah",
+          "role": "attributed_author"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p252-b170-krah-reply",
+          "type": "social-post",
+          "platform": null,
+          "publisher_actor_id": "maximilian-krah",
+          "title": "Krahs Kommentar im Tweet-Austausch mit Strauf (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-03-19",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Ohne Frage. Nur gilt das nicht für die Staatsbürgerschaft. Ethnie und Staatsvolk entwickeln sich auseinander und sind nicht deckungsgleich, werden es immer weniger. Das ist die Analyse. Nur auf dieser aufbauend kann man dann politisch gestalten.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Kommentar Maximilian Krah zu, nicht Helmut Strauf."
+    },
+    {
+      "page_refs": [
+        252
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "170",
+          "viewer_page": 252
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung der Seiten 251–253",
+      "notes": "Wortlaut und Sprecherwechsel direkt am Seitenbild geprüft; die Belegzeile gilt gemeinsam für drei getrennte Tweet-Turns. Die beiden Tweet-Daten sind im Beleg nicht einzeln zugeordnet. Originaltweets und Accountidentität nicht unabhängig geprüft.",
+      "id": "filing-p252-b170-strauf-final",
+      "actors": [
+        {
+          "id": "helmut-strauf",
+          "kind": "person",
+          "name": "Helmut Strauf",
+          "role": "attributed_author"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p252-b170-strauf-final",
+          "type": "social-post",
+          "platform": null,
+          "publisher_actor_id": "helmut-strauf",
+          "title": "Straufs Erwiderung auf Krah (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-03-19",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Das Deutschland von Morgen muss sich ja nicht der Legislatur von heute ergeben. Als Volk müssen wir unsere Identität wieder finden um erfolgreich zu sein. Wie diese Identität aussieht, muss der Souverän, dieses Volk in einer selbstbestimmten Zukunft entscheiden.",
+      "claim_in_filing": "Der Schriftsatz kennzeichnet diesen dritten Tweet-Turn als Straufs Erwiderung auf Krah."
     }
   ]
 }

@@ -458,10 +458,10 @@
       "beleg_number": "111",
       "image_sha256": "b96ad5be4f367ad4a8b040c3d42009bc9f8832f5e40b29022cb97e1d5c7310b4",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 111: „Generation Deutschland & Wi- dersetzen Gegendemos Schwerin 1.8.26“; veröffentlicht in www.y- outube.com am 01.08.2026, Kanal: „Weichreite TV Uncut“, abgerufen am 09.11.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-106-ref-113-01",
@@ -2602,10 +2602,10 @@
       "beleg_number": "436",
       "image_sha256": "dd37c3aa940326549906d41e358c12eea2c0e34266a61098a6c6db0ab2506a88",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 436: Höchst, Nicole: Facebook-Ein- trag vom 17.08.2025, abgerufen am 29.08.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-440-ref-233-02",
@@ -6807,10 +6807,10 @@
       "beleg_number": "98",
       "image_sha256": "45a92e379467ceb881281157cc8982c010ddb92caff8399b4f2b27098d1629d9",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 98: Patrick Heinz: „Wir erzählen AL- LES — Matthias Helferich und Patrick Heinz im Interview für SPIEGEL TV“, veröffentlicht in: www.youtube.com am 27.11.2025, Kanal: „Matthias Hel- ferich MdB“, abgerufen am 27.1 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-100-ref-104-03",
@@ -7121,10 +7121,10 @@
       "beleg_number": "170",
       "image_sha256": "4bdeec0b02bbb25a2f14183196a1d0ef746c8e7c3902ea11307b3b75ed25d396",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 170: Tweets vom 30.10.2025/ 01.11.2025, abgerufen am 19.03.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-257-ref-177-03",
