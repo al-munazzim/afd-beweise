@@ -38,7 +38,7 @@
     "concrete_blocked_cases": 44
   },
   "current_public_inventory": {
-    "findings": 746,
+    "findings": 750,
     "selected_ocr_anchors": 940,
     "raw_ocr_anchors": 1117,
     "pages": 682,
@@ -59,7 +59,8 @@
     "citation_checked bestätigt eine am Bild geprüfte Belegzeile oder ein fehlendes eigenständiges vollständiges Druckzitat im bearbeiteten Fall; es widerlegt kein mögliches Zitat in einer nicht separat geprüften Originalquelle.",
     "OCR-Ankerstatus und Fundstellen sind überlappende, nicht addierbare Einheiten: Ein Anker kann mehrere Fundstellen tragen; eine Fundstelle kann mehrere Belege haben.",
     "Zwei im historischen Zitat-Leads-Release als Hold geführte IDs wurden später als Fundstellen freigegeben; der historische Release-Schnappschuss bleibt mit 23 Holds unverändert. Ein weiterer nummerierter Seitenfund zu Beleg 175 teilt Quelle und Beleg mit einem bestehenden Eintrag und erzeugt keinen neuen OCR-Anker.",
-    "Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen. Die bildentdeckte Fundstelle ist bereits in den 746 enthalten.",
-    "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 44 konkret blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen."
+    "Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen. Die bildentdeckte Fundstelle ist bereits in den 750 enthalten.",
+    "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 44 konkret blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen.",
+    "Vier eigenständig am Schriftsatzbild geprüfte Zitatblöcke ohne gedruckte Belegnummer sind als getrennte Fundstellen mit unnummeriertem Quellenverweis erfasst; kein OCR-Anker wurde dadurch befördert. Der längere Drucksachenauszug auf Viewer-Seite 428 bleibt wegen seiner noch festzulegenden Zitatgrenze zurückgestellt."
   ]
 }

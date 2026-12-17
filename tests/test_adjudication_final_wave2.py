@@ -39,7 +39,7 @@ class AdjudicationWave2Tests(unittest.TestCase):
         self.assertEqual(len(candidates), 940)
         self.assertNotIn('local/', release_text)
         self.assertNotIn('"quote"', release_text)
-        self.assertEqual(len(evidence), 746)
+        self.assertEqual(len(evidence), 750)
         self.assertEqual(digest(evidence[:736]),
                          'a9701fe00fc6572d159fac20f35485c8ce3eec1b9c88e1ed47f0b6ff3bdd7127')
         prior_candidates = [dict(row) for row in candidates if row['id'] not in READY | {'page-353-ref-260-02'}]
@@ -85,7 +85,7 @@ class AdjudicationWave2Tests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 746)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 750)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
                              {'ocr_unverified': 2, 'citation_checked': 231,
                               'needs_adjudication': 38, 'image_reviewed': 667, 'rejected': 2})

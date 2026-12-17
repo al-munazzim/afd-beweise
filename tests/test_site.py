@@ -93,7 +93,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("template: 'fundstelle-korrigieren.yml'", js)
         self.assertIn("'fundstelle-id': row.id", js)
         self.assertIn("'anker-id': candidate.id", js)
-        self.assertIn("belegnummer: [...new Set(citations.map(c => c.beleg_number))]", js)
+        self.assertIn("...(citations.length ? {belegnummer: [...new Set(citations.map(c => c.beleg_number))]", js)
         self.assertIn("'viewer-seite': candidate.viewer_page", js)
         self.assertIn('sourceLink(reportPage)', js)
         self.assertIn('sourceLink(page)', js)

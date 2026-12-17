@@ -151,8 +151,10 @@
           WHERE ea.evidence_id=e.id AND instr(${germanLower('aa.alias')},?)>0)
         OR EXISTS(SELECT 1 FROM evidence_sources es JOIN sources s ON s.id=es.source_id
           WHERE es.evidence_id=e.id AND instr(${germanLower('s.title')},?)>0)
+        OR EXISTS(SELECT 1 FROM unnumbered_citations uc WHERE uc.evidence_id=e.id
+          AND instr(${germanLower('uc.reference_text')},?)>0)
         ${number === null ? '' : 'OR EXISTS(SELECT 1 FROM filing_citations fc WHERE fc.evidence_id=e.id AND fc.beleg_number=?)'})`);
-      args.push(needle, needle, needle, needle, needle);
+      args.push(needle, needle, needle, needle, needle, needle);
       if (number !== null) args.push(number);
     }
     if ($('actor').value) {
@@ -306,6 +308,10 @@
       for (const citation of citations) {
         li.append(element('p', `Schriftsatz-Beleg: ${citation.collection} ${citation.collection_date || ''}, Nr. ${citation.beleg_number}`, 'muted'));
       }
+      const unnumbered = query('SELECT viewer_page,reference_kind,reference_text FROM unnumbered_citations WHERE evidence_id=? ORDER BY viewer_page', [row.id]);
+      for (const citation of unnumbered) {
+        li.append(element('p', `Quellenverweis ohne Belegnummer: ${citation.reference_text} · Dokumentseite ${citation.viewer_page}`, 'muted'));
+      }
       li.append(element('p', `Vorgang: ${row.occurred_start || 'Datum unbekannt'}${row.occurred_end && row.occurred_end !== row.occurred_start ? ' bis ' + row.occurred_end : ''} (${row.date_basis === 'primary_checked' ? 'Primärquelle' : 'laut Schriftsatz'})`, 'muted'));
       if (row.notes) li.append(element('p', `Prüfhinweis: ${row.notes}`, 'muted'));
       const evidencePages = query('SELECT p.page,p.source_url AS url FROM evidence_pages ep JOIN pages p ON p.page=ep.page WHERE ep.evidence_id=? ORDER BY p.page', [row.id]);
@@ -314,9 +320,9 @@
         li.append(viewerButton(page.page, `Schriftsatz: Seite ${page.page}`), document.createTextNode(' '));
       }
       const firstCitation = citations[0];
-      const reportPage = evidencePages.find(page => page.page === firstCitation?.viewer_page) || evidencePages[0];
+      const reportPage = evidencePages.find(page => page.page === (firstCitation?.viewer_page ?? unnumbered[0]?.viewer_page)) || evidencePages[0];
       li.append(reportLink({'fundstelle-id': row.id,
-        belegnummer: [...new Set(citations.map(c => c.beleg_number))].join(', '),
+        ...(citations.length ? {belegnummer: [...new Set(citations.map(c => c.beleg_number))].join(', ')} : {}),
         'viewer-seite': reportPage?.page, seitenbild: sourceLink(reportPage)}));
       $('entries').append(li);
     }
@@ -386,7 +392,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=ce09f02a3b39').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=16e63379e4b9').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;

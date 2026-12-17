@@ -39,10 +39,10 @@ class HoldRescueReleaseTests(unittest.TestCase):
                          {row['candidate_id'] for row in load('final_quote_leads_release')['holds']}
                          & set(IDS))
         evidence = load('evidence')['entries']
-        self.assertEqual(len(evidence), 746)
-        self.assertEqual([row['id'] for row in evidence[-3:-1]], list(IDS.values()))
+        self.assertEqual(len(evidence), 750)
+        self.assertEqual([row['id'] for row in evidence[743:745]], list(IDS.values()))
         self.assertEqual(len({row['id'] for row in evidence}), len(evidence))
-        self.assertEqual(canonical_sha(evidence[:-3]), BASELINE_EVIDENCE_CANONICAL_SHA)
+        self.assertEqual(canonical_sha(evidence[:743]), BASELINE_EVIDENCE_CANONICAL_SHA)
         candidates = {row['id']: row for row in load('ocr_candidates')['entries']}
         restored = [dict(row) for row in candidates.values()]
         from test_database import HOLD_RESCUE_BASELINE
@@ -64,25 +64,25 @@ class HoldRescueReleaseTests(unittest.TestCase):
                              {str(p): pages[p] for p in row['image_pages']})
             self.assertEqual(hashlib.sha256(entry['quote'].encode()).hexdigest(), row['quote_sha256'])
             self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
-            self.assertFalse(any(old['quote'] == entry['quote'] for old in evidence[:-3]))
+            self.assertFalse(any(old['quote'] == entry['quote'] for old in evidence[:743]))
             actor = entry['actors'][0]
-            self.assertEqual({(old_actor['kind'], old_actor['name']) for old in evidence[:-3]
+            self.assertEqual({(old_actor['kind'], old_actor['name']) for old in evidence[:743]
                               for old_actor in old['actors'] if old_actor['id'] == actor['id']},
                              {(actor['kind'], actor['name'])})
             self.assertEqual(entry['topics'], [])
             source = entry['sources'][0]
-            matches = [old_source for old in evidence[:-3] for old_source in old['sources']
+            matches = [old_source for old in evidence[:743] for old_source in old['sources']
                        if old_source['id'] == source['id']]
             if eid == 'filing-p566-b814':
                 self.assertEqual(matches, [source])
             else:
                 self.assertEqual(matches, [])
-        self.assertEqual(evidence[-2]['sources'],
-                         next(item for item in evidence[:-3] if item['id'] == 'filing-p184-b174')['sources'])
+        self.assertEqual(evidence[744]['sources'],
+                         next(item for item in evidence[:743] if item['id'] == 'filing-p184-b174')['sources'])
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 746)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 750)
             for cid, eid in IDS.items():
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (cid,)).fetchone(), ('image_reviewed', None, None))

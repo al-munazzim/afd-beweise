@@ -38426,6 +38426,198 @@
       "verification_status": "reviewed",
       "reviewer": "Lokale Einzelbildprüfung Seiten 255–257",
       "notes": "Eigenständiger Satz im länger gedruckten Gesprächsblock auf Bildseite 256; die zugehörige Belegzeile 175 steht erst auf Bildseite 257. Andere Passage desselben Gesprächs und derselben Belegzeile als filing-p257-b175; keine zweite OCR-Anker-Promotion. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p350-unnumbered-bachmann-protocol",
+      "page_refs": [
+        350
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 350,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/13 vom 25.06.2025, S. 1073 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "carolin-bachmann",
+          "kind": "person",
+          "name": "Carolin Bachmann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p350-unnumbered-bachmann-protocol",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/13",
+          "identifier": "21/13",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-25",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-25",
+      "occurred_end": "2025-06-25",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Aufgrund Ihrer Migrations- und Ansiedlungspolitik sind Millionen Migranten eingewandert. Deutschland ist kaum wiederzuerkennen. Im öffentlichen Raum fühlt man sich zunehmend fremd im eigenen Land. Wo früher Nachbarschaften waren, breiten sich heute Parallelgesellschaften und No-go-Areas aus. […] Diese Landnahme, die 2015 mit der Grenzöffnung durch Merkel begann, wurde von langer Hand geplant. Bereits ein Jahr vor Grenzöffnung, im November 2014, schuf die damalige Große Koalition aus Union und SPD – genau wie heute – mit § 246 BauGB ein Sonderbaurecht für Flüchtlinge. Damit wurden die Belange der Flüchtlinge im Städtebau privilegiert und die Interessen der Deutschen an der Gestaltung unseres Lebensraumes gezielt weggewischt. […] Denken Sie alle überhaupt einmal an die Menschen, die ihren Schrebergarten lieben – es ist deren Ein und Alles –, die sich im Schrebergarten erholen und die dort ihren Jahresurlaub verbringen? Eiskalt greifen Sie immer wieder in die Privatsphäre und den Lebensraum der Bürger ein. Was Sie hier betreiben, ist kein Flüchtlingsschutz. Es ist staatlich gelenkte Kolonisierung. […] Sie holen erst Millionen Flüchtlinge ins Land. Das führte zu Wohnungsnot, steigenden Mieten und zu einer allgemeinen Unzufriedenheit in den Städten. Überdruck entsteht. Um sich Platz für Ihre Goldstücke zu schaffen, opfern Sie den Freiraum unserer Bürger. Das ist perfide und an den Interessen des deutschen Volkes vorbei. Sehr geehrte Abgeordnete, Deutschland ist kein Niemandsland, in dem sich Millionen von Migranten einfach niederlassen können. Deutschland ist das Land der Deutschen. Und wir entscheiden, wer hier lebt und wer nicht.",
+      "claim_in_filing": "Die Schriftsatzwiedergabe ordnet den Redeblock Carolin Bachmann zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildabgleich am Schriftsatz, 17.12.2026",
+      "notes": "Zitatgrenzen, Zuschreibung und gedruckter Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p350-unnumbered-balzer-protocol",
+      "page_refs": [
+        350
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 350,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Baden-Württemberg, Plenarprotokoll 17/112 vom 18.12.2024, S. 6819"
+        }
+      ],
+      "actors": [
+        {
+          "id": "rainer-balzer",
+          "kind": "person",
+          "name": "Rainer Balzer",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p350-unnumbered-balzer-protocol",
+          "type": "speech",
+          "platform": "Landtag Baden-Württemberg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 17/112",
+          "identifier": "17/112",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-18",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-12-18",
+      "occurred_end": "2024-12-18",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zur Gewalt möchte ich nur noch eines sagen: Der Nährboden für Gewalt entsteht immer dann, wenn Dinge zusammenkommen, die nicht zusammenpassen. Das eine oder andere Kind – es ist fast die Hälfte der Kinder, die in den Klassen unserer Schulen sind – ist halt aus einem Kulturkreis, in dem Gewalt eben Alltag ist.",
+      "claim_in_filing": "Die Schriftsatzwiedergabe ordnet den Redeblock Rainer Balzer zu; die Deutung des Einleitungstextes gehört nicht zum Zitat.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildabgleich am Schriftsatz, 17.12.2026",
+      "notes": "Zitatgrenzen, Zuschreibung und gedruckter Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p555-unnumbered-deutschdenken",
+      "page_refs": [
+        555
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 555,
+          "reference_kind": "parliamentary_document",
+          "reference_text": "Landtag von Sachsen-Anhalt, Drucksache 8/5479, S. 1 ff."
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-landtagsfraktion-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Sachsen-Anhalt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p555-unnumbered-deutschdenken",
+          "type": "party-document",
+          "platform": "Landtag von Sachsen-Anhalt",
+          "publisher_actor_id": "afd-landtagsfraktion-sachsen-anhalt",
+          "title": "Antrag #deutschdenken – Begründung",
+          "identifier": "8/5479",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-06",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-06",
+      "occurred_end": "2025-05-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Kampagne „#deutschdenken“ bündelt die wichtigsten Elemente, die Sachsen-Anhalt zur deutschen Kultur und Geschichte beigetragen hat. Sie verdeutlicht, dass unser kleines Bundesland mehr zur deutschen Identität beigetragen hat, als man vermuten mag und nutzt diesen Fokus, um die Bezugnahme auf deutsche Identität von den Verkrampfungen und Hemmungen der letzten Jahrzehnte zu befreien.",
+      "claim_in_filing": "Der Schriftsatz zitiert die Begründung eines Antrags der AfD-Landtagsfraktion Sachsen-Anhalt; nicht den vorhergehenden Beschlusstext.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildabgleich am Schriftsatz, 17.12.2026",
+      "notes": "Zitatgrenzen, Zuschreibung und gedruckter Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p494-unnumbered-afd-program",
+      "page_refs": [
+        494
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 494,
+          "reference_kind": "party_program",
+          "reference_text": "„Programm für Deutschland. Das Grundsatzprogramm der Alternative für Deutschland“, S. 30 f., abrufbar unter https://www.afd.de/grundsatzprogramm/, abgerufen am 10.09.2026"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd",
+          "kind": "organization",
+          "name": "AfD",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p494-unnumbered-afd-program",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd",
+          "title": "Programm für Deutschland. Das Grundsatzprogramm der Alternative für Deutschland",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Bündnispartner und Deutschland arbeiten gleichberechtigt und in gegenseitigem Respekt zusammen und stimmen sich in wichtigen internationalen Fragen ab. Vor diesem Hintergrund steht 70 Jahre nach dem Ende des Zweiten Weltkrieges und 25 Jahre nach der Beendigung der Teilung Europas die Neuverhandlung des Status alliierter Truppen in Deutschland auf der Tagesordnung. Dieser muss an die wiedergewonnene deutsche Souveränität angepasst werden. Die AfD setzt sich für den Abzug aller auf deutschem Boden stationierten alliierten Truppen und insbesondere ihrer Atomwaffen ein.",
+      "claim_in_filing": "Der Schriftsatz ordnet den Absatz dem Grundsatzprogramm der AfD zu; der darüber stehende Verweis auf S. 13 gehört zu einem anderen Zitat.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildabgleich am Schriftsatz, 17.12.2026",
+      "notes": "Zitatgrenzen, Zuschreibung und gedruckter Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
     }
   ]
 }

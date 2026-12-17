@@ -41,10 +41,12 @@
     "entry": {
       "type": "object", "additionalProperties": false,
       "required": ["id", "page_refs", "filing_citations", "actors", "topics", "sources", "occurred_start", "occurred_end", "date_precision", "date_basis", "quote", "claim_in_filing", "editorial_assessment", "verification_status", "reviewer", "notes"],
+      "anyOf": [{"properties": {"filing_citations": {"minItems": 1}}}, {"properties": {"unnumbered_citations": {"minItems": 1}}, "required": ["unnumbered_citations"]}],
       "properties": {
         "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]+$"},
         "page_refs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1, "maximum": 682}},
         "filing_citations": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["collection", "collection_date", "beleg_number", "viewer_page"], "properties": {"collection": {"type": "string"}, "collection_date": {"$ref": "#/$defs/date"}, "beleg_number": {"type": "string"}, "viewer_page": {"type": "integer", "minimum": 1, "maximum": 682}}}},
+        "unnumbered_citations": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["viewer_page", "reference_kind", "reference_text"], "properties": {"viewer_page": {"type": "integer", "minimum": 1, "maximum": 682}, "reference_kind": {"enum": ["parliamentary_record", "parliamentary_document", "party_program"]}, "reference_text": {"type": "string", "minLength": 1, "pattern": "\\S"}}}},
         "actors": {"type": "array", "items": {"$ref": "#/$defs/actor"}},
         "topics": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["id", "label"], "properties": {"id": {"type": "string"}, "label": {"type": "string"}}}},
         "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},

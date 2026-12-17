@@ -14,6 +14,7 @@ PAGE_URL = re.compile(r'^https://can-puvg-dfssae-ddlrt\.lovable\.app/__l5e/asset
 HASH = re.compile(r'^[a-f0-9]{64}$')
 TYPES = {'social-post', 'video', 'speech', 'interview', 'press', 'party-document', 'other', 'unknown'}
 ROLES = {'attributed_author', 'speaker', 'mentioned', 'publisher'}
+REFERENCE_KINDS = {'parliamentary_record', 'parliamentary_document', 'party_program'}
 
 SCHEMA = '''
 PRAGMA foreign_keys=ON;
@@ -43,6 +44,11 @@ CREATE TABLE filing_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
                               collection TEXT NOT NULL, collection_date TEXT,
                               beleg_number TEXT NOT NULL, viewer_page INTEGER NOT NULL REFERENCES pages(page),
                               PRIMARY KEY(evidence_id,collection,beleg_number,viewer_page));
+CREATE TABLE unnumbered_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
+                                  viewer_page INTEGER NOT NULL REFERENCES pages(page),
+                                  reference_kind TEXT NOT NULL CHECK(reference_kind IN ('parliamentary_record','parliamentary_document','party_program')),
+                                  reference_text TEXT NOT NULL,
+                                  PRIMARY KEY(evidence_id,viewer_page,reference_kind,reference_text));
 CREATE TABLE ocr_candidates(id TEXT PRIMARY KEY, viewer_page INTEGER NOT NULL REFERENCES pages(page),
                             beleg_number TEXT NOT NULL, ocr_excerpt TEXT NOT NULL,
                             status TEXT NOT NULL CHECK(status IN ('ocr_unverified','citation_checked','needs_adjudication','image_reviewed','rejected')),
@@ -248,6 +254,9 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
         refs = entry['page_refs']
         if not refs or len(refs) != len(set(refs)) or any(n not in range(1, 683) for n in refs):
             raise ValueError(f'Invalid page references: {eid}')
+        unnumbered = entry.get('unnumbered_citations', [])
+        if not entry['filing_citations'] and not unnumbered:
+            raise ValueError(f'Missing citation: {eid}')
         start, end = day(entry['occurred_start']), day(entry['occurred_end'])
         precision = entry['date_precision']
         if (start is None) != (end is None) or (start is not None and end is not None and start > end):
@@ -266,12 +275,22 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
         ))
         conn.executemany('INSERT INTO evidence_pages VALUES (?,?)', [(eid, n) for n in refs])
         for citation in entry['filing_citations']:
-            if citation['viewer_page'] not in refs or not citation['collection'].strip() or not citation['beleg_number'].strip():
+            if (citation['viewer_page'] not in refs or not citation['collection'].strip()
+                    or not re.fullmatch(r'\d+[a-z]?', citation['beleg_number'])):
                 raise ValueError(f'Invalid filing citation: {eid}')
             conn.execute('INSERT INTO filing_citations VALUES (?,?,?,?,?)', (
                 eid, citation['collection'], day(citation['collection_date']),
                 citation['beleg_number'], citation['viewer_page'],
             ))
+        for citation in unnumbered:
+            if (set(citation) != {'viewer_page', 'reference_kind', 'reference_text'}
+                    or citation['viewer_page'] not in refs
+                    or citation['reference_kind'] not in REFERENCE_KINDS
+                    or not isinstance(citation['reference_text'], str)
+                    or not citation['reference_text'].strip()):
+                raise ValueError(f'Invalid unnumbered citation: {eid}')
+            conn.execute('INSERT INTO unnumbered_citations VALUES (?,?,?,?)',
+                         (eid, citation['viewer_page'], citation['reference_kind'], citation['reference_text']))
         for actor in entry['actors']:
             aid = actor['id']
             if actor['kind'] not in {'person', 'organization'} or actor['role'] not in ROLES:

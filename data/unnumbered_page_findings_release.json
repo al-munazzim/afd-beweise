@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "entry_id": "filing-p350-unnumbered-bachmann-protocol",
+      "viewer_page": 350,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p350-unnumbered-balzer-protocol",
+      "viewer_page": 350,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p555-unnumbered-deutschdenken",
+      "viewer_page": 555,
+      "reference_kind": "parliamentary_document"
+    },
+    {
+      "entry_id": "filing-p494-unnumbered-afd-program",
+      "viewer_page": 494,
+      "reference_kind": "party_program"
+    }
+  ],
+  "holds": [
+    {
+      "viewer_page": 428,
+      "reason": "Längerer gedruckter Auszug; vollständige Zitatgrenze für den beabsichtigten Absatz noch klären."
+    }
+  ]
+}
