@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "method": "Schriftsatz-Seitenbild-Adjudikation; Originalquellen nicht unabhängig geprüft",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-572-ref-607-04",
+      "entry_ids": [
+        "filing-p572-b607"
+      ],
+      "disposition": "new_finding"
+    },
+    {
+      "candidate_id": "page-405-ref-225-01",
+      "entry_ids": [
+        "filing-p405-b225"
+      ],
+      "disposition": "new_finding"
+    },
+    {
+      "candidate_id": "page-639-ref-278-02",
+      "entry_ids": [
+        "filing-p639-b278"
+      ],
+      "disposition": "new_finding"
+    },
+    {
+      "candidate_id": "page-221-ref-44-02",
+      "entry_ids": [
+        "filing-p221-b44-carlson-weiss-story"
+      ],
+      "disposition": "new_finding"
+    },
+    {
+      "candidate_id": "page-174-ref-137-03",
+      "entry_ids": [
+        "filing-p174-b136"
+      ],
+      "disposition": "existing_finding_citation_added"
+    }
+  ],
+  "existing_citation_correction": {
+    "candidate_id": "page-174-ref-137-03",
+    "entry_id": "filing-p174-b136",
+    "added_citation": {
+      "collection": "Belegkonvolut",
+      "collection_date": "2026-11-27",
+      "beleg_number": "137",
+      "viewer_page": 174
+    },
+    "note": "Dieselbe Rede ist auf S. 174 zusätzlich mit Beleg 137 (Transkript desselben Videos) nachgewiesen; keine zweite Aussage."
+  },
+  "not_quote_in_filing": [
+    {
+      "candidate_id": "page-098-ref-96-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-086-ref-31-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-173-ref-50-02",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-230-ref-46-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-225-ref-4-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-307-ref-366-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-244-ref-170-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-382-ref-196-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-383-ref-265-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-385-ref-178-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-388-ref-78-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-541-ref-635-04",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-541-ref-635-05",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-544-ref-579-02",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-649-ref-297-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-617-ref-535-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-175-ref-136-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-188-ref-125-01",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-637-ref-274-05",
+      "category": "Zuordnung beziehungsweise Umfang des Zitats bleibt offen."
+    },
+    {
+      "candidate_id": "page-583-ref-710-02",
+      "category": "Zuordnung beziehungsweise Umfang des Zitats bleibt offen."
+    }
+  ]
+}

@@ -411,9 +411,9 @@
       "beleg_number": "96",
       "image_sha256": "fad8f7b766c40aab962f25db5513b85f3ae3b5699915f9beaa1f1e49634f4d4e",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 96: Alice Weidel: „Deutschland droht eine Kriegskoalition! Presseerklärung von Alice Weidel & Tino Chrupalla“, veröffentlicht in: www.youtube.com am 03.12.2024, Kanal: „AfD-Fraktion Bundestag“, abgerufen am 05.12 …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
+      "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen.",
       "reviewed_on": "2026-12-15"
     },
     {
@@ -818,9 +818,9 @@
       "beleg_number": "136",
       "image_sha256": "0ccd0e64a64d4fdeca1e1c581a5acfc43e8ebd6671fea01c1f473d1c61907c09",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 136: Kevin Dorow: „Gründung der AfD-Jugendorganisation live aus Gießen!“; veröffentlicht in www.y- outube.com am 29.11.2025, Kanal: „AfD TV“, abgerufen am 01.12.2025 …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
+      "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen.",
       "reviewed_on": "2026-12-15"
     },
     {
@@ -1739,10 +1739,10 @@
       "beleg_number": "366",
       "image_sha256": "dadb691a5a415a030ebe19824e6c941c2cad863576aa1562c0fcf71078be66f1",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 366: AfD-Fraktion im Bayerischen …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-batch-005-pilot10",
       "reviewed_on": "2026-12-15",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen."
     },
     {
       "id": "page-308-ref-62-02",
@@ -2443,10 +2443,8 @@
       "beleg_number": "225",
       "image_sha256": "ef500873ef7d5d11d0aeb6806f9ccbd692e3c3227c18843ac51401c8a0cade56",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 225: Heimatkurier vom 02.07.2023: „Ausschreitungen in Frankreich: Ein antiweißer Aufstand“, in: www.heimat- kurier.at, abgerufen am 04.07.2023 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-415-ref-478-01",
@@ -4829,10 +4827,8 @@
       "beleg_number": "44",
       "image_sha256": "57203cc10c4999639189d96d12f325011c87f0c51b85daca01ecc63b1fc20d6f",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 44: Weiß, Thorsten: Instagram- Story vom 24.07.2025, abgerufen am 25.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-222-ref-344-03",
@@ -6335,10 +6331,10 @@
       "beleg_number": "535",
       "image_sha256": "055da9116b195c1c0a28e078da4a6bbd088ac525f3ecfff482e682bf1470c492",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 535: AfD Limburg-Weilburg: Face- book-Eintrag vom 06.07.2023, abgerufen am 07.07.2023 …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-index-008-300",
       "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen."
     },
     {
       "id": "page-618-ref-645-01",
@@ -6524,10 +6520,8 @@
       "beleg_number": "278",
       "image_sha256": "c0ef981573ced52a6553ee417ac3b3cea65e17f00f90d2f21d982ea790bedab6",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 278: WELT vom 29.01.2026: „AfD-Frakti- onsvorstand spricht Missbilligung gegen Bundestagsabgeordneten Lucassen aus“, in: www.welt.de, abgerufen am 05.11.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-639-ref-280-04",
@@ -6896,9 +6890,9 @@
       "beleg_number": "50",
       "image_sha256": "e6f31c90f4f36b6bf744b7b4eecc28660101eeb09dc9cb88a3d9264ed0260e01",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 50: WELT vom 16.12.2025: ,,, Ver- nünftig, zwischen dem ‚Passdeutschen‘ und dem ‚Volksdeutschen‘ zu unter- scheiden‘“, in: www.welt.de …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
+      "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen.",
       "reviewed_on": "2026-12-16"
     },
     {
@@ -6907,10 +6901,8 @@
       "beleg_number": "137",
       "image_sha256": "4c1cf31e28aa220619a22cfc4bdcd319fa4455987b62c864249448d814e29367",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 137: Kevin Dorow: „Gründung der AfD-Jugendorganisation live aus Gießen!“; veröffentlicht in www.y- outube.com am 29.11.2025, Kanal: „AfD TV“, abgerufen am 10.01.2026, Transkript …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-180-ref-85-03",
@@ -7633,10 +7625,8 @@
       "beleg_number": "607",
       "image_sha256": "943af9e2cc364f83132c0d6371d517746efca0f7e87da64b045a3dbaced91d5e",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 607: Cürten, Bernhard: Facebook- Eintrag vom 17.03.2026, abgerufen am 21.04.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-574-ref-219-02",
@@ -8900,9 +8890,9 @@
       "beleg_number": "46",
       "image_sha256": "fc078be5d54f6be6cb9f0866620a16be7b56ab21eb9a5c99b42e68ed2d314ed1",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 46: AfD Hannover-Stadt: Tweet vom 12.02.2025, abgerufen am 05.03.2025 …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
+      "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen.",
       "reviewed_on": "2026-12-16"
     },
     {

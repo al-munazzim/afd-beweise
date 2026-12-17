@@ -86,7 +86,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         self.assertEqual(digest(historical_candidates(old_candidates)),
                          '90b6dfab6c87bd13424d1e0c1059c032558af28f9030bc952333d8bba5ce0fe9')
         self.assertEqual(len(old_candidates), 784)
-        self.assertEqual(len(evidence), 732)
+        self.assertEqual(len(evidence), 736)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -118,7 +118,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 732)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 736)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))

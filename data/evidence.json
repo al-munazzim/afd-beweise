@@ -28494,6 +28494,12 @@
           "collection_date": "2026-11-27",
           "beleg_number": "136",
           "viewer_page": 174
+        },
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "137",
+          "viewer_page": 174
         }
       ],
       "actors": [
@@ -28528,7 +28534,7 @@
       ],
       "quote": "Wie es Björn Höcke vor wenigen Monaten rezitiert hat, ‚Jugend muss durch Jugend geführt werden‘, und dieses Prinzip muss unser Leitstern sein. Diese Jugendorganisation muss Souveränität besitzen, Autonomie in ihren Entscheidungen und Handlungen. Und diese Jugendorganisation, liebe Freunde, muss die Speerspitze der jungen Rechten in Deutschland sein",
       "claim_in_filing": "Der Schriftsatz gibt einen Abschnitt aus Kevin Dorows Bewerbungsrede wieder (Belegkonvolut 27.11.2026, Beleg Nr. 136; daneben Transkript Nr. 137).",
-      "notes": "Abgegrenzter erster Redeblock S. 174 ab 5:54:20, Video- und Transkriptbeleg dort geprüft; separate Fragmente und wiederholte Belegzeilen S. 175 nicht angehängt. Originalvideo, Transkript und Sprecheridentität nicht unabhängig geprüft.",
+      "notes": "Abgegrenzter erster Redeblock S. 174 ab 5:54:20, Video- und Transkriptbeleg dort geprüft; separate Fragmente und wiederholte Belegzeilen S. 175 nicht angehängt. Originalvideo, Transkript und Sprecheridentität nicht unabhängig geprüft. Dieselbe Rede ist auf S. 174 zusätzlich mit Beleg 137 (Transkript desselben Videos) nachgewiesen; keine zweite Aussage.",
       "occurred_start": null,
       "occurred_end": null,
       "date_precision": "unknown",
@@ -37704,6 +37710,204 @@
       ],
       "quote": "Das Deutschland von Morgen muss sich ja nicht der Legislatur von heute ergeben. Als Volk müssen wir unsere Identität wieder finden um erfolgreich zu sein. Wie diese Identität aussieht, muss der Souverän, dieses Volk in einer selbstbestimmten Zukunft entscheiden.",
       "claim_in_filing": "Der Schriftsatz kennzeichnet diesen dritten Tweet-Turn als Straufs Erwiderung auf Krah."
+    },
+    {
+      "id": "filing-p572-b607",
+      "page_refs": [
+        572
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "607",
+          "viewer_page": 572
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernhard-cürten",
+          "kind": "person",
+          "name": "Bernhard Cürten",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p572-b607",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bernhard-cürten",
+          "title": "Facebook-Eintrag von Bernhard Cürten vom 17.03.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-17",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kim Jong Ebling",
+      "claim_in_filing": "Der Schriftsatz schreibt Bernhard Cürten diese Bezeichnung für den rheinland-pfälzischen Innenminister Michael Ebling zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Schriftsatz-WebP-Bildprüfung",
+      "notes": "Nur die abgegrenzte Bezeichnung auf Bildseite 572 vor Beleg 607, nicht der gesamte Facebook-Eintrag. Der längere Block darüber gehört Beleg 599. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p405-b225",
+      "page_refs": [
+        405
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "225",
+          "viewer_page": 405
+        }
+      ],
+      "actors": [
+        {
+          "id": "luca-hofrath",
+          "kind": "person",
+          "name": "Luca Hofrath",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p405-b225",
+          "type": "press",
+          "platform": "Heimatkurier",
+          "publisher_actor_id": "luca-hofrath",
+          "title": "Ausschreitungen in Frankreich: Ein antiweißer Aufstand",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-07-02",
+          "accessed_on": "2023-07-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration zuerst ausreisepflichtiger und krimineller sowie schließlich geduldeter und nicht-assimilierbarer Migranten",
+      "claim_in_filing": "Der Schriftsatz schreibt Hofrath im Beitrag für den Heimatkurier die so formulierte Remigrationsforderung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Schriftsatz-WebP-Bildprüfung",
+      "notes": "Nur die zusammenhängend in Anführungszeichen gedruckte Forderung auf S. 405, nicht die anschließende Interpretation des Schriftsatzes. Artikel und Autorenschaft nur laut Schriftsatz, nicht unabhängig überprüft."
+    },
+    {
+      "id": "filing-p639-b278",
+      "page_refs": [
+        639
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "278",
+          "viewer_page": 639
+        }
+      ],
+      "actors": [
+        {
+          "id": "ruediger-lucassen",
+          "kind": "person",
+          "name": "Rüdiger Lucassen",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p639-b278",
+          "type": "press",
+          "platform": "WELT",
+          "publisher_actor_id": null,
+          "title": "AfD-Fraktionsvorstand spricht Missbilligung gegen Bundestagsabgeordneten Lucassen aus",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": "2026-11-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "das Rednerpult im Bundestag für eine parteiinterne Auseinandersetzung genutzt",
+      "claim_in_filing": "Der Schriftsatz gibt eine Lucassen zugeschriebene Begründung der Missbilligung nach der Bundestagsrede als wörtlichen Satzteil wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Schriftsatz-WebP-Bildprüfung",
+      "notes": "S. 639: Nur der in Anführungszeichen gedruckte Begründungsteil vor WELT/Beleg 278; kein vollständiges Lucassen-Statement. Der vorhergehende Rede-Block gehört Beleg 277, der folgende Antwort-Block Beleg 281. WELT-Artikel nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p221-b44-carlson-weiss-story",
+      "page_refs": [
+        221
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "44",
+          "viewer_page": 221
+        }
+      ],
+      "actors": [
+        {
+          "id": "tucker-carlson",
+          "kind": "person",
+          "name": "Tucker Carlson",
+          "role": "speaker"
+        },
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p221-b44-weiss-instagram-story",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Instagram-Story von Thorsten Weiß mit Carlson-Interviewzitat (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-24",
+          "accessed_on": "2025-07-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Verändert man die Bevölkerung eines Landes, verändert man das Land. Wenn die aktuellen Geburtenraten und der Zustrom von Nichtdeutschen weitergehen, wird es in 100 Jahren mehrheitlich nicht mehr deutsch sein, das ist die Definition von Bevölkerungsaustausch (Replacement)*",
+      "claim_in_filing": "Der Schriftsatz druckt unter (43)(3) ein Tucker Carlson zugeschriebenes Interviewzitat und belegt dessen Verbreitung in einer Instagram-Story von Thorsten Weiß als Nr. 44.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung S. 221; unabhängige 455-Zweit-QC für gedruckten Block",
+      "notes": "Eigenständiger gedruckter Zitatblock auf S. 221; Tucker Carlson ist Sprecher des zugeschriebenen Interviews mit Paul Ronzheimer, Thorsten Weiß Verbreiter der Instagram-Story. Derselbe ursprüngliche Ausspruch erscheint auf S. 232 bei filing-p232-b77, dort aber als Facebook-Teilung eines Deutschland-Kurier-Bildzitats durch AfD Heusenstamm: andere vermittelte Quelle und anderer Publisher, daher keine Citation-Zusammenlegung. Interviewdatum 20.07.2025 ist kein gesichertes Datum der Äußerung; Originalinterview und Story nicht unabhängig geprüft."
     }
   ]
 }
