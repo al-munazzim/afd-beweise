@@ -6820,10 +6820,8 @@
       "beleg_number": "156",
       "image_sha256": "778285b38838e50108879549297de9b4605d25d3a330e3bb3986b96708bd32c6",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 156: Teich, Tobias: Telegram-Bei- trag vom 23.02.2026, abgerufen am 23.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-063-ref-395-04",
@@ -7051,10 +7049,8 @@
       "beleg_number": "6",
       "image_sha256": "e8c726ac22ec2ad9132e48419f032aebe20bc768ebe0bde2110357399c60d36f",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 6: AfD Nordrhein-Westfalen: Retweet eines Tweets vom 11.06.2025, abgerufen am 20.06.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-161-ref-29-03",
@@ -7397,10 +7393,8 @@
       "beleg_number": "68",
       "image_sha256": "bfcaf2d3c95ad230ba1206462fd6eb58c4419011c7c135d51d02acea48a4ebd0",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 68: AfD Nordrhein-Westfalen: Fa- cebook-Eintrag vom 15.05.2025, abgerufen am 29.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-331-ref-89-01",
@@ -7499,10 +7493,8 @@
       "beleg_number": "97",
       "image_sha256": "5359d6b596b2a9316dacf39552e9bfc77c27e048ceb634b5ecb5d9e5f623be9e",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 97: Südkurier: „Mögliche Volksver- hetzung: Staatsanwaltschaft prüft Rede von AfD-Abgeordnetem“ vom 07.10.2025, in: www.suedkurier.de, abgerufen am 08.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-360-ref-357-01",
@@ -7521,10 +7513,8 @@
       "beleg_number": "294",
       "image_sha256": "535874faecb10036f5811a9367a95f41edb63e4d07e8cb643d6db8b93ac1c1a0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 294: Kelch, Ralf: Geteilter Face- book-Eintrag vom 21.08.2025, abgerufen am 22.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-363-ref-387-03",
@@ -7574,10 +7564,8 @@
       "beleg_number": "331",
       "image_sha256": "1ecd509e3934e4f7a24fcbb2afd42e30e13c62f217fa16aeec41a0b45a92dc03",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 331: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 17.11.2025, abgerufen am 19.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-385-ref-72-02",
@@ -7605,10 +7593,8 @@
       "beleg_number": "214",
       "image_sha256": "7efdfb1ffe607ce54d3126fc5e84d122879c80ad330d9839af694e08c4bc7484",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 214: AfD Oldenburg-Land: Face- book-Eintrag vom 07.10.2024, abgerufen am 08.10.2024 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-399-ref-255-02",
@@ -7746,10 +7732,8 @@
       "beleg_number": "184",
       "image_sha256": "4110be6390cc56563fd720d80d3da2cf40e88dbdfdaa5a4f2a6d353ffbb3be80",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 184: Richter, Volker: Facebook- Eintrag vom 15.07.2025, abgerufen am 17.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-531-ref-192-01",
@@ -7806,10 +7790,8 @@
       "beleg_number": "207",
       "image_sha256": "150969cca5c84efde8237b87f156c7173f8ef9d73392c54b9e83400a121bed8c",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 207: Höcke, Björn: Interview mit AUF]; veröffentlicht in: https://aufl.tv am 04.09.2025, abgerufen am 05.09.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-560-ref-229-04",
@@ -7826,10 +7808,8 @@
       "beleg_number": "196",
       "image_sha256": "f3248ab2c8d789126c4f92b75aa9e0c7126b9ba36262036675da63672c0b5171",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 196: Aust, René: Retweet eines Tweets vom 05.08.2025, abgerufen am 14.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-569-ref-91-02",
@@ -7919,10 +7899,8 @@
       "beleg_number": "658",
       "image_sha256": "6d401d97ca0640efe2abcfe6d57eb1a39dc3c54d044f9b0c98a2af42261e74bf",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 658: Lensing, Sascha: Redebeitrag in Duisburg; veröffentlicht in: www.youtube.com am 16.06.2025, Kanal: „Sascha Lensing“, abgerufen am 20.06.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-593-ref-355-02",
@@ -8024,10 +8002,8 @@
       "beleg_number": "553",
       "image_sha256": "055da9116b195c1c0a28e078da4a6bbd088ac525f3ecfff482e682bf1470c492",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 553: AfD Kassel-Stadt: Facebook- Eintrag vom 13.05.2024 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-620-ref-559-02",
@@ -8145,10 +8121,8 @@
       "beleg_number": "322",
       "image_sha256": "dd15a7d7f4551d8d18ec7cd6893d91e09e316b41aa4cfe0be7dac5d75a9f3bc2",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 322: Elsässer, Jürgen: „Allianz der Pat- rioten“, in: Compact Magazin Nr. 1/2018, S. 52 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-662-ref-324-02",
@@ -8480,10 +8454,8 @@
       "beleg_number": "54",
       "image_sha256": "a0774202f42af66bc5bedb209e1d10ce32d880c97411ebc6a123342160f73ecc",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 54: Bystron, Petr: Interviewbeitrag; veröffentlicht in: Info Wars: „Meet the European Official Who Has Been Raided 23 Times by German Police“ vom 19.09.2025, abgerufen am 24.09.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-205-ref-9-02",
@@ -8529,10 +8501,8 @@
       "beleg_number": "74",
       "image_sha256": "ba40ebf279b49da3722596faacee7f5138eae4b36bb3cb5de9e668028b928f03",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 74: Höcke, Björn: Interviewbeitrag; veröffentlicht in: Tweet vom 09.07.2025, Kanal: „Theresa_Finn_“, abgerufen am 10.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-352-ref-398-02",
@@ -8549,10 +8519,8 @@
       "beleg_number": "317",
       "image_sha256": "0d29ca3d428b65105dae91001c3464d1404464e492c57334f2a8439e5bc57d3a",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 317: Paul, Joachim: Videobeitrag; in: Facebook-Eintrag vom 22.10.2025, abgerufen am 26.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-425-ref-489-04",
@@ -9034,10 +9002,8 @@
       "beleg_number": "6",
       "image_sha256": "dcf149ce65e5747259e65a5ddb08670c766a4df5041073231348fba722d1aaa8",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 6: René Aust, Tweet vom 11.06.2025, abgerufen am 20.06.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-191-ref-48-02",

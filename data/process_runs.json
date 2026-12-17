@@ -2439,6 +2439,17 @@
       "audit_file": "data/ocr_batch_009_250_quote_audit.json",
       "method": "Independent WebP image QC and separate editorial gate; only 86 exact hash-bound approvals promoted.",
       "caveat": "Original sources not independently verified. 53 open cases, including two approved drafts blocked by data-integrity collisions and two duplicate-page merge proposals, were not released."
+    },
+    {
+      "batch_id": "ocr-batch-009-250-followup-release",
+      "reviewed_on": "2026-12-17",
+      "new_evidence_entries": 15,
+      "merged_existing_citations": 1,
+      "candidate_status_changes": 17,
+      "primary_sources_independently_verified": 0,
+      "audit_file": "data/ocr_batch_009_250_followup_quote_audit.json",
+      "method": "Exact corrected full-entry hash, independent image QC and separate editorial gate; one existing-entry citation merge and one jointly linked two-page finding.",
+      "caveat": "Filing images checked; original sources not independently verified. Other held anchors remain held."
     }
   ]
 }

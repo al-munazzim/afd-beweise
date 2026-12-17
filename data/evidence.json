@@ -13735,6 +13735,7 @@
     {
       "id": "filing-p218-b156",
       "page_refs": [
+        57,
         218
       ],
       "filing_citations": [
@@ -13743,6 +13744,12 @@
           "collection_date": "2026-05-21",
           "beleg_number": "156",
           "viewer_page": 218
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "156",
+          "viewer_page": 57
         }
       ],
       "actors": [
@@ -25729,6 +25736,780 @@
       "verification_status": "reviewed",
       "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
       "notes": "Auf S. 378 steht nur die Einleitung; der vollständige abgegrenzte Weiß-Block beginnt und endet auf S. 379 vor Beleg 68. Das Bild schreibt „angerufen“ statt „abgerufen“. Nur das Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p530-b184",
+      "page_refs": [
+        530
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "184",
+          "viewer_page": 530
+        }
+      ],
+      "actors": [
+        {
+          "id": "volker-richter",
+          "kind": "person",
+          "name": "Volker Richter",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p530-b184",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "volker-richter",
+          "title": "Facebook-Eintrag von Volker Richter (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-15",
+          "accessed_on": "2025-11-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Demokratie in unserem Land brennt lichterloh, an allen Ecken und Kanten lodert immer mehr der totalitäre Hauch der Geschichte, aber durch die Brandmauer ist ein löschen dieses Brandes unmöglich geworden. […] Würde die AfD verboten, wäre dies der endgültige Schritt zu einer linksextremistisch geprägten und totalitären Gesellschaft.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut unter Beleg 184 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Abgegrenzter Wortlaut vor der zugehörigen Quellenzeile im Seitenbild; nur Schriftsatzbild geprüft. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p328-b68",
+      "page_refs": [
+        328
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "68",
+          "viewer_page": 328
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p328-b68",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "AfD Nordrhein-Westfalen: Beleg 68 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-15",
+          "accessed_on": "2025-10-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "++ Eine echte Migrationswende gibt es nur mit der AfD! ++ Eine Mehrheit der Deutschen wünscht sich seit Jahren ein Ende der chaotischen Asyl- und Migrationspolitik. Der Schaden, den die unkontrollierte Zuwanderung in unserem Land bereits angerichtet hat, ist kaum noch zu beziffern. Dabei geht es längst nicht mehr nur um Geld, es geht um Menschenleben. Umso dringender muss endlich die Schubumkehr eingeleitet werden. Abschieben statt einfliegen – das ist die Devise. Die Aushebelung geltender Gesetze und der Missbrauch unserer Sozialsysteme müssen endlich aufhören. Wer die Bürger mit irreführenden Begriffen wie „Schutzsuchender“ oder „Ortskraft“ hinters Licht führt und weiterhin zur Aufnahme von Menschen bewegen will, die weder zur Integration noch zur Achtung unserer Gesetze bereit sind, wird auf den entschlossenen Widerstand der AfD stoßen.",
+      "claim_in_filing": "Der Schriftsatz führt den Wortlaut unter Beleg 68 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstbildprüfung 2026-12-16",
+      "notes": "Abgegrenzter Zitatblock auf geprüfter Bildseite. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p358-b97",
+      "page_refs": [
+        358
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "97",
+          "viewer_page": 358
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernhard-eisenhut",
+          "kind": "person",
+          "name": "Bernhard Eisenhut",
+          "role": "attributed_author"
+        },
+        {
+          "id": "suedkurier",
+          "kind": "organization",
+          "name": "Südkurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p358-b97",
+          "type": "press",
+          "platform": "Web",
+          "publisher_actor_id": "suedkurier",
+          "title": "Mögliche Volksverhetzung: Staatsanwaltschaft prüft Rede von AfD-Abgeordnetem",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-07",
+          "accessed_on": "2025-10-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-07",
+      "occurred_end": "2025-10-07",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die tollen Fachkräfte, die wir jetzt hier haben, das wird wohl nichts. Das sind ja eigentlich nur Fachkräfte in Messerstechen und Vergewaltigen.",
+      "claim_in_filing": "Der Schriftsatz führt den Wortlaut unter Beleg 97 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstbildprüfung 2026-12-16",
+      "notes": "Äußerung Eisenhuts ist laut Schriftsatz durch Südkurier berichtet; journalistische Sekundärquelle, Originalrede nicht unabhängig geprüft. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p590-b658",
+      "page_refs": [
+        589,
+        590
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "658",
+          "viewer_page": 590
+        }
+      ],
+      "actors": [
+        {
+          "id": "sascha-lensing",
+          "kind": "person",
+          "name": "Sascha Lensing",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p590-b658",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "sascha-lensing",
+          "title": "Redebeitrag von Sascha Lensing (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-16",
+          "accessed_on": "2025-06-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-16",
+      "occurred_end": "2025-06-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und jetzt kommt es zu dieser Kuriosität, dass ja unsere Position, die in dieser Erklärung [Anm. Potsdamer Erklärung] genannt wurde, mittlerweile vom Altparteienkartell – und hier kriege ich ja keinen Ordnungsruf dafür, deshalb nenne ich es auch so, nicht wie im Bundestag – das wird übernommen.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 658 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Vollständiger im Schriftsatzbild abgegrenzter Zitatblock; Belegnummer und zugeordneter Akteur geprüft. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p567-b196",
+      "page_refs": [
+        567
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "196",
+          "viewer_page": 567
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-aust",
+          "kind": "person",
+          "name": "René Aust",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p567-b196",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-aust",
+          "title": "Retweet von René Aust eines Tweets vom 05.08.2025; Originalautor im Bild nicht benannt (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Parteien-Kartell: Parteien, die rechtlich und wirtschaftlich selbstständig sind, aber durch Absprachen oder Ähnliches den Wettbewerb ausschalten.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut unter Beleg 196 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Der zitierte Text steht vor Beleg 196; Aust ist Retweeter, nicht nachgewiesener Urheber des Ursprungstextes. Nur Schriftsatzbild geprüft. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p558-b207",
+      "page_refs": [
+        558
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "207",
+          "viewer_page": 558
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p558-b207",
+          "type": "interview",
+          "platform": "auf1.tv",
+          "publisher_actor_id": null,
+          "title": "Interview mit AUF1, veröffentlicht auf auf1.tv (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-04",
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Analog dazu könnte man, oder möchte ich, und das tue ich hiermit auch, Angela Merkel als die größte Volksverräterin unserer Zeit bezeichnen. [...] Und das ist eine aktive Politik zur Abschaffung, zur Zerstörung Deutschlands. In meinen Augen ist das, was die Kartellparteien machen, egal in welcher Konstellation sie regieren, ein Mordkomplott am deutschen Volk. Nun kann man natürlich darauf verweisen, dass dieser Mordkomplott ja nicht nur am deutschen Volk exekutiert wird, sondern an allen europäischen Völkern jedenfalls langfristig so exekutiert werden wird.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut unter Beleg 207 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Abgegrenzter Wortlaut vor der zugehörigen Quellenzeile im Seitenbild; nur Schriftsatzbild geprüft. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p198-b54",
+      "page_refs": [
+        198
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "54",
+          "viewer_page": 198
+        }
+      ],
+      "actors": [
+        {
+          "id": "petr-bystron",
+          "kind": "person",
+          "name": "Petr Bystron",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p198-b54",
+          "type": "video",
+          "platform": "Info Wars",
+          "publisher_actor_id": null,
+          "title": "Interview mit Petr Bystron bei Info Wars: „Meet the European Official Who Has Been Raided 23 Times by German Police“ (Titel laut Beleg)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-19",
+          "accessed_on": "2025-09-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Genau, denn das ist offensichtlich eine globale und globalistische Agenda. [...] Und in diesem Fall, dem globalen Austausch, wollen sie Migration. Sie zwingen Migration aus Afrika, aus dem Fernen Osten nach Europa und in die USA. [...] Sie lesen nicht, dass er [Anm.: der Täter] einen deutschen Pass hat. Sie haben gelesen, dass der Deutsche ein Verbrechen beging. Ja, das ist ein guter Punkt, denn wir haben 15% von Menschen, die Ausländer sind. Sie haben keinen deutschen Pass. Und wir haben weitere 15%, also insgesamt sind es 30%, wir haben weitere 15%, die Türken sind, Araber, aus Afghanistan, was auch immer, und sie haben bereits den deutschen Pass. Also sind sie ‚Deutsche‘ [Anm.: malt mit Händen Anführungszeichen in die Luft]. Oft haben sie zwei Pässe, also sind sie türkisch-deutsch. Aber wenn jemand wie dieser ein Verbrechen begeht, schreiben die Zeitungen sofort, dass das Verbrechen von einem Deutschen begangen wurde. Und dann drei Tage später entdecken Sie einfach, oh, dieser Deutsche hieß Ahmed, Muhammad oder so etwas",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut unter Beleg 54 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Geschlossener, im Schriftsatz übersetzter Interviewauszug vor Beleg 54. Die redaktionellen Einschübe [Anm.: ...] und Auslassungen [...] sind Teil der dortigen Wiedergabe; englisches Original nicht unabhängig geprüft. Nur das Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p346-b74",
+      "page_refs": [
+        346
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "74",
+          "viewer_page": 346
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p346-b74",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": null,
+          "title": "Interview mit Björn Höcke, verbreitet im X-Kanal „Theresa_Finn_“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-09",
+          "accessed_on": "2025-07-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es wird mit jedem Tag schwerer werden, das zu erhalten, was uns als Patrioten am Herzen liegt. Letztlich ist es die Demografie, die über die Demokratie entscheidet. Die deutsche Volkssouveränität als Prinzip unseres im Grundgesetz definierten Staates endet in dem Augenblick, in dem die Mehrheit der Menschen in diesem Lande keine Deutschen mehr sind. In der jungen Alterskohorte ist die Frage bereits entschieden. Wir haben keine Zeit mehr.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut unter Beleg 74 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Geschlossener Interviewwortlaut (3) vor Beleg 74; Höcke ist Sprecher, Theresa_Finn_ nur verbreitender X-Kanal. Nur das Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p372-b317",
+      "page_refs": [
+        371,
+        372
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "317",
+          "viewer_page": 372
+        }
+      ],
+      "actors": [
+        {
+          "id": "joachim-paul",
+          "kind": "person",
+          "name": "Joachim Paul",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p372-b317",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "joachim-paul",
+          "title": "Von Joachim Paul geteilte Grafik in Facebook-Eintrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-22",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration protects women!",
+      "claim_in_filing": "Der Schriftsatz führt diesen Wortlaut unter Beleg 317 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Grafiktext am Ende von S. 371; Beleg 317 folgt oben auf S. 372. Beide Seiten bildgeprüft, nicht nachfolgende Raue-Zitate. Nur das Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Joachim Paul teilte die Grafik mit diesem Text; Grafikurheber im Schriftsatz nicht genannt. Die Rolle publisher bezeichnet hier nur die Verbreitung, nicht die Urheberschaft des Grafiktexts."
+    },
+    {
+      "id": "filing-p362-b294",
+      "page_refs": [
+        362
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "294",
+          "viewer_page": 362
+        }
+      ],
+      "actors": [
+        {
+          "id": "ralf-kelch",
+          "kind": "person",
+          "name": "Ralf Kelch",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p362-b294",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Von Ralf Kelch geteilter Facebook-Eintrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-21",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das ist das Einzige, was die CDU kann - die Leistungsträger noch mehr ausbeuten, damit die Goldstücke weiter die Vollversorgung genießen können.",
+      "claim_in_filing": "Der Schriftsatz führt den Wortlaut unter Beleg 294 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstbildprüfung 2026-12-16",
+      "notes": "Beleg 294 direkt nach kurzem Zitat, nicht mit dem folgenden Anabel-Schunke-Text zu Beleg 325 verwechseln. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Ralf Kelch wird als teilender Account genannt; Urheber des ursprünglichen Wortlauts im Schriftsatz nicht genannt. Die Rolle publisher bezeichnet hier nur die Verbreitung."
+    },
+    {
+      "id": "filing-p384-b331",
+      "page_refs": [
+        384
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "331",
+          "viewer_page": 384
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        },
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p384-b331",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag des AfD-Stadtverbands Bitterfeld-Wolfen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-17",
+          "accessed_on": "2025-11-19",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "#Männer, #Messer und #Macheten. Das sind inzwischen Codewörter für illegal eingereiste migrantische Straftäter, die sich in #Deutschland niemals integrieren, unsere Kultur akzeptieren und annehmen werden. Deutschland braucht 24/365 #Remigration!",
+      "claim_in_filing": "Der Schriftsatz führt den Facebook-Beitrag des AfD-Stadtverbands Bitterfeld-Wolfen unmittelbar vor Beleg 331 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater WebP-Entwurf; zweite Bild-QC ausstehend",
+      "notes": "Vollständiger im Schriftsatz abgedruckter Zitatblock auf S. 384; kein Originalpost unabhängig geprüft. Beitragsdatum ist nicht Ereignisdatum."
+    },
+    {
+      "id": "filing-p661-b322",
+      "page_refs": [
+        661
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "322",
+          "viewer_page": 661
+        }
+      ],
+      "actors": [
+        {
+          "id": "juergen-elsaesser",
+          "kind": "person",
+          "name": "Jürgen Elsässer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "mosaik-rechte",
+          "label": "Mosaik-Rechte und politisches Vorfeld"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p661-b322",
+          "type": "press",
+          "platform": "Compact Magazin",
+          "publisher_actor_id": null,
+          "title": "Allianz der Patrioten",
+          "identifier": "Compact Magazin Nr. 1/2018, S. 52",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Alle zusammen, in großer Einheit: Pegida, IB, AfD, Ein Prozent, COMPACT! Fünf Finger, alle kann man einzeln brechen, aber alle zusammen sind eine Faust",
+      "claim_in_filing": "Der Schriftsatz schreibt Elsässer die im Magazin abgedruckte Äußerung über die Zusammenarbeit von Pegida, IB, AfD, Ein Prozent und COMPACT zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater WebP-Entwurf; zweite Bild-QC ausstehend",
+      "notes": "Nur der vollständig abgegrenzte Zitatblock auf S. 661, nicht der gesamte Magazinartikel. Der Einleitungssatz nennt 2017, die Belegstelle Nr. 1/2018; kein gesichertes genaues Veröffentlichungs- oder Ereignisdatum und keine unabhängige Originalprüfung."
+    },
+    {
+      "id": "filing-p617-b553",
+      "page_refs": [
+        617
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "553",
+          "viewer_page": 617
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kassel-stadt",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Kassel-Stadt",
+          "role": "publisher",
+          "aliases": [
+            "AfD Kassel-Stadt"
+          ]
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p617-b553",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kassel-stadt",
+          "title": "Beitrag von AfD Kassel-Stadt (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In meinen Augen ist das ein schwarzer Tag für den von mir und viele von uns hochgeschätzten Rechtsstaat. Mit diesem Urteil hat sich die Gerichtbarkeit (langfristig) keinen Gefallen getan. Ich bin sehr gut im Bilde und bedauere daher sehr, dass das Oberverwaltungsgericht Münster hunderte berechtigte Beweisanträge der AfD abgewiesen hat. Ich, der nicht nur Filmemacher, sondern ein studierter Politologe bin, glaubte zu keinem Zeitpunkt, dass dieses Deutschland nach 1945, in der Justiz ähnliche (nicht gleiche, da ich u.a. keine Klage riskieren will) Strukturen erleben könnte, wie damals bei den (national) SOZIALISTEN und bei den (DDR) SOZIALISTEN.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 553 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-16",
+      "notes": "Vollständiger im Schriftsatzbild abgegrenzter Zitatblock; Belegnummer und zugeordneter Akteur geprüft. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p396-b214",
+      "page_refs": [
+        396
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "214",
+          "viewer_page": 396
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-oldenburg-land",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Oldenburg-Land",
+          "role": "attributed_author",
+          "aliases": [
+            "AfD Oldenburg-Land"
+          ]
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p396-b214",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-oldenburg-land",
+          "title": "AfD Oldenburg-Land: Beleg 214 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-10-07",
+          "accessed_on": "2024-10-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Dieses Land soll geflutet werden und zwar mit Absicht, ohne Rücksicht auf Verluste. [...] Wir zerstören unsere eigene Gesellschaft.",
+      "claim_in_filing": "Der Schriftsatz führt den Wortlaut unter Beleg 214 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Erstbildprüfung 2026-12-16",
+      "notes": "Abgegrenzter Zitatblock auf geprüfter Bildseite. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p185-b6",
+      "page_refs": [
+        160,
+        185
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "6",
+          "viewer_page": 160
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "6",
+          "viewer_page": 185
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-aust",
+          "kind": "person",
+          "name": "René Aust",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p185-b6",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-aust",
+          "title": "X-Beitrag René Aust vom 11.06.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-11",
+          "accessed_on": "2025-06-20",
+          "verification": "filing_only"
+        },
+        {
+          "id": "source-p160-b6",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "X-Retweet des René-Aust-Beitrags durch AfD Nordrhein-Westfalen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-06-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Übrigens: Es heißt Alternative für Deutschland, nicht Alternative für eine deutsche Minderheit in einem Vielvölkerstaat.",
+      "claim_in_filing": "Der Schriftsatz schreibt den Satz René Aust zu und führt unter Beleg 6 sowohl seinen Tweet als auch einen Retweet durch AfD Nordrhein-Westfalen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Privater Korrekturvorschlag aus Bildnachprüfung; unabhängige Zweit-QC ausstehend",
+      "notes": "Derselbe vollständig gedruckte Originalsatz auf S. 160 und 185; die Quellenbezeichnungen unterscheiden Tweet und Retweet. Tweetdatum ist nicht zwingend Retweetdatum. Nur Schriftsatzbilder geprüft, Original-X-Posts nicht unabhängig verifiziert. Keine Freigabe ohne erneute unabhängige QC des exakten korrigierten Eintrags."
     }
   ]
 }
