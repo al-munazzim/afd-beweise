@@ -1754,10 +1754,8 @@
       "beleg_number": "62",
       "image_sha256": "b373ffab0fb4346efbc0fed65d1d42ae999520c4ff2fc576b1ba9509690a275d",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 62: „Interview mit Dr. Hans-Chris- toph Berndt“, in: Aufgewacht, Ausgabe Januar/Februar 2025, S. 16 ff.",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-005-pilot10",
-      "reviewed_on": "2026-12-15",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-005-pilot10"
     },
     {
       "id": "page-309-ref-399-01",
@@ -1875,10 +1873,8 @@
       "beleg_number": "89",
       "image_sha256": "01b395559d759328d70ac6d736a8efd01646a01f52a2b178d7da7953ebb28617",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 89: Seli-Zacharias, Enxhi: Doppel- interview „Warum die Migration außer Kontrolle geraten ist“ mit Flavio von Witzleben; veröffentlicht in: www.youtube.com am 27.07.2025, Kanal: „Fla- vio von Witzleben“, abgerufe …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-331-ref-216-02",
@@ -1922,10 +1918,8 @@
       "beleg_number": "209",
       "image_sha256": "578acabea594db9473e3be8e976b22e7e8e086e766b03b7c4a1dc05daed8ee95",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 209: „Regierungsprogramm der AfD Sachsen-Anhalt“, abrufbar unter https://afd-regierungsprogramm.de/ (Abruf vom 24.06.2026) …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-338-ref-69-01",
@@ -1996,10 +1990,8 @@
       "beleg_number": "80",
       "image_sha256": "3035410f2793b4a81def9c87611cb48c5e359ab09f243cdfe059e39255536638",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 80: AfD Fraktion Thüringen: Vide- …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-349-ref-87-01",
@@ -2553,10 +2545,8 @@
       "beleg_number": "229",
       "image_sha256": "3369bef36866d50a510cfa33b4f55b5545183cefbfe6b8bebf46b9e8b18cfa26",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 229: Wahlprogramm der AfD Hessen zur Landtagswahl 2023 gemäß Beschluss des Landesparteitags am 25. und 26. Februar 2023 in Melsungen, abrufbar unter: https://afd-hessen.de/land- tagswahlprogramm/ …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-432-ref-103-01",

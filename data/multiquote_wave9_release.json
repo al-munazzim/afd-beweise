@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "method": "Lokale Seitenbildprüfung der fünf freigegebenen Mehrfachbelege; keine unabhängige Prüfung der Originalquellen",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-308-ref-62-02",
+      "entry_ids": [
+        "filing-p308-b62-berndt-konzept",
+        "filing-p308-b62-berndt-versprechen"
+      ],
+      "viewer_page": 308,
+      "beleg_number": "62"
+    },
+    {
+      "candidate_id": "page-330-ref-89-01",
+      "entry_ids": [
+        "filing-p330-b89-seli-gewaltfantasie",
+        "filing-p330-b89-seli-messer"
+      ],
+      "viewer_page": 330,
+      "beleg_number": "89"
+    },
+    {
+      "candidate_id": "page-336-ref-209-01",
+      "entry_ids": [
+        "filing-p336-b209-sonderklassen",
+        "filing-p337-b209-klimafluechtlinge",
+        "filing-p337-b209-fachkraefte"
+      ],
+      "viewer_page": 336,
+      "beleg_number": "209"
+    },
+    {
+      "candidate_id": "page-431-ref-229-01",
+      "entry_ids": [
+        "filing-p431-b229-islam-staatsverstaendnis",
+        "filing-p431-b229-religionsfreiheit",
+        "filing-p431-b229-islamunterricht"
+      ],
+      "viewer_page": 431,
+      "beleg_number": "229"
+    },
+    {
+      "candidate_id": "page-348-ref-80-01",
+      "entry_ids": [
+        "filing-p348-b80-haseloff",
+        "filing-p348-b80-hoecke"
+      ],
+      "viewer_page": 348,
+      "beleg_number": "80"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-507-ref-165-01",
+      "category": "Mehrere getrennte Beiträge; Einzelvorschlag deckt den Beleg nicht vollständig ab."
+    }
+  ]
+}

@@ -33623,6 +33623,620 @@
       "verification_status": "reviewed",
       "reviewer": "Lokale WebP-Bildprüfung",
       "notes": "Eigenständiger Zitatblock auf Bildseite 565; gedruckte Auslassungsmarkierung übernommen, Zeitmarke 2:03:47 außerhalb des Zitats. Der nachfolgende Podcast in Absatz (18) ist Beleg 814. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p308-b62-berndt-konzept",
+      "page_refs": [
+        308
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "62",
+          "viewer_page": 308
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p308-b62",
+          "type": "interview",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Interview mit Dr. Hans-Christoph Berndt, in: Aufgewacht, Ausgabe Januar/Februar 2025, S. 16 ff.",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zweitens müssen wir den Mut haben, die Probleme und unsere Lösungen deutlich zu benennen, wie z.B. mit dem Konzept der Remigration",
+      "claim_in_filing": "Der Schriftsatz zitiert Berndt im Interview zum Benennen des Remigrationskonzepts.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Erste Berndt-Antwort auf Bildseite 308; die anschließend ausdrücklich als Interviewer markierte Frage gehört nicht zu diesem Wortlaut. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p308-b62-berndt-versprechen",
+      "page_refs": [
+        308
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "62",
+          "viewer_page": 308
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p308-b62",
+          "type": "interview",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Interview mit Dr. Hans-Christoph Berndt, in: Aufgewacht, Ausgabe Januar/Februar 2025, S. 16 ff.",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nur dann, wenn wir nicht nur den Willen, sondern auch genügend politische Macht haben. Übrigens habe ich das schöne Wort von Remigration als ‚Versprechen‘ von unserem Landesvorsitzen René Springer übernommen.",
+      "claim_in_filing": "Der Schriftsatz zitiert Berndts weitere Interviewantwort zur politischen Macht und zum Remigrationsversprechen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Zweite Berndt-Antwort auf Bildseite 308 nach der separat gedruckten Interviewerfrage. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p330-b89-seli-gewaltfantasie",
+      "page_refs": [
+        330
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "89",
+          "viewer_page": 330
+        }
+      ],
+      "actors": [
+        {
+          "id": "enxhi-seli-zacharias",
+          "kind": "person",
+          "name": "Enxhi Seli-Zacharias",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p330-b89",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Doppelinterview „Warum die Migration außer Kontrolle geraten ist“ mit Flavio von Witzleben",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-27",
+          "accessed_on": "2025-07-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Im Kern spricht man nicht an, dass wir eine Gewaltfantasie in einigen Kulturen haben, die durch Messer unterstrichen wird. Darüber reden wir nicht offen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Seli-Zacharias im Doppelinterview eine Aussage über Gewalt und Messer in einigen Kulturen zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Erster abgeschlossener Interview-Zitatblock auf Bildseite 330. Gedrucktes Veröffentlichungsdatum des YouTube-Videos ist nicht als Ereignisdatum des Gesprächs behandelt. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p330-b89-seli-messer",
+      "page_refs": [
+        330
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "89",
+          "viewer_page": 330
+        }
+      ],
+      "actors": [
+        {
+          "id": "enxhi-seli-zacharias",
+          "kind": "person",
+          "name": "Enxhi Seli-Zacharias",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p330-b89",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Doppelinterview „Warum die Migration außer Kontrolle geraten ist“ mit Flavio von Witzleben",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-27",
+          "accessed_on": "2025-07-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Du musst dir vorstellen, bei Terroranschlägen spielt es auch eine Rolle, wie der Messerstich erfolgt ist. Daraus kannst du ableiten, wer beispielsweise der Ausbilder war. Der IS hat eine sehr spezifische Art und Weise des Tötens und jede einzelne Terrororganisation tötet auch auf eine andere Art und Weise. Diese klassischen Enthauptungen sind ja auch – fußen auf einer Ideologie. Um jetzt nicht zu sehr in die Tiefe zu gehen, sonst sprengen wir jetzt hier die Zeit. Aber daran kannst du auch noch mal erkennen, dass es in einer Kultur verankert ist. […] Und wenn ich dann so eine Aussage treffe, dann habe ich sie in einem Kontext getroffen, als es wieder sehr viele Messertote gab durch Terroristen in Deutschland. Und in Nordrhein-Westfalen haben wir diese Vorfälle täglich. […] Und daran könnt ihr erkennen, dass das Thema Messer als Tatwaffe in Deutschland komplett klein geredet wird. Und ich finde, es ist unsere Aufgabe, viel mehr über die Symbolik dieser Waffe zu sprechen. Ich sage nur Lateinamerika, da messert man sich nicht, da schießt man sich nieder. Okay, das gehört auch zur Kultur mit dazu. Das kann man so besprechen. Und im arabischen Raum ist das übrigens auch Usus. Und es ist hierhergebracht worden.",
+      "claim_in_filing": "Der Schriftsatz schreibt Seli-Zacharias im selben Doppelinterview eine gesonderte längere Aussage über Messerangriffe und kulturelle Zuordnung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Zweiter Interview-Zitatblock auf Bildseite 330; gedruckte Auslassungszeichen […] beibehalten. Beleg Nr. 89 auf Folgeseite 331 gehört zur anderen Materialsammlung 13.02.2026 und einem Tweet. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p336-b209-sonderklassen",
+      "page_refs": [
+        336
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "209",
+          "viewer_page": 336
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-sachsen-anhalt-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-sachsen-anhalt",
+          "title": "Regierungsprogramm der AfD-Sachsen-Anhalt",
+          "identifier": null,
+          "url": "https://afd-regierungsprogramm.de/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kinder gehören in die Schule! Auch Flüchtlingskinder, die ihre Heimat verlassen mussten, sollten nicht gezwungen sein, die Zeit ihres Aufenthalts in Deutschland ohne Schulbildung vergeuden zu müssen. Deshalb ist die AfD aus Gründen der Humanität dafür, Kindern von - vorerst - nicht ausreisepflichtigen Flüchtlingen Schulunterricht zu erteilen. Dies sollte allerdings in Sonderklassen erfolgen. Erstens soll den Flüchtlingskindern so die Botschaft vermittelt werden, dass Ihr Aufenthalt in Deutschland nur ein vorübergehender ist, solange die Flucht- und Verfolgungsgründe bestehen. Zweitens sollen den Flüchtlingskindern Lehrinhalte ihrer heimischen Schulen vermittelt werden, um ihnen den Wiedereinstieg ins heimische Schulsystem zu erleichtern. Drittens gilt es, unsere Kinder von den vielfältigen Belastungen freizuhalten, die sich beim gemeinsamen Unterricht mit Kindern aus völlig fremden Kulturen ergeben. Die Lehrkräfte für diese Klassen sind deshalb, wenn möglich, auch aus dem Kreis der Flüchtlinge zu rekrutieren. [...] Als dann die Flüchtlingswelle aus der Ukraine über uns hereinbrach, hat das CDU-geführte Bildungsministerium selbst sogenannte Willkommensklassen eingerichtet, die in einigen Punkten unserem Konzept der Sonderklassen entsprachen. Anders als unsere Sonderklassen sollten die Willkommensklassen aber nur als Übergang in die Regelklassen fungieren und sind mittlerweile auch wieder abgeschafft worden. Wir werden alle Kinder von Flüchtlingen und Asylbewerbern in Sonderklassen unterrichten lassen.",
+      "claim_in_filing": "Der Schriftsatz zitiert eine eigenständige Passage des Regierungsprogramms der AfD Sachsen-Anhalt (Kapitel IV.30 „Sonderklassen für Flüchtlingskinder!“).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger separat gedruckter Zitatblock auf Viewer-Seite 336; gedruckte Binnenauslassung erhalten, soweit vorhanden. Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalprogramm nicht unabhängig geprüft. Gleiches Programm wie bestehender Beleg 132, jedoch gesonderter Beleg und gesonderte Passage."
+    },
+    {
+      "id": "filing-p337-b209-klimafluechtlinge",
+      "page_refs": [
+        337
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "209",
+          "viewer_page": 337
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-sachsen-anhalt-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-sachsen-anhalt",
+          "title": "Regierungsprogramm der AfD-Sachsen-Anhalt",
+          "identifier": null,
+          "url": "https://afd-regierungsprogramm.de/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Linke Klimaideologien behaupten, viele illegale Einwanderer seien sogenannte ‚Klimaflüchtlinge‘. Tatsächlich handelt es sich jedoch größtenteils um Sozialtouristen, die an den Segnungen des deutschen Sozialstaats teilhaben möchten. Nicht nur aus identitäts- und sicherheitspolitischen, auch aus ökologischen Gründen lehnt die AfD die illegale und kulturfremde Masseneinwanderung ab. Schließlich erhöhen die Armutsmigranten durch ihre illegale Einreise in das deutsche Sozialstaatsparadies nicht nur ihren Lebensstandard, sondern steigern gleichzeitig ihren Ressourcenverbrauch. Dieser Entwicklung will die AfD als natur- und heimatbewusste Partei einen Riegel vorschieben. Eine AfD-geführte Landesregierung wird die illegale Masseneinwanderung nach Sachsen-Anhalt daher auch und gerade aus umweltpolitischen Beweggründen beenden.",
+      "claim_in_filing": "Der Schriftsatz zitiert eine eigenständige Passage des Regierungsprogramms der AfD Sachsen-Anhalt (Kapitel X.29 „Ökologischen Fußabdruck berücksichtigen, Umwelt schützen, Aufnahme illegaler ‚Klimaflüchtlinge‘ stoppen!“).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger separat gedruckter Zitatblock auf Viewer-Seite 337; gedruckte Binnenauslassung erhalten, soweit vorhanden. Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalprogramm nicht unabhängig geprüft. Gleiches Programm wie bestehender Beleg 132, jedoch gesonderter Beleg und gesonderte Passage. Die Belegzeile Nr. 209 steht auf Viewer-Seite 336; Viewer-Seite 337 enthält diese separat gedruckte Programmpassage, nicht erneut die Belegnummer."
+    },
+    {
+      "id": "filing-p337-b209-fachkraefte",
+      "page_refs": [
+        337
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "209",
+          "viewer_page": 337
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-sachsen-anhalt-regierungsprogramm-2026",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-sachsen-anhalt",
+          "title": "Regierungsprogramm der AfD-Sachsen-Anhalt",
+          "identifier": null,
+          "url": "https://afd-regierungsprogramm.de/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Anwerbung kulturfremder Fachkräfte zur Lösung von Engpässen auf dem Arbeitsmarkt führt zu unerwünschten Folgeproblemen. Sie sprechen häufig kein ausreichendes Deutsch. Ihre Ausbildung entspricht oftmals nicht den deutschen Standards. In Branchen wie dem Gesundheits- und Pflegesektor wird dadurch das Wohl der Patienten gefährdet. Der Fall des saudi-arabischen Psychiaters Taleb A., der Weihnachten 2024 mit einem Auto in den Magdeburger Weihnachtsmarkt raste, zeigt aufs Neue, dass Fachkräfte aus fremden Kulturkreisen zu einem Risiko für die Innere Sicherheit werden können. Diese sicherheitspolitischen Folgeprobleme lassen sich weder durch Integrationskurse, noch durch sogenannte ‚Integrationslotsen‘ lösen",
+      "claim_in_filing": "Der Schriftsatz zitiert eine eigenständige Passage des Regierungsprogramms der AfD Sachsen-Anhalt (Kapitel II.27 „Folgeprobleme vermeiden, auf kulturfremde Fachkräfte verzichten!“).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger separat gedruckter Zitatblock auf Viewer-Seite 337; gedruckte Binnenauslassung erhalten, soweit vorhanden. Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalprogramm nicht unabhängig geprüft. Gleiches Programm wie bestehender Beleg 132, jedoch gesonderter Beleg und gesonderte Passage. Die Belegzeile Nr. 209 steht auf Viewer-Seite 336; Viewer-Seite 337 enthält diese separat gedruckte Programmpassage, nicht erneut die Belegnummer."
+    },
+    {
+      "id": "filing-p431-b229-islam-staatsverstaendnis",
+      "page_refs": [
+        431
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "229",
+          "viewer_page": 431
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hessen",
+          "kind": "organization",
+          "name": "AfD Hessen",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p149-b126",
+          "type": "party-document",
+          "platform": "afd-hessen.de",
+          "publisher_actor_id": "afd-hessen",
+          "title": "Wahlprogramm der AfD Hessen zur Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afd-hessen.de/landtagswahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Islam ist nicht nur Religion, sondern zugleich Glaube, Gesetz, Politik und Herrschaft. Islam heißt (AUCH) Unterwerfung. Der Islam hat unsere Geschichte und Kultur nicht geprägt. Er ist als politische Religion mit seinem Scharia-System aus dem Frühmittelalter und den darin enthaltenen Rechtsnormen mit unserem abendländischen Staatsverständnis nicht vereinbar und darf in keiner Weise Anwendung in der deutschen Rechtsprechung finden!",
+      "claim_in_filing": "Der Schriftsatz zitiert eine eigenständige Passage des Wahlprogramms der AfD Hessen (Zeilen 989–993).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger separat gedruckter Zitatblock auf Viewer-Seite 431; gedruckte Binnenauslassung erhalten, soweit vorhanden. Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalprogramm nicht unabhängig geprüft. Gleiches Programm wie bestehender Beleg 126, jedoch gesonderter Beleg und gesonderte Passage."
+    },
+    {
+      "id": "filing-p431-b229-religionsfreiheit",
+      "page_refs": [
+        431
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "229",
+          "viewer_page": 431
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hessen",
+          "kind": "organization",
+          "name": "AfD Hessen",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p149-b126",
+          "type": "party-document",
+          "platform": "afd-hessen.de",
+          "publisher_actor_id": "afd-hessen",
+          "title": "Wahlprogramm der AfD Hessen zur Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afd-hessen.de/landtagswahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie jedes andere Grundrecht kann auch die Religions- und Weltanschauungsfreiheit mit anderen Grundrechten kollidieren. Im Fall des Islam halten wir diese sogenannte ‚Normenkollision‘ in vielen Aspekten für gegeben. Die AfD Hessen sagt Nein zu Verschleierung, Kopftuch, Scharia, Minarett und Muezzinruf",
+      "claim_in_filing": "Der Schriftsatz zitiert eine eigenständige Passage des Wahlprogramms der AfD Hessen (Zeilen 999–1002).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger separat gedruckter Zitatblock auf Viewer-Seite 431; gedruckte Binnenauslassung erhalten, soweit vorhanden. Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalprogramm nicht unabhängig geprüft. Gleiches Programm wie bestehender Beleg 126, jedoch gesonderter Beleg und gesonderte Passage."
+    },
+    {
+      "id": "filing-p431-b229-islamunterricht",
+      "page_refs": [
+        431
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "229",
+          "viewer_page": 431
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hessen",
+          "kind": "organization",
+          "name": "AfD Hessen",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p149-b126",
+          "type": "party-document",
+          "platform": "afd-hessen.de",
+          "publisher_actor_id": "afd-hessen",
+          "title": "Wahlprogramm der AfD Hessen zur Landtagswahl 2023",
+          "identifier": null,
+          "url": "https://afd-hessen.de/landtagswahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Darüber hinaus sprechen wir uns aufgrund seiner integrationshemmenden Wirkung gegen das Angebot eines bekenntnisorientierten Islamunterrichts aus.",
+      "claim_in_filing": "Der Schriftsatz zitiert eine eigenständige Passage des Wahlprogramms der AfD Hessen (Zeilen 646–647).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger separat gedruckter Zitatblock auf Viewer-Seite 431; gedruckte Binnenauslassung erhalten, soweit vorhanden. Wortlaut und Zuschreibung nur im Schriftsatzbild geprüft; Originalprogramm nicht unabhängig geprüft. Gleiches Programm wie bestehender Beleg 126, jedoch gesonderter Beleg und gesonderte Passage."
+    },
+    {
+      "id": "filing-p348-b80-haseloff",
+      "page_refs": [
+        348
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "80",
+          "viewer_page": 348
+        }
+      ],
+      "actors": [
+        {
+          "id": "daniel-haseloff",
+          "kind": "person",
+          "name": "Daniel Haseloff",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-fraktion-thueringen",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Thüringer Landtag",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-fraktion-thueringen-x-video-2025-08-11-b80",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-thueringen",
+          "title": "Video zur Ankündigung des Bürgerdialogs „10 Jahre offene Grenzen – Wir ändern das!“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-11",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir haben Massenschlägereien, Messerstechereien, Massenvergewaltigung täglich auf unseren Straßen. Die Angsträume weiten sich in Deutschland aus.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen im Video wiedergegebenen Ausspruch Daniel Haseloff zu (Materialsammlung vom 13.02.2026, Beleg 80).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Eigener, mit „Haseloff“ etikettierter Zitatblock auf Seite 348; Videoeinführung auf Seite 347. Der nachfolgende Höcke-Block ist eine getrennte Stimme aus demselben Video und Beleg. Upload- und Abrufdatum sind keine gesicherten Aufnahmedaten; Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p348-b80-hoecke",
+      "page_refs": [
+        348
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "80",
+          "viewer_page": 348
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-fraktion-thueringen",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Thüringer Landtag",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-fraktion-thueringen-x-video-2025-08-11-b80",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-thueringen",
+          "title": "Video zur Ankündigung des Bürgerdialogs „10 Jahre offene Grenzen – Wir ändern das!“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-11",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Unsere innere Sicherheit zerfällt, unsere sozialen Sicherungssysteme sind der Plünderung anheimgegeben.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen im Video wiedergegebenen Ausspruch Björn Höcke zu (Materialsammlung vom 13.02.2026, Beleg 80).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Eigener, mit „Höcke“ etikettierter Zitatblock auf Seite 348; Videoeinführung auf Seite 347. Der vorangehende Haseloff-Block ist eine getrennte Stimme aus demselben Video und Beleg; Beleg 87 auf Seite 349 gehört zu einer anderen Erklärung. Aufnahmedatum unbekannt; Originalvideo nicht unabhängig geprüft."
     }
   ]
 }

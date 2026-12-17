@@ -72,15 +72,15 @@ class WaveOneReleaseTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave7.json').read_text())['entries']}
         wave8_ids = {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave8.json').read_text())['entries']}
-        pilot_ids = {row['candidate_id'] for row in json.loads(
-            (ROOT / 'data/multiquote_pilot_release.json').read_text())['entries']}
+        pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json')
+                     for row in json.loads((ROOT / 'data' / name).read_text())['entries']}
         old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids | wave8_ids | pilot_ids]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
         self.assertEqual(digest(old_candidates),
-                         'ef1f57dc6219b7c969b3e25bab743253c30ca4837841daf8dfac433e03abf4f7')
-        self.assertEqual(len(old_candidates), 811)
-        self.assertEqual(len(evidence), 654)
+                         '5998a612d715085ab8d3380c48e5a17a8e7855922534263a807aa6fc8c333f3c')
+        self.assertEqual(len(old_candidates), 806)
+        self.assertEqual(len(evidence), 666)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -112,7 +112,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 654)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 666)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))
