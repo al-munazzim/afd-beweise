@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "scope": "Aggregierte, zitatfreie Bilanz; historische 455er-Auswahl und aktueller öffentlicher Bestand sind verschiedene Grundgesamtheiten.",
+  "original_455": {
+    "total": 455,
+    "baseline_private_triage_verdicts": {
+      "quote_candidate": 188,
+      "no_quote_valid": 188,
+      "needs_adjudication": 57,
+      "existing_evidence_duplicate": 11,
+      "ocr_false_positive": 5,
+      "citation_without_quote": 3,
+      "hold": 3
+    },
+    "current_public_ledger_statuses": {
+      "image_reviewed": 180,
+      "citation_checked": 231,
+      "needs_adjudication": 40,
+      "ocr_unverified": 2,
+      "rejected": 2
+    },
+    "quote_candidate_followup": {
+      "baseline": 188,
+      "public_image_reviewed": 164,
+      "not_promoted": 24,
+      "specific_holds": 23,
+      "not_quote_in_final_sweep": 1
+    },
+    "needs_adjudication_followup": {
+      "baseline": 57,
+      "new_finding_anchor_promotions": 15,
+      "new_findings": 22,
+      "existing_finding_citation_coverage": 1,
+      "no_independent_full_printed_quote": 21,
+      "specific_holds": 20
+    },
+    "other_baseline_holds": 3,
+    "concrete_blocked_cases": 46
+  },
+  "current_public_inventory": {
+    "findings": 743,
+    "selected_ocr_anchors": 940,
+    "raw_ocr_anchors": 1117,
+    "pages": 682,
+    "ledger_statuses": {
+      "image_reviewed": 665,
+      "citation_checked": 231,
+      "needs_adjudication": 40,
+      "ocr_unverified": 2,
+      "rejected": 2
+    },
+    "page_sightings": 50,
+    "fully_reviewed_pages": 0,
+    "image_discovered_findings_in_findings": 1
+  },
+  "method_and_limits": [
+    "Die historische 455er-Auswahl wurde privat bildtriagiert; ihre ursprünglichen Verdict-Zahlen sind ein aggregierter, öffentlich nicht zeilenweise reproduzierbarer Schnappschuss. Der öffentliche Status der 455 IDs beschreibt dagegen den heutigen Ledgerstand.",
+    "Die 57 ursprünglich offenen Zuordnungen wurden in getrennten öffentlichen Freigaben entschieden; 15 Anker ergaben 22 neue Fundstellen, ein weiterer deckt einen bestehenden Eintrag ab. Konkrete Holds bleiben offen.",
+    "citation_checked bestätigt eine am Bild geprüfte Belegzeile oder ein fehlendes eigenständiges vollständiges Druckzitat im bearbeiteten Fall; es widerlegt kein mögliches Zitat in einer nicht separat geprüften Originalquelle.",
+    "OCR-Ankerstatus und Fundstellen sind überlappende, nicht addierbare Einheiten: Ein Anker kann mehrere Fundstellen tragen; eine Fundstelle kann mehrere Belege haben.",
+    "Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen. Die bildentdeckte Fundstelle ist bereits in den 743 enthalten.",
+    "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 46 konkret blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen."
+  ]
+}
