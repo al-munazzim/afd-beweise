@@ -27885,6 +27885,896 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
       "notes": "Vollständiges Ein-Satz-Zitat auf Seite 607. Der andere Wirth-Tweet/Beleg 337 bleibt eigenständig. Originalpost und Urheberschaft nicht unabhängig geprüft; Publikationsdatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p054-b1",
+      "page_refs": [
+        54
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "1",
+          "viewer_page": 54
+        }
+      ],
+      "actors": [
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p054-b1",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kay-gottschalk",
+          "title": "Gottschalks bestätigender Tweet (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-21",
+          "accessed_on": "2025-11-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "So sieht’s aus.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Bestätigung eines fremden Nutzerkommentars Kay Gottschalk zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Kurze wörtliche Bestätigung und unmittelbar folgende Belegzeile auf S. 54 geprüft; der vorangehende Nutzerkommentar ist nicht Gottschalks Wortlaut. Materialsammlung Nr. 42 betrifft seinen anderen Videobeitrag. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p058-b2",
+      "page_refs": [
+        57,
+        58
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "2",
+          "viewer_page": 58
+        }
+      ],
+      "actors": [
+        {
+          "id": "eric-engelhardt",
+          "kind": "person",
+          "name": "Eric Engelhardt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p058-b2",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "eric-engelhardt",
+          "title": "Tweet zur Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-10",
+          "accessed_on": "2024-02-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "#Remigration ist unser Standpunkt, die Erwartung unserer Wähler an die AfD und die einzige Möglichkeit, unser Volk zu erhalten.",
+      "claim_in_filing": "Der Schriftsatz schreibt Eric Engelhardt eine Äußerung zur Remigration in einem Tweet zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Einleitung in Abschnitt (19) auf S. 57 und vollständiger eingerückter Tweetwortlaut einschließlich Hashtag auf S. 58 geprüft; danach folgt Beleg Nr. 2, sodann ein neues Unterkapitel. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p063-b395",
+      "page_refs": [
+        63
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "395",
+          "viewer_page": 63
+        }
+      ],
+      "actors": [
+        {
+          "id": "lukas-rehm",
+          "kind": "person",
+          "name": "Lukas Rehm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p063-b395",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "lukas-rehm",
+          "title": "Tweet zur Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-11",
+          "accessed_on": "2026-04-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration statt Import von Gewaltkultur",
+      "claim_in_filing": "Der Schriftsatz zitiert eine kurze Formulierung aus einer Lukas Rehm zugeschriebenen X-Äußerung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Nur die ausdrücklich zitierte Kurzformel aus dem Fließtext, nicht der volle Tweet, am Seitenbild geprüft; Materialsammlung Nr. 395 folgt unmittelbar, Nr. 365 davor gehört Gottschalk. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p069-b7",
+      "page_refs": [
+        68,
+        69
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "7",
+          "viewer_page": 69
+        }
+      ],
+      "actors": [
+        {
+          "id": "remigration-summit",
+          "kind": "organization",
+          "name": "Remigration Summit",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p069-b7",
+          "type": "other",
+          "platform": "X",
+          "publisher_actor_id": "remigration-summit",
+          "title": "X-Profilbeschreibung von Remigration Summit (beschreibender Titel)",
+          "identifier": "@RESUM26",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-06-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Identitarian NGO & Remigration-Lobby. Connecting young european leaders.",
+      "claim_in_filing": "Der Schriftsatz beschreibt das X-Profil der Veranstaltung als „Identitarian NGO & Remigration Lobby“ und druckt einen Profil-Screenshot ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Profilbio unmittelbar im Screenshot auf S. 69 gelesen; Nr. 7 belegt das X-Profil, die nachfolgende Website-Passage gehört zu Nr. 8 auf S. 71. Profiltext, Profilinhaberschaft und Abruf nicht unabhängig an der Originalquelle geprüft."
+    },
+    {
+      "id": "filing-p100-b104",
+      "page_refs": [
+        100
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "104",
+          "viewer_page": 100
+        }
+      ],
+      "actors": [
+        {
+          "id": "franz-schmid",
+          "kind": "person",
+          "name": "Franz Schmid",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p100-b104",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "BR: Greding: Gründungsversammlung der AfD-Jugend in Bayern",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-20",
+          "accessed_on": "2025-12-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich glaube nicht, dass die Jugendorganisation sich inhaltlich neu aufstellt. Wir hatten gute Inhalte, wir werden uns jetzt tatsächlich professionalisieren",
+      "claim_in_filing": "Der Schriftsatz schreibt Franz Schmid diese Äußerung gegenüber der Presse bei der Gründungsveranstaltung der GD Bayern zu und verweist auf Beleg 104.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Eigenständiger Absatz (6), ab Minute 0:32; der vorherige längere Schmid-Ausschnitt hat Beleg 103 und eine andere Videoquelle. Das Video und die Urheberschaft wurden nicht unabhängig geprüft; Veröffentlichungsdatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p116-b37",
+      "page_refs": [
+        116
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "37",
+          "viewer_page": 116
+        }
+      ],
+      "actors": [
+        {
+          "id": "birgit-bessin",
+          "kind": "person",
+          "name": "Birgit Bessin",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p116-b37-afd-fraktion",
+          "type": "party-document",
+          "platform": "Website der AfD-Bundestagsfraktion",
+          "publisher_actor_id": null,
+          "title": "AfD-Fraktion im Deutschen Bundestag: Familiennotstand in Ostdeutschland beenden",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-07-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn die Geburtenrate bei ausländischen Frauen in Deutschland bei 1,84 Kindern und bei deutschen Frauen bei nur 1,23 Kindern liegt, dann droht ein Verschwinden unseres Volkes mit Ansage.",
+      "claim_in_filing": "Der Schriftsatz schreibt Birgit Bessin einen Satz auf der Website der AfD-Bundestagsfraktion zu und nennt Materialsammlung vom 31.10.2025, Beleg 37.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Vollständiger Satz in Absatz (11) auf Seite 116. Der öffentliche Fund auf Seite 197 nennt ebenfalls Materialsammlung 31.10.2025/Beleg 37, bezieht sich aber auf einen anders lautenden Bessin-X-Post vom 17.07.2025; die kollidierende Belegnummer identifiziert die Quellen nicht eindeutig. Originalartikel und Urheberschaft nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p119-b37",
+      "page_refs": [
+        118,
+        119
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "37",
+          "viewer_page": 119
+        }
+      ],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "kind": "person",
+          "name": "Katrin Ebner-Steiner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p119-b37-ebner-steiner",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Redebeitrag von Katrin Ebner-Steiner in Nürnberg",
+          "identifier": "Kanal: Weichreite TV",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-11",
+          "accessed_on": "2025-11-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-11",
+      "occurred_end": "2025-11-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Aber Ihnen und uns wird dann von der CSU erzählt: ‚Also der Bevölkerungsaustausch, das ist nur so eine finstere, ganz rechtsradikale Verschwörungstheorie.‘ [...] Das ist das Land, das also die Union, die CSU und die CDU schaffen. Ein Land der Migrantengewalt, des wirtschaftlichen Niedergangs und der Auflösung der eigenen Kultur. [...] Wir werden alle Kriminellen, alle Sozialleistungsforderer, die Identitätsbegründer, die Messerstörer, die Frauenbelästiger, die werden wir alle abschieben. Das immer wieder. Wir werden sie abschieben, bis die Startbahnen glühen. Nicht nur in München, sondern auch in Nürnberg. Und wir werden solange abschieben, bis hier wieder Sicherheit und Ordnung herrscht. [...] Die Einbürgerungen, die seit 2015 abgelegt worden sind von Ausländern zum Zwecke der Einbürgerung, die werden wir wiederholen lassen. Wir haben nämlich herausgefunden, dass da massiv gemogelt wurde. Und selbstverständlich werden dann diese Einbürgerungen auch zurückgenommen",
+      "claim_in_filing": "Der Schriftsatz ordnet den wiedergegebenen Redebeitrag Katrin Ebner-Steiner am 11.11.2025 in Nürnberg zu und verweist auf Materialsammlung 13.02.2026, Beleg 37.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Gedruckter Zitatblock steht auf Seite 118; Belegzeile folgt oben auf Seite 119. Gedruckte [...] beibehalten; die Rede in Aschaffenburg vom 21.11.2025 unter Beleg 43 ist eine andere Quelle. Gleiche Belegnummer 37 in einer anderen Sammlung auf Seite 116/197 betrifft Bessin, nicht diese Rede. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p130-b120",
+      "page_refs": [
+        130
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "120",
+          "viewer_page": 130
+        }
+      ],
+      "actors": [
+        {
+          "id": "maximilian-krah",
+          "kind": "person",
+          "name": "Maximilian Krah",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p130-b120-faz",
+          "type": "interview",
+          "platform": "faz.net",
+          "publisher_actor_id": null,
+          "title": "Der Begriff der Remigration ist ein Problem",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-24",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‚Remigration‘ ist im deutschen Sprachraum inzwischen semantisch außer Kontrolle geraten [...] Das Ding hat sich verselbständigt als Wortspiel.\n\n[...] wir bewegen uns als AfD in einer feindlichen Umgebung, in der Behörden und Gegner immer die für uns ungünstigste Deutung wählen Ich wollte für die Gefahr weiterer Repressionen sensibilisieren.",
+      "claim_in_filing": "Der Schriftsatz gibt zwei getrennte Interviewausschnitte Krahs gegenüber der FAZ wieder und verweist auf Belegkonvolut 27.11.2026, Beleg 120.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Zwei getrennte gedruckte Zitatabsätze, keine durchgehende Äußerung; Absatzumbruch und gedruckte Auslassungszeichen erhalten. Fehlender Satzpunkt zwischen 'wählen' und 'Ich' steht so im Schriftsatz und ist nicht stillschweigend ergänzt. Beleg 119 gehört zum vorigen SPIEGEL-Ausschnitt. FAZ-Artikel und Interviewkontext nicht unabhängig geprüft; Artikeldatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p135-136-b148",
+      "page_refs": [
+        135,
+        136
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "148",
+          "viewer_page": 136
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-fraktion-bayerischer-landtag",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Bayerischen Landtag",
+          "aliases": [
+            "AfD-Fraktion Landtag Bayern"
+          ],
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-fraktion-bayern-fruehschoppen-2026-02-14",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-fraktion-bayerischer-landtag",
+          "title": "Parlamentarischer Frühschoppen – Redebeitrag Björn Höcke (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-14",
+          "accessed_on": "2026-02-17",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Die Interpretation dieses Artikels war damals, als das Grundgesetz konzipiert wurde, aber ein anderer, als er heute ist. Wir haben heute eine Art Menschenwürde-Extremismus dadurch, dass der Menschenwürdebegriff absolut gesetzt wird. Was bedeutet das? Das bedeutet, dass die Vertreter des bunten Establishments, dass die Kartellparteien mittlerweile auf dem Standpunkt sind und ich übertreibe jetzt mal ein wenig, dass es gegen das Menschenwürde-Prinzip Artikel 1 des Grundgesetzes verstoßen würde, wenn nicht jeder Mensch auf dieser Welt grundsätzlich die Möglichkeit erhielte, deutscher Staatsbürger zu werden. Dass das lebensfremd ist, ist jedem denkenden Menschen klar. Aber das ist das Argument, mit dem alles weggewischt wird. Das ist der Menschenwürde-Extremismus und damit muss man sehr, sehr klug umgehen. Und man muss immer wieder darauf hinweisen, dass auch wir Deutschen eine Menschenwürde haben. Und Teil dieser unveräußerlichen Menschenwürde ist das Recht auf Heimat. Heimat verliert man nicht nur durch Flucht und Vertreibung. Heimat verliert man auch dadurch, dass man zur Minderheit im eigenen Land wird. Auf diesem schlechten Weg sind wir Deutschen jetzt unterwegs.",
+      "claim_in_filing": "Der Schriftsatz gibt eine Rede von Björn Höcke beim Parlamentarischen Frühschoppen wieder (Materialsammlung 21.05.2026, Beleg Nr. 148).",
+      "notes": "Zitatblock einschließlich Endmarke 01:26:07 auf S. 135, zugehörige Belegzeile S. 136; Veranstaltungsdatum im Schriftsatz ausdrücklich genannt. Originalvideo und Sprecheridentität nicht unabhängig geprüft.",
+      "occurred_start": "2026-02-14",
+      "occurred_end": "2026-02-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p147-b234",
+      "page_refs": [
+        147
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "234",
+          "viewer_page": 147
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bremen",
+          "kind": "organization",
+          "name": "AfD Bremen",
+          "aliases": [
+            "AfD-Landesverband Bremen"
+          ],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-bremen-facebook-2025-10-30",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bremen",
+          "title": "Facebook-Eintrag vom 30.10.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-30",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Das Altparteienkartell verfolgt gleichermaßen eine Politik der Deutschlandabschaffung. Am Ende gibt es kein deutsches Volk, die Wirtschaft ist ruiniert und die Gesellschaft fragmentiert in gegensätzlichen Interessensgruppen. Gegen Deutschlands Untergang gibt es eine Alternative. Nur eine.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen Facebook-Eintrag der AfD Bremen (Materialsammlung 13.02.2026, Beleg Nr. 234).",
+      "notes": "Vollständiger abgegrenzter Block und Belegzeile S. 147 bildlich geprüft; Originalpost und Urheberschaft nicht unabhängig geprüft.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p171-b30",
+      "page_refs": [
+        171
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "30",
+          "viewer_page": 171
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-schleswig-holstein",
+          "kind": "organization",
+          "name": "AfD Schleswig-Holstein",
+          "role": "publisher"
+        },
+        {
+          "id": "gereon-bollmann",
+          "kind": "person",
+          "name": "Gereon Bollmann",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-sh-x-repost-2024-05-15",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-schleswig-holstein",
+          "title": "Repost auf dem X-Account der AfD Schleswig-Holstein (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-15",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Bevölkerungsaustausch und schleichende #Islamisierung: Mohammed schon in 3 Bundesländern beliebtester Jungen-Vorname! Nur eine sofortige Abkehr von der Politik der schrankenlosen Masseneinwanderung wird diesen Trend umkehren können. [...] #AfD#Remigration",
+      "claim_in_filing": "Der Schriftsatz druckt den Text eines auf dem X-Account der AfD Schleswig-Holstein weiterverbreiteten Beitrags ab (Materialsammlung 21.05.2026, Beleg Nr. 30).",
+      "notes": "Vollständiger gedruckter Repost-Block auf S. 171 samt Auslassungszeichen und Beleg geprüft. Originalbeitrag und Urheber des Wortlauts nicht unabhängig geprüft; Bollmann nur als im Schriftsatz genannter Reposter.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p174-b136",
+      "page_refs": [
+        174
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "136",
+          "viewer_page": 174
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-dorow",
+          "kind": "person",
+          "name": "Kevin Dorow",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-tv",
+          "kind": "organization",
+          "name": "AfD TV",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p249-b162",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-tv",
+          "title": "Gründung der AfD-Jugendorganisation live aus Gießen! – AfD TV",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-29",
+          "accessed_on": "2025-12-01",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Wie es Björn Höcke vor wenigen Monaten rezitiert hat, ‚Jugend muss durch Jugend geführt werden‘, und dieses Prinzip muss unser Leitstern sein. Diese Jugendorganisation muss Souveränität besitzen, Autonomie in ihren Entscheidungen und Handlungen. Und diese Jugendorganisation, liebe Freunde, muss die Speerspitze der jungen Rechten in Deutschland sein",
+      "claim_in_filing": "Der Schriftsatz gibt einen Abschnitt aus Kevin Dorows Bewerbungsrede wieder (Belegkonvolut 27.11.2026, Beleg Nr. 136; daneben Transkript Nr. 137).",
+      "notes": "Abgegrenzter erster Redeblock S. 174 ab 5:54:20, Video- und Transkriptbeleg dort geprüft; separate Fragmente und wiederholte Belegzeilen S. 175 nicht angehängt. Originalvideo, Transkript und Sprecheridentität nicht unabhängig geprüft.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p181-b101",
+      "page_refs": [
+        181
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "101",
+          "viewer_page": 181
+        }
+      ],
+      "actors": [
+        {
+          "id": "klaus-ruediger-mai",
+          "kind": "person",
+          "name": "Klaus-Rüdiger Mai",
+          "role": "attributed_author"
+        },
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p181-b101",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Björn Höckes Facebook-Eintrag mit weiterverbreitetem Mai-Zitat (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-19",
+          "accessed_on": "2025-10-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Versucht die Elite zudem noch, migrationsalchemistisch ein neues Volk zu erschaffen, so zerstört diese Elite die Voraussetzung, von der sie lebt. Sie kann sich auf keinen Konsens der Gesellschaft mehr berufen, den man umgangssprachlich Kultur nennt",
+      "claim_in_filing": "Der Schriftsatz gibt ein von Höcke zustimmend weiterverbreitetes Zitat von Klaus-Rüdiger Mai wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Mai wird im Einleitungssatz als Urheber des weiterverbreiteten Zitats benannt; Höckes Facebook-Eintrag ist der gedruckte Beleg, nicht das separate Interview Nr. 113. Originalpost und Mai-Quelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p187-b46",
+      "page_refs": [
+        187
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "46",
+          "viewer_page": 187
+        }
+      ],
+      "actors": [
+        {
+          "id": "torben-braga",
+          "kind": "person",
+          "name": "Torben Braga",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p187-b46",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "torben-braga",
+          "title": "Torben Bragas Retweet mit Kommentar „Get active“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-06",
+          "accessed_on": "2026-01-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In your 20’s people will tell you ‚You can’t do anything about replacement migration‘. Its very important that you get them a flight home. [Deutsche Übersetzung: „In deinen Zwanzigern werden dir die Leute sagen: ‚Du kannst nichts gegen die Ersetzungsmigration tun‘. Es ist sehr wichtig, dass du ihnen einen Flug nach Hause besorgst“.]",
+      "claim_in_filing": "Der Schriftsatz gibt einen von Braga mit „Get active“ retweeteten englischen Beitrag und die dort gedruckte deutsche Übersetzung wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Der englische Ausgangsbeitrag ist keiner identifizierten Person zugeschrieben; Braga ist hier Weiterverbreiter, nicht gesicherter Originalautor. Die Übersetzung ist als solche markiert. Nr. 13 darüber ist ein anderer Retweet; Nr. 125 auf der Folgeseite eine Mailbeck-Weiterverbreitung desselben Textes. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p204-b96",
+      "page_refs": [
+        204
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "96",
+          "viewer_page": 204
+        }
+      ],
+      "actors": [
+        {
+          "id": "goetz-froemming",
+          "kind": "person",
+          "name": "Götz Frömming",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p204-b96",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "goetz-froemming",
+          "title": "Frömmings geteilter Beitrag von tichyseinblick.de (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-05",
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutlich wird: Die Regierung will sich ein neues Volk schaffen; das alte stört nur noch.",
+      "claim_in_filing": "Der Schriftsatz gibt den von Frömming auf X geteilten Beitrag von tichyseinblick.de mit dieser Aussage wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Der Satz ist Wortlaut des geteilten Drittbeitrags, keine belegte Originaläußerung Frömmings; dessen X-Teilung wird als Beleg bezeichnet. Der vorhergehende Beleg 131 betrifft Froelich. Originalbeitrag und Urheberschaft nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p208-b31",
+      "page_refs": [
+        208
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "31",
+          "viewer_page": 208
+        }
+      ],
+      "actors": [
+        {
+          "id": "mary-khan-hohloch",
+          "kind": "person",
+          "name": "Mary Khan-Hohloch",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p208-b31",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "mary-khan-hohloch",
+          "title": "Von Mary Khan-Hohloch retweeteter Tweet vom 26.06.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-07-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "8,7 Millionen Ausländer mehr – und 1 Million Deutsche weniger. Zwischen 2014 und 2023 ist die Zahl der Ausländer in Deutschland um 8,7 Millionen gestiegen. Im gleichen Zeitraum ist die Zahl der Deutschen ohne Migrationshintergrund um rund 1 Million gesunken",
+      "claim_in_filing": "Der Schriftsatz gibt diesen von Khan-Hohloch retweeteten Text aus einem Tweet vom 26.06.2025 wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Der gedruckte Beleg datiert den retweeteten Ausgangstweet, nicht die Weiterverbreitung; deren Datum und Urheber des Originaltweets bleiben offen. Nr. 114 darüber und der Telegram-Beleg Nr. 17 darunter sind getrennt. Der öffentliche Beleg Nr. 30 auf Seite 213 hat anderen Wortlaut. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p221-b32",
+      "page_refs": [
+        221
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "32",
+          "viewer_page": 221
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p221-b32",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Von Thorsten Weiß retweeteter Tweet vom 27.06.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-07-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir fragen nicht nach Vornamen, weil wir jemanden verächtlich machen wollen, wir fragen nach Vornamen, weil sich damit belegen lässt, dass ein Großteil der Täter Ausländer sind oder einen Migrationshintergrund haben und sich Kriminalität nur durch Remigration bekämpfen lässt.",
+      "claim_in_filing": "Der Schriftsatz gibt diesen von Weiß retweeteten Satz aus einem Tweet vom 27.06.2025 wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Das Datum bezeichnet den retweeteten Tweet; Retweet-Datum und Originalurheber sind nicht angegeben. Der vorherige Weiß-Retweet Nr. 25 auf Seite 220 und die folgende Instagram-Story Nr. 44 sind getrennte Belege. Originaltweet nicht unabhängig geprüft; Seite 221 im Browserbild gelesen, Hash aus Seitenmanifest."
     }
   ]
 }

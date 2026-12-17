@@ -16,10 +16,8 @@
       "beleg_number": "1",
       "image_sha256": "862cc033e9526d785c52b9c4333bbc5188e5eca0f453335614453761aa7371ac",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 1: Gottschalk, Kay: Tweet vom 21.11.2025, abgerufen am 24.11.2025.",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-001"
     },
     {
       "id": "page-055-ref-42-01",
@@ -56,7 +54,7 @@
       "beleg_number": "2",
       "image_sha256": "2587f5befd8955a153011a5a2ffaa5693d3b4a258a95148c77dd7025b12f89c1",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 2: Engelhardt, Eric: Tweet vom 10.01.2024, abgerufen am 07.02.2024 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -157,10 +155,8 @@
       "beleg_number": "7",
       "image_sha256": "e76def261cf4d539bb037b60cfebf9d187699a6f5533ea12a2a1e821b6a06c29",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 7: Remigration Summit: X-Profil, ab- gerufen am 03.06.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-001"
     },
     {
       "id": "page-071-ref-8-01",
@@ -482,7 +478,7 @@
       "beleg_number": "37",
       "image_sha256": "57c6c6ad6572f82ce546ae858eace1d7a2a9088b4139d9ef12f2542b4207e52d",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 37: AfD-Fraktion im Deutschen Bundestag: „Familiennotstand in Ostdeutschland beenden“ ohne Datum, in: https://afdbundes-tag.de, abgerufen am 22.07.2025 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -592,10 +588,8 @@
       "beleg_number": "148",
       "image_sha256": "ea94c04c12fc12fd44dd6bc856c965a63fbe1cad8e6c37ce5b45cc28cebcea33",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 148: Höcke, Björn: Aussagen auf der Veranstaltung „Parlamentarischer Frühschoppen“ am 14.02.2026, veröf- fentlicht in: www.youtube.com am 14.02.2026, Kanal: „AfD-Fraktion Land- tag Bayern“, abgerufen am 17.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-002",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-002"
     },
     {
       "id": "page-137-ref-93-01",
@@ -884,10 +878,8 @@
       "beleg_number": "101",
       "image_sha256": "734746b176db723989bf35c60f24cf913b627509010b9a269af926b881134057",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 101: Björn, Höcke: Facebook-Ein- trag vom 19.10.2025, abgerufen am 20.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-003"
     },
     {
       "id": "page-184-ref-174-01",
@@ -1059,10 +1051,8 @@
       "beleg_number": "96",
       "image_sha256": "ee5d754ab079629bee5b30be2115e73e0031fd7a39a9ba3fda533c1af3b0945f",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 96: Frömming, Götz: Tweet vom 05.10.2025, abgerufen am 27.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-003"
     },
     {
       "id": "page-205-ref-144-01",
@@ -1209,10 +1199,8 @@
       "beleg_number": "32",
       "image_sha256": "57203cc10c4999639189d96d12f325011c87f0c51b85daca01ecc63b1fc20d6f",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 32: Weiß, Thorsten: Retweet eines Tweets vom 27.06.2025, abgerufen am 04.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-003"
     },
     {
       "id": "page-222-ref-337-02",
@@ -4586,10 +4574,8 @@
       "beleg_number": "120",
       "image_sha256": "9e9bd5a5cfd29e5555eae7e0f7139c8159ad215fbaea1c0c744e91cfc5b46743",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 120: FAZ vom 24.01.2026: „Der Be- griff der Remigration ist cin Problem“, in: www.faz.net …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-131-ref-97-02",
@@ -4615,10 +4601,8 @@
       "beleg_number": "234",
       "image_sha256": "407da0af7334e2cd90139047c19e5613b268aa34b8011239fd738b8d0b0c2a7a",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 234: AfD-Landesverband Bremen: Facebook-Eintrag vom 30.10.2025, abgerufen am 09.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-157-ref-117-03",
@@ -4655,10 +4639,8 @@
       "beleg_number": "136",
       "image_sha256": "4c1cf31e28aa220619a22cfc4bdcd319fa4455987b62c864249448d814e29367",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 136: Kevin Dorow: „Gründung der AfD-Jugendorganisation live aus Gießen!“; veröffentlicht in www.y- outube.com am 29.11.2025, Kanal: „AfD TV“, abgerufen am 01.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-175-ref-137-02",
@@ -4722,10 +4704,8 @@
       "beleg_number": "46",
       "image_sha256": "50460c188eb8d1bde5e2156a8ee5c66d291e2fc1e7fcf57c39a8f14ed3df7d4d",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 46: Braga, Torben: Tweet vom 06.12.2025, abgerufen am 05.01.2026.",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-188-ref-5-02",
@@ -6789,10 +6769,8 @@
       "beleg_number": "395",
       "image_sha256": "7837849d067d5d887663be9e9d0f73badc1952e542ebc2212def9f86baa90a01",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 395: Rehm, Lukas: Tweet vom 11.04.2026, abgerufen am 13.04.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-077-ref-21-03",
@@ -6954,10 +6932,8 @@
       "beleg_number": "104",
       "image_sha256": "f2df2247ee6163b583ce8beb51b11c6403e1e9421965747bc963a17da400610d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 104: BR: „Greding: Gründungsver- sammlung der AfD-Jugend in Bayern“; veröffentlicht in: www.youtube.com am 20.12.2025, abgerufen am 22.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-101-ref-401-03",
@@ -6976,10 +6952,8 @@
       "beleg_number": "37",
       "image_sha256": "7011c95e51d2fe2227854a430252d5a360dbf4a62b3127612a57926e034cd2fe",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 37: Ebner-Steiner, Katrin: Redebei- trag vom 11.11.2025 in Nürnberg; veröffentlicht in: www.youtube.com am 11.11.2025, Kanal: „Weichreite TV“, abgerufen am 12.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-138-ref-48-01",
@@ -7027,10 +7001,8 @@
       "beleg_number": "30",
       "image_sha256": "8ba4f407ed30c75e862285149391bf32f4a0d9098d24caca44a3cebd54b8b913",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 30: AfD Schleswig-Holstein: Tweet vom 15.05.2024, abgerufen am 21.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-173-ref-50-02",
@@ -9009,10 +8981,8 @@
       "beleg_number": "31",
       "image_sha256": "6012d17dab44dbd33bb5aff678254678cb966642e0babc3ec6f66f40f78390d1",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 31: Khan, Mary: Retweet eines Tweets vom 26.06.2025, abgerufen am 14.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-211-ref-9-02",

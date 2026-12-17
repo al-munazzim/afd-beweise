@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds je Fundstelle; Originalquellen nicht unabhängig geprüft.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-054-ref-1-03",
+      "entry_id": "filing-p054-b1",
+      "viewer_page": 54,
+      "beleg_number": "1"
+    },
+    {
+      "candidate_id": "page-058-ref-2-01",
+      "entry_id": "filing-p058-b2",
+      "viewer_page": 58,
+      "beleg_number": "2"
+    },
+    {
+      "candidate_id": "page-063-ref-395-04",
+      "entry_id": "filing-p063-b395",
+      "viewer_page": 63,
+      "beleg_number": "395"
+    },
+    {
+      "candidate_id": "page-069-ref-7-01",
+      "entry_id": "filing-p069-b7",
+      "viewer_page": 69,
+      "beleg_number": "7"
+    },
+    {
+      "candidate_id": "page-100-ref-104-03",
+      "entry_id": "filing-p100-b104",
+      "viewer_page": 100,
+      "beleg_number": "104"
+    },
+    {
+      "candidate_id": "page-116-ref-37-01",
+      "entry_id": "filing-p116-b37",
+      "viewer_page": 116,
+      "beleg_number": "37"
+    },
+    {
+      "candidate_id": "page-119-ref-37-01",
+      "entry_id": "filing-p119-b37",
+      "viewer_page": 119,
+      "beleg_number": "37"
+    },
+    {
+      "candidate_id": "page-130-ref-120-02",
+      "entry_id": "filing-p130-b120",
+      "viewer_page": 130,
+      "beleg_number": "120"
+    },
+    {
+      "candidate_id": "page-136-ref-148-01",
+      "entry_id": "filing-p135-136-b148",
+      "viewer_page": 136,
+      "beleg_number": "148"
+    },
+    {
+      "candidate_id": "page-147-ref-234-01",
+      "entry_id": "filing-p147-b234",
+      "viewer_page": 147,
+      "beleg_number": "234"
+    },
+    {
+      "candidate_id": "page-171-ref-30-02",
+      "entry_id": "filing-p171-b30",
+      "viewer_page": 171,
+      "beleg_number": "30"
+    },
+    {
+      "candidate_id": "page-174-ref-136-02",
+      "entry_id": "filing-p174-b136",
+      "viewer_page": 174,
+      "beleg_number": "136"
+    },
+    {
+      "candidate_id": "page-181-ref-101-01",
+      "entry_id": "filing-p181-b101",
+      "viewer_page": 181,
+      "beleg_number": "101"
+    },
+    {
+      "candidate_id": "page-187-ref-46-02",
+      "entry_id": "filing-p187-b46",
+      "viewer_page": 187,
+      "beleg_number": "46"
+    },
+    {
+      "candidate_id": "page-204-ref-96-02",
+      "entry_id": "filing-p204-b96",
+      "viewer_page": 204,
+      "beleg_number": "96"
+    },
+    {
+      "candidate_id": "page-208-ref-31-02",
+      "entry_id": "filing-p208-b31",
+      "viewer_page": 208,
+      "beleg_number": "31"
+    },
+    {
+      "candidate_id": "page-221-ref-32-01",
+      "entry_id": "filing-p221-b32",
+      "viewer_page": 221,
+      "beleg_number": "32"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-074-ref-15-02",
+      "category": "Getrennte Zitatblöcke/Zuordnung"
+    },
+    {
+      "candidate_id": "page-077-ref-21-03",
+      "category": "Lesbarkeit/Urheberschaft"
+    },
+    {
+      "candidate_id": "page-161-ref-29-03",
+      "category": "Ursprung/Dublette"
+    }
+  ]
+}

@@ -15,7 +15,7 @@ ENTRY_DIGEST = '2161fea2d2acfc51cadecbbe3da422b8903f680d9a89c752a32157159755bdff
 OTHER_ROWS_DIGEST = '0870e3a21c01631e17d354254b1c64551606abf50c762426122cce3ca9559e56'
 CORRECTED_ROWS_METADATA_DIGEST = '1be066ff1dc279b359c7166c87c7823a0a66f04e910d1462d737aa4f5ce5d880'
 OTHER_ROWS_AFTER_WAVE_ONE_DIGEST = '9b19c5c133f68e856bd63a1e3a39f9815ba5a8a752706fe1b465bf9080db8f54'
-OTHER_ROWS_AFTER_WAVE_TWO_DIGEST = 'c00040e7c3e1823d0d6e462661f8293680277935b726eb85dba39c91173e83ba'
+OTHER_ROWS_AFTER_WAVE_THREE_DIGEST = 'fcd84ae57660f2a64367c955c80ca33c0c99df8df291f4b38d73bfa79acbe94c'
 IDS = {
     'page-055-ref-42-01', 'page-141-ref-14-01', 'page-177-ref-286-01',
     'page-209-ref-28-02', 'page-351-ref-58-01', 'page-447-ref-471-01',
@@ -70,8 +70,10 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
         wave2 = {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave2.json').read_text())['entries']}
         self.assertEqual(len(wave2), 17)
-        self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in IDS | promoted | wave2])),
-                         OTHER_ROWS_AFTER_WAVE_TWO_DIGEST)
+        wave3 = {row['candidate_id'] for row in json.loads(
+            (ROOT / 'data/fast_quote_wave3.json').read_text())['entries']}
+        self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in IDS | promoted | wave2 | wave3])),
+                         OTHER_ROWS_AFTER_WAVE_THREE_DIGEST)
         self.assertEqual(digest(canonical([{key: value for key, value in row.items()
                                             if key != 'ocr_excerpt'}
                                            for row in ledger if row['id'] in IDS])),
