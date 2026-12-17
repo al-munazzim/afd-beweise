@@ -1,0 +1,88 @@
+"""Hermetic public regression for eleven navigation-only OCR excerpt corrections."""
+import hashlib
+import json
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+AUDIT = ROOT / 'data/ocr_excerpt_11_correction_audit.json'
+LEDGER = ROOT / 'data/ocr_candidates.json'
+BASELINE = 'cb3d7de52215c5d0550dd1fd176ecbefcd94ea39d36565fcaa866b987dc29e34'
+BASELINE_COMMIT = '455fb24c9adc9db4425b3a981d9954ddb9a558bc'
+# The immutable digest freezes all eleven IDs, old/new hashes, original statuses
+# and image hashes independently of the public audit file under test.
+ENTRY_DIGEST = '2161fea2d2acfc51cadecbbe3da422b8903f680d9a89c752a32157159755bdff'
+OTHER_ROWS_DIGEST = '0870e3a21c01631e17d354254b1c64551606abf50c762426122cce3ca9559e56'
+CORRECTED_ROWS_METADATA_DIGEST = '1be066ff1dc279b359c7166c87c7823a0a66f04e910d1462d737aa4f5ce5d880'
+IDS = {
+    'page-055-ref-42-01', 'page-141-ref-14-01', 'page-177-ref-286-01',
+    'page-209-ref-28-02', 'page-351-ref-58-01', 'page-447-ref-471-01',
+    'page-567-ref-182-02', 'page-208-ref-17-03', 'page-351-ref-58-02',
+    'page-351-ref-58-03', 'page-351-ref-58-05',
+}
+
+
+def digest(value):
+    return hashlib.sha256(value).hexdigest()
+
+
+def canonical(value):
+    return json.dumps(value, ensure_ascii=False, sort_keys=True,
+                      separators=(',', ':')).encode('utf-8')
+
+
+class OcrExcerptCorrectionAuditTests(unittest.TestCase):
+    def test_exact_quote_free_navigation_delta(self):
+        text = AUDIT.read_text(encoding='utf-8')
+        audit = json.loads(text)
+        self.assertEqual(audit['scope'], 'navigation_only')
+        self.assertEqual(audit['baseline_public_commit'], BASELINE_COMMIT)
+        self.assertEqual(audit['baseline_public_file_sha256'], BASELINE)
+        self.assertEqual(audit['unchanged_929_rows_canonical_sha256'], OTHER_ROWS_DIGEST)
+        self.assertEqual(set(audit), {'schema_version', 'scope', 'baseline_public_commit',
+                                     'baseline_public_file_sha256',
+                                     'unchanged_929_rows_canonical_sha256',
+                                     'private_gate_file_sha256',
+                                     'private_review_file_sha256', 'entries'})
+        self.assertEqual(set(audit['private_review_file_sha256']),
+                         {'part_a_first_pass', 'part_a_second_qc',
+                          'part_b_first_pass', 'part_b_second_qc'})
+        for value in [audit['private_gate_file_sha256'],
+                      *audit['private_review_file_sha256'].values()]:
+            self.assertRegex(value, r'\A[0-9a-f]{64}\Z')
+        self.assertNotRegex(text.lower(), r'beleg\s*(nr|nummer)|materialsammlung|local/|"(?:old|new)_excerpt"')
+        entries = audit['entries']
+        ids = [row['id'] for row in entries]
+        self.assertEqual(len(ids), 11)
+        self.assertEqual(set(ids), IDS)
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(digest(canonical(entries)), ENTRY_DIGEST)
+        ledger = json.loads(LEDGER.read_text(encoding='utf-8'))['entries']
+        self.assertEqual(len(ledger), 940)
+        self.assertEqual(len({row['id'] for row in ledger}), len(ledger))
+        by_id = {row['id']: row for row in ledger}
+        self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in IDS])),
+                         OTHER_ROWS_DIGEST)
+        self.assertEqual(digest(canonical([{key: value for key, value in row.items()
+                                            if key != 'ocr_excerpt'}
+                                           for row in ledger if row['id'] in IDS])),
+                         CORRECTED_ROWS_METADATA_DIGEST)
+        statuses = []
+        for item in entries:
+            self.assertEqual(set(item), {'id', 'old_excerpt_sha256', 'new_excerpt_sha256',
+                                         'original_status', 'image_sha256'})
+            row = by_id[item['id']]
+            statuses.append(item['original_status'])
+            self.assertRegex(item['old_excerpt_sha256'], r'\A[0-9a-f]{64}\Z')
+            self.assertNotEqual(item['old_excerpt_sha256'], item['new_excerpt_sha256'])
+            self.assertEqual(digest(row['ocr_excerpt'].encode('utf-8')),
+                             item['new_excerpt_sha256'])
+            self.assertEqual(row['status'], item['original_status'])
+            self.assertEqual(row['image_sha256'], item['image_sha256'])
+        self.assertEqual(statuses.count('citation_checked'), 9)
+        self.assertEqual(statuses.count('needs_adjudication'), 2)
+        self.assertEqual(len(statuses), 11)
+
+
+if __name__ == '__main__':
+    unittest.main()

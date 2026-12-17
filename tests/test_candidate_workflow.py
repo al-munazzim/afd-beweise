@@ -3,6 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
+from scripts.extract_candidates import candidates_for_page
 from scripts.index_ocr_candidates import citation_excerpt, inventory_from_candidates, reviewed_ids, select
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +62,92 @@ class CandidateWorkflowTests(unittest.TestCase):
         self.assertTrue(excerpt.startswith('Beleg Nr. 42:'))
         self.assertNotIn('ungesichertes Zitat', excerpt)
 
+    def test_repeated_beleg_citation_uses_exact_raw_anchor_ordinal(self):
+        lines = [f'Materialsammlung Beleg Nr. 58: Tweet vom {date}, abgerufen am 10.12.2025.'
+                 for date in ('04.02.2025', '18.04.2025', '03.07.2025', '31.07.2025')]
+        text = '\n\n'.join(lines)
+        page = MANIFEST['pages'][350]
+        rows = list(candidates_for_page(351, text, page))
+        self.assertEqual([r['id'] for r in rows],
+                         [f'page-351-ref-58-{i:02d}' for i in range(1, 5)])
+        for row, date in zip(rows, ('04.02.2025', '18.04.2025', '03.07.2025', '31.07.2025')):
+            with self.subTest(id=row['id']):
+                excerpt = citation_excerpt(row)
+                assert excerpt is not None
+                self.assertIn('Tweet vom ' + date, excerpt)
+                for other in ('04.02.2025', '18.04.2025', '03.07.2025', '31.07.2025'):
+                    if other != date:
+                        self.assertNotIn('Tweet vom ' + other, excerpt)
+
+    def test_clipped_context_uses_450_offset_and_ignores_alphanumeric_neighbor(self):
+        text = ('Vorbemerkung ' * 40 + '\n\n'
+                'Beleg Nr. 12: Andere Quelle vom 01.01.2025.\n\n'
+                'Beleg Nr. 58: Tweet vom 18.04.2025.\n\n'
+                'Beleg Nr. 58a: Separater Beleg vom 19.04.2025.\n\n'
+                'Beleg Nr. 58: Tweet vom 03.07.2025.')
+        rows = list(candidates_for_page(351, text, MANIFEST['pages'][350]))
+        self.assertEqual([r['id'] for r in rows],
+                         ['page-351-ref-12-01', 'page-351-ref-58-02', 'page-351-ref-58-03'])
+        first, second = citation_excerpt(rows[1]), citation_excerpt(rows[2])
+        assert first is not None and second is not None
+        self.assertIn('Tweet vom 18.04.2025', first)
+        self.assertIn('Tweet vom 03.07.2025', second)
+        self.assertNotIn('Separater Beleg', first)
+        alpha = {'id': 'page-351-ref-58a-03', 'cited_beleg_number': '58a',
+                 'ocr_context': 'Beleg Nr. 58: Numerisch vom 18.04.2025.\n\n'
+                                'Beleg Nr. 58a: Alphanumerisch vom 19.04.2025.'}
+        alpha_excerpt = citation_excerpt(alpha)
+        assert alpha_excerpt is not None
+        self.assertIn('Alphanumerisch vom 19.04.2025', alpha_excerpt)
+
+    def test_same_line_second_anchor_starts_at_own_label_and_stays_bounded(self):
+        text = ('Beleg Nr. 12: vorherige Quelle vom 01.01.2025.\n'
+                'Beleg Nr. 58: erster Tweet vom 18.04.2025. '
+                'Beleg Nr. 58: zweiter Tweet vom 03.07.2025. ' + 'Zusatz ' * 70)
+        rows = list(candidates_for_page(351, text, MANIFEST['pages'][350]))
+        excerpt = citation_excerpt(rows[2])
+        assert excerpt is not None
+        self.assertTrue(excerpt.startswith('Beleg Nr. 58: zweiter Tweet'), excerpt)
+        self.assertNotIn('vorherige Quelle', excerpt)
+        self.assertNotIn('erster Tweet', excerpt)
+        self.assertLessEqual(len(excerpt), 320)
+        compact = list(candidates_for_page(351,
+            'Beleg Nr. 58: erster. Beleg Nr. 58: ' + 'X' * 500,
+            MANIFEST['pages'][350]))
+        compact_excerpt = citation_excerpt(compact[1])
+        assert compact_excerpt is not None
+        self.assertTrue(compact_excerpt.startswith('Beleg Nr. 58: XXX'))
+        self.assertLessEqual(len(compact_excerpt), 320)
+        unbroken = citation_excerpt({'cited_beleg_number': '58',
+            'ocr_context': 'Y' * 310 + 'Beleg Nr. 58: ' + 'X' * 210})
+        assert unbroken is not None
+        self.assertLessEqual(len(unbroken), 320)
+
+    def test_long_same_line_prefix_keeps_own_citation_label(self):
+        text = ('Vorheriger OCR-Rand ' + 'Störtext ' * 45
+                + 'Beleg Nr. 58: Eigene Quelle vom 03.07.2025. '
+                + 'Beleg Nr. 59: Fremde Quelle vom 04.07.2025.')
+        rows = list(candidates_for_page(351, text, MANIFEST['pages'][350]))
+        excerpt = citation_excerpt(rows[0])
+        assert excerpt is not None
+        self.assertIn('Beleg Nr. 58: Eigene Quelle', excerpt)
+        self.assertNotIn('Störtext', excerpt)
+        self.assertNotIn('Beleg Nr. 59', excerpt)
+        self.assertLessEqual(len(excerpt), 320)
+
+    def test_same_line_first_anchor_stops_before_next_citation(self):
+        text = ('Beleg Nr. 58: erster Tweet vom 18.04.2025. '
+                'Beleg Nr. 59: zweiter Tweet vom 03.07.2025.')
+        rows = list(candidates_for_page(351, text, MANIFEST['pages'][350]))
+        self.assertEqual(len(rows), 2)
+        first, second = [citation_excerpt(row) for row in rows]
+        assert first is not None and second is not None
+        self.assertIn('erster Tweet vom 18.04.2025', first)
+        self.assertNotIn('Beleg Nr. 59', first)
+        self.assertNotIn('03.07.2025', first)
+        self.assertTrue(second.startswith('Beleg Nr. 59: zweiter Tweet'), second)
+        self.assertNotIn('18.04.2025', second)
+
     def test_explicit_local_review_exclusion_skips_exact_ids_before_indexing(self):
         rows = [
             {'id': f'page-{page:03}-ref-{page}-01', 'viewer_page': page,
@@ -95,6 +182,57 @@ class CandidateWorkflowTests(unittest.TestCase):
             (reviews/'ocr-batch-broken.worklist.json').write_text('{')
             with self.assertRaises(json.JSONDecodeError):
                 reviewed_ids(reviews, runs)
+
+    def test_nested_no_quote_anchor_recheck_excludes_exact_ids(self):
+        with tempfile.TemporaryDirectory() as temp:
+            reviews = Path(temp)
+            path = reviews / 'no-quote-anchor-recheck-455.worklist.json'
+            path.write_text(json.dumps({'schema_version': 1,
+                'purpose': 'private no-public-quote OCR anchor image recheck; no publication or status change',
+                'total_anchors': 2, 'total_parts': 1, 'parts': [{'part': 1, 'entries': [
+                    {'id': 'page-100-ref-58-01'}, {'id': 'page-100-ref-58-02'}]}]}))
+            self.assertEqual(reviewed_ids(reviews),
+                             {'page-100-ref-58-01', 'page-100-ref-58-02'})
+            path.write_text(json.dumps({'schema_version': 1, 'parts': [{'entries': [{}]}]}))
+            with self.assertRaises(ValueError):
+                reviewed_ids(reviews)
+
+    def test_nested_recheck_rejects_empty_zero_total_worklist(self):
+        with tempfile.TemporaryDirectory() as temp:
+            reviews = Path(temp)
+            path = reviews / 'no-quote-anchor-recheck-455.worklist.json'
+            path.write_text(json.dumps({
+                'schema_version': 1,
+                'purpose': 'private no-public-quote OCR anchor image recheck; no publication or status change',
+                'total_anchors': 0, 'total_parts': 0, 'parts': []}))
+            with self.assertRaises(ValueError):
+                reviewed_ids(reviews)
+
+    def test_nested_recheck_requires_complete_ordered_nonempty_parts(self):
+        with tempfile.TemporaryDirectory() as temp:
+            reviews = Path(temp)
+            path = reviews / 'no-quote-anchor-recheck-455.worklist.json'
+            base = {'schema_version': 1,
+                    'purpose': 'private no-public-quote OCR anchor image recheck; no publication or status change',
+                    'total_anchors': 2, 'total_parts': 2}
+            ids = ['page-100-ref-58-01', 'page-100-ref-58-02']
+            for ordinals in ([1, 1], [1, 3], [2, 1], [1, None]):
+                with self.subTest(ordinals=ordinals):
+                    parts = [{'entries': [{'id': ident}], **({'part': n} if n is not None else {})}
+                             for n, ident in zip(ordinals, ids)]
+                    path.write_text(json.dumps({**base, 'parts': parts}))
+                    with self.assertRaises(ValueError):
+                        reviewed_ids(reviews)
+            with self.subTest(empty_part=True):
+                path.write_text(json.dumps({**base, 'total_anchors': 1,
+                    'parts': [{'part': 1, 'entries': [{'id': ids[0]}]},
+                              {'part': 2, 'entries': []}]}))
+                with self.assertRaises(ValueError):
+                    reviewed_ids(reviews)
+            path.write_text(json.dumps({**base, 'parts': [
+                {'part': 1, 'entries': [{'id': ids[0]}]},
+                {'part': 2, 'entries': [{'id': ids[1]}]}]}))
+            self.assertEqual(reviewed_ids(reviews), set(ids))
 
 
 if __name__ == '__main__':

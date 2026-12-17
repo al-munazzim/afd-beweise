@@ -17,14 +17,32 @@ def citation_excerpt(row):
     matches = list(re.finditer(r'Beleg\s*(?:Nr\.?|Nummer)\s*' + number + r'\b', text, re.I))
     if not matches:
         return None
-    # The OCR context belongs to a single anchor; use the last matching line and its
-    # immediate continuation, not a paragraph presented as an attributed quote.
-    match = matches[-1]
+    # extract_candidates clips 450 characters before the raw anchor (or at page
+    # start). At the clip boundary the anchor is exactly at offset 450; near the
+    # page start its ID ordinal identifies the match in the unclipped context.
+    match = next((m for m in matches if m.start() == 450), None)
+    if match is None:
+        ordinal = re.search(r'-ref-[^-]+-(\d+)$', row.get('id', ''))
+        anchors = list(re.finditer(r'\bBeleg\s*(?:Nr\.?|Nummer)\s*\d{1,4}\b', text, re.I))
+        index = int(ordinal.group(1)) - 1 if ordinal else -1
+        match = (next((m for m in matches if m.start() == anchors[index].start()), matches[-1])
+                 if 0 <= index < len(anchors) else matches[-1])
     line_start = text.rfind('\n', 0, match.start()) + 1
-    snippet = text[line_start:match.end() + 210].split('\n\n', 1)[0]
+    if (match.start() - line_start > 100
+            or re.search(r'Beleg\s*(?:Nr\.?|Nummer)\s*\d{1,4}\b',
+                         text[line_start:match.start()], re.I)):
+        line_start = match.start()  # preserve this label, not a long prefix or earlier citation
+    line_end = text.find('\n', match.end())
+    if line_end == -1:
+        line_end = len(text)
+    next_anchor = re.search(r'\bBeleg\s*(?:Nr\.?|Nummer)\s*\d{1,4}\b',
+                            text[match.end():line_end], re.I)
+    snippet_end = min(match.end() + 210,
+                      match.end() + next_anchor.start() if next_anchor else len(text))
+    snippet = text[line_start:snippet_end].split('\n\n', 1)[0]
     snippet = re.sub(r'\s+', ' ', snippet).strip()
     if len(snippet) > 320:
-        snippet = snippet[:320].rsplit(' ', 1)[0] + ' …'
+        snippet = snippet[:318].rsplit(' ', 1)[0] + ' …'
     elif snippet and snippet[-1] not in '.!?…':
         snippet += ' …'  # OCR extraction contexts may end mid-line; never imply completeness
     return snippet if len(snippet) >= 20 else None
@@ -43,6 +61,27 @@ def reviewed_ids(reviews, process_runs=None):
     for pattern in ('*.decisions.json', 'batch-*.review.json', '*.worklist.json'):
         for path in reviews.glob(pattern):
             data = json.loads(path.read_text())
+            if path.name.startswith('no-quote-anchor-recheck-') and pattern == '*.worklist.json':
+                if (not isinstance(data, dict) or data.get('schema_version') != 1
+                        or not str(data.get('purpose', '')).startswith('private no-public-quote OCR anchor image recheck')
+                        or not isinstance(data.get('parts'), list) or not data['parts']
+                        or data.get('total_parts') != len(data['parts'])):
+                    raise ValueError(f'Invalid OCR recheck worklist: {path}')
+                parts = data['parts']
+                if any(not isinstance(part, dict) or part.get('part') != index
+                       or isinstance(part.get('part'), bool)
+                       or not isinstance(part.get('entries'), list) or not part['entries']
+                       for index, part in enumerate(parts, 1)):
+                    raise ValueError(f'Invalid OCR recheck parts: {path}')
+                rows = [row for part in parts for row in part['entries']]
+                if data.get('total_anchors') != len(rows):
+                    raise ValueError(f'Invalid OCR recheck count: {path}')
+                ids = [row.get('id') if isinstance(row, dict) else None for row in rows]
+                if any(not isinstance(ident, str) or not re.fullmatch(r'page-\d+-ref-\d+-\d+', ident)
+                       for ident in ids) or len(set(ids)) != len(ids):
+                    raise ValueError(f'Invalid OCR recheck IDs: {path}')
+                excluded.update(ids)
+                continue
             rows = data if isinstance(data, list) else data['entries']
             for row in rows:
                 candidate_id = row.get('candidate_id')

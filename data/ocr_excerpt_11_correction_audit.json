@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "scope": "navigation_only",
+  "baseline_public_commit": "455fb24c9adc9db4425b3a981d9954ddb9a558bc",
+  "baseline_public_file_sha256": "cb3d7de52215c5d0550dd1fd176ecbefcd94ea39d36565fcaa866b987dc29e34",
+  "unchanged_929_rows_canonical_sha256": "0870e3a21c01631e17d354254b1c64551606abf50c762426122cce3ca9559e56",
+  "private_gate_file_sha256": "5b99209da69470e18c6d322cf0f3122650deae30fd43532777852bb57f33fd5e",
+  "private_review_file_sha256": {
+    "part_a_first_pass": "f595070f0b93f6284abdeac76119e021860188d42a0e500a7afd80585d6a420e",
+    "part_a_second_qc": "cf3cf614c4f9f58eb4d7387317d68c88bcec86d0571e7132baceaec990818544",
+    "part_b_first_pass": "598dfd329a682144485881b265959ad98710b55847375d7cd278fa5f277fba62",
+    "part_b_second_qc": "9f54e6cf2f504f0e2e95421b408f3a57bdc3927e9304eb404a352cf1b9fe398b"
+  },
+  "entries": [
+    {
+      "id": "page-055-ref-42-01",
+      "old_excerpt_sha256": "402fc9f0cea16e786b8aaffe783009785c4852346f8c313cbb8b011189157d13",
+      "new_excerpt_sha256": "2a1c80e471cb79bb741475752cd8cbdb555b9f1c84e196319f3e1a01b91da415",
+      "original_status": "citation_checked",
+      "image_sha256": "0b6c76d3334e0148f20b08d72afd0dac7b5cb31fc8f4f7c1d58fe1540b99b3fb"
+    },
+    {
+      "id": "page-141-ref-14-01",
+      "old_excerpt_sha256": "6845a666784094ea87ee690c2fb3a5af036b3929c94b11326d158452e0a36ca1",
+      "new_excerpt_sha256": "b0ea66ac93abdb7e8dbb9b69960a3de131cf9373f8c74db23254950c1b9e29dd",
+      "original_status": "citation_checked",
+      "image_sha256": "8abf700ca10a355bef61347baa177aba1872f1456933a7c2e501145c347ba8e9"
+    },
+    {
+      "id": "page-177-ref-286-01",
+      "old_excerpt_sha256": "210b81044d8bccfbfdb5b23a347f85cd6bbeaecc00f1c253834fba06a1db8f93",
+      "new_excerpt_sha256": "f7cadbc961346055d91c15f230eede15978becaf4bdff5577680832b70110b5a",
+      "original_status": "needs_adjudication",
+      "image_sha256": "db5c7cc3f6627059468adbd7fffb107c3bdc501e1fc025a801b0d7a53228ff65"
+    },
+    {
+      "id": "page-209-ref-28-02",
+      "old_excerpt_sha256": "e2dfb6927383b0dfe9464b93d1807b7b0897426c2207315abbe1bbf6cdc79580",
+      "new_excerpt_sha256": "0d9b4677f75c864834596b4645a5e83d4a945f7439ad0a97fbba7b044ef06361",
+      "original_status": "needs_adjudication",
+      "image_sha256": "719c93c207f0eb6b45d790b2a0403369119da16c7cc1ab4b301687176fbb513a"
+    },
+    {
+      "id": "page-351-ref-58-01",
+      "old_excerpt_sha256": "5ebcdab194b2c2c86181ed6dbba0f7a342a39ec9d3510be447608b45e4a4b095",
+      "new_excerpt_sha256": "cb22cd3589398905bccbe43e2824648f5568d4c0c0aa3c6bd50bdd6530b24a37",
+      "original_status": "citation_checked",
+      "image_sha256": "3d6824bd6663c433f861be6442cb989b939369af34d359af01cb5f45951d97ff"
+    },
+    {
+      "id": "page-447-ref-471-01",
+      "old_excerpt_sha256": "2ec0e2f22394b5000f90930ba6be0e3792531b8f6ed3f20f37cf666ac29c2dc5",
+      "new_excerpt_sha256": "afafdcfcd4dd5ed13916c0bda1d916037a357b6c7e3be744c68cd899a849278d",
+      "original_status": "citation_checked",
+      "image_sha256": "dee0babd69a825c410a565ffc501be7c07fb50489ba105a8c5815afa590e27b4"
+    },
+    {
+      "id": "page-567-ref-182-02",
+      "old_excerpt_sha256": "cc845c1e00beb65d8cbd3c60f3a38d40b5748440c2f3a82c0cd4a8ae3d0ecc0e",
+      "new_excerpt_sha256": "f112e924d894c8639164b999e065928a021f9443061d273ca0a6b214893c57d4",
+      "original_status": "citation_checked",
+      "image_sha256": "f3248ab2c8d789126c4f92b75aa9e0c7126b9ba36262036675da63672c0b5171"
+    },
+    {
+      "id": "page-208-ref-17-03",
+      "old_excerpt_sha256": "e042289c85149eca5b2eb0ac8a6b792ae4a72c77d2c28703d35c6f9e3420cc7f",
+      "new_excerpt_sha256": "5862cfebc27890bf93a2f2efdcc2a900653f3ea8ab6d59e8a3e1d5611dd2e073",
+      "original_status": "citation_checked",
+      "image_sha256": "6012d17dab44dbd33bb5aff678254678cb966642e0babc3ec6f66f40f78390d1"
+    },
+    {
+      "id": "page-351-ref-58-02",
+      "old_excerpt_sha256": "c89c7f0603464b8ba0dc28582eb6397dc40f91cfdbaf88bd6f56423c67a619ff",
+      "new_excerpt_sha256": "cb22cd3589398905bccbe43e2824648f5568d4c0c0aa3c6bd50bdd6530b24a37",
+      "original_status": "citation_checked",
+      "image_sha256": "3d6824bd6663c433f861be6442cb989b939369af34d359af01cb5f45951d97ff"
+    },
+    {
+      "id": "page-351-ref-58-03",
+      "old_excerpt_sha256": "90e4818c2bdeb5d903d9dd9d7dc89762e0973300fa175fe8d391cf00bef9f730",
+      "new_excerpt_sha256": "69496f800b60490ab487608ce2af89fd2db26513eba6398d220181d39951bdc3",
+      "original_status": "citation_checked",
+      "image_sha256": "3d6824bd6663c433f861be6442cb989b939369af34d359af01cb5f45951d97ff"
+    },
+    {
+      "id": "page-351-ref-58-05",
+      "old_excerpt_sha256": "477ecf2e290f39030dcd8744f54998fa7ecbfd9778cea4067cb131ed89601453",
+      "new_excerpt_sha256": "6a0006146769a156136d6d4848a6a7cdaecd36e1f488b97200b6a80be5b646b5",
+      "original_status": "citation_checked",
+      "image_sha256": "3d6824bd6663c433f861be6442cb989b939369af34d359af01cb5f45951d97ff"
+    }
+  ]
+}
