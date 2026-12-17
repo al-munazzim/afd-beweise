@@ -386,7 +386,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=0f896665036a').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=1764ab08b767').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;

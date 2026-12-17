@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-079-ref-23-01",
+      "entry_ids": [
+        "filing-p079-b23-bovino-phone-call"
+      ]
+    },
+    {
+      "candidate_id": "page-231-ref-62-02",
+      "entry_ids": [
+        "filing-p231-b62-unnamed-summit-speaker"
+      ]
+    },
+    {
+      "candidate_id": "page-353-ref-84-01",
+      "entry_ids": [
+        "filing-p352-b84-sellner-retweet"
+      ]
+    },
+    {
+      "candidate_id": "page-354-ref-394-01",
+      "entry_ids": [
+        "filing-p354-b394-breininger-share"
+      ]
+    },
+    {
+      "candidate_id": "page-449-ref-486-05",
+      "entry_ids": [
+        "filing-p449-b486-federau-share"
+      ]
+    },
+    {
+      "candidate_id": "page-157-ref-99-02",
+      "entry_ids": [
+        "filing-p157-b99"
+      ]
+    },
+    {
+      "candidate_id": "page-313-ref-79-02",
+      "entry_ids": [
+        "filing-p313-b79"
+      ]
+    }
+  ],
+  "not_quote_in_filing": [
+    {
+      "candidate_id": "page-259-ref-182-03",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-353-ref-260-02",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    },
+    {
+      "candidate_id": "page-393-ref-384-02",
+      "category": "Kein eigenständiges vollständiges Druckzitat in diesem Schriftsatz; Originalquelle gesondert zu prüfen."
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-122-ref-11-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-173-ref-133-03",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-257-ref-176-02",
+      "category": "Quellen- und Herkunftszuordnung bleibt offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-229-ref-21-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-250-ref-163-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-251-ref-167-03",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-583-ref-601-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-673-ref-353-02",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-590-ref-621-02",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-604-ref-602-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-071-ref-9-02",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-072-ref-10-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-072-ref-11-02",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-161-ref-29-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-209-ref-28-02",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-209-ref-28-03",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    },
+    {
+      "candidate_id": "page-585-ref-614-01",
+      "category": "Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben offen; keine Zitatfreigabe."
+    }
+  ]
+}

@@ -37908,6 +37908,371 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatz-Bildprüfung S. 221; unabhängige 455-Zweit-QC für gedruckten Block",
       "notes": "Eigenständiger gedruckter Zitatblock auf S. 221; Tucker Carlson ist Sprecher des zugeschriebenen Interviews mit Paul Ronzheimer, Thorsten Weiß Verbreiter der Instagram-Story. Derselbe ursprüngliche Ausspruch erscheint auf S. 232 bei filing-p232-b77, dort aber als Facebook-Teilung eines Deutschland-Kurier-Bildzitats durch AfD Heusenstamm: andere vermittelte Quelle und anderer Publisher, daher keine Citation-Zusammenlegung. Interviewdatum 20.07.2025 ist kein gesichertes Datum der Äußerung; Originalinterview und Story nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p079-b23-bovino-phone-call",
+      "page_refs": [
+        79
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "23",
+          "viewer_page": 79
+        }
+      ],
+      "actors": [
+        {
+          "id": "gregory-bovino",
+          "kind": "person",
+          "name": "Gregory Bovino",
+          "role": "speaker"
+        },
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p079-b23-gottschalk-x-video",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": "kay-gottschalk",
+          "title": "Von Kay Gottschalk veröffentlichtes Gespräch mit Gregory Bovino (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-01",
+          "accessed_on": "2026-06-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "And I’m a phone call away",
+      "claim_in_filing": "Der Schriftsatz gibt Bovinos Antwort im von Kay Gottschalk veröffentlichten Gespräch wieder und verweist auf Gottschalks X-Beitrag als Beleg 23; Gottschalk wird nicht als Sprecher dieser Worte bezeichnet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Auf Bildseite 79 vollständig abgegrenzte kurze englische Äußerung in Klammern; Bildseite 78 beginnt die Gesprächsbeschreibung und trägt den gesonderten Beleg 22. Beleg 23 folgt auf Seite 79 unmittelbar nach der Gesprächswiedergabe. Quelle und Sprecher sind getrennt modelliert. Originalvideo, exakter gesprochener Wortlaut und Accountidentitäten nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p231-b62-unnamed-summit-speaker",
+      "page_refs": [
+        231
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "62",
+          "viewer_page": 231
+        }
+      ],
+      "actors": [
+        {
+          "id": "timethy-bartesch",
+          "kind": "person",
+          "name": "Timethy Bartesch",
+          "aliases": [],
+          "role": "publisher"
+        },
+        {
+          "id": "martin-sellner",
+          "kind": "person",
+          "name": "Martin Sellner",
+          "aliases": [],
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p231-b62-bartesch-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "timethy-bartesch",
+          "title": "Retweet eines Sellner-Beitrags mit Zitat eines unbenannten Redners des Remigration Summit 2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-17",
+          "accessed_on": "2025-09-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "The great replacement is deliberate. If they can implement open borders, we can implement remigration",
+      "claim_in_filing": "Der Schriftsatz führt den englischen Satz als Worte eines namentlich nicht genannten Redners beim Remigration Summit 2025 in Mailand an, die Martin Sellner in einem Beitrag zitierte und Timethy Bartesch am 17.05.2025 retweetete; Beleg 62 bezeichnet den Retweet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Englischen Zitatblock auf Seitenbild 231 gelesen. Der Name des ursprünglichen Redners und das Datum seiner Rede werden nicht genannt; Sellner ist zitierender Vorposter, Bartesch nur Retweeter. Die gesondert in eckigen Klammern gedruckte deutsche Übersetzung ist kein zweites Originalzitat. Die Quellenplattform X ist aus der Belegzeile 'Tweet/Retweet' erschlossen; Originalpost, Vortrag und Identität nicht unabhängig geprüft. Kontextgrenzen auf Seiten 230–232 in Erst- und Zweitprüfung kontrolliert."
+    },
+    {
+      "id": "filing-p352-b84-sellner-retweet",
+      "page_refs": [
+        352,
+        353
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "84",
+          "viewer_page": 353
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sellner",
+          "kind": "person",
+          "name": "Martin Sellner",
+          "role": "attributed_author"
+        },
+        {
+          "id": "torben-braga",
+          "kind": "person",
+          "name": "Torben Braga",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p352-b84-sellner-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "torben-braga",
+          "title": "Retweet eines Sellner-Tweets (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Multikulti tötet. Wer nicht für Remigration ist tötet mit.",
+      "claim_in_filing": "Der Schriftsatz führt Bragas Repost eines Sellner-Tweets vom 29.08.2025 an; die Worte werden Sellner, nicht Braga, zugeschrieben.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Vollständiger Block S. 352; Belegzeile S. 353. 29.08.2025 datiert Originaltweet, nicht nachweislich Retweet. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p354-b394-breininger-share",
+      "page_refs": [
+        354
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "394",
+          "viewer_page": 354
+        }
+      ],
+      "actors": [
+        {
+          "id": "albert-breininger",
+          "kind": "person",
+          "name": "Albert Breininger",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p354-b394-breininger-share",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "albert-breininger",
+          "title": "Geteilter Fremdbeitrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-08",
+          "accessed_on": "2026-04-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland 2026: Heike und Helmut arbeiten bis 73, damit Mohammed und Fatima mit 4+ Kindern ‚ein besseres Leben‘ haben. Wenn Heike und Helmut das ansprechen, sind sie natürlich Nazis.",
+      "claim_in_filing": "Der Schriftsatz gibt einen am 08.04.2026 von Breininger geteilten Fremdbeitrag wieder; dessen ursprünglicher Verfasser bleibt ungeklärt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Gedruckter vollständiger Block S. 354; nicht Breininger als Textautor ausgeben. Originalbeitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p449-b486-federau-share",
+      "page_refs": [
+        449
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "486",
+          "viewer_page": 449
+        }
+      ],
+      "actors": [
+        {
+          "id": "petra-federau",
+          "kind": "person",
+          "name": "Petra Federau",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p449-b486-federau-share",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "petra-federau",
+          "title": "Geteilter Fremdbeitrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-17",
+          "accessed_on": "2026-03-19",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Blick in Länder, die einst vom Islam übernommen wurden, hätte gereicht, um zu wissen, dass dieses Einwanderungsexperiment für die freien Länder des Westens nicht gut ausgehen wird. Es lohnt sich dieser Tage also doppelt, auf den Iran zu schauen. Ein Land, das seit 47 Jahren versucht, sich aus den Fängen des Islam zu befreien. In dem einmal gesungen und getanzt werden durfte und Frauen ohne Kopftuch und mit kurzen Röcken durch die Strassen liefen und dessen Volk heute so verzweifelt ist, dass es sich über Krieg im eigenen Land freut, weil er die einzige Chance darstellt, sich des Mullah-Regimes zu entledigen. Irgendwann werden auch wir an diesem Punkt stehen. Nicht nur weil viele Muslime ihre religiösen Gepflogenheiten mit allen Mitteln durchsetzen, sondern vor allem weil es unter unseren eigenen Leuten zu viele gibt, die Toleranz mit Selbstaufgabe verwechseln. Die zu naiv und wohlstandsverwahrlost sind, um die Zeichen der Zeit zu erkennen.",
+      "claim_in_filing": "Der Schriftsatz gibt einen von Federau am 17.03.2026 geteilten Fremdbeitrag wieder, ohne dessen ursprünglichen Verfasser zu identifizieren.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Vollständiger eingerückter Fremdtext S. 449 vor Beleg 486; Federau ist Verbreiterin, nicht nachgewiesene Verfasserin. Originalbeitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p157-b99",
+      "page_refs": [
+        157
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "99",
+          "viewer_page": 157
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-niedersachsen",
+          "kind": "organization",
+          "name": "AfD Niedersachsen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-niedersachsen-x-2025-10-10-beleg-99",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-niedersachsen",
+          "title": "Tweet vom 10.10.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Eigentlich unglaublich: Im vergangenen Jahr wurden über 290.000 (!) Ausländer eingebürgert – ein Anstieg von 46 Prozent im Vergleich zum Vorjahr. Grund für den Rekord: Das reformierte Staatsangehörigkeitsrecht – eine Kreation der Ampel-Regierung, die weiter voll durchschlägt. Die unmittelbare Folge: Syrer, Türken, Iraker und Afghanen tauchen künftig in allen Statistiken als Deutsche auf.",
+      "claim_in_filing": "Der Schriftsatz führt einen Tweet der AfD Niedersachsen an und deutet ihn als Abgrenzung eingebürgerter Personen von wirklichen Deutschen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Ganzer eingerückter Tweet-Block vor Beleg 99 auf Bildseite 157 geprüft; Nr. 1 darüber und Nr. 117 darunter gehören zu anderen Quellen. Gedrucktes Abrufdatum 15.04.2025 liegt vor gedrucktem Postdatum 10.10.2025; printed retrieval date precedes post date; not adopted. Kein Ersatzdatum geschätzt. Originalpost nicht unabhängig überprüft; Datierung der Veröffentlichung nur nach Schriftsatz, kein eigenständiges Ereignisdatum."
+    },
+    {
+      "id": "filing-p313-b79",
+      "page_refs": [
+        313
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "79",
+          "viewer_page": 313
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bremen",
+          "kind": "organization",
+          "name": "AfD Bremen",
+          "aliases": [
+            "AfD-Landesverband Bremen"
+          ],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-bremen-facebook-2025-07-20-beleg-79",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bremen",
+          "title": "Facebook-Eintrag vom 20.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-20",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Denn es sind nicht Herr Armut oder Frau Benachteiligung, die mit Messern zustechen – es sind überproportional Menschen aus Kulturkreisen, die mit unseren Werten von Recht, Respekt und friedlichem Zusammenleben nicht kompatibel sind",
+      "claim_in_filing": "Der Schriftsatz zitiert den AfD-Bremen-Beitrag und bezeichnet dessen Deutung von Messerangriffen als kulturelle Ursachenzuschreibung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild geprüft",
+      "notes": "Ganzer eingerückter Facebook-Block e)(1) vor Beleg 79 auf Bildseite 313 geprüft; e)(2)/Beleg 285 ist ein anderer Tweet. Gedrucktes Abrufdatum 09.02.2025 liegt vor gedrucktem Postdatum 20.07.2025; printed retrieval date precedes post date; not adopted. Kein Ersatzdatum geschätzt. Originalbeitrag nicht unabhängig überprüft; Veröffentlichungsdatum nur nach Schriftsatz, kein eigenständiges Ereignisdatum."
     }
   ]
 }

@@ -248,10 +248,8 @@
       "beleg_number": "23",
       "image_sha256": "9a581b088134bcdb2981e94af233a63f750062f41734c10062bf654abf87613f",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 23: Kay Gottschalk: X-Beitrag vom 01.06.2026, abgerufen am 01.06.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-001"
     },
     {
       "id": "page-080-ref-25-01",
@@ -2024,10 +2022,10 @@
       "beleg_number": "260",
       "image_sha256": "ac05b2149972673c8008286fb188f7481c4ee0a91c346ede84f7e8417caf9e49",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 260: Breininger, Albert: Geteilter Facebook-Eintrag vom 26.05.2025, abgerufen am 21.04.2026 …",
-      "status": "needs_adjudication",
+      "status": "citation_checked",
       "batch_id": "ocr-batch-006-100",
       "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "review_note": "Am Seitenbild geprüft; an diesem Beleg kein eigenständiges vollständiges Druckzitat. Originalquelle nicht unabhängig geprüft."
     },
     {
       "id": "page-354-ref-212-02",
@@ -5184,10 +5182,8 @@
       "beleg_number": "79",
       "image_sha256": "dad08b05b4bc5a3bdf37a48c1faedaf29aa3392ede1c1d38431c30f32e7cb32b",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 79: AfD-Landesverband Bremen: Facebook-Eintrag vom 20.07.2025, abgerufen am 09.02.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-314-ref-72-03",
@@ -5305,10 +5301,8 @@
       "beleg_number": "84",
       "image_sha256": "ac05b2149972673c8008286fb188f7481c4ee0a91c346ede84f7e8417caf9e49",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 84: Braga, Torben: Retweet eines Tweets vom 29.08.2025, abgerufen am 05.09.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-354-ref-394-01",
@@ -5316,10 +5310,8 @@
       "beleg_number": "394",
       "image_sha256": "0f3c812de6febdf09ee95c014de75ae009a3f0e7f9691b03b229ec7fa56c219a",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 394: Breininger, Albert: Facebook- Eintrag vom 08.04.2026, abgerufen am 16.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-357-ref-202-03",
@@ -6850,10 +6842,8 @@
       "beleg_number": "99",
       "image_sha256": "49c5d6124081e2b8a157a51699192b1169e2f1be4f6bc13137cd9f97b1dc2762",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 99: AfD Niedersachsen: Tweet vom 10.10.2025, abgerufen am 15.04.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-160-ref-6-01",
@@ -7071,10 +7061,8 @@
       "beleg_number": "62",
       "image_sha256": "e20a7a285390ddb9394bf492887e0573ed60c9d55ad9069a9005b8fdf686b147",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 62: Bartesch, Timethy: Retweet ei- nes Tweets vom 17.05.2025, abgerufen am 24.09.2025 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-247-ref-155-02",
@@ -8315,10 +8303,8 @@
       "beleg_number": "486",
       "image_sha256": "8d3c50af72ad2d0b3417cbf3ffa0f42491c98dba0c6f6ca7774506282adddb2e",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 486: Federau, Petra: Facebook-Ein- trag vom 17.03.2026, abgerufen am 19.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-449-ref-491-04",

@@ -6,6 +6,7 @@ import sqlite3
 import unittest
 
 from short_release_baseline import SHORT_RELEASE_BASELINE
+from wave2_baseline import before_wave2
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTE = ('Dieselbe Rede ist auf S. 174 zusätzlich mit Beleg 137 '
@@ -40,13 +41,13 @@ class ShortReleaseTests(unittest.TestCase):
                           'page-639-ref-278-02', 'page-221-ref-44-02', 'page-174-ref-137-03'])
         self.assertEqual({r['candidate_id'] for r in holds},
                          {'page-637-ref-274-05', 'page-583-ref-710-02'})
-        self.assertEqual(len(entries), 736)
-        self.assertEqual([e['id'] for e in entries[732:]],
+        self.assertEqual(len(entries), 743)
+        self.assertEqual([e['id'] for e in entries[732:736]],
                          [r['entry_ids'][0] for r in promoted[:4]])
-        self.assertEqual(digest([e for e in entries if e['id'] != 'filing-p174-b136' and e['id'] not in
+        self.assertEqual(digest([e for e in entries[:736] if e['id'] != 'filing-p174-b136' and e['id'] not in
                                  {r['entry_ids'][0] for r in promoted[:4]}]),
                          'e0433fde9ea5c90b43a0ecb7f64cebb001da01bdca00a84b01942634433ca1e4')
-        self.assertEqual(digest([c for c in ledger if c['id'] not in all_ids]),
+        self.assertEqual(digest([before_wave2(c) for c in ledger if c['id'] not in all_ids]),
                          'ff29f2acb5c4a34860b7fc43505693a4b6513a9d78c7c939eba0dd3428c2509e')
         unchanged_release_rows = [c for c in ledger if c['id'] in all_ids and c['id'] not in SHORT_RELEASE_BASELINE]
         self.assertEqual(len(unchanged_release_rows), 14)
@@ -60,7 +61,7 @@ class ShortReleaseTests(unittest.TestCase):
                              ('image_reviewed', None, None))
             for entry_id in row['entry_ids']:
                 self.assertIn(entry_id, by_id)
-        for entry in entries[732:]:
+        for entry in entries[732:736]:
             self.assertTrue(all(source['verification'] == 'filing_only' for source in entry['sources']))
         self.assertEqual(by_id['filing-p572-b607']['quote'], 'Kim Jong Ebling')
         self.assertNotEqual(by_id['filing-p221-b44-carlson-weiss-story']['sources'][0]['id'],
@@ -95,10 +96,10 @@ class ShortReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 736)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 743)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'ocr_unverified': 2, 'citation_checked': 232,
-                              'needs_adjudication': 46, 'image_reviewed': 658, 'rejected': 2})
+                             {'ocr_unverified': 2, 'citation_checked': 231,
+                              'needs_adjudication': 40, 'image_reviewed': 665, 'rejected': 2})
             self.assertEqual(db.execute("SELECT beleg_number FROM filing_citations WHERE evidence_id='filing-p174-b136' ORDER BY beleg_number").fetchall(), [('136',), ('137',)])
             for row in release['entries']:
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
