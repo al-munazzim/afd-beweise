@@ -7,7 +7,7 @@
       "beleg_number": "28",
       "image_sha256": "8cb7a042e6fbcb21efae8ee252113e3f678fc6969363cec372b036070f455281",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 28: Kotré, Lena: Aussagen auf einer Vortragsveranstaltung in Nürnberg am 12.09.2025, veröffentlicht in: www.y- outube.com am 12.09.2025, Kanal: „Weichreite TV“, abgerufen am 15.09.2025 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -2671,10 +2671,8 @@
       "beleg_number": "234",
       "image_sha256": "e2e821e2394cdce81a94438c617b437991d9cbb55045d8b4461c0ade5273922d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 234: Baum, Christina: Telegram-Bei- trag vom 22.06.2026, abgerufen am 24.06.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-447-ref-471-01",
@@ -4912,10 +4910,8 @@
       "beleg_number": "92",
       "image_sha256": "ac444d421a3fb8ecd12fdeef017fdb66e16442ad8b2825cfc9fa32f9b16ec5c6",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 92: AfD Friesland/Wittmund: Face- book-Eintrag vom 20.09.2025, abgerufen am 12.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-230-ref-2-01",
@@ -5032,10 +5028,8 @@
       "beleg_number": "161",
       "image_sha256": "a2b8e650d59c7dfc9278c9fc0ce768d6db04154b13575549864941a822b4d2b5",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 161: Deutschland Kurier: Tweet vom 26.03.2026, abgerufen am 26.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-250-ref-164-02",
@@ -5304,10 +5298,8 @@
       "beleg_number": "71",
       "image_sha256": "7bf468c0f13526966e5eb18873f7129d3e4a2e7ce0533f1d8244125a6d42fe7a",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 71: AfD Sachsen-Anhalt: Posch, Nana: Bewerbungsrede um den Listenplatz 47 auf dem Landesparteitag ST; veröffentlicht in: Tweet vom 25.05.2025, Kanal: „AfD Sachsen-Anhalt“, ab- gerufen am 28.05.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-344-ref-233-02",
@@ -5315,10 +5307,8 @@
       "beleg_number": "233",
       "image_sha256": "3c396552889c1d7fa256b8695f7e14b132a8d4cc3b4dc114814bd19c6bf9201c",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 233: AfD-Landtagsfraktion Sach- sen-Anhalt: Tweet vom 03.03.2025, abgerufen am 03.03.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-347-ref-58-01",
@@ -5344,10 +5334,8 @@
       "beleg_number": "271",
       "image_sha256": "9d130d74825e72223b4e15ab4d9af059ebd478a06d39d73104353f557b277659",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 271: Boßdorf, Irmhild: Instagram- Story vom 25.06.2025, abgerufen am 26.06.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-353-ref-84-01",
@@ -5399,10 +5387,8 @@
       "beleg_number": "279",
       "image_sha256": "8a474dd925de56bea72b560a4198388d75859dfaaeea2cb32855c2eba706c579",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 279: Haupt, Benjamin: Facebook- Eintrag vom 12.07.2025, abgerufen am 04.05.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-362-ref-227-02",
@@ -5410,10 +5396,8 @@
       "beleg_number": "227",
       "image_sha256": "535874faecb10036f5811a9367a95f41edb63e4d07e8cb643d6db8b93ac1c1a0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 227: Kelch, Ralf: Facebook-Eintrag vom 13.02.2025, abgerufen am 22.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-363-ref-328-02",
@@ -5495,10 +5479,8 @@
       "beleg_number": "312",
       "image_sha256": "1ecd509e3934e4f7a24fcbb2afd42e30e13c62f217fa16aeec41a0b45a92dc03",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 312: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 01.10.2025, abgerufen am 02.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-385-ref-217-01",
@@ -5537,10 +5519,8 @@
       "beleg_number": "190",
       "image_sha256": "b3d48b204bb1e479f5e0898f592a7659e4309f62d88a92feed218d8ed462753f",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 190: AfD Kassel-Stadt: Facebook- Eintrag vom 08.10.2023 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-392-ref-330-02",
@@ -5579,10 +5559,8 @@
       "beleg_number": "189",
       "image_sha256": "7efdfb1ffe607ce54d3126fc5e84d122879c80ad330d9839af694e08c4bc7484",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 189: AfD Oldenburg-Stadt: Face- book-Eintrag der vom 07.10.2023, abgerufen am 21.04.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-399-ref-244-01",
@@ -5628,10 +5606,8 @@
       "beleg_number": "91",
       "image_sha256": "b19e2aca69d56c36028a5bf2dd44f7c813e9ee63b7bc42be1a8d7cee7f9c93e9",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 91, 137: Weidel, Alice: Aussagen im Rahmen einer Pressekonferenz; veröffentlicht in: AfD-Fraktion im Deut- schen Bundestag: Tweet vom 09.09.2025, Kanal: „AfDimBundestag“, abge- rufen am 10.09.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-425-ref-442-03",
@@ -6234,10 +6210,8 @@
       "beleg_number": "228",
       "image_sha256": "7b4ed0b59b40a32fd688a4f573faf710ea608dc19dce374d8d2fd4c67219044f",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 228: Mühlmann, Ringo: Facebook- Eintrag vom 19.10.2025, abgerufen am 20.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-596-ref-735-02",
@@ -6363,10 +6337,8 @@
       "beleg_number": "636",
       "image_sha256": "44d10a4fc2a64f193ed37695ad9909d3d3f1b09f9ec7670eaeb431edda67cbb9",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 636: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 08.05.2025, abgerufen am 09.05.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-612-ref-738-03",
@@ -7138,10 +7110,8 @@
       "beleg_number": "86",
       "image_sha256": "fc078be5d54f6be6cb9f0866620a16be7b56ab21eb9a5c99b42e68ed2d314ed1",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 86: AfD Hannover-Stadt: Tweet vom 25.08.2025, abgerufen am 25.09.2025 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-231-ref-62-02",
@@ -7320,10 +7290,8 @@
       "beleg_number": "69",
       "image_sha256": "ba40ebf279b49da3722596faacee7f5138eae4b36bb3cb5de9e668028b928f03",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 69: Höcke, Björn: Redebeitrag in Guthmannshausen am 08.05.2025; veröffentlicht in: www.youtube.com am 08.05.2025, Kanal: „Weichreite TV“, abgerufen am 09.05.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-351-ref-58-02",
@@ -7693,10 +7661,8 @@
       "beleg_number": "91",
       "image_sha256": "b9ffc0dd88f50d1134fc9f0b9062d2aed8c935ab92e201b2c612d232cb84aac3",
       "ocr_excerpt": "Materialsammlung 29.07.2025 Beleg Nr. 91: Bachmann, Carolin: Redebei- trag vom 01.12.2024; veröffentlicht in: www.youtube.com am 01.12.2024, Kanal: „AfD in Sachsen und Dresden — Die Dokumentation“, abgerufen am 02.12.2024 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-571-ref-706-02",
@@ -7854,10 +7820,8 @@
       "beleg_number": "733",
       "image_sha256": "cb3d74530fd046356bba7d9ae30afb230e6d0621678460968c8ae394c6528805",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 733: Küble, Fabian: Tweet vom 13.11.2025, abgerufen am 13.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-616-ref-754-01",
@@ -7865,10 +7829,8 @@
       "beleg_number": "754",
       "image_sha256": "8b934355e2808164b0aafe677ed82032e6efde381bede787df0430f0ecf42d70",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 754: Küble, Fabian: Tweet vom 08.12.2025, abgerufen am 09.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-617-ref-553-02",
@@ -8583,10 +8545,8 @@
       "beleg_number": "797",
       "image_sha256": "8b934355e2808164b0aafe677ed82032e6efde381bede787df0430f0ecf42d70",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 797: Küble, Fabian: Tweet vom 05.03.2026, abgerufen am 06.03.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-616-ref-800-03",

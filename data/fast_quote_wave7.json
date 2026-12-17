@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds je Fundstelle; keine unabhängige Zweitprüfung.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-360-ref-279-03",
+      "entry_id": "filing-p360-b279",
+      "viewer_page": 360,
+      "beleg_number": "279"
+    },
+    {
+      "candidate_id": "page-611-ref-636-02",
+      "entry_id": "filing-p611-b636",
+      "viewer_page": 611,
+      "beleg_number": "636"
+    },
+    {
+      "candidate_id": "page-362-ref-227-02",
+      "entry_id": "filing-p362-b227",
+      "viewer_page": 362,
+      "beleg_number": "227"
+    },
+    {
+      "candidate_id": "page-053-ref-28-01",
+      "entry_id": "filing-p053-b28",
+      "viewer_page": 53,
+      "beleg_number": "28"
+    },
+    {
+      "candidate_id": "page-230-ref-86-04",
+      "entry_id": "filing-p230-b86",
+      "viewer_page": 230,
+      "beleg_number": "86"
+    },
+    {
+      "candidate_id": "page-249-ref-161-02",
+      "entry_id": "filing-p249-b161",
+      "viewer_page": 249,
+      "beleg_number": "161"
+    },
+    {
+      "candidate_id": "page-396-ref-189-03",
+      "entry_id": "filing-p396-b189",
+      "viewer_page": 396,
+      "beleg_number": "189"
+    },
+    {
+      "candidate_id": "page-384-ref-312-02",
+      "entry_id": "filing-p384-b312",
+      "viewer_page": 384,
+      "beleg_number": "312"
+    },
+    {
+      "candidate_id": "page-346-ref-69-02",
+      "entry_id": "filing-p346-b69",
+      "viewer_page": 346,
+      "beleg_number": "69"
+    },
+    {
+      "candidate_id": "page-569-ref-91-02",
+      "entry_id": "filing-p569-b91",
+      "viewer_page": 569,
+      "beleg_number": "91"
+    },
+    {
+      "candidate_id": "page-344-ref-233-02",
+      "entry_id": "afd-landtagsfraktion-sachsen-anhalt-x-2025-03-03",
+      "viewer_page": 344,
+      "beleg_number": "233"
+    },
+    {
+      "candidate_id": "page-615-ref-733-04",
+      "entry_id": "filing-p615-b733",
+      "viewer_page": 615,
+      "beleg_number": "733"
+    },
+    {
+      "candidate_id": "page-444-ref-234-01",
+      "entry_id": "filing-p444-b234",
+      "viewer_page": 444,
+      "beleg_number": "234"
+    },
+    {
+      "candidate_id": "page-390-ref-190-02",
+      "entry_id": "filing-p390-b190",
+      "viewer_page": 390,
+      "beleg_number": "190"
+    },
+    {
+      "candidate_id": "page-594-ref-228-04",
+      "entry_id": "filing-p594-b228",
+      "viewer_page": 594,
+      "beleg_number": "228"
+    },
+    {
+      "candidate_id": "page-616-ref-754-01",
+      "entry_id": "filing-p616-b754",
+      "viewer_page": 616,
+      "beleg_number": "754"
+    },
+    {
+      "candidate_id": "page-228-ref-92-02",
+      "entry_id": "filing-p228-b92",
+      "viewer_page": 228,
+      "beleg_number": "92"
+    },
+    {
+      "candidate_id": "page-339-ref-71-02",
+      "entry_id": "nana-posch-afd-sachsen-anhalt-x-2025-05-25",
+      "viewer_page": 339,
+      "beleg_number": "71"
+    },
+    {
+      "candidate_id": "page-352-ref-271-04",
+      "entry_id": "filing-p352-b271",
+      "viewer_page": 352,
+      "beleg_number": "271"
+    },
+    {
+      "candidate_id": "page-422-ref-91-01",
+      "entry_id": "filing-p422-b91",
+      "viewer_page": 422,
+      "beleg_number": "91"
+    },
+    {
+      "candidate_id": "page-616-ref-797-02",
+      "entry_id": "filing-p616-b797",
+      "viewer_page": 616,
+      "beleg_number": "797"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-399-ref-198-03",
+      "category": "Quellenidentität und Urheberschaft unklar"
+    },
+    {
+      "candidate_id": "page-560-ref-211-01",
+      "category": "Quellenplattform widersprüchlich"
+    },
+    {
+      "candidate_id": "page-399-ref-244-01",
+      "category": "Akteurname widerspricht bestehender öffentlicher Schreibweise"
+    },
+    {
+      "candidate_id": "page-514-ref-616-01",
+      "category": "Zitat und redaktionelle Bildbeschreibung nicht trennsicher"
+    },
+    {
+      "candidate_id": "page-527-ref-234-01",
+      "category": "Gemeinsame Quelle mit abweichendem Zitatausschnitt"
+    },
+    {
+      "candidate_id": "page-247-ref-155-02",
+      "category": "Zwei Absätze, Quellen- und Zitatgrenze unklar"
+    },
+    {
+      "candidate_id": "page-320-ref-90-03",
+      "category": "Grafiktext und Urheberrolle unklar"
+    },
+    {
+      "candidate_id": "page-367-ref-300-01",
+      "category": "Seitenübergreifende Transkription offen"
+    },
+    {
+      "candidate_id": "page-546-ref-248-01",
+      "category": "Post- und Grafikebenen nicht trennsicher"
+    }
+  ]
+}

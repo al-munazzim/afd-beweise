@@ -31029,6 +31029,1071 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
       "notes": "Vollständiger im Schriftsatz abgedruckter Block (4) und Belegkonvolut 237 auf S. 495 gelesen; Druckauslassung beibehalten. Das gleich nummerierte Materialsammlung-Beleg 237 oben betrifft einen anderen Beitrag; Abschnitt (3) zitiert Beleg 263, Abschnitt (5) auf S. 496 Beleg 238. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p360-b279",
+      "page_refs": [
+        360
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "279",
+          "viewer_page": 360
+        }
+      ],
+      "actors": [
+        {
+          "id": "benjamin-haupt",
+          "kind": "person",
+          "name": "Benjamin Haupt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "benjamin-haupt-facebook-2025-07-12-comment",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "benjamin-haupt",
+          "title": "Facebook-Kommentar vom 12.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-12",
+          "accessed_on": "2026-05-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Schützt euch unsere Frauen und Kinder vor den Invasoren.",
+      "claim_in_filing": "Der Schriftsatz führt den Satz als Äußerung Haupts in einem Facebook-Kommentar an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Eigenständiger Satz unter Haupt (2); Beleg 279 folgt unmittelbar. Einleitung bezeichnet einen Kommentar, Belegzeile einen Facebook-Eintrag. Beleg 251 unmittelbar davor ist ein anderer Post. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p611-b636",
+      "page_refs": [
+        611
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "636",
+          "viewer_page": 611
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-bitterfeld-wolfen-facebook-2025-05-08",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag vom 08.05.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-08",
+          "accessed_on": "2025-05-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Müssen als nächstes alle #AfD-Mitglieder blaue Sterne an ihrer Kleidung tragen?",
+      "claim_in_filing": "Der Schriftsatz deutet die Frage des Stadtverbands als Anspielung auf die Judensterne des Nationalsozialismus.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Eigenständige Frage unter (3) vor Beleg 636 auf S. 611; die Deutung danach stammt aus dem Schriftsatz. Beleg 620 davor und Beleg 641 danach sind getrennte Beiträge. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p362-b227",
+      "page_refs": [
+        362
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "227",
+          "viewer_page": 362
+        }
+      ],
+      "actors": [
+        {
+          "id": "ralf-kelch",
+          "kind": "person",
+          "name": "Ralf Kelch",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "ralf-kelch-facebook-2025-02-13",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Facebook-Eintrag vom 13.02.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-13",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich habe so die Nase voll von diesem feigen, islamistischen Terror, den uns die CDU mit ihren Goldstücken ins Land gebracht hat!",
+      "claim_in_filing": "Der Schriftsatz führt Kelchs Eintrag als migrationsfeindliche Aussage an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Vollständiger einzelner Satz unter (2) vor Beleg 227; Wortlaut 'von diesem feigen' am Bild geprüft. Das Musikvideo Beleg 217 davor sowie Beleg 294 danach sind getrennt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p053-b28",
+      "page_refs": [
+        53
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "28",
+          "viewer_page": 53
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p053-b28",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Vortragsveranstaltung in Nürnberg (beschreibender Titel)",
+          "identifier": "Kanal: Weichreite TV",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-12",
+          "accessed_on": "2025-09-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-12",
+      "occurred_end": "2025-09-12",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und es ist vielleicht hart, wenn man das so sagt, aber es ist unerlässlich, das zu sagen: Es gibt einfach meiner Auffassung nach Kulturen, Kulturkreise, die sind mit dem unseren nicht kompatibel. Es gibt Zuwanderung aus bestimmten Ländern, die ist mit unserem Volk, mit unserer Gesellschaft nicht kompatibel und dazu kann es nur eine einzige Lösung geben und diese Lösung heißt Remigration. [...] Durch eine Zuwanderung, und ich sage es nochmal, aus Kulturkreisen, die nicht kompatibel sind, und wir müssen auch ansprechen, welche Kulturkreise das sind. Das ist eine Zuwanderung aus muslimisch geprägten Gesellschaften, weil die Menschen dort ganz anders sozialisiert sind als wir hier im Westen, weil sie ganz andere Werte haben oder teilweise auch gar keine Werte haben, die sie mit in unser Land bringen und weil sie hier gar nicht leben und sich anpassen wollen, so wie wir das möchten, sondern weil sie hier ihre eigenen gesellschaftlichen Werte implizieren möchten und uns teilweise, es gibt immer wieder Ausnahmen, das ist völlig klar, teilweise auch unterdrücken, unterdrücken möchten. [...] Und lassen sie mich das vorwegnehmen, ich mache hier überhaupt nicht ein Fass auf oder eine ein Vergleich auf zwischen Deutschen oder Weißen und Schwarzen, das das möchte ich gar nicht, aber wir müssen auch hier feststellen, dass der Kulturkampf eben nicht nur zwischen Linken und Rechten, nicht nur zwischen muslimischen Zuwanderern und Deutschen, sondern teilweise auch zwischen Schwarzen und Weißen ausgeführt wird. [...] Ich war vor einigen Monaten in England, ich wurde eingeladen von der homeland party zu einer Remigrationskonferenz und uns wurde dann auf dem Rückweg zum Flughafen gesagt: wir fahren jetzt mal durch einen Stadtteil, da gibt es nicht einen einzigen ethnischen Briten",
+      "claim_in_filing": "Der Schriftsatz führt Kotré als Sprecherin einer Vortragsveranstaltung an und zitiert einen zusammenhängenden, intern gekürzten Redeblock.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 B: lokale WebP-Bildprüfung",
+      "notes": "Vollständiger im Schriftsatz gedruckter Block mit vier gedruckten Auslassungen auf S. 53; keine Vermengung mit Brucker/Beleg 29 auf S. 53–54. Rede am 12.09.2025 ausdrücklich im Schriftsatz datiert; YouTube-Veröffentlichung separat. Kein Originalvideo unabhängig geprüft."
+    },
+    {
+      "id": "filing-p230-b86",
+      "page_refs": [
+        230
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "86",
+          "viewer_page": 230
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-hannover-stadt",
+          "kind": "organization",
+          "name": "AfD Hannover-Stadt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p230-b86",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-hannover-stadt",
+          "title": "Tweet als Kommentar zu einem fremden Artikel (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-25",
+          "accessed_on": "2025-09-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Was kann man da noch leugnen?",
+      "claim_in_filing": "Der Schriftsatz gibt den kurzen Kommentar des AfD-Kreisverbands zu einem Artikel über Bevölkerungsaustausch wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 B: lokale WebP-Bildprüfung",
+      "notes": "Nur der AfD-Kommentar als Zitat; die im Schriftsatz zitierte Artikelüberschrift stammt aus einer dritten Quelle und gehört nicht zu diesem Postzitat. Vorige Belege 2/12/46 andere Posts. Originaltweet und Artikelausgangsquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p249-b161",
+      "page_refs": [
+        249
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "161",
+          "viewer_page": 249
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "aliases": [
+            "Deutschland-Kurier"
+          ],
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p249-b161",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "Deutschland Kurier: Tweet mit Statement von Patrick Heinz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-26",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Denn sie können nicht ertragen, dass in einer Verantwortungsposition jemand sitzt, der die Identitäre Bewegung gut findet.",
+      "claim_in_filing": "Der Schriftsatz führt Heinz’ Statement in einem Tweet des Deutschland Kurier als Beleg 161 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 B: lokale WebP-Bildprüfung",
+      "notes": "Eigener abgeschlossener Block auf S. 249; Beleg 160 davor ist ein anderes, seitenübergreifendes YouTube-Interview vom 04.12.2025. Sprecher und Tweet-Herausgeber getrennt; Alias an öffentlich vorhandenen Deutschland-Kurier-Akteur angepasst. Datum des Tweets nicht als gesondertes Statement-/Ereignisdatum belegt; Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p396-b189",
+      "page_refs": [
+        396
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "189",
+          "viewer_page": 396
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-oldenburg-stadt",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Oldenburg-Stadt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p396-b189",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-oldenburg-stadt",
+          "title": "Facebook-Eintrag der AfD Oldenburg-Stadt vom 07.10.2023",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-10-07",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "AfD-‚Einzelfallticker‘ deckt auf: 1000 ‚Einzelfälle‘ innerhalb von acht Monaten! [...] Überall kann es passieren, dass angeblich ‚traumatisierte‘ Herrschaften plötzlich ausrasten, um sich stechen und schlagen, sich an Frauen vergehen.",
+      "claim_in_filing": "Der Schriftsatz gibt einen Auszug aus einem Facebook-Eintrag des AfD-Kreisverbands Oldenburg-Stadt wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 B: lokale WebP-Bildprüfung",
+      "notes": "Ganzer im Schriftsatz gedruckter Auszug mit Auslassung auf S. 396; vorangehend Oldenburg-Land/Belege 177 und 214, danach Osterholz-Verden. Belegzeile druckt „Eintrag der vom“; nicht als korrigierter Wortlaut des Schriftsatzes ausgegeben. Postdatum nicht als separates Ereignisdatum angesetzt; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p384-b312",
+      "page_refs": [
+        384
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "312",
+          "viewer_page": 384
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p384-b312",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag vom 01.10.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-01",
+          "accessed_on": "2025-10-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die neue arabische ‚Kultur‘ gepaart mit Islamischen ‚Sportsgeist‘ breiten sich überall in #Deutschland aus. Alles keine Einzelfälle. ‚Phönix Eving ist ein Verein aus dem Dortmunder Norden, in dessen Mannschaft überwiegend #Migranten spielen.‘ Wie lange noch zusehen? #Politikwende #Remigration #NurNochAfD [...]",
+      "claim_in_filing": "Der Schriftsatz zitiert die Äußerung des Stadtverbands im Zusammenhang mit einer Gewalttat bei einem Fußballspiel.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 C: Schriftsatzbildprüfung",
+      "notes": "Vollständiger Druckblock (4) auf S. 384 einschließlich Hashtags, eingebettetem fremdem Phönix-Eving-Satz und gedruckter Ellipse; (3)/307 und (5)/331 sind getrennte Beiträge. Datum 01.10.2025 nur Quellenpublikation, kein eigenständiges Ereignisdatum. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p346-b69",
+      "page_refs": [
+        346
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "69",
+          "viewer_page": 346
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "weichreite-tv",
+          "kind": "organization",
+          "name": "Weichreite TV",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p346-b69",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "weichreite-tv",
+          "title": "Redebeitrag in Guthmannshausen; YouTube-Kanal Weichreite TV (beschreibender Titel)",
+          "identifier": "Kanal: Weichreite TV",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-08",
+          "accessed_on": "2025-05-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-08",
+      "occurred_end": "2025-05-08",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "weil wir Deutschen mit dem Rücken zur Wand stehen. Die Kombination aus eigener Kinderlosigkeit und millionenfacher Einwanderung aus kulturfernen Kontexten, die nicht integrierbar ist, von Menschen, die überwiegend unsere Werte nicht teilen, bedeutet nichts anderes, dass wir in Kürze schon nicht mehr Herr im eigenen Land sein werden, wenn wir jetzt nicht die Wende einleiten",
+      "claim_in_filing": "Der Schriftsatz führt den Wortlaut unter Beleg 69 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 C: Schriftsatzbildprüfung",
+      "notes": "Abgegrenzter Redeblock (2) samt Beleg 69 S. 346 geprüft; 08.05.2025 ist ausdrücklich Rede- und Video-Veröffentlichungsdatum. Höcke ist Redner, Weichreite TV ist Kanalpublisher. (1)/61 und (3)/74 sind andere Belege. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p569-b91",
+      "page_refs": [
+        569
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-07-29",
+          "beleg_number": "91",
+          "viewer_page": 569
+        }
+      ],
+      "actors": [
+        {
+          "id": "carolin-bachmann",
+          "kind": "person",
+          "name": "Carolin Bachmann",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-in-sachsen-und-dresden-die-dokumentation",
+          "kind": "organization",
+          "name": "AfD in Sachsen und Dresden – Die Dokumentation",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p569-b91",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-in-sachsen-und-dresden-die-dokumentation",
+          "title": "Redebeitrag von Carolin Bachmann (beschreibender Titel)",
+          "identifier": "Kanal: AfD in Sachsen und Dresden – Die Dokumentation",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-01",
+          "accessed_on": "2024-12-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-12-01",
+      "occurred_end": "2024-12-01",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diese linksgrüne Einheitsfront zerstört alles, was uns wichtig ist, mit Leichtigkeit. Warum? Bergab geht es immer leichter. Das alles, liebe Freunde, ist aber kein Zufall. Es ist Agenda. Es ist Agenda 2030 und es ist der Global Degrowth, den wir hier erleben. Diesem deutschlandzerstörenden Irrsinn, dem stellen wir uns täglich entgegen und wir hören nicht auf. Wir hören nicht auf, bis die Verantwortlichen der Corona-Verbrechen, bis die Nord Stream 2-Mitwisser, bis die Zerstörer unserer deutschen Kernkraftwerke endlich vollständig zur Verantwortung gezogen wurden, liebe Freunde.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 91 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 C: Schriftsatzbildprüfung",
+      "notes": "Vollständiger Redeblock (4) und Materialsammlung 29.07.2025/91 S. 569 bildlich geprüft. 01.12.2024 ist ausdrücklich Rede- und Video-Veröffentlichungsdatum; YouTube-Kanal ist Publisher, nicht Bachmann. Vorher Arpaschi/Atzinger, danach Balzer/627. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "afd-landtagsfraktion-sachsen-anhalt-x-2025-03-03",
+      "page_refs": [
+        344
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "233",
+          "viewer_page": 344
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-landtagsfraktion-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Sachsen-Anhalt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-landtagsfraktion-sachsen-anhalt-x-2025-03-03",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-landtagsfraktion-sachsen-anhalt",
+          "title": "Tweet zum Amokfahrt-Vorfall in Mannheim (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-03",
+          "accessed_on": "2025-03-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diesmal #Mannheim. Man weiß noch nichts über Tote und Verletzte, und man weiß noch nichts über den Täter. Aber es würde wohl niemanden wundern, wenn es wieder einmal jemand wäre, der in das bekannte Profil der #Auto-#Attentäter passt: ‚südländischer Phänotyp‘, ausreisepflichtig oder alleinstehender Mann in beruflicher Sackgasse, bereits zuvor polizeilich auffällig geworden und ‚blitzradikalisiert‘. Wenn ich mich irren sollte, schon mal ein ‚Mea Culpa‘ vorweg. Aber ich glaube nicht, dass ich mich irre.",
+      "claim_in_filing": "Der Schriftsatz führt den Fraktions-Tweet als Zuschreibung aufgrund vermuteter Herkunft des Täters an und widerspricht dieser Vermutung anschließend.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung 2026-12-17",
+      "notes": "Eigenständiger Tweet der Landtagsfraktion, Materialsammlung 21.05.2026 Beleg 233; Facebook-Beleg 229 davor und Wald/234 danach sind getrennt. Nur Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p615-b733",
+      "page_refs": [
+        615
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "733",
+          "viewer_page": 615
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p615-b733",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Beitrag von Fabian Küble (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-13",
+          "accessed_on": "2025-11-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Phänomen der späten Blockparteien-BRD – wie wohl jedem korrupten Regime – ist es, dass du die Lumpen niemals los wirst. Egal was sie tun & weswegen sie vorrübergehend gehen müssen, sie kommen immer zurück. Der Staat als Beute. Staatsferne, produktive Arbeit – ausgeschlossen.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 733 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung 2026-12-17",
+      "notes": "Eigenständiger vollständig gedruckter Zitatblock vor Beleg 733; Gedankenstrich vor „ausgeschlossen“ im Bild geprüft. Kein Merge mit Beleg 746. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p444-b234",
+      "page_refs": [
+        444
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "234",
+          "viewer_page": 444
+        }
+      ],
+      "actors": [
+        {
+          "id": "christina-baum",
+          "kind": "person",
+          "name": "Christina Baum",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p444-b234",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "christina-baum",
+          "title": "Telegram-Beitrag von Christina Baum (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-22",
+          "accessed_on": "2026-06-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die muslimische Okkupation Westeuropas ist in vollem Gange. Spätestens seit der Merkelschen Grenzöffnung ist es nicht mehr zu übersehen, zumindest für diejenigen, die ihre eigenen Sinnesorgane benutzen und in der Lage sind, deren Informationen auszuwerten und in die Zukunft projizieren zu können. Die rapide Zunahme von arabisch aussehenden Männern und Schwarzafrikanern verändert nicht nur unser Stadtbild - es verändern das Leben der einheimischen Bevölkerung. Es verändert m e i n Leben. Während in der Vergangenheit fremde Länder mit Gewalt und durch militärische Überlegenheit unterworfen wurden, sind wir aktuell Zeitzeugen einer neuen Ära: Wir laden unsere Okkupanten selbst ein und bereiten ihnen ein gemachtes Bett! Wir geben ihnen freiwillig von unserem hart erarbeiteten Geld, zeigen bis zur Selbstaufgabe Toleranz für ihre fremde Kultur und feiern sie als Bereicherung. Je größer ihre Zahl, desto fordernder treten sie auf. Ihr Islam dominiert in weiten Bereichen schon heute unsere christlich geprägten Gewohnheiten und Lebensweisen. Wir geben unser Land freiwillig In die Hände dieser Eroberer, mit allen Folgen für uns Einheimische, insbesondere uns Frauen. Schaut nach England, auf die Hunderttausende vergewaltigter und misshandelter englischer Mädchen durch ihre Okkupanten. Sie tun, was ‚Besatzer‘ eben fast immer tun - sie nehmen sich, was sie begehren. Die Vergewaltigung der Frauen war schon immer ein probates Mittel; um das ‚eroberte‘ Volk zu brechen. Und die große Masse schweigt und kuscht - in England wie bei uns - aus Angst, als fremdenfeindlich, Rassist, Rechtsextremist oder Nazi bezeichnet zu werden. Doch was sind schon Worte gegenüber dem, was uns als ethnisch Deutsche unter muslimischer Herrschaft blüht? Schüttelt diese Stigmatisierung ab, so wie ich es getan habe, und macht Euch bewusst, dass es höchste Zeit zum Widerstand ist oder wir verlieren nicht nur unsere Freiheit, sondern alles, was ein Leben lebenswert macht. Das gilt insbesondere für uns Frauen und unsere Mädchen. Noch haben wir eine Chance - aber nicht mehr lange.",
+      "claim_in_filing": "Der Schriftsatz führt den Telegram-Beitrag von Christina Baum zur behaupteten islamischen Okkupation an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung 2026-12-17",
+      "notes": "Langer, vollständig auf S. 444 gedruckter Wortlaut (einschließlich gesperrtem „m e i n“), eigener Belegkonvolut-Beleg 234; nicht Baums anderer Beleg 116 oder Baltens Materialsammlung-Beleg 234 auf S. 443. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p390-b190",
+      "page_refs": [
+        390
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "190",
+          "viewer_page": 390
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kassel-stadt",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Kassel-Stadt",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p390-b190",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kassel-stadt",
+          "title": "Facebook-Eintrag der AfD Kassel-Stadt vom 08.10.2023",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-10-08",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und sie werden kommen über das Meer, wie die Heuschrecken, aber es werden keine Tiere sein. Nostradamus",
+      "claim_in_filing": "Der Schriftsatz beschreibt eine unkommentierte Teilung eines Beitrags, der Flüchtlinge mit einer biblischen Plage vergleiche.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung 2026-12-17",
+      "notes": "AfD-Kreisverband Kassel-Stadt teilt laut Schriftsatz den als „Nostradamus“ bezeichneten Fremdtext unkommentiert; weder eigene Autorschaft noch Nostradamus-Zuschreibung geprüft. Nur Schriftsatzbild geprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p594-b228",
+      "page_refs": [
+        594
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "228",
+          "viewer_page": 594
+        }
+      ],
+      "actors": [
+        {
+          "id": "ringo-muehlmann",
+          "kind": "person",
+          "name": "Ringo Mühlmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ringo-muehlmann-facebook-2025-10-19-beleg-228",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ringo-muehlmann",
+          "title": "Facebook-Eintrag vom 19.10.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-19",
+          "accessed_on": "2025-10-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "sozialistische Einheitsfront",
+      "claim_in_filing": "Der Schriftsatz gibt eine kurze Mühlmann zugeschriebene Bezeichnung der Parteien wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung 2026-12-17",
+      "notes": "Allein die isolierte gedruckte Wortfolge, kein vollständig geprüfter Originalpost. Beleg 225 davor und Najafi danach getrennt; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p616-b754",
+      "page_refs": [
+        616
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "754",
+          "viewer_page": 616
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kuble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p616-b754",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kuble",
+          "title": "Beitrag von Fabian Küble (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-08",
+          "accessed_on": "2025-12-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das hat alles mit Rechtsstaat nichts mehr zu tun. Nicht das geringste. Das ist Staatsterrorismus.",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 754 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 E: lokale WebP-Bildprüfung",
+      "notes": "Vollständiger Küble-Zitatblock auf S. 616 vor Beleg 754; auf S. 615 beginnt nur der erläuternde Absatz (5), mit journalistischem Link als Kontext statt Zitatquelle. Belege 747 davor und 797 danach sind getrennt. Tweet-Datum kein eigenständiges Ereignisdatum. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p228-b92",
+      "page_refs": [
+        228
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "92",
+          "viewer_page": 228
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-friesland-wittmund",
+          "kind": "organization",
+          "name": "AfD Friesland/Wittmund",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-friesland-wittmund-facebook-2025-09-20",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-friesland-wittmund",
+          "title": "Facebook-Eintrag (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-20",
+          "accessed_on": "2025-12-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Willkommen in Hamburg, der Stadt, in der der deutsche Pass weniger Wert ist als ein Pfandbon einer einzelnen PET Flasche. […] 5730 neue „Passdeutsche“ allein im ersten Halbjahr 2025 – hauptsächlich Afghanen, Syrer, Iraker",
+      "claim_in_filing": "Der Schriftsatz gibt den Facebook-Text unter Beleg 92 wieder und ordnet ihn AfD Friesland/Wittmund zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 E: lokale WebP-Bildprüfung",
+      "notes": "Gedruckter Zitatblock auf S. 228 samt interner Auslassung […] geprüft; keine Aussage über den ausgelassenen Originaltext. Der Beleg nennt das Verbandskonto, keine unabhängig gesicherte individuelle Autorschaft. Veröffentlichungsdatum ist kein Ereignisdatum. Originalpost und Accountidentität nicht unabhängig geprüft."
+    },
+    {
+      "id": "nana-posch-afd-sachsen-anhalt-x-2025-05-25",
+      "page_refs": [
+        339
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "71",
+          "viewer_page": 339
+        }
+      ],
+      "actors": [
+        {
+          "id": "nana-posch",
+          "kind": "person",
+          "name": "Nana Posch",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-sachsen-anhalt",
+          "kind": "organization",
+          "name": "AfD Sachsen-Anhalt",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nana-posch-afd-sachsen-anhalt-x-2025-05-25",
+          "type": "speech",
+          "platform": "X",
+          "publisher_actor_id": "afd-sachsen-anhalt",
+          "title": "Bewerbungsrede um Listenplatz 47 auf dem Landesparteitag Sachsen-Anhalt (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-25",
+          "accessed_on": "2025-05-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und vor allen Dingen die Sicherheit unserer Kinder und der Frauen, die nachts nicht mehr alleine sich irgendwo in irgendwelchen Städten bewegen können. Mittlerweile ist es auch in unseren Kleinstädten angekommen, auf den Dörfern, in der Schule. Und ich sage eins, das kann so nicht bleiben. Als Mutter und als Frau, ich möchte das nicht. Jeder weiß, mittlerweile ist es an der Tagesordnung. Sie messern unsere Söhne, unsere Kinder, sie vergewaltigen die Frauen, ja sogar die Kinder, die Mädchen auf dem Weg zur Schule. In meinen Augen gibt es hierfür nur eine Lösung und diese heißt AfD 2026. Erst hier in Sachsen-Anhalt und in meinen Träumen und hoffentlich bald auch in der Wirklichkeit in ganz Deutschland",
+      "claim_in_filing": "Der Schriftsatz führt Poschs Bewerbungsrede als pauschale Darstellung von Migranten als Gewalt- und Sexualtäter an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Fast-Pass Welle 7 E: lokale WebP-Bildprüfung",
+      "notes": "Nur der vollständig abgegrenzte Posch-Redeblock auf S. 339, nicht die vorangestellte Ankündigung der AfD Sachsen-Anhalt. Beleg 70/Kirchner davor und Kirchner/262 danach sind getrennt. Tweet-Veröffentlichung 25.05.2025 belegt kein Rededatum. Ursprüngliches Video/Tweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p352-b271",
+      "page_refs": [
+        352
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "271",
+          "viewer_page": 352
+        }
+      ],
+      "actors": [
+        {
+          "id": "irmhild-bossdorf",
+          "kind": "person",
+          "name": "Irmhild Boßdorf",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "irmhild-bossdorf-instagram-story-2025-06-25",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "irmhild-bossdorf",
+          "title": "Instagram-Story mit Grafik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-25",
+          "accessed_on": "2025-06-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sommer Sonne Remigration",
+      "claim_in_filing": "Der Schriftsatz gibt eine Beschriftung der von Boßdorf verbreiteten Instagram-Grafik wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur die wörtliche Grafikbeschriftung auf S. 352 bildgeprüft, nicht die gesamte Story und nicht die Urheberschaft der Grafik. Beleg 271 unmittelbar danach. Originalstory nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p422-b91",
+      "page_refs": [
+        422
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "91",
+          "viewer_page": 422
+        }
+      ],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker",
+          "aliases": [
+            "Weidel"
+          ]
+        },
+        {
+          "id": "afd-fraktion-bundestag",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Deutschen Bundestag",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p422-b91-137",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-bundestag",
+          "title": "Tweet der AfD-Fraktion im Deutschen Bundestag mit Pressekonferenz-Aussagen von Alice Weidel",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-09",
+          "accessed_on": "2025-09-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das haben Sie ganz richtig verstanden, dass ich absolut dagegen bin, weitere Afghanen einzufliegen. Diese Politik der regellosen Zuwanderung führt zu keinem Ziel und ist zum Nachteil der einheimischen Bevölkerung, weil unsere Kulturen nicht kompatibel sind. Und wir dürfen uns auch nicht mehr leisten, Menschen aus der Steinzeitscharia hier weiter einzufliegen und sie auch noch mit deutschem Steuergeld zu alimentieren. Die Leute haben auch die Schnauze voll. Das muss ich Ihnen sagen, ganz klar. Sie haben die Nase voll, weil die Afghanen die Bevölkerungsgruppe ist, mit der höchsten Kriminalitätsbelastung von Rohheitsdelikten. Und so kann es nicht mehr weitergehen. Wenn wir, und das werde ich Ihnen ganz klipp und klar sagen, wenn wir als AfD in der Regierung sitzen und Regierungsverantwortung habe, werden diese Menschen sowieso zurück nach Afghanistan geschoben.",
+      "claim_in_filing": "Der Schriftsatz ordnet Weidels Antwort im Interview der pauschalen Abwertung von Afghanen zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Vollständiger Antwortblock auf S. 422 im WebP geprüft. Frage der Journalistin beginnt S. 421 und endet S. 422 vor dem Sprecherwechsel; nicht Teil des Zitats. Gemeinsame Belegzeile 91/137, hier Anker 91. Tweetdatum ist nicht gesichert das Pressekonferenzdatum. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p616-b797",
+      "page_refs": [
+        616
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "797",
+          "viewer_page": 616
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p616-b797",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet von Fabian Küble (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-05",
+          "accessed_on": "2026-03-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Stasi-Clownstaat auf Wish bestellt",
+      "claim_in_filing": "Der Schriftsatz gibt eine Küble zugeschriebene kurze Formulierung wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung 2026-12-17",
+      "notes": "Nur die im anwaltlichen Satz auf S. 616 ausdrücklich abgesetzte Wortfolge, kein vollständig reproduzierter Tweet. Beleg 797 folgt unmittelbar; Beleg 754 davor und 800 danach sind getrennt. Originalpost nicht unabhängig geprüft."
     }
   ]
 }

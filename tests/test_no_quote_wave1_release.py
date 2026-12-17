@@ -20,6 +20,7 @@ APPROVED_GATE_SHA256 = 'ff6e2a6e92a8250fcf888772de90eabeece7f3d95f402091a2dc333d
 APPROVED_AUDIT_RECORDS_SHA256 = '941f11b19a8731864187740305b236bc182a55df3dea1e013b912d6c40c81140'
 OTHER_CANDIDATES_SHA256 = 'da45773a24928c8ed20bd0efb3d62c087c11e446ac50fd64f9b391eefb6a8039'
 OTHER_CANDIDATES_AFTER_WAVE_SIX_SHA256 = 'f1e86320932ad19b6b423e520b9e5b88cad3d9a2cc8d738b7b3dbd2deca595c7'
+OTHER_CANDIDATES_AFTER_WAVE_SEVEN_SHA256 = '54b7edc0b54950f884da7ed1052a766b97b1faaff6c0f47fe10bd41c047fae69'
 BOUND_FIELDS = ('candidate_id', 'entry_id', 'old_candidate_status', 'new_candidate_status',
                 'entry_canonical_sha256', 'quote_utf8_sha256', 'image_sha256_by_page',
                 'first_pass_file_sha256', 'first_pass_decision_sha256', 'second_qc_file_sha256',
@@ -60,12 +61,14 @@ class WaveOneReleaseTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave5.json').read_text())['entries']}
         new_ids |= {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave6.json').read_text())['entries']}
+        new_ids |= {row['candidate_id'] for row in json.loads(
+            (ROOT / 'data/fast_quote_wave7.json').read_text())['entries']}
         old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
-        self.assertEqual(digest(old_candidates), OTHER_CANDIDATES_AFTER_WAVE_SIX_SHA256)
-        self.assertEqual(len(old_candidates), 855)
-        self.assertEqual(len(evidence), 604)
+        self.assertEqual(digest(old_candidates), OTHER_CANDIDATES_AFTER_WAVE_SEVEN_SHA256)
+        self.assertEqual(len(old_candidates), 834)
+        self.assertEqual(len(evidence), 625)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -97,7 +100,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 604)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 625)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))
