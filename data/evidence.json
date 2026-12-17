@@ -28374,7 +28374,8 @@
     {
       "id": "filing-p147-b234",
       "page_refs": [
-        147
+        147,
+        527
       ],
       "filing_citations": [
         {
@@ -28382,6 +28383,12 @@
           "collection_date": "2026-02-13",
           "beleg_number": "234",
           "viewer_page": 147
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "234",
+          "viewer_page": 527
         }
       ],
       "actors": [
@@ -28411,9 +28418,9 @@
           "verification": "filing_only"
         }
       ],
-      "quote": "Das Altparteienkartell verfolgt gleichermaßen eine Politik der Deutschlandabschaffung. Am Ende gibt es kein deutsches Volk, die Wirtschaft ist ruiniert und die Gesellschaft fragmentiert in gegensätzlichen Interessensgruppen. Gegen Deutschlands Untergang gibt es eine Alternative. Nur eine.",
+      "quote": "Ob demografisch, wirtschaftlich, gesellschaftlich: Das Altparteienkartell verfolgt gleichermaßen eine Politik der Deutschlandabschaffung. Am Ende gibt es kein deutsches Volk, die Wirtschaft ist ruiniert und die Gesellschaft fragmentiert in gegensätzlichen Interessensgruppen. Gegen Deutschlands Untergang gibt es eine Alternative. Nur eine.",
       "claim_in_filing": "Der Schriftsatz zitiert einen Facebook-Eintrag der AfD Bremen (Materialsammlung 13.02.2026, Beleg Nr. 234).",
-      "notes": "Vollständiger abgegrenzter Block und Belegzeile S. 147 bildlich geprüft; Originalpost und Urheberschaft nicht unabhängig geprüft.",
+      "notes": "Vollständiger abgegrenzter Block und Belegzeile S. 147 bildlich geprüft; Originalpost und Urheberschaft nicht unabhängig geprüft. Dieselbe Quelle auf S. 527 mit zusätzlichem Eingangssatz abgedruckt; längeren Wortlaut und zweite Belegstelle ergänzt.",
       "occurred_start": null,
       "occurred_end": null,
       "date_precision": "unknown",
@@ -36614,6 +36621,518 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatz-WebP-Bildprüfung, S. 585–587",
       "notes": "Gesonderter vollständig gedruckter Bildtext zu Beleg 574. König nur als Publisher des Beitrags mit beigefügtem Bild, nicht als Autor des Bildtextes erfasst. Bildoriginal und Urheberschaft nicht unabhängig geprüft."
+    },
+    {
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "11",
+          "viewer_page": 178
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "thomas-benninghaus-facebook-2025-04-26-share",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-benninghaus",
+          "title": "Geteilter Facebook-Eintrag von Björn Höcke (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-26",
+          "accessed_on": "2025-05-21",
+          "verification": "filing_only"
+        },
+        {
+          "id": "bjoern-hoecke-facebook-2025-04-26-beleg-11",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Facebook-Eintrag mit Begleittext und RESETTLEMENT-Grafik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-26",
+          "accessed_on": "2025-04-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "id": "filing-p177-b11-benninghaus-share",
+      "page_refs": [
+        177,
+        178
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "attributed_author"
+        },
+        {
+          "id": "thomas-benninghaus",
+          "kind": "person",
+          "name": "Thomas Benninghaus",
+          "role": "publisher"
+        }
+      ],
+      "quote": "Während man sich hier um das Wohlergehen der Menschen aus der ganzen Welt sorgt spielen die Sorgen und Nöte der Urbevölkerung der neuen Siedlungsgebiete keine Rolle: Wir werden gar nicht erst gefragt. Die Massenverschiebung von Menschen wird in Hinterzimmern beschlossen, eine öffentliche Diskussion darüber scheint offenbar nicht erwünscht zu sein. Das Tabu geht in Deutschland so weit daß bereits umschreibende Begriffe wie ‚Umvolkung‘ kriminalisiert werden sollen. Dieses Schlagwort wird uns heute bereits als Indikator für vermeintliche ‚Verfassungsfeindlichkeit‘ verkauft, obwohl es doch keinen größeren Angriff auf diese Ordnung geben kann, als den sukzessiven, aber planmäßig organisierten Austausch des Souveräns des Grundgesetzes",
+      "claim_in_filing": "Der Schriftsatz gibt den Begleittext als Facebook-Eintrag Björn Höckes wieder, den Thomas Benninghaus weiterverbreitete; Beleg 11 nennt beide Facebook-Einträge mit je eigenem Abrufdatum.",
+      "notes": "Vollständiger gedruckter Textblock auf S. 177. Der publizierte Herne-Beleg 58 enthält nur einen Teil desselben Höcke zugeschriebenen Textes in einer anderen Weiterverbreitung; Beleg 11 ist ein eigenständiger Share. Originalbeiträge nicht unabhängig eingesehen; keine Ereignisdatierung aus den Publikationsdaten."
+    },
+    {
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "11",
+          "viewer_page": 178
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "thomas-benninghaus-facebook-2025-04-26-share",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-benninghaus",
+          "title": "Geteilter Facebook-Eintrag von Björn Höcke (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-26",
+          "accessed_on": "2025-05-21",
+          "verification": "filing_only"
+        },
+        {
+          "id": "bjoern-hoecke-facebook-2025-04-26-beleg-11",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Facebook-Eintrag mit Begleittext und RESETTLEMENT-Grafik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-26",
+          "accessed_on": "2025-04-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "id": "filing-p178-b11-graphic",
+      "page_refs": [
+        177,
+        178
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "publisher"
+        },
+        {
+          "id": "thomas-benninghaus",
+          "kind": "person",
+          "name": "Thomas Benninghaus",
+          "role": "publisher"
+        }
+      ],
+      "quote": "RESETTLEMENT Die »Umvolkung«, die man so nicht nennen darf",
+      "claim_in_filing": "Der Schriftsatz druckt eine beigefügte Grafik mit dieser Beschriftung ab; Beleg 11 nennt Höckes Facebook-Eintrag und die Weiterverbreitung durch Benninghaus.",
+      "notes": "Grafikbeschriftung auf S. 178 und zitierende Beschreibung auf S. 177; nicht als gesprochener oder persönlich verfasster Wortlaut Höckes modelliert. Ähnliche Grafik ist separat für Herne-Beleg 58 (S. 232) publiziert, aber dieser Beleg ist eine andere Weiterverbreitung. Originaldatei nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p315-b392-mennerich",
+      "page_refs": [
+        315,
+        316
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "392",
+          "viewer_page": 316
+        }
+      ],
+      "actors": [
+        {
+          "id": "benjamin-mennerich",
+          "kind": "person",
+          "name": "Benjamin Mennerich",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-fraktion-hamburg",
+          "kind": "organization",
+          "name": "AfD-Fraktion Hamburg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p316-b392",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-hamburg",
+          "title": "Tweet der AfD-Fraktion Hamburg mit Mennerich-Zitat und Grafik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-04",
+          "accessed_on": "2026-04-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir müssen die importierte Gewaltkultur und ihre Träger schnellstmöglich aus den Schulen und aus Deutschland verbannen.",
+      "claim_in_filing": "Der Schriftsatz gibt eine im Fraktionstweet Benjamin Mennerich ausdrücklich zugeschriebene Forderung wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Wörtlicher vollständiger Mennerich-Block auf Bildseite 315; Belegzeile 392 oben auf 316. Getrennt von der eingebetteten Grafik. Nur Schriftsatzbild geprüft; Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p315-b392-grafik",
+      "page_refs": [
+        315,
+        316
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "392",
+          "viewer_page": 316
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-fraktion-hamburg",
+          "kind": "organization",
+          "name": "AfD-Fraktion Hamburg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p316-b392",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-hamburg",
+          "title": "Tweet der AfD-Fraktion Hamburg mit Mennerich-Zitat und Grafik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-04",
+          "accessed_on": "2026-04-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "SYRISCHE MESSERATTACKE IN DER SCHULE:\nIMPORTIERTE GEWALTKULTUR\nENDLICH VERBANNEN!",
+      "claim_in_filing": "Der Schriftsatz zeigt eine Grafik mit AfD-Fraktion-Hamburg-Logo in dem unter Beleg 392 geführten Tweet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Wortlaut direkt aus der auf Bildseite 315 gedruckten Grafik samt kleiner Überschrift; Belegzeile oben auf 316. Herausgeber-/Publisher-Rolle aus Fraktionslogo und Beleg, keine Mennerich-Sprecherrolle für Grafik. Urheber der Originalgrafik nicht unabhängig belegt; Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p367-b300-bendels-retweet",
+      "page_refs": [
+        366,
+        367
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "300",
+          "viewer_page": 367
+        }
+      ],
+      "actors": [
+        {
+          "id": "david-bendels",
+          "kind": "person",
+          "name": "David Bendels",
+          "role": "attributed_author"
+        },
+        {
+          "id": "steffen-kotre",
+          "kind": "person",
+          "name": "Steffen Kotré",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p367-b300-kotre-retweet",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "steffen-kotre",
+          "title": "Kotré-Retweet eines Tweets von David Bendels vom 31.08.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zehn Jahre ‚Wir schaffen das!‘: Merkels zynisch-blutiger Satz der Schande! […] Nichts, aber auch gar nichts Gutes ist ‚geschafft‘, seit Angela Merkel in der verlogenen Pose des moralisch überlegenen Welterlösers auf Kosten anderer die Schleusen zur unkontrollierten Massenmigration weit aufgerissen und Deutschland zum wehrlosen Beuteland gemacht hat. Was Merkel ‚schaffen‘ wollte, nämlich Deutschland mit Millionen kulturfremder Migranten zu fluten, das wollte die große Mehrheit des deutschen Volkes nie ‚schaffen‘! Doch bis heute rühmt sich die wohl schlimmste Schreibtischtäterin, die jemals an der Spitze einer Bundesregierung stand, ihrer verhängnisvollen und blutigen Entscheidung, die Deutschland in dramatischer Geschwindigkeit in eine epochale Katastrophe gestürzt hat. Bis heute will sie nicht einsehen, was sie damit diesem Land und seinen Bürgern gegen deren Willen angetan hat, denen ihr Willkommensputsch Wohlstand, Freiheit, Sicherheit, Heimat und Zukunft genommen und allzu vielen die Gesundheit, das Leben, ihr privates Glück und geliebte Menschen geraubt hat. […] ‚Wir‘ - das sind die Opfer der täglichen Messerangriffe und Gruppenvergewaltigungen, die Leidtragenden von Verwahrlosung, Unsicherheit, Zensur und Milliardenverschwendung, für die der abstiegsbedrohte schrumpfende Rest der Nettosteuerzahler in diesem Land mitleidlos ausgeplündert wird, damit sich eine Nomenklatura aus Lobbyisten und Profiteuren des Asyl-Business schamlos bereichern kann. […] Die Flutung unseres Landes mit illegalen Migranten und Abkassierern hat lange vorher begonnen und sie hat mit ihr nicht geendet. […] Die Deutschen müssen [sich das Land] zurückholen, um ihren Untergang noch abzuwenden. Die Zeit dafür läuft unerbittlich ab.",
+      "claim_in_filing": "Der Schriftsatz führt einen von Steffen Kotré auf X verbreiteten Tweet David Bendels' als Darstellung von Migration als Katastrophen- und Niedergangsgeschichte an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Vollständiger im Schriftsatz gedruckter, bereits dort mehrfach mit […] gekürzter Zitatblock; ursprünglicher Tweet nicht unabhängig geprüft. Bendels ist laut Schriftsatz Wortlautautor, Kotré nur Verbreiter/Retweeter. Der 31.08.2025 datiert den originalen Tweet, nicht nachweislich den Retweet; dessen Veröffentlichungsdatum bleibt null. Nicht mit Kotré-Beleg 329 oder Kraft-Beleg 259 vermengen."
+    },
+    {
+      "id": "filing-p447-b471-bardot-reposts",
+      "page_refs": [
+        447
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "471",
+          "viewer_page": 447
+        }
+      ],
+      "actors": [
+        {
+          "id": "albert-breininger",
+          "kind": "person",
+          "name": "Albert Breininger",
+          "role": "publisher"
+        },
+        {
+          "id": "petra-federau",
+          "kind": "person",
+          "name": "Petra Federau",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "albert-breininger-facebook-2026-01-03-b471",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "albert-breininger",
+          "title": "Verbreiteter, Brigitte Bardot zugeschriebener Text (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-03",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only"
+        },
+        {
+          "id": "petra-federau-x-2025-12-29-b471",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "petra-federau",
+          "title": "Derselbe verbreitete Text (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-29",
+          "accessed_on": "2026-04-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "„Und jetzt wird mein Land, Frankreich, mein Vaterland, meine Heimat, mit Billigung aufeinanderfolgender Regierungen erneut von der Invasion einer fremden, insbesondere muslimischen Überbevölkerung heimgesucht, der wir uns unterwerfen. Wir müssen uns gegen unseren Willen dieser muslimischen Überflutung beugen.“",
+      "claim_in_filing": "Der Schriftsatz berichtet, Albert Breininger habe einen Brigitte Bardot zugeschriebenen Text auf Facebook verbreitet; Petra Federau habe denselben Text zuvor auf X gepostet. Die ursprüngliche Autorschaft wird dadurch nicht belegt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Vollständiger gedruckter Wortlaut auf S. 447; Einführung und Zuschreibung auf S. 446, beide Beleg-471-Zeilen auf S. 447. Ein Zitatgegenstand mit zwei getrennten Verbreitungsquellen, kein Bardot-Originalpost und keine gesicherte Bardot-Urheberschaft. Originalposts nicht unabhängig geprüft; Publikationsdaten sind keine Ereignisdaten."
+    },
+    {
+      "id": "filing-p560-b211",
+      "page_refs": [
+        560
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "211",
+          "viewer_page": 560
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p560-b211",
+          "type": "social-post",
+          "platform": null,
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Höcke-Beitrag vom 13.09.2025 zum Beschluss des BGH (beschreibender Titel; Plattform im Schriftsatz widersprüchlich)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-13",
+          "accessed_on": "2025-09-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Kampf für die Meinungsfreiheit geht weiter! Gestern erhielt ich den Beschluß des BGH, mit dem die Revision der Urteile der Halle-Prozesse abgelehnt wurde. [...] Mein Gefühl ist, daß die deutsche Justiz in immer mehr Fällen nur noch die Narrative der Machthaber ausurteilt. Das heißt natürlich nicht, daß es auch noch sehr neutral arbeitende Richter gibt. Justiz wurde zu allen Zeiten von der Herrschaft als Kampfinstrument gegen die Opposition mißbraucht – und zwar nicht nur in autokratischen Staaten. Ich habe lange an die Neutralität des Rechtsstaates geglaubt. Heute kann ich in der bekannten Einordnung - wer die Macht hat, hat das Recht - viel Plausibilität erkennen. Ich darf daran zweifeln, daß ich als vom Establishment am meisten stigmatisierter Oppositionspolitiker in diesem Staat jemals Recht bekomme. Für mich gilt offenkundig nicht mehr das Gleichbehandlungsgebot, das konstitutiv für den Rechtsstaat ist.",
+      "claim_in_filing": "Der Schriftsatz führt Höckes Äußerung zum Beschluss des BGH als Beispiel für seine Darstellung der Justiz an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Vollständiger eingerückter Block (6) vor Beleg 211 auf S. 560 bildgeprüft, mit gedruckter Auslassung; das vorangehende Buchzitat auf S. 559, Frömmings Retweet/701 und Höckes Redebeitrag/213 sind andere Quellen. Die Einleitung nennt einen Tweet, die Belegzeile einen Facebook-Eintrag. Plattform daher unbekannt; Datum nur für die Quellenpublikation, kein eigenständiges Ereignisdatum. Originalpost und Identität nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p610-b697-shared",
+      "page_refs": [
+        609,
+        610
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "697",
+          "viewer_page": 610
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bezirksverband-berlin-lichtenberg",
+          "kind": "organization",
+          "name": "AfD-Bezirksverband Berlin-Lichtenberg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-bezirksverband-berlin-lichtenberg-x-2025-09-01",
+          "type": "social-post",
+          "platform": "X/Twitter",
+          "publisher_actor_id": "afd-bezirksverband-berlin-lichtenberg",
+          "title": "Tweet vom 01.09.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-01",
+          "accessed_on": "2025-09-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich habe die Daten an eine KI geliefert und auf Basis der Sterbetafeln die Wahrscheinlichkeit ausrechnen lassen, dass die 4 toten AfD-Kandidaten zufällig gestorben sind. Diese Wahrscheinlichkeit beträgt 1 zu 1,62 Millionen, also praktisch Null. In einem normalen Land würde das die Kripo auf den Plan rufen. #Demokratiesimulation",
+      "claim_in_filing": "Der Schriftsatz gibt diesen Text als vom AfD-Bezirksverband Berlin Lichtenberg geteilten Tweet wieder; der ursprüngliche Verfasser des geteilten Textes wird nicht genannt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Vollständiger geteilter Tweet auf S. 609; Beleg 697 erst auf S. 610 nach dem separaten zustimmenden Kommentar. Verband nur als teilender Herausgeber modelliert, ursprünglicher Autor unbekannt; Datum nur für den Beleg-Tweet. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p610-b697-comment",
+      "page_refs": [
+        610
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "697",
+          "viewer_page": 610
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bezirksverband-berlin-lichtenberg",
+          "kind": "organization",
+          "name": "AfD-Bezirksverband Berlin-Lichtenberg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-bezirksverband-berlin-lichtenberg-x-2025-09-01",
+          "type": "social-post",
+          "platform": "X/Twitter",
+          "publisher_actor_id": "afd-bezirksverband-berlin-lichtenberg",
+          "title": "Tweet vom 01.09.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-01",
+          "accessed_on": "2025-09-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es muß in diesem Land noch möglich sein, Vermutungen auszusprechen. Das ein solches Zusammentreffen des Todes von 4 AfD-Kandidaten in NRW. so kurz vor den Wahlen, sehr unwahrscheinlich ist, ist Fakt und keine Verschwörungstheorie. Wir erwarten das die Stebefälle gerichtsmedizinisch unabhängig untersucht werden.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen zustimmenden Kommentar zum zuvor geteilten Tweet dem AfD-Bezirksverband Berlin Lichtenberg zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Eigenständiger vollständiger Kommentar auf S. 610 vor Beleg 697, nicht der geteilte Tweet auf S. 609; eigentümliche Grammatik und Druckschreibweise beibehalten. Originalquelle nicht unabhängig geprüft."
     }
   ]
 }

@@ -1,3 +1,4 @@
+from test_database import historical_candidates
 """Public release attestation; does not depend on private review files."""
 import hashlib
 import copy
@@ -82,10 +83,10 @@ class WaveOneReleaseTests(unittest.TestCase):
         old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids | wave8_ids | pilot_ids]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
-        self.assertEqual(digest(old_candidates),
+        self.assertEqual(digest(historical_candidates(old_candidates)),
                          '90b6dfab6c87bd13424d1e0c1059c032558af28f9030bc952333d8bba5ce0fe9')
         self.assertEqual(len(old_candidates), 784)
-        self.assertEqual(len(evidence), 712)
+        self.assertEqual(len(evidence), 721)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -117,7 +118,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 712)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 721)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))

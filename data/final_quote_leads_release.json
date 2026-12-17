@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "method": "Schriftsatz-WebP-Bildprüfung; Originalquellen nicht unabhängig geprüft",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-178-ref-11-01",
+      "entry_ids": [
+        "filing-p177-b11-benninghaus-share",
+        "filing-p178-b11-graphic"
+      ],
+      "disposition": "new_findings"
+    },
+    {
+      "candidate_id": "page-316-ref-392-01",
+      "entry_ids": [
+        "filing-p315-b392-mennerich",
+        "filing-p315-b392-grafik"
+      ],
+      "disposition": "new_findings"
+    },
+    {
+      "candidate_id": "page-367-ref-300-01",
+      "entry_ids": [
+        "filing-p367-b300-bendels-retweet"
+      ],
+      "disposition": "new_findings"
+    },
+    {
+      "candidate_id": "page-447-ref-471-01",
+      "entry_ids": [
+        "filing-p447-b471-bardot-reposts"
+      ],
+      "disposition": "new_findings"
+    },
+    {
+      "candidate_id": "page-527-ref-234-01",
+      "entry_ids": [
+        "filing-p147-b234"
+      ],
+      "disposition": "merged_existing"
+    },
+    {
+      "candidate_id": "page-560-ref-211-01",
+      "entry_ids": [
+        "filing-p560-b211"
+      ],
+      "disposition": "new_findings"
+    },
+    {
+      "candidate_id": "page-610-ref-697-01",
+      "entry_ids": [
+        "filing-p610-b697-shared",
+        "filing-p610-b697-comment"
+      ],
+      "disposition": "new_findings"
+    },
+    {
+      "candidate_id": "page-447-ref-471-02",
+      "entry_ids": [
+        "filing-p447-b471-bardot-reposts"
+      ],
+      "disposition": "already_covered"
+    }
+  ],
+  "merged_correction": {
+    "candidate_id": "page-527-ref-234-01",
+    "entry_id": "filing-p147-b234",
+    "additional_viewer_page": 527,
+    "beleg_number": "234"
+  },
+  "holds": [
+    {
+      "candidate_id": "page-077-ref-21-03",
+      "category": "Kein freigegebenes vollständiges Druckzitat"
+    },
+    {
+      "candidate_id": "page-078-ref-22-01",
+      "category": "Kein freigegebenes vollständiges Druckzitat"
+    },
+    {
+      "candidate_id": "page-119-ref-175-04",
+      "category": "Kein freigegebenes vollständiges Druckzitat"
+    },
+    {
+      "candidate_id": "page-161-ref-29-03",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-162-ref-41-01",
+      "category": "Quellen- und Plattformzuordnung ungeklärt"
+    },
+    {
+      "candidate_id": "page-163-ref-164-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-205-ref-144-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-247-ref-155-02",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-248-ref-157-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-320-ref-90-03",
+      "category": "Kein freigegebenes vollständiges Druckzitat"
+    },
+    {
+      "candidate_id": "page-353-ref-345-03",
+      "category": "Urheberschaft des gedruckten Kommentars ungeklärt"
+    },
+    {
+      "candidate_id": "page-357-ref-202-03",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-385-ref-217-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-399-ref-198-03",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-457-ref-149-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-507-ref-165-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-514-ref-616-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-545-ref-669-03",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-546-ref-248-01",
+      "category": "Screenshotwortlaut nicht vollständig lesbar"
+    },
+    {
+      "candidate_id": "page-548-ref-581-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-548-ref-586-02",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-566-ref-814-01",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    },
+    {
+      "candidate_id": "page-570-ref-168-02",
+      "category": "Quellenzuordnung und Zitatgrenze ungeklärt"
+    }
+  ],
+  "not_quote": [
+    {
+      "candidate_id": "page-672-ref-351-03",
+      "category": "Kein eigenständiges Druckzitat"
+    }
+  ]
+}

@@ -847,10 +847,10 @@
       "beleg_number": "11",
       "image_sha256": "2b399c193613c1d143898dd92041e2b4fcb573f6316cffa504f8a6680e4d52fe",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 11: Benninghaus, Thomas: geteilter Facebook-Eintrag vom 26.04.2025, abgerufen am 21.05.2025: Höcke, Björn: Facebook-Eintrag vom 26.04.2025, abgerufen am 28.04.2025 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-179-ref-20-01",
@@ -1804,10 +1804,10 @@
       "beleg_number": "392",
       "image_sha256": "cff6f409e75919bd8c9db42a26b0be900414442ad64b0bd3500297aeed1a29a5",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 392: AfD-Fraktion Hamburg: Tweet vom 04.04.2026, abgerufen am 10.04.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-005-pilot10",
-      "reviewed_on": "2026-12-15",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-318-ref-57-02",
@@ -2127,10 +2127,10 @@
       "beleg_number": "300",
       "image_sha256": "73425a8904d7cf51dad775530d63ac233ddf0fdd61e5de7a787507cae3a5adff",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 300: Kotré, Steffen: Retweet eines Tweets vom 31.08.2025, abgerufen am 27.10.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-368-ref-216-02",
@@ -2660,10 +2660,10 @@
       "beleg_number": "471",
       "image_sha256": "dee0babd69a825c410a565ffc501be7c07fb50489ba105a8c5815afa590e27b4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 471: Breininger, Albert: Facebook- Eintrag vom 03.01.2026, abgerufen am 21.04.2026 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-448-ref-147-01",
@@ -3018,10 +3018,10 @@
       "beleg_number": "234",
       "image_sha256": "59b533519f215ba6152454c4736a4a8df70bbdb52a6d9bef7acc6aab29a34d53",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 234: AfD Bremen: Facebook-Ein- trag vom 30.10.2025, abgerufen am 09.02.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-528-ref-175-02",
@@ -3234,10 +3234,10 @@
       "beleg_number": "211",
       "image_sha256": "7a7f1a5749522c3e01b60cb8bfbacbfdb50e5d32666f88bceb15eaa2f1dd040f",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 211: Höcke, Björn: Facebook-Ein- trag vom 13.09.2025, abgerufen am 15.09.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-561-ref-233-01",
@@ -5626,10 +5626,10 @@
       "beleg_number": "471",
       "image_sha256": "dee0babd69a825c410a565ffc501be7c07fb50489ba105a8c5815afa590e27b4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 471: Federau, Petra: Tweet vom 29.12.2025, abgerufen am 01.04.2026 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-448-ref-148-02",
@@ -6288,10 +6288,10 @@
       "beleg_number": "697",
       "image_sha256": "d2225cec1d8644d7519446b03fb43a174ddeae057993af40a1e773d86c3d39c4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 697: AfD-Bezirksverband Lichten- berg von Berlin: Tweet vom 01.09.2025, abgerufen am 01.09.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-611-ref-636-02",
