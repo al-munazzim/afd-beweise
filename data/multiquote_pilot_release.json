@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich am Schriftsatz-Seitenbild; keine unabhängige Zweitprüfung",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-074-ref-15-02",
+      "entry_ids": [
+        "filing-p074-b15-kotre-remigration",
+        "filing-p074-b15-kotre-vorfeld"
+      ],
+      "viewer_page": 74,
+      "beleg_number": "15"
+    },
+    {
+      "candidate_id": "page-233-ref-49-02",
+      "entry_ids": [
+        "filing-p233-b49-michalzik-post",
+        "filing-p233-b49-michalzik-reply"
+      ],
+      "viewer_page": 233,
+      "beleg_number": "49"
+    },
+    {
+      "candidate_id": "page-280-ref-200-02",
+      "entry_ids": [
+        "filing-p280-b200-text",
+        "filing-p280-b200-graphic"
+      ],
+      "viewer_page": 280,
+      "beleg_number": "200"
+    },
+    {
+      "candidate_id": "page-213-ref-40-03",
+      "entry_ids": [
+        "filing-p213-b40-text",
+        "filing-p213-b40-graphic"
+      ],
+      "viewer_page": 213,
+      "beleg_number": "40"
+    },
+    {
+      "candidate_id": "page-434-ref-232-02",
+      "entry_ids": [
+        "filing-p434-b232-program-p5",
+        "filing-p434-b232-program-p43",
+        "filing-p434-b232-program-p47"
+      ],
+      "viewer_page": 434,
+      "beleg_number": "232"
+    },
+    {
+      "candidate_id": "page-565-ref-787-01",
+      "entry_ids": [
+        "filing-p565-b787-speech-015745",
+        "filing-p565-b787-speech-021124",
+        "filing-p565-b787-speech-020347"
+      ],
+      "viewer_page": 565,
+      "beleg_number": "787"
+    }
+  ]
+}

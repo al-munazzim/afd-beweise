@@ -32909,6 +32909,720 @@
       "verification_status": "reviewed",
       "reviewer": "Agentenprüfung: lokale Schriftsatzbildprüfung",
       "notes": "Zitat und Beleg direkt an lokalen Schriftsatz-WebP geprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert. Seite 400 kürzerer Abdruck, Belegzeile folgt Seite 401; Seite 626 enthält denselben Text mit zusätzlichem Schluss und derselben Belegzeile. Ein Zitat mit beiden Zitationen, Postdatum kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p074-b15-kotre-remigration",
+      "page_refs": [
+        74
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "15",
+          "viewer_page": 74
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p074-b15",
+          "type": "interview",
+          "platform": "X",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "Deutschland-Kurier-X-Beitrag: Interview mit Lena Kotré und Gabriele Mailbeck (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-30",
+          "accessed_on": "2026-06-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration ist die Lösung für so viele Probleme. Remigration schafft Wohnraum. Remigration schafft sichere Bildung für unsere Kinder. Remigration schafft sichere Straßen. Wir als Frauen müssen uns gerade wieder sicher fühlen dürfen und da kann nur Remigration helfen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Lena Kotré in einem Deutschland-Kurier-Interview eine Äußerung zu Remigration und Sicherheit zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Erster eingerückter Interviewblock auf S. 74 nach Kotré/Mailbeck-Einleitung; eigener abgeschlossener Wortlaut. Zweiter Block folgt nach neuer Einleitung, beide vor Beleg 15. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p074-b15-kotre-vorfeld",
+      "page_refs": [
+        74
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "15",
+          "viewer_page": 74
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p074-b15",
+          "type": "interview",
+          "platform": "X",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "Deutschland-Kurier-X-Beitrag: Interview mit Lena Kotré und Gabriele Mailbeck (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-30",
+          "accessed_on": "2026-06-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das rechte Vorfeld in ganz Europa muss massiv unterstützt werden. [...] Wir können nur gemeinsam gewinnen. Wir brauchen alle Kräfte. Wir müssen Kräfte bündeln. Wenn wir uns zerstreiten, wenn wir uns distanzieren, dann können wir dann nicht gewinnen. Dann macht jeder so seine eigene Sache und am Ende werden wir nichts erreichen. Nur wenn wir stark sind, wenn wir zusammenhalten, können wir Remigration gelingen lassen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Lena Kotré in demselben Interview eine gesonderte Äußerung über das politische Vorfeld zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Zweiter eingerückter Interviewblock auf S. 74 nach separater Vorfeld-Einleitung; gedruckte Auslassung [...] beibehalten, Ende unmittelbar vor Beleg 15. Beleg 14 gehört zum vorangehenden Screenshot, Beleg 16 zum folgenden Foto-Post. Originalinterview nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p233-b49-michalzik-post",
+      "page_refs": [
+        233
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "49",
+          "viewer_page": 233
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-michalzik",
+          "kind": "person",
+          "name": "Kevin Michalzik",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p233-b49-post",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kevin-michalzik",
+          "title": "Tweet von Kevin Michalzik über ethnische Zugehörigkeit (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-18",
+          "accessed_on": "2025-08-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Um ethnischer Deutscher zu sein MUSS man deutscher Abstammung sein und das Deutschsein ist im Allgemeinen eben nun mal sehr stark damit korreliert, wer das verleugnet der betrügt sich selbst und die Antideutschen & Linken haben die Mehrzahl der Menschen in diesem Land in den Glauben hinein gegaslichtert das, wenn wir diesen Selbstbetrug nicht länger aufrechterhalten, dass dann die KZs wieder aufgemacht werden.",
+      "claim_in_filing": "Der Schriftsatz gibt eine Kevin Michalzik zugeschriebene Äußerung über ethnische Zugehörigkeit wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Erster eigener Zitatblock in Unterpunkt 20(1) auf S. 233; beginnt nach Namenszeile und endet vor der redaktionellen Einleitung zur Kommentarfrage. Beleg 49 folgt nach der Antwort; Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p233-b49-michalzik-reply",
+      "page_refs": [
+        233
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "49",
+          "viewer_page": 233
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-michalzik",
+          "kind": "person",
+          "name": "Kevin Michalzik",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p233-b49-reply",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kevin-michalzik",
+          "title": "Michalziks Antwort auf eine Kommentarfrage unter seinem Tweet (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-08-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Gibt bereits sogar zwei, nennen sich Geburtsurkunde & Stammbaum",
+      "claim_in_filing": "Der Schriftsatz gibt Michalziks Antwort auf die Frage eines anderen Kommentators nach einem Nachweis wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Eigenständiger Antwortblock nach der Frage eines anderen Kommentators, direkt vor Beleg 49 auf S. 233. Der 18.08.2025 datierte Tweet belegt kein gesondertes Datum der Antwort; deshalb Veröffentlichungsdatum der Reply unbekannt. Originalreply nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p280-b200-text",
+      "page_refs": [
+        280
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "200",
+          "viewer_page": 280
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-facebook-2026-05-31",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag zu Rauchverbot in Freibädern (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-31",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Endlich beschäftigt sich die CDU mit den wirklich wichtigen Dingen - oder auch nicht: Ab morgen herrscht in den Freibädern in Baden-Württemberg ein Rauchverbot – gegrabscht wird auch weiterhin. Während man die schwarz-grüne Verbotspolitik umsetzt, bleiben echte Probleme ungelöst.",
+      "claim_in_filing": "Der Schriftsatz führt einen AfD-Facebook-Text und eine davon getrennte Beitragsgrafik unter Belegkonvolut 27.11.2026, Beleg Nr. 200 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am kanonischen WebP (Mehrfachzitat-Pilot B)",
+      "notes": "Vollständiger abgedruckter Beitragstext; separate Grafikaufschrift unter demselben Beleg als eigenes Finding. Facebook-Original nicht unabhängig geprüft; Veröffentlichungsdatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p280-b200-graphic",
+      "page_refs": [
+        280
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "200",
+          "viewer_page": 280
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-afd-facebook-2026-05-31",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag zu Rauchverbot in Freibädern (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-31",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "SCHWARZ-GRÜN: RAUCHVERBOT IN FREIBÄDERN\nZIGARETTEN SIND NICHT DAS PROBLEM IM SCHWIMMBAD...",
+      "claim_in_filing": "Der Schriftsatz reproduziert unter Belegkonvolut 27.11.2026, Beleg Nr. 200 neben dem Facebook-Text eine gesonderte AfD-gekennzeichnete Beitragsgrafik und beschreibt deren Bildsprache.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am kanonischen WebP (Mehrfachzitat-Pilot B)",
+      "notes": "Nur Hauptaufschrift und rote Kopfzeile der reproduzierten AfD-gekennzeichneten Grafik; die URL und das AfD-Logo sind Kennzeichnung, nicht weiterer Zitattext. AfD als Publisher des datierten Beitrags, nicht als nachgewiesene Gestalterin der Grafik. Facebook-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p213-b40-text",
+      "page_refs": [
+        213
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "40",
+          "viewer_page": 213
+        }
+      ],
+      "actors": [
+        {
+          "id": "tobias-matthias-peterka",
+          "kind": "person",
+          "name": "Tobias Matthias Peterka",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p213-b40",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "tobias-matthias-peterka",
+          "title": "Facebook-Eintrag zur Silvesternacht und Täterstatistik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-08",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Berliner Silvesternacht: 1453 #Straftaten, #Gewalt gegen Einsatzkräfte, und eine Debatte über Integrationspolitik. Offizielle Statistiken melden überwiegend ‚deutsche‘ #Tatverdächtige, doch 65 % dieser besitzen #muslimische oder osteuropäische Vornamen. Die Realität hinter den Zahlen: Durch Einbürgerungen werden aus Migranten auf dem Papier ‚Deutsche‘, was die Kriminalstatistiken verzerrt",
+      "claim_in_filing": "Der Schriftsatz ordnet den gedruckten Facebook-Text und eine eigene Grafik Tobias Matthias Peterka zu (Materialsammlung 21.05.2026, Beleg Nr. 40).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am kanonischen WebP (Mehrfachzitat-Pilot B)",
+      "notes": "Vollständiger abgedruckter Facebook-Text; separate, Peterka-gekennzeichnete Beitragsgrafik als eigenes Finding unter demselben Beleg. Facebook-Original nicht unabhängig geprüft; Veröffentlichungsdatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p213-b40-graphic",
+      "page_refs": [
+        213
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "40",
+          "viewer_page": 213
+        }
+      ],
+      "actors": [
+        {
+          "id": "tobias-matthias-peterka",
+          "kind": "person",
+          "name": "Tobias Matthias Peterka",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p213-b40",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "tobias-matthias-peterka",
+          "title": "Facebook-Eintrag zur Silvesternacht und Täterstatistik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-08",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Lüge von den deutschen Tätern\nWie Einbürgerungen die Realität verfälschen: Warum „deutsche“ Täter nicht immer Deutsche sind",
+      "claim_in_filing": "Der Schriftsatz reproduziert unter Materialsammlung 21.05.2026, Beleg Nr. 40 neben dem Facebook-Text eine separate, mit Peterkas Name und Bild versehene Beitragsgrafik.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am kanonischen WebP (Mehrfachzitat-Pilot B)",
+      "notes": "Nur Überschrift und Unterzeile der reproduzierten Grafik; Namens-/Bildkennzeichnung Peterka belegt Beitragszuordnung, nicht eigenhändige Text- oder Grafikgestaltung. Hintergrundnamen und Bildnachweis sind kein weiterer Haupttext. Facebook-Original nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p434-b232-program-p5",
+      "page_refs": [
+        434
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "232",
+          "viewer_page": 434
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p434-b232-nrw-program-2022",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "Wahlprogramm der Alternative für Deutschland für die Wahl zum 18. Landtag des Landes Nordrhein-Westfalen (2022)",
+          "identifier": null,
+          "url": "https://afd.nrw/wahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ausbreitung des Islams stoppen: Im Jahr 2080 werden zwischen 35 und 40 Prozent der Bevölkerung in Deutschland muslimischen Glaubens sein. Die AfD hält das für nicht wünschenswert und will dem politisch entgegenwirken. Dafür berufen wir uns auf das Selbstbestimmungsrecht der Völker: ‚Ein Volk hat das Recht, frei über seinen politischen Status, seine Staats- und Regierungsform und seine wirtschaftliche, soziale und kulturelle Entwicklung zu entscheiden‘.",
+      "claim_in_filing": "Der Schriftsatz führt diese Passage als Zitat aus dem AfD-NRW-Landtagswahlprogramm von 2022 auf dessen S. 5 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Eigenständiger gedruckter Programmblock (S. 5) auf Bildseite 434; gemeinsamer Beleg 232 mit gesonderten Passagen auf Programmseiten 43 und 47. Programm-URL nur im Schriftsatz genannt, Originaldokument nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p434-b232-program-p43",
+      "page_refs": [
+        434,
+        435
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "232",
+          "viewer_page": 434
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p434-b232-nrw-program-2022",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "Wahlprogramm der Alternative für Deutschland für die Wahl zum 18. Landtag des Landes Nordrhein-Westfalen (2022)",
+          "identifier": null,
+          "url": "https://afd.nrw/wahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Islam ist dabei die größte unter den Zuwandererreligionen. Er weist auch, in dogmatischer Hinsicht, die größten Widersprüche, ja Unvereinbarkeiten, mit unserer Kultur, unserer Rechtsordnung und politischen Ordnung auf. Denn der Islam ist nicht bloß Religion, sondern eine umfassende Lebensordnung.\n\nDas betrifft nicht nur, wie meist gesagt wird, familien- und erbrechtliche Fragen, die Gleichheit vor dem Gesetz oder die Gleichberechtigung von Frauen und Männern. Die Unvereinbarkeiten reichen vielmehr tief in staatsrechtliche und ethische Grundsatzfragen hinein.\n\nSo erklären die Führungspersönlichkeiten selbst der großen, als gemäßigt geltenden Strömungen des Islams, wie der Großscheich der Al-Azhar-Universität in Kairo, dass die Religion zwingend über dem Staat stehe und in ihm und durch ihn herrschen müsse, dass göttliches Recht (also die Scharia) Vorrang vor weltlichem Recht habe und dass der Islam keine Aufklärung benötige. Und sie verlangen, Ehebruch, den Abfall vom Glauben (Apostasie) oder Blasphemie mit der Todesstrafe zu ahnden.\n\nSolches Gedankengut wird alltäglich in vielen der fast tausend Moscheen und Koranschulen in Nordrhein-Westfalen verbreitet. Es bildet auch die Grundlage islamistischer Verfolgung und Bedrohung von liberalen Muslimen, die als gut integrierte Mitbürger in unserem Land leben. Viele Freitagsgebete enden mit einem Bittgebet um einen Sieg über Andersgläubige.\n\nDie AfD ist daher der Auffassung, dass der Islam im Sinne einer gesellschaftstragenden Instanz nicht zu Deutschland gehört, ja nicht gehören kann.",
+      "claim_in_filing": "Der Schriftsatz druckt diese eigenständige Passage des AfD-NRW-Landtagswahlprogramms von 2022 als Programmseite 43 ab; sie läuft über die Bildseiten 434–435.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Beginn auf Bildseite 434 und Schluss auf 435 bildgeprüft; getrennt von Programmseiten 5 und 47, gemeinsamer Beleg 232. Originalprogramm nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p434-b232-program-p47",
+      "page_refs": [
+        434,
+        435
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "232",
+          "viewer_page": 434
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p434-b232-nrw-program-2022",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "Wahlprogramm der Alternative für Deutschland für die Wahl zum 18. Landtag des Landes Nordrhein-Westfalen (2022)",
+          "identifier": null,
+          "url": "https://afd.nrw/wahlprogramm/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der islamische Gebetsruf ist jedoch Ausdruck religiöser Intoleranz, ja Unduldsamkeit. Denn nach der einleitenden Erklärung Allah ist groß folgt eine doppelte Bezeugung: Ich bezeuge, dass es keinen Gott gibt außer Allah. Ich bezeuge, dass Mohammed Allahs Gesandter ist. Damit ist unmissverständlich klar, dass mit dem einzigen Gott, den es angeblich gibt, der Gott des Islams gemeint ist, und dass kein Anspruch auf die Existenz eines anderen Gottes bestehen kann. Solche abwegigen Botschaften sollten niemals öffentlich und regelmäßig in unseren Wohnvierteln verkündet werden dürfen.",
+      "claim_in_filing": "Der Schriftsatz druckt einen gesonderten Zitatblock des AfD-NRW-Landtagswahlprogramms von 2022 auf dessen S. 47 zum Gebetsruf ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Eigenständiger Block auf Bildseite 435 mit Belegzeile 232 auf 434; der nachfolgende Retweet gehört zu Beleg 135. Originalprogramm nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p565-b787-speech-015745",
+      "page_refs": [
+        565
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "787",
+          "viewer_page": 565
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "rainer-rothfuss",
+          "kind": "person",
+          "name": "Dr. Rainer Rothfuß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p442-b474",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "rainer-rothfuss",
+          "title": "Redebeitrag in Lindenberg",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-15",
+          "accessed_on": "2026-02-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-15",
+      "occurred_end": "2026-02-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Mit Unterstützung der Medien und der etablierten Politik suggerieren sie dem Volk, das vielleicht stellenweise noch in einem Dämmerzustand ist, wir sind die Mehrheit. Seht, wir haben die Deutungshoheit, wir sind die Mehrheit. Und der Mensch ist nun mal so gepolt, dass er immer da ist, wo die Mehrheit ist. Deswegen hat das Establishment, das um seine Pfründe und um seinen Deutungsanspruch fürchtet, diese bunte Zivilgesellschaft aufgebaut, um Volk zu simulieren. Aber das Volk ist da nicht draußen. Das Volk, das ist hier. Das seid ihr.",
+      "claim_in_filing": "Der Schriftsatz führt diese Rede-Passage Höcke zu und kennzeichnet ihren Beginn mit 1:57:45; Beleg 787 nennt den Redebeitrag vom 15.02.2026 in Lindenberg.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Eigenständiger Zitatblock auf Bildseite 565; Zeitmarke 1:57:45 ist Kontext, nicht Bestandteil des Zitats. Gleiches Redebeitrags-Quellobjekt wie source-p442-b474, aber andere Worte; Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p565-b787-speech-021124",
+      "page_refs": [
+        565
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "787",
+          "viewer_page": 565
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "rainer-rothfuss",
+          "kind": "person",
+          "name": "Dr. Rainer Rothfuß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p442-b474",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "rainer-rothfuss",
+          "title": "Redebeitrag in Lindenberg",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-15",
+          "accessed_on": "2026-02-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-15",
+      "occurred_end": "2026-02-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Im Gegenteil, diejenigen, die im Augenblick noch an den Hebeln der Macht sind in diesem Lande, die haben offenkundig vor, eine Diktatur zu errichten.",
+      "claim_in_filing": "Der Schriftsatz druckt diese eigene Passage aus Höckes Redebeitrag mit Zeitmarke 2:11:24 unter Beleg 787 ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Eigenständiger kurzer Zitatblock auf Bildseite 565; Zeitmarke 2:11:24 steht außerhalb des Zitats. Originalvideo nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p565-b787-speech-020347",
+      "page_refs": [
+        565
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "787",
+          "viewer_page": 565
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "rainer-rothfuss",
+          "kind": "person",
+          "name": "Dr. Rainer Rothfuß",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p442-b474",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "rainer-rothfuss",
+          "title": "Redebeitrag in Lindenberg",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-15",
+          "accessed_on": "2026-02-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-15",
+      "occurred_end": "2026-02-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Aber wir sind in einem Stadium der Demokratie, ich sage es ganz deutlich, Entartung, wo ich sagen muss, das ist keine funktionsfähige Demokratie mehr. […] Ja, es ist noch kein totalitärer Staat, aber es ist so eine Anbahnung eines sanften Totalitarismus, auf den wir uns hineinbewegen.",
+      "claim_in_filing": "Der Schriftsatz druckt diese eigene Passage aus Höckes Redebeitrag mit Zeitmarke 2:03:47 unter Beleg 787 ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale WebP-Bildprüfung",
+      "notes": "Eigenständiger Zitatblock auf Bildseite 565; gedruckte Auslassungsmarkierung übernommen, Zeitmarke 2:03:47 außerhalb des Zitats. Der nachfolgende Podcast in Absatz (18) ist Beleg 814. Originalvideo nicht unabhängig geprüft."
     }
   ]
 }

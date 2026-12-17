@@ -84,9 +84,11 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave7.json').read_text())['entries']}
         wave8 = {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave8.json').read_text())['entries']}
+        pilot_ids = {row['candidate_id'] for row in json.loads(
+            (ROOT / 'data/multiquote_pilot_release.json').read_text())['entries']}
         self.assertEqual(digest(canonical([row for row in ledger if row['id'] not in
-                         IDS | promoted | wave2 | wave3 | wave4 | wave5 | wave6 | wave7 | wave8])),
-                         'dbee71add7841f00b7e2a2fd362a9cc490e92d9be0f11f8cdf67273cff5e0356')
+                         IDS | promoted | wave2 | wave3 | wave4 | wave5 | wave6 | wave7 | wave8 | pilot_ids])),
+                         '8ed6ab03e07ee977981d8a85ed2b89bfadec6a52c542ddd1fec19676de60bff2')
         self.assertEqual(digest(canonical([{key: value for key, value in row.items()
                                             if key != 'ocr_excerpt'}
                                            for row in ledger if row['id'] in IDS])),

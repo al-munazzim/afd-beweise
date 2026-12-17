@@ -2582,10 +2582,10 @@
       "beleg_number": "232",
       "image_sha256": "781173f1220de025bf214f35942db8c1e6f95352237dd26569848aae87e701f3",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 232: AfD Nordrhein-Westfalen: Wahl- …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-435-ref-135-01",
@@ -3298,10 +3298,10 @@
       "beleg_number": "787",
       "image_sha256": "ceb1bc3b013be67d71f1353842907e438157a3636a3234a15765eb93e6fe77a4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 787: Höcke, Björn: Redebeitrag am 15.02.2026 in Lindenberg; veröffentlicht in: www.youtube.com am 15.02.2026, Kanal: „Dr. Rainer Rothfuß“, abgerufen am 17.02.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-566-ref-814-01",
@@ -4318,10 +4318,10 @@
       "beleg_number": "15",
       "image_sha256": "ef0ea78463d7308154586e3aae294b164f1f6377a416a61a5e4951ac701e093c",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 15: Deutschland-Kurier: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-076-ref-18-02",
@@ -4948,10 +4948,10 @@
       "beleg_number": "49",
       "image_sha256": "9fb283832bd0370ee0b9f7879a719a6178540fc0bb27744837b45f045133dafc",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 49: Michalzik, Kevin: Tweet vom 18.08.2025, abgerufen am 21.08.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-235-ref-172-01",
@@ -5124,10 +5124,10 @@
       "beleg_number": "200",
       "image_sha256": "f36d29349bc84c8f352f01e03ee51a3392954b202a0023eece9e1f69e4687a95",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 200: AfD: Facebook-Eintrag vom 31.05.2026, abgerufen am 12.08.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-281-ref-203-03",
@@ -7061,10 +7061,10 @@
       "beleg_number": "40",
       "image_sha256": "de1e3f52299a1db8e0f4e66d0346bf8988ff54cfbe216dc7c41722e9ba9db6cc",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 40: Peterka, Tobias Matthias: Face- book-Eintrag vom 08.01.2025, abgerufen am 14.04.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-222-ref-684-01",
