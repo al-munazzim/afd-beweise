@@ -121,7 +121,7 @@
       "beleg_number": "389",
       "image_sha256": "5f7dd202d36e81555a5b6661b8a9dad98f87f5b7a259eb799a0bc81118ce99f5",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 389: Gottschalk, Kay: Videobeitrag; veröffentlicht in: Instagram-Eintrag vom 30.03.2026, Kanal: „kay.gott- schalk.mdb.111“, abgerufen am 10.04.2026 …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001"
     },
     {
@@ -621,7 +621,7 @@
       "beleg_number": "5",
       "image_sha256": "b009e197a58bcc924cc0e695326c1dcf3c14b41e4eece7368300049d4f2fe4d4",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 5: Berndt, Hans-Christoph: Inter- view mit AUFI, veröffentlicht in: www.aufl.tv am 04.06.2025, abgerufen am 05.06.2025, Transkript …",
-      "status": "ocr_unverified",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-002"
     },
     {
@@ -2763,10 +2763,8 @@
       "beleg_number": "124",
       "image_sha256": "aa786aeeda41a2979de3a72f243a8b0a85798ef765a02a1a8f64031e40ad7dbf",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 124: Schielke-Ziesing, Ulrike: Fa- cebook-Eintrag vom 18.04.2025, abgerufen am 09.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-batch-006-100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-batch-006-100"
     },
     {
       "id": "page-455-ref-124-02",
@@ -4240,10 +4238,8 @@
       "beleg_number": "29",
       "image_sha256": "862cc033e9526d785c52b9c4333bbc5188e5eca0f453335614453761aa7371ac",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 29: Brucker, Erhard: Redebeitrag in Regensburg; veröffentlicht in: www.youtube.com am 17.09.2025, Kanal: „Augen auf!“, abgerufen am 16.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-055-ref-42-02",
@@ -4534,10 +4530,8 @@
       "beleg_number": "110",
       "image_sha256": "1aa88c9e7d58b4b3fcf8c613b8cd3424a6792b9139b9932064e29eb39b5b5454",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 110: Youtube-Kanal Deutschland Ku- rier, Video: „„Die Jugend wählt rechts!“: Julia Gehrcekens (Generation Deut- sachland) spricht Klartext!“, in: www.youtube.com vom 23.12.2025, abgeru- fen am 29.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-104-ref-112-02",
@@ -4806,10 +4800,8 @@
       "beleg_number": "155",
       "image_sha256": "8d38274287c4e496d24ba802819b07e208b68bb1da1684b3e53501ddeefc8635",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 155: Dierkes, Rene: Tweet vom 20.02.2026, abgerufen am 23.02.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-208-ref-17-03",
@@ -5177,10 +5169,8 @@
       "beleg_number": "203",
       "image_sha256": "141e38279d3c402634d44ed185972b6ba932b6d62727f2e97fe456e39c2ba7fc",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 203: AfD: Facebook-Eintrag vom 26.06.2026, abgerufen am 12.08.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-282-ref-225-02",
@@ -5373,10 +5363,8 @@
       "beleg_number": "96",
       "image_sha256": "79dea71d10a67abdadc3ed20a796b22e23f195f9fef28432feb75bf9d86f8dc6",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 96: Bachmann, Carolin: Telegram- Beitrag vom 25.08.2025, abgerufen am 25.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-352-ref-271-04",
@@ -5510,10 +5498,8 @@
       "beleg_number": "73",
       "image_sha256": "c9acac5232360af7c34cb317ca867929bc165247c0f45d5fc67b903226589eaa",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 73: Weiß, Thorsten: Tweet vom 30.05.2025, angerufen am 30.05.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-382-ref-198-02",
@@ -5807,10 +5793,8 @@
       "beleg_number": "407",
       "image_sha256": "1bf91bab661054583d2c425665af559251a74f79b3a8924971a00049efe094ae",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 407: AfD-Ortsverband Neu-Isen- burg: Facebook-Eintrag vom 17.10.2023 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-483-ref-196-02",
@@ -5840,10 +5824,8 @@
       "beleg_number": "239",
       "image_sha256": "f001bc626cbc3795f7bd8161428cb97ba6bb788a892945a3d88ba8fc83f5f446",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 239: AfD: Facebook-Eintrag vom 11.05.2026, abgerufen am 12.08.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-497-ref-685-02",
@@ -6043,10 +6025,8 @@
       "beleg_number": "252",
       "image_sha256": "910ab504d959e2430912d3e39165fe485b690f7b219955b557e48a670c5ddbf3",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 252: Urban, Jörg: Facebook-Eintrag vom 19.07.2025, abgerufen am 17.09.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-552-ref-708-01",
@@ -6410,10 +6390,8 @@
       "beleg_number": "648",
       "image_sha256": "b7926cb3e866d190d78d16cc880e53e90d22dff61482efb812ea7474e3b82058",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 648: Wirth, Christian: Facebook- Eintrag vom 21.05.2025, abgerufen am 17.12.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-608-ref-818-02",
@@ -6600,10 +6578,8 @@
       "beleg_number": "618",
       "image_sha256": "42b76d331aa0c9d033f3eb64f8dc396cb8c3e7e3d01c7b0c2fb5aaddf3409ef4",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 618: AfD-Kreisverband Wittenberg: Facebook-Eintrag vom 31.03.2025, abgerufen am 01.04.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-625-ref-632-01",
@@ -6611,10 +6587,8 @@
       "beleg_number": "632",
       "image_sha256": "0b6f3447e8edd695fa321e7ceeadaa2bc2801a7105fbc45efe9828327eb7d723",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 632: AfD-Kreisverband Wolfenbüt- tel: Facebook-Eintrag vom 04.05.2025, abgerufen am 07.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-635-ref-265-03",
@@ -9055,10 +9029,8 @@
       "beleg_number": "55",
       "image_sha256": "68dd8ba5a4cc51704ee794bde7d5655e3258366dabdda2273ea8c8d22d2f098b",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 55: Rathert, Anna: Videobeitrag; veröffentlicht in: Instagram-Eintrag vom 18.04.2025, Kanal: „anna.rathert.mdb.afd“, abgerufen am 29.09.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-218-ref-137-02",
@@ -9126,10 +9098,8 @@
       "beleg_number": "17",
       "image_sha256": "77a2df2224ea16227ad1a66acffcdb99f774e4992ce092802d6be9e29163c4e0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 17: AfD Wolfsburg: Facebook-Ein- trag vom 06.11.2023, abgerufen am 02.06.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-239-ref-49-01",

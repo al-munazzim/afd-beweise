@@ -18,6 +18,7 @@ BASELINE_OTHER_CANDIDATES_SHA256 = '8fc0643b6b06218f51e31ba96e074b8ce8a816878122
 APPROVED_ENTRY_HASHES_SHA256 = 'b56b52e3749247efb6ef5854b4e27d4e73f990551c1222599a415cacdc7f68b7'
 APPROVED_GATE_SHA256 = 'ff6e2a6e92a8250fcf888772de90eabeece7f3d95f402091a2dc333d56610c68'
 APPROVED_AUDIT_RECORDS_SHA256 = '941f11b19a8731864187740305b236bc182a55df3dea1e013b912d6c40c81140'
+OTHER_CANDIDATES_SHA256 = '59a1b49430d5615c1cc0bfae2f1b2142a014e3132e824f577473fcd20af72e64'
 BOUND_FIELDS = ('candidate_id', 'entry_id', 'old_candidate_status', 'new_candidate_status',
                 'entry_canonical_sha256', 'quote_utf8_sha256', 'image_sha256_by_page',
                 'first_pass_file_sha256', 'first_pass_decision_sha256', 'second_qc_file_sha256',
@@ -48,13 +49,14 @@ class WaveOneReleaseTests(unittest.TestCase):
         self.assertEqual(tuple(r['old_candidate_status'] for r in rows),
                          ('needs_adjudication',) * 3 + ('ocr_unverified',) + ('needs_adjudication',) * 5)
         old_evidence = evidence[:519]
-        old_candidates = [c for c in candidates if c['id'] not in APPROVED]
+        wave2 = json.loads((ROOT / 'data/fast_quote_wave2.json').read_text())
+        new_ids = {row['candidate_id'] for row in wave2['entries']}
+        old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
-        self.assertEqual(digest(old_candidates), audit['baseline']['unchanged_candidates_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
-        self.assertEqual(digest(old_candidates), BASELINE_OTHER_CANDIDATES_SHA256)
-        self.assertEqual(len(old_candidates), 931)
-        self.assertEqual(len(evidence), 528)
+        self.assertEqual(digest(old_candidates), OTHER_CANDIDATES_SHA256)
+        self.assertEqual(len(old_candidates), 914)
+        self.assertEqual(len(evidence), 545)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -62,7 +64,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         pages = {p['page']: p['sha256'] for p in json.loads(manifest.read_text())['pages']}
         gate_hash = audit['gate_file_sha256']
         self.assertEqual(gate_hash, APPROVED_GATE_SHA256)
-        for row, entry in zip(rows, evidence[519:]):
+        for row, entry in zip(rows, evidence[519:528]):
             with self.subTest(candidate=row['candidate_id']):
                 self.assertEqual(entry['id'], row['entry_id'])
                 self.assertEqual(entry['verification_status'], 'reviewed')
@@ -86,7 +88,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 528)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 545)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds je Fundstelle; Originalquellen nicht unabhängig geprüft.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-054-ref-29-01",
+      "entry_id": "filing-p54-b29",
+      "viewer_page": 54,
+      "beleg_number": "29"
+    },
+    {
+      "candidate_id": "page-065-ref-389-01",
+      "entry_id": "filing-p65-b389",
+      "viewer_page": 65,
+      "beleg_number": "389"
+    },
+    {
+      "candidate_id": "page-102-ref-110-03",
+      "entry_id": "filing-p102-b110",
+      "viewer_page": 102,
+      "beleg_number": "110"
+    },
+    {
+      "candidate_id": "page-139-ref-5-01",
+      "entry_id": "filing-p139-b5",
+      "viewer_page": 139,
+      "beleg_number": "5"
+    },
+    {
+      "candidate_id": "page-202-ref-155-03",
+      "entry_id": "filing-p202-b155",
+      "viewer_page": 202,
+      "beleg_number": "155"
+    },
+    {
+      "candidate_id": "page-215-ref-55-02",
+      "entry_id": "filing-p215-b55",
+      "viewer_page": 215,
+      "beleg_number": "55"
+    },
+    {
+      "candidate_id": "page-237-ref-17-02",
+      "entry_id": "filing-p237-b17",
+      "viewer_page": 237,
+      "beleg_number": "17"
+    },
+    {
+      "candidate_id": "page-281-ref-203-03",
+      "entry_id": "filing-p281-b203",
+      "viewer_page": 281,
+      "beleg_number": "203"
+    },
+    {
+      "candidate_id": "page-349-ref-96-02",
+      "entry_id": "filing-p349-b96",
+      "viewer_page": 349,
+      "beleg_number": "96"
+    },
+    {
+      "candidate_id": "page-379-ref-73-02",
+      "entry_id": "filing-p379-b73",
+      "viewer_page": 379,
+      "beleg_number": "73"
+    },
+    {
+      "candidate_id": "page-454-ref-124-01",
+      "entry_id": "filing-p454-b124",
+      "viewer_page": 454,
+      "beleg_number": "124"
+    },
+    {
+      "candidate_id": "page-463-ref-407-01",
+      "entry_id": "filing-p463-b407",
+      "viewer_page": 463,
+      "beleg_number": "407"
+    },
+    {
+      "candidate_id": "page-496-ref-239-02",
+      "entry_id": "filing-p496-b239",
+      "viewer_page": 496,
+      "beleg_number": "239"
+    },
+    {
+      "candidate_id": "page-624-ref-618-02",
+      "entry_id": "filing-p624-b618",
+      "viewer_page": 624,
+      "beleg_number": "618"
+    },
+    {
+      "candidate_id": "page-625-ref-632-01",
+      "entry_id": "filing-p625-b632",
+      "viewer_page": 625,
+      "beleg_number": "632"
+    },
+    {
+      "candidate_id": "page-550-ref-252-02",
+      "entry_id": "filing-p550-b252",
+      "viewer_page": 550,
+      "beleg_number": "252"
+    },
+    {
+      "candidate_id": "page-607-ref-648-01",
+      "entry_id": "filing-p607-b648",
+      "viewer_page": 607,
+      "beleg_number": "648"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-162-ref-41-01",
+      "category": "Zitatgrenze/Quellenzuordnung"
+    },
+    {
+      "candidate_id": "page-280-ref-200-02",
+      "category": "Text-/Grafikabgrenzung"
+    },
+    {
+      "candidate_id": "page-213-ref-40-03",
+      "category": "Text-/Grafikabgrenzung"
+    }
+  ]
+}

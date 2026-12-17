@@ -27011,6 +27011,880 @@
       "verification_status": "reviewed",
       "reviewer": "Privater Erstentwurf: erneute WebP-Bildprüfung",
       "notes": "Eigenständiger Ein-Satz-Block in (2) vor Beleg 653 auf S. 590; (1) Beleg 621 und (3) Beleg 693 sind andere Quellen. Postdatum nicht als Datum eines separaten Ereignisses übernommen; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p54-b29",
+      "page_refs": [
+        53,
+        54
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "29",
+          "viewer_page": 54
+        }
+      ],
+      "actors": [
+        {
+          "id": "erhard-brucker",
+          "kind": "person",
+          "name": "Erhard Brucker",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p54-b29",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Redebeitrag in Regensburg (beschreibender Titel)",
+          "identifier": "Kanal: Augen auf!",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-17",
+          "accessed_on": "2025-10-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-17",
+      "occurred_end": "2025-09-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diese Leute [Anm.: Afghanen] sind mit unserer Kultur und unserer Art zu leben schlichtweg inkompatibel. Und das liegt zum einen an deren kulturellen Hintergrund, der so martialisch und letztendlich eigentlich nur auf Stammesritten aufbaut, dass sogar die Scharia mehr oder weniger schon wie ein neues Testament aussieht. Sondern das liegt auch daran, dass eben das Kopftuch hier vorherrscht und die Scharia vorherrscht. [...] wir haben auch ein gewaltiges demografisches Problem. Wenn man zum Beispiel die Vermehrungsquote von Afghanen ansieht, wie gesagt, 2014 waren es noch 75.000, die wir da hatten, jetzt sind wir bei 430, etliche Tausend werden gerade nachgeschoben. Eine durchschnittliche Afghanin bekommt laut Statistik 4,6 oder 4,7 Kinder. Das heißt, die verdoppeln sich innerhalb von nur wenigen Jahren. Und wenn man dann weitergeht bis ins Jahr 2040, dann haben wir bald eine Million Afghanen hier leben. Da werden dann Ziegen geschächtet im Aufzug und lauter so Zeugs, was da irgendwie Beispiel ist. [...] Bei jedem Zuhause, bei dem sich der Gast daneben benimmt, der wirft den Gast über kurz oder lang raus. Und genauso müssen es wir eben auf größerer Ebene machen. Und zwar einfach alle, zuerst einmal alle diejenigen, die straffällig geworden sind und die hier kein Aufenthaltsrecht haben. Da heißt es einfach nur, ab in den Flieger, auf Wiedersehen, One-Way-Ticket-Home. Ganz einfach. Remigration, Remigration, millionenfache Remigration.",
+      "claim_in_filing": "Der Schriftsatz schreibt die Rede bei einer Kundgebung Erhard Brucker zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Vollständiger diesem Beleg zugeordneter Block am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p65-b389",
+      "page_refs": [
+        65
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "389",
+          "viewer_page": 65
+        }
+      ],
+      "actors": [
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p65-b389",
+          "type": "video",
+          "platform": "Instagram",
+          "publisher_actor_id": "kay-gottschalk",
+          "title": "Videobeitrag zu millionenfacher Remigration (beschreibender Titel)",
+          "identifier": "Kanal: kay.gottschalk.mdb.111",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-30",
+          "accessed_on": "2026-04-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wer hat denn millionenfache Remigration gefordert? Es war die AfD, wir, das Original. Denn 760.000 bis 1,1 Millionen Syrer sollen sich in Deutschland aufhalten. Das muss man sich mal reinziehen an dieser Stelle. Dann haben wir da noch die Ukrainer, dann haben wir noch die Nordafrikaner und dann haben wir natürlich auch noch die Afghanen. Wer hier nicht sein darf und nicht sein kann, der muss unser Land verlassen. Und das ist dann millionenfache Remigration.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Videoäußerung Kay Gottschalk zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Vollständiger diesem Beleg zugeordneter Block am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p102-b110",
+      "page_refs": [
+        102
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "110",
+          "viewer_page": 102
+        }
+      ],
+      "actors": [
+        {
+          "id": "julia-gehrckens",
+          "kind": "person",
+          "name": "Julia Gehrckens",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kontinuitaet-ja-gd",
+          "label": "Kontinuität JA/GD"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p102-b110",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "„Die Jugend wählt rechts!“: Julia Gehrckens (Generation Deutschland) spricht Klartext!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-23",
+          "accessed_on": "2025-12-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-12-23",
+      "occurred_end": "2025-12-23",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das Netzwerk der neuen Jugend in dem Sinne, dass man anknüpft, da wo die JA auch aufgehört hat. [...]. Tatsächlich, finde ich, sollten wir genau da anknüpfen. Nicht nur, weil wir schon Strukturen aufgebaut hatten und auch schon da sind und Kontakte sind da, Netzwerke sind schon vorhanden, auch zum Vorfeld, sondern auch, weil wir jetzt durch die Generation Deutschland einen sehr guten Anknüpfpunkt auch an die Mutterpartei haben, an die AfD und somit generell auch an politische Strukturen und Netzwerke. Noch viel mehr, als es bei der JA tatsächlich eher mit dem Vorfeld war. Und genau da sollten wir anknüpfen, Programmatiken entwickeln, als Bundesvorstand, aber auch als Landesverbände dann, wenn alle Gründungen durch sind.",
+      "claim_in_filing": "Der Schriftsatz schreibt den Interviewwortlaut Julia Gehrckens zu; der Deutschland Kurier ist die Videoquelle.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Vollständiger diesem Beleg zugeordneter Block am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p139-b5",
+      "page_refs": [
+        139
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "5",
+          "viewer_page": 139
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p139-b5",
+          "type": "interview",
+          "platform": "auf1.tv",
+          "publisher_actor_id": null,
+          "title": "Interview mit AUF1 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-04",
+          "accessed_on": "2025-06-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deswegen ist ja die AfD entstanden, weil wir nicht wollen, dass sich Deutschland abschafft und die Deutschen abschaffen. Und es ist auch grotesk, also ich weigere mich auch, ich weigere mich, mir die Augen auszureißen und zu sagen, es gibt kein ethnisch-kulturelles Volk, sondern es gibt nur eine Ansammlung von Staatsbürgern. Das ist, das widerspricht jeder Lebenserfahrung. [...] nicht über und nicht unter anderen wollen wir sein, also Ethnopluralismus. [...] Also, wir sind Deutsche und wir wollen Deutsche bleiben, das entspricht genau der Lebenserfahrung und diejenigen, die uns das austreiben wollen, das sind Extremisten, weil das gegen jede Lebenserfahrung ist und wenn im Grundgesetz davon die Rede ist in der Präambel, das deutsche Volk hat sich dieses Grundgesetz gegeben, dann liegt dem ein ethnisch-kultureller Volksbegriff zugrunde",
+      "claim_in_filing": "Der Schriftsatz schreibt die Interviewäußerung Hans-Christoph Berndt zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: Seitenbildabgleich, 17.12.2026",
+      "notes": "Vollständiger diesem Beleg zugeordneter Block am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p202-b155",
+      "page_refs": [
+        202
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "155",
+          "viewer_page": 202
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p202-b155",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-dierkes",
+          "title": "Tweet von Rene Dierkes vom 20.02.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-20",
+          "accessed_on": "2026-02-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Was macht das mit der deutschstämmigen einheimischen Bevölkerung? Sie wird zunehmend zur Minderheit im eigenen Land. Ein Gradmesser sind die Anteile von Kindern mit Migrationshintergrund in den Schulen, [...]. Man kann sich leicht ausrechnen, wie die Entwicklung in ein paar Jahren aussieht, wenn all diese Schüler das Erwachsenenalter erreicht haben werden. Und niemand hat die deutschstämmige einheimische Bevölkerung gefragt, ob sie das will. Zur Menschenwürde – die auch Einheimische haben! – gehört indes auch ein Recht auf Heimat, welche man nicht nur durch Flucht und Vertreibung verlieren kann, sondern eben auch durch Verdrängung.",
+      "claim_in_filing": "Der Schriftsatz ordnet den wiedergegebenen Wortlaut Rene Dierkes zu und nennt Materialsammlung vom 2026-05-21, Beleg Nr. 155.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Abschnitt (6), eigenständiger Dierkes-Tweet; Nr. 138 und 142 sind andere Aussagen. Gedrucktes [...] erhalten. Eigenständiges Ereignisdatum nicht belegt. Keine unabhängige Prüfung der Originalquelle."
+    },
+    {
+      "id": "filing-p215-b55",
+      "page_refs": [
+        215
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "55",
+          "viewer_page": 215
+        }
+      ],
+      "actors": [
+        {
+          "id": "anna-rathert",
+          "kind": "person",
+          "name": "Anna Rathert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p215-b55",
+          "type": "video",
+          "platform": "Instagram",
+          "publisher_actor_id": "anna-rathert",
+          "title": "Videobeitrag von Anna Rathert (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-18",
+          "accessed_on": "2025-09-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Politische Interessen können nur artikuliert werden, wenn es ein historisch gewachsenes Wir gibt. Keine beliebige administrierte Bevölkerung kann das leisten. Doch genau dieses Wir wird gerade systematisch aufgelöst. Nicht laut und nicht offiziell, aber mit leisen administrativen Mitteln. Während Kommunen ächzen, Sozialkassen überlastet sind und selbst integrationswillige Zugewanderte keine Orientierung mehr finden, fliegt die geschäftsführende Bundesregierung weiter Migranten ein, die mit der Geschichte, der Sprache, der Kultur und den emotionalen Selbstverständlichkeiten unseres Volkes keinerlei Verbindung haben. [...] Wenn Zuwanderung in dieser Größenordnung und dieser Struktur erfolgt, ohne echte Erwartung an Integration, ohne kulturelle Zumutung oder kulturelle Forderungen, ohne inneres Bekenntnis der Zuwandernden zu dem Land, das sie aufnimmt, dann wird das Gemeinsame nach und nach ausgehöhlt und das führt zu einer schleichenden, aber fundamentalen Veränderung. [...] Wir werden also nach und nach die Fähigkeit verlieren, einen politischen Willen zu bilden und das verbindende Band wird durch die Massenzuwanderung zerrissen. Wenn das weiter passiert, dass fremde Bevölkerungsgruppen hier aufgenommen werden und rechtlich gleichgestellt werden, ohne dass es eine kulturelle Grundlage dieser Gleichstellung gibt, dann wird aus einem Volk eine verwaltete Menge und dann ist auch nicht mehr das Volk der Souverän, der seine Regierung wählt, sondern die Regierung gestaltet sich ihr eigenes Volk.",
+      "claim_in_filing": "Der Schriftsatz ordnet den wiedergegebenen Wortlaut Anna Rathert zu und nennt Materialsammlung vom 2026-05-21, Beleg Nr. 55.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Abschnitt 36: Videoäußerung Ratherts, nicht der vorige Podcast oder folgende Schieske-Post. Zwei gedruckte [...] und Unterstreichungen des Schriftsatzes; Originalvideo nicht geprüft. Keine unabhängige Prüfung der Originalquelle."
+    },
+    {
+      "id": "filing-p237-b17",
+      "page_refs": [
+        237
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "17",
+          "viewer_page": 237
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kv-wolfsburg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wolfsburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p237-b17",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-wolfsburg",
+          "title": "Facebook-Eintrag des AfD-Kreisverbands Wolfsburg vom 06.11.2023 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-11-06",
+          "accessed_on": "2025-06-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Eine unfassbare Aussage: Die Evangelische Kirche (EKD) hat in Person ihrer obersten Repräsentantin, Annette Kurschus, nun die völlige Unterwerfung der Deutschen unter das Primat der Zuwanderungsgesellschaft gefordert! Die Deutschen sollten bis zu ihrer vollständigen Selbstaufgabe den Zuzug von Migranten akzeptieren. Was die offensichtlich völlig verwirrte und böswillig Deutschfeindliche Chefin der protestantischen Kirche Deutschlands hier fordert, ist nichts anderes, als dass sich die Deutschen aus moralischen Anspruch, aus evtl. Schuldbewusstsein für alle Schlechtigkeiten, die Deutsche jemals in der Geschichte begangen haben, aus der Geschichte verabschieden und sich freiwillig aus ihrem eigenen Land züchten lassen! Entgegen der Lehre von Charles Darwin sollen die Deutschen sich nicht mehr selbst behaupten, sich selbst vermehren, sondern aus der Evolution verabschieden. [...] Das bedeutet in dem Zusammenhang, dass wir die Sicherheit unserer Frauen und Kinder, die Pflege unserer Alten, die Ordnung, Kultur und Lebensart unseres Volkes über den Haufen werfen und uns nichts wichtiger ist, als Fremden zu helfen. [...] Es kann einem NICHT egal sein, ob die eigenen Kinder eine gesicherte Zukunft im Land ihrer Vorfahren haben und ob sie selber Kinder bekommen und großziehen können und in ihrer von ihren Eltern und Großeltern überlieferten Kultur als freie Menschen leben können, oder ob irgendwer hier lebt und irgendeine Werteordnung lebt! Es wäre auch völlig widernatürlich das von den Leuten zu verlangen! Kein Vogel füttert irgendwelche Junge in irgendeinem Nest! Jeder füttert seine Junge. Ist es anders, so ist es Betrug, siehe den Kuckuck. Aber zu fordern, man müsse so viele Leute aufnehmen und versorgen - ohne Rücksicht auf die Folgen für die Gesellschaft oder einen selber oder die eigenen Liebsten - eben bis hin zur Selbstaufgabe, das ist Unchristlich!",
+      "claim_in_filing": "Der Schriftsatz ordnet den wiedergegebenen Wortlaut AfD-Kreisverband Wolfsburg zu und nennt Materialsammlung vom 2026-05-21, Beleg Nr. 17.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Abschnitt (6): AfD-Kreisverband Wolfsburg kommentiert Felsers Beitrag; Felsers Text ist nicht als eigener Wortlaut ausgegeben. Beleg 16 und der folgende Gerichts-/Deutschlandfunk-Abschnitt sind getrennt. Zwei [...] gedruckt. Keine unabhängige Prüfung der Originalquelle."
+    },
+    {
+      "id": "filing-p281-b203",
+      "page_refs": [
+        281
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "203",
+          "viewer_page": 281
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p281-b203",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag der AfD vom 26.06.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-26",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Bürger trauen sich kaum noch auf die Straße, während der Rechtsstaat vor der importierten Gewalt kapituliert. Nun fordert selbst die Polizeiführung endlich jene harten Maßnahmen, die wir schon lange anmahnen. Es reicht nicht mehr aus, nur die Polizeipräsenz zu erhöhen oder wirkungslose Gefährderansprachen zu halten. Kriminelle Ausländer müssen konsequent und ohne Einzelfallprüfungen abgeschoben werden. Die AfD fordert eine echte Abschiebeoffensive, um die innere Sicherheit und die Souveränität unseres Staates endlich wiederherzustellen.",
+      "claim_in_filing": "Der Schriftsatz ordnet den wiedergegebenen Wortlaut AfD-Bundesverband zu und nennt Belegkonvolut vom 2026-11-27, Beleg Nr. 203.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Abschnitt (20): eigenständiger AfD-Facebook-Post; Nr. 202 davor und Nr. 204 danach andere Beiträge. Postdatum nicht als Datum einer separaten Tat übernommen. Keine unabhängige Prüfung der Originalquelle."
+    },
+    {
+      "id": "filing-p349-b96",
+      "page_refs": [
+        349
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "96",
+          "viewer_page": 349
+        }
+      ],
+      "actors": [
+        {
+          "id": "carolin-bachmann",
+          "kind": "person",
+          "name": "Carolin Bachmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p349-b96",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "carolin-bachmann",
+          "title": "Telegram-Beitrag von Carolin Bachmann (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-25",
+          "accessed_on": "2025-08-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nur 2 Beispiele von gestern!!!! Ich kann diese Scheiße nicht mehr sehen! Es gibt nur eine Lösung und die lautet ‚Raus mit diesem Pack‘! Sie morden wahllos oder mit Absicht unsere Kinder und Bürger! Es sind keine Schutzbedürftigen, es sind Barbaren! #Tschihad muss Enden! Und kommt mir nicht mit Einzelfällen oder das sind nur Ausnahmen. Wo sind den deren Landsmänner, die sich dagegen stellen? Richtig, die gibt es nicht. #Remigration sofort",
+      "claim_in_filing": "Der Schriftsatz ordnet den wiedergegebenen Wortlaut Carolin Bachmann zu und nennt Materialsammlung vom 2025-10-31, Beleg Nr. 96.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Abschnitt (2): [In Reaktion auf zwei Presseberichte zu Gewalttaten:] ist vorgeschalteter redaktioneller Kontext und nicht Teil des Telegram-Zitats. „gestern“ datiert die genannten Gewalttaten nicht hinreichend; Ereignisdatum unbekannt. Keine unabhängige Prüfung der Originalquelle."
+    },
+    {
+      "id": "filing-p379-b73",
+      "page_refs": [
+        379
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "73",
+          "viewer_page": 379
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p379-b73",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Tweet von Thorsten Weiß zur Migrantenquote (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-30",
+          "accessed_on": "2025-05-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die #Migrantenquote soll Status als multikulturelle Gesellschaft zementieren. Dass diese auch immer multikriminell ist, wird in Kauf genommen. Messerterror, Vergewaltigungen, Belästigungen, explodierende Kriminalität sind akzeptable Begleiterscheinungen. Deshalb nur noch #AfD!",
+      "claim_in_filing": "Der Schriftsatz gibt diesen Tweet Thorsten Weiß wieder (Materialsammlung 31.10.2025, Beleg Nr. 73).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung des Schriftsatzes",
+      "notes": "Vollständiger abgegrenzter Zitatblock und Belegzeile auf S. 379 geprüft; Originalpost und Identität nicht unabhängig verifiziert. Titel beschreibend."
+    },
+    {
+      "id": "filing-p454-b124",
+      "page_refs": [
+        454
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "124",
+          "viewer_page": 454
+        }
+      ],
+      "actors": [
+        {
+          "id": "ulrike-schielke-ziesing",
+          "kind": "person",
+          "name": "Ulrike Schielke-Ziesing",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p454-b124",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ulrike-schielke-ziesing",
+          "title": "Facebook-Eintrag von Ulrike Schielke-Ziesing über Islam und Gesellschaft (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-18",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Denn im Islam ist die Trennung von Religion und Gesellschaft nicht vorgesehen und Toleranz ein Fremdwort. Selbst hier geborene Muslime halten den islamischen Gottesstaat für mehrheitlich erstrebenswert, fühlen sich dem Koran mehr als dem Grundgesetz verpflichtet. Das sind erschreckende Belege dafür, dass sich die muslimische Weltsicht im Grunde nicht in eine moderne Gesellschaft integrieren lässt. […] Die Entwicklung sämtliche Länder des Nahen Ostens sollte uns eine Warnung sein. Syrien, Libanon, einst Länder mit christlicher Mehrheit, Ägypten, Iran und Afghanistan: Unter dem Titel ‚before sharia spoiled everything‘ kursieren im Internet zahlreiche Fotografien und Aufnahmen aus diesen Ländern, die belegen, was der Islam anrichtet, wenn man ihn lässt. […] Und heute? Es ist zum Heulen. Sind wir deshalb ‚fremdenfeindlich‘? Nein. Aber wie jedes indigene Volk am Amazonas, denen man das Recht zugesteht, ihre traditionelle Kultur zu bewahren haben auch wir das Recht, unsere Werte und unsere Lebensart zu schützen",
+      "claim_in_filing": "Der Schriftsatz schreibt den wiedergegebenen Facebook-Wortlaut Ulrike Schielke-Ziesing zu (Materialsammlung 13.02.2026, Beleg Nr. 124).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung des Schriftsatzes",
+      "notes": "Abgegrenzter Block und Belegzeile S. 454 bildgelesen; eckige Auslassungen stehen im Schriftsatz. Originalpost nicht unabhängig verifiziert; Titel beschreibend."
+    },
+    {
+      "id": "filing-p463-b407",
+      "page_refs": [
+        463
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "407",
+          "viewer_page": 463
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-offenbach-land",
+          "kind": "organization",
+          "name": "AfD Offenbach-Land",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-ov-neu-isenburg",
+          "kind": "organization",
+          "name": "AfD OV Neu-Isenburg",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p463-b407",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-ov-neu-isenburg",
+          "title": "Vom Ortsverband Neu-Isenburg weiterverbreiteter Beitrag des Kreisverbands Offenbach-Land (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-10-17",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich möchte nicht in einer Welt leben, in der man jeden Tag Angst haben muss, von einem Islamisten abgeschlachtet zu werden. Der Islam gehört nicht nach Europa. #Brüssel Was auf den Straßen in Europa mittlerweile stattfindet, ist ein Glaubenskrieg und das, was heute in #Brüssel passiert ist, wird erst der Anfang sein, wenn wir es JETZT nicht beenden!",
+      "claim_in_filing": "Der Schriftsatz gibt einen vom AfD-Ortsverband Neu-Isenburg weiterverbreiteten Facebook-Eintrag des AfD-Kreisverbands Offenbach-Land wieder (Materialsammlung 21.05.2026, Beleg Nr. 407).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung des Schriftsatzes",
+      "notes": "Zitat und Belegzeile S. 463 bildgelesen. Verbreitungsrolle von ursprünglicher Zuschreibung unterschieden; Brüssel-Grafik nur paraphrasiert und nicht im Zitat. Originalposts nicht unabhängig verifiziert; Titel beschreibend."
+    },
+    {
+      "id": "filing-p496-b239",
+      "page_refs": [
+        496
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "239",
+          "viewer_page": 496
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p496-b239",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag der AfD zur Regulierung digitaler Plattformen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-11",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Finanzminister Klingbeil (SPD) hat beim Bundeskongress des DGB gefordert, digitale Plattformen zu ‚regulieren und politisch zu bändigen‘. Rückendeckung bekommt er dabei aus dem Kanzleramt: Kulturstaatsminister Weimer hatte einen Tag zuvor in einem Welt-Gastbeitrag gefordert, Plattformen wie YouTube den Regeln des klassischen Fernsehens zu unterwerfen. […] Der Staat möchte vorgeben, welche Beiträge bevorzugt im Algorithmus auftauchen und welche nach hinten rutschen. Das ist nichts anderes als ein Eingriff in die Meinungsbildung von Millionen Bürgern, die sich längst nicht mehr über die Tagesschau informieren. Wer die letzte freie Informationsquelle den Aufsichtsgremien des Rundfunks unterwirft, schafft staatlich kuratierte Sichtbarkeit. Nordkoreanische Verhältnisse, sauber eingewickelt in das Wort ‚Vielfalt‘. Die AfD lehnt diese Bändigungsfantasien entschieden ab. Was Klingbeil und Weimer planen, ist keine Medienpolitik, sondern Meinungslenkung.",
+      "claim_in_filing": "Der Schriftsatz gibt einen Facebook-Eintrag des AfD-Bundesverbands wieder (Belegkonvolut 27.11.2026, Beleg Nr. 239).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung des Schriftsatzes",
+      "notes": "Abgegrenzter Zitatblock und Belegzeile S. 496 bildgelesen. Die eckige Auslassung steht bereits im Schriftsatz; Originalpost nicht unabhängig verifiziert. Titel beschreibend."
+    },
+    {
+      "id": "filing-p624-b618",
+      "page_refs": [
+        624
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "618",
+          "viewer_page": 624
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-wittenberg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wittenberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p624-b618",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-wittenberg",
+          "title": "Facebook-Eintrag des AfD-Kreisverbands Wittenberg zur Meinungsfreiheit (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-31",
+          "accessed_on": "2025-04-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Trick: Abweichende Meinungen werden als ‚Hass und Hetze‘ bezeichnet, um hinzuzufügen: ‚Hass ist keine Meinung‘. Zudem werden Falschbehauptungen als Tatsachen bezeichnet und Tatsachen als Verbreitung von Hetze, ganz so wie in Orwells 1984 oder in Diktaturen wie der DDR.",
+      "claim_in_filing": "Der Schriftsatz schreibt den wiedergegebenen Facebook-Eintrag dem AfD-Kreisverband Wittenberg zu (Materialsammlung 21.05.2026, Beleg Nr. 618).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung des Schriftsatzes",
+      "notes": "Abgegrenzter Wortlaut und Belegzeile S. 624 bildgelesen; Originalbeitrag nicht unabhängig verifiziert. Titel beschreibend."
+    },
+    {
+      "id": "filing-p625-b632",
+      "page_refs": [
+        625
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "632",
+          "viewer_page": 625
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kv-wolfenbuettel",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wolfenbüttel",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p625-b632",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-wolfenbuettel",
+          "title": "Facebook-Eintrag des AfD-Kreisverbands Wolfenbüttel (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-04",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jetzt können die Säuberungen im öffentlichen Dienst beginnen. Willkommen in der neuen deutschen Demokratie. Säuberungen beginnen nie mit Gewalt. Sie beginnen mit Überprüfungen. Mit Fragebögen. Mit der Auswahl, wer für den Staat noch tragbar ist. 1933 nannte man es das ‚Gesetz zur Wiederherstellung des Berufsbeamtentums‘. Hitler ließ alle ‚unerwünschten Personen‘ – Juden, Kommunisten, Andersdenkende – aus dem öffentlichen Dienst entfernen. Das nannte man damals ganz offiziell: Säuberung. In der DDR (1949–1990) hieß es ‚sozialistische Verlässlichkeit‘. Nur wer linientreu zur SED stand, durfte bleiben. Wer zu westlich dachte, zu kritisch war, verschwand aus Schule, Gericht und Polizei. Staatliche Gesinnungsprüfung als Systemschutz. Und heute? Man nennt es Demokratieschutz. Doch wieder prüft man Staatsdiener – nicht auf Verbrechen, sondern auf ihre Gedanken. Auf ihre Wahl, ihre Überzeugung, ihr Stimmverhalten. Wenn eine Regierung beginnt, Gedanken zu prüfen statt Taten, dann schützt sie nicht die Demokratie. Dann schützt sie ihre Macht – vor dem eigenen Volk.",
+      "claim_in_filing": "Der Schriftsatz ordnet den gedruckten Facebook-Text dem AfD-Kreisverband Wolfenbüttel zu (Materialsammlung 21.05.2026, Beleg Nr. 632).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Vollständiger Zitatblock auf Bildseite 625; Einführung auf 624. Originalpost und Urheberschaft nicht unabhängig geprüft; Veröffentlichungsdatum ist kein Ereignisdatum."
+    },
+    {
+      "id": "filing-p550-b252",
+      "page_refs": [
+        550
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "252",
+          "viewer_page": 550
+        }
+      ],
+      "actors": [
+        {
+          "id": "joerg-urban",
+          "kind": "person",
+          "name": "Jörg Urban",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-joerg-urban-facebook-2025-07-19-b252",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "joerg-urban",
+          "title": "Facebook-Eintrag zu Delegitimierung und Verfassungsschutz (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-19",
+          "accessed_on": "2026-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‚Delegitimierung‘!: Wenn der Andersdenkende zum Staatsfeind und Kritik am Staat zum Verbrechen wird […] Den Straftatbestand ‚Delegitimierung‘ kennt das Strafgesetzbuch nicht. Diese vermeintliche Bedrohung wird heute durch die Regierungsbehörde Verfassungsschutz benutzt, um kritische Bürger mit missliebigen Meinungen durch Stigmatisierung und Kriminalisierung einzuschüchtern. Ganz nach dem Motto aus Mao Tse-Tungs Kulturrevolution: ‚Bestrafe einen – erziehe hundert‘. Der Hexenjagd auf Regierungskritiker hat Hochkonjunktur: […] Alexander Solschenyzin schrieb dereinst ‚Im Sozialismus sind die Kriminellen an der Macht und die Opposition wird kriminalisiert‘. […] Wir sind heute Zeugen, wie der Staat zum dritten Mal in der deutschen Geschichte einen behördlichen Regierungsschutz errichtet, indem er den VS - als weisungsgebundene Behörde der jeweiligen Innenministerien - zur Bürgerverfolgungszentrale umbaut.",
+      "claim_in_filing": "Der Schriftsatz führt einen Facebook-Eintrag von Jörg Urban unter Belegkonvolut 27.11.2026, Beleg Nr. 252 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Vollständiger auf Seite 550 abgedruckter Zitatblock, inklusive gedruckter Auslassungsmarker. Beleg Nr. 252 auf Seite 541 gehört zu einer anderen Sammlung und Quelle. Originalpost nicht unabhängig geprüft; Quelldatum ist nicht Ereignisdatum."
+    },
+    {
+      "id": "filing-p607-b648",
+      "page_refs": [
+        607
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "648",
+          "viewer_page": 607
+        }
+      ],
+      "actors": [
+        {
+          "id": "christian-wirth",
+          "kind": "person",
+          "name": "Christian Wirth",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-christian-wirth-facebook-2025-05-21",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "christian-wirth",
+          "title": "Facebook-Eintrag zum Vorsitz im Innenausschuss (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-21",
+          "accessed_on": "2025-12-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Auch im Innenausschuss verweigern uns die Blockparteien den uns zustehenden Vorsitz.",
+      "claim_in_filing": "Der Schriftsatz schreibt den gedruckten Facebook-Satz Christian Wirth zu (Materialsammlung 21.05.2026, Beleg Nr. 648).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung, 17.12.2026",
+      "notes": "Vollständiges Ein-Satz-Zitat auf Seite 607. Der andere Wirth-Tweet/Beleg 337 bleibt eigenständig. Originalpost und Urheberschaft nicht unabhängig geprüft; Publikationsdatum ist kein Ereignisdatum."
     }
   ]
 }
