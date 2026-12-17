@@ -28775,6 +28775,620 @@
       "verification_status": "reviewed",
       "reviewer": "Lokale WebP-Bildprüfung",
       "notes": "Das Datum bezeichnet den retweeteten Tweet; Retweet-Datum und Originalurheber sind nicht angegeben. Der vorherige Weiß-Retweet Nr. 25 auf Seite 220 und die folgende Instagram-Story Nr. 44 sind getrennte Belege. Originaltweet nicht unabhängig geprüft; Seite 221 im Browserbild gelesen, Hash aus Seitenmanifest."
+    },
+    {
+      "id": "filing-p072-073-b12",
+      "page_refs": [
+        72,
+        73
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "12",
+          "viewer_page": 73
+        }
+      ],
+      "actors": [
+        {
+          "id": "sven-tritschler",
+          "kind": "person",
+          "name": "Sven Tritschler",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p073-b12",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "sven-tritschler",
+          "title": "X-Beitrag zum Remigration Summit 2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-30",
+          "accessed_on": "2026-06-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "@gdfuermv und @AlternativeNRW stark vertreten bei @RESUM26!",
+      "claim_in_filing": "Der Schriftsatz schreibt Sven Tritschler diesen kurzen X-Beitrag über die Teilnahme am Remigration Summit 2026 zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Wortlaut in Absatz (4) und Screenshot auf S. 72; zugehörige Belegzeile Nr. 12 erst auf S. 73. Das folgende Foto und Flickr-Beleg Nr. 13 gehören nicht zu diesem Beitrag. Die Einleitung datiert das Lob abweichend auf 01.02.2026, die Belegzeile den X-Beitrag auf 30.05.2026; als Publikationsdatum ist allein die Belegzeile übernommen, ein Veranstaltungsdatum nicht gesetzt. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p067-068-b139",
+      "page_refs": [
+        67,
+        68
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "139",
+          "viewer_page": 68
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p068-b139",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet über Bevölkerungszahl und Migration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-31",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Lieber nur 60 Millionen Menschen in Deutschland, ja notfalls auch nur 40 Millionen, als die fehlenden Geburten durch Migration zu ersetzen. Ersetzungsmigration ist ein Zivilisationsverbrechen",
+      "claim_in_filing": "Der Schriftsatz schreibt Fabian Küble diesen Tweet vom 31.01.2026 zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung",
+      "notes": "Einleitung zu Küble auf S. 67, vollständiger eingerückter Wortlaut und Materialsammlung Nr. 139 auf S. 68. Die nachfolgende Aussage über 80/60 Millionen ist Dennis Hohloch und Belegkonvolut Nr. 6 zugeordnet; nicht Teil dieses Tweets. Silbentrennung am Seitenbild aufgelöst. Originaltweet nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p226-b43-bitterfeld-wolfen",
+      "page_refs": [
+        226
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "43",
+          "viewer_page": 226
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "publisher"
+        },
+        {
+          "id": "martin-sellner",
+          "kind": "person",
+          "name": "Martin Sellner",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p226-b43",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Beitrag des AfD-Stadtverbands Bitterfeld-Wolfen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-26",
+          "accessed_on": "2025-01-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "#Migranten für #Remigration ‚Als Migrant bin auch ich für millionenfache #Remigration. JEDER Migrant, der Bürgern, Gesetzen und Kultur seines Gastlandes etwas anderes als Wertschätzung und Achtung entgegenbringt, soll es verlassen. Sofort.‘ Quelle: Martin Sellner IB",
+      "claim_in_filing": "Der Schriftsatz gibt einen vom AfD-Stadtverband Bitterfeld-Wolfen verbreiteten Facebook-Beitrag mit positiver Bezugnahme auf Martin Sellner wieder; dessen Name steht als Quelle innerhalb des reproduzierten Wortlauts.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Vollständiger reproduzierter Beitragsblock und Beleg 43 auf Seite 226 gelesen; der Stadtverband verbreitet den Text, eine eigenständige Autorschaft Sellners am gesamten Wortlaut ist nicht belegt. Originalbeitrag und Accountidentität nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p247-b154-renner",
+      "page_refs": [
+        246,
+        247
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "154",
+          "viewer_page": 247
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-renner",
+          "kind": "person",
+          "name": "Martin Renner",
+          "role": "attributed_author"
+        },
+        {
+          "id": "jan-richard-behr",
+          "kind": "person",
+          "name": "Jan Richard Behr",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p247-b154",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-renner",
+          "title": "Facebook-Beitrag von Martin Renner (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-09-19",
+          "accessed_on": "2022-09-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich fühle mich so, als wäre ich Angehöriger, einer immer kleiner werdenden Minderheit. Und das in der eigenen Heimat. Egal, was immer ich öffne, in Internet-Shops, in Tageszeitungen, in bunten Magazinen. Ich sehe immer nur Menschen anderen Phänotyps. Mit deutlich dunkleren Teints. Haben denn alle meine Landsleute den diesjährigen überaus sonnigen Sommer so intensiv genutzt, dass ihre Hautpigmentierung so stark überhandgenommen hat? Ich bin - weil ich auch den Sommer über sehr stark am Schreibtisch oder in Gesprächsrunden in geschlossenen Örtlichkeiten beschäftigt war - hellhäutig weiß (und dann auch noch fortgeschrittenen Alters) geblieben. Daran lässt sich im aufziehenden sonnenknappen Herbst ja nun nichts mehr ändern. Oder soll ich Selbstbräunungscremes verwenden, um mich auch äußerlich meinen Mitbürgern anzugleichen? Liebe Grüße Ihr ‘alter weißer Mann’.",
+      "claim_in_filing": "Der Schriftsatz druckt einen Facebook-Text Martin Renners, den Jan Richard Behr laut Einleitung mit „gefällt mir“ markiert habe; Behr ist nicht Autor des Textes.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Zitat auf Seite 246, zugehörige Belegzeile 154 auf Seite 247 geprüft. Behrs Like ist vom Renner-Wortlaut getrennt; die späteren Behr-Tweets haben Beleg 155. Originalpost und Reaktion nicht unabhängig überprüft."
+    },
+    {
+      "id": "filing-p251-b166-gehrckens-interview",
+      "page_refs": [
+        251
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "166",
+          "viewer_page": 251
+        }
+      ],
+      "actors": [
+        {
+          "id": "julia-gehrckens",
+          "kind": "person",
+          "name": "Julia Gehrckens",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p102-b110",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "„Die Jugend wählt rechts!“: Julia Gehrckens (Generation Deutschland) spricht Klartext!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-23",
+          "accessed_on": "2025-12-29",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und das Stadtbild ist halt so, man sieht ja wie es ist. Ich bin jeden Tag am Hamburger Hauptbahnhof und die Gerüche und die Menschen, die da sind, es ist nicht angenehm. Was der normale Bürger aber übersieht, ist halt eben die ganze Ursache, die dahintersteckt. Man sagt dann immer, wir müssen dieses Symptom und dieses Symptom angehen und das muss verbessert werden und jenes können wir durch so verbessern. Aber alles, was da im Hintergrund schwirrt, dass wir ein absolut massives Migrantenproblem haben, auch von Asylbewerbern, die einfach untergetaucht sind. Unsere Behörden können die nicht finden, können die nicht fassen. Das wird halt auch nicht angesprochen. Stattdessen unterschreibt man zum Beispiel für die Wahlen in Köln, unterschreiben da die etablierten Parteien, dass sie über das Thema überhaupt nicht sprechen wollen, Migration. Dabei sehen wir doch, dass das größte Problem ist auf unseren Straßen, das wir haben. Und in diesem Sinne müssen wir das weiterhin auch ansprechen, auch Lauthals und Klartext reden, auch wenn es den anderen nicht passt. Aber es ist, wie es ist. Wir müssen millionenfach remigrieren, wir müssen millionenfach abschieben. Und die Zahlen geben diese Aussage auch her und bestätigen diese Aussage.",
+      "claim_in_filing": "Der Schriftsatz gibt einen Julia Gehrckens zugeschriebenen Interviewausschnitt aus dem Deutschland-Kurier-Video vom 23.12.2025 wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Eigenständiger Interviewabschnitt (2) mit Beleg 166; dieselbe Videoquelle wie der andere Ausschnitt unter Beleg 110/Seite 102, aber kein doppelter Wortlaut. Beleg 165 ist eine Bewerbungsrede, Beleg 167 eine Instagram-Story. Nur Schriftsatzbild geprüft; Originalvideo und Interviewkontext nicht unabhängig verifiziert. Video-Veröffentlichung ist kein gesichertes Interview-Ereignisdatum."
+    },
+    {
+      "id": "filing-p184-185-b10",
+      "page_refs": [
+        184,
+        185
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "10",
+          "viewer_page": 185
+        }
+      ],
+      "actors": [
+        {
+          "id": "daniel-haseloff",
+          "kind": "person",
+          "name": "Daniel Haseloff",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "daniel-haseloff-telegram-2025-04-17",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "daniel-haseloff",
+          "title": "Telegram-Beitrag vom 17.04.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-17",
+          "accessed_on": "2025-04-17",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Die CDU wird die politisch gewollte Ersetzungsmigration weiter mittragen. Nur die AfD wird dem ein Ende setzen.",
+      "claim_in_filing": "Der Schriftsatz zitiert unter Daniel Haseloff einen Telegram-Beitrag vom 17.04.2025 (Materialsammlung 31.10.2025, Beleg Nr. 10).",
+      "notes": "Vollständiger abgegrenzter Wortlaut unter (1) auf S. 184, Belegzeile oben S. 185 bildlich geprüft. Vorangehender Höcke-Interviewblock und folgender Haseloff-Beitrag (2)/Beleg 122 nicht Teil dieses Zitats. Originalpost und Urheberschaft nicht unabhängig geprüft.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p262-b187",
+      "page_refs": [
+        262
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "187",
+          "viewer_page": 262
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-schwarzer",
+          "kind": "person",
+          "name": "Patrick Schwarzer",
+          "role": "attributed_author"
+        },
+        {
+          "id": "generation-deutschland-niedersachsen",
+          "kind": "organization",
+          "name": "GD Niedersachsen",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnic-identity",
+          "label": "Ethnische Zugehörigkeit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-gd-niedersachsen-x-2026-02-26-b187",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "generation-deutschland-niedersachsen",
+          "title": "Tweet mit Bild und Schwarzer-Aussage vom 26.02.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-26",
+          "accessed_on": "2026-03-12",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Wer Deutscher ist, der weiß das auch.",
+      "claim_in_filing": "Der Schriftsatz bezeichnet den Satz als Aussage von Patrick Schwarzer in einem von GD Niedersachsen veröffentlichten Bild/Tweet (Belegkonvolut 27.11.2026, Beleg Nr. 187).",
+      "notes": "Satz und Beleggrenze auf S. 262 bildlich geprüft; Schwarzer ist zugeschriebener Aussagender, GD Niedersachsen Publisher, nicht ursprünglicher Sprecher. Vorher Beleg 186, danach eigenständiger Beleg 188. Originaltweet und Authentizität nicht unabhängig geprüft.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p289-b253",
+      "page_refs": [
+        289
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "253",
+          "viewer_page": 289
+        }
+      ],
+      "actors": [
+        {
+          "id": "peter-boehringer",
+          "kind": "person",
+          "name": "Peter Boehringer",
+          "role": "attributed_author"
+        },
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "peter-boehringer-telegram-share-2025-05-07-b253",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "peter-boehringer",
+          "title": "Geteilter Telegram-Beitrag vom 07.05.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-07",
+          "accessed_on": "2026-03-18",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "eine Invasion von Millionen Fremden, die gewaltsame Konflikte in unsere Heimat tragen.",
+      "claim_in_filing": "Der Schriftsatz schreibt die zitierte Klage Peter Boehringer zu, der einen Beitrag von Björn Höcke auf Telegram teilte (Materialsammlung 21.05.2026, Beleg Nr. 253).",
+      "notes": "Vollständige abgegrenzte zitierte Formulierung unmittelbar vor Beleg 253 auf S. 289 bildlich geprüft. Höcke ist laut Schriftsatz Autor des geteilten Beitrags, nicht gesichert Verfasser dieser Boehringer zugeschriebenen Formulierung. Originalbeitrag und Share nicht unabhängig geprüft.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "filing-p304-b207-resolution-wir-sehen",
+      "page_refs": [
+        304
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "207",
+          "viewer_page": 304
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-afd-bayern-bayerische-resolution-2024-b207",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd-bayern",
+          "title": "Bayerische Resolution für Remigration zum Landesparteitag in Greding am 24.11.2024",
+          "identifier": null,
+          "url": "https://afdbayern.de/resolutionen/",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Wir sehen […] das Ausmaß illegaler Migration sowie den organisierten Missbrauch des Asylrechts als größte Bedrohungen für die gewachsene Kultur Europas. Diese führen nicht nur zu einem Zusammenprall unterschiedlicher Kulturen, sondern auch zum Niedergang autochthoner Völker und damit zu einer Gefährdung des europäischen Charakters. Beides, illegale Migration sowie Missbrauch von Asyl, muss mit allen Mitteln der Rechtsstaatlichkeit bekämpft werden.",
+      "claim_in_filing": "Der Schriftsatz zitiert einen abgegrenzten Absatz aus der AfD-Bayern-Resolution für Remigration (Belegkonvolut 27.11.2026, Beleg Nr. 207).",
+      "notes": "Eigenständigen Absatz auf S. 304 einschließlich gedruckter Auslassungsmarke bildlich geprüft. Weitere separate Resolution-Zitate auf S. 304–305 sind nicht mit diesem Wortlaut verbunden und bedürfen eigener Einträge. Datum 24.11.2024 bezeichnet laut Beleg den Landesparteitag, nicht einen unabhängig gesicherten Publikationstag; angegebene URL stammt nur aus der Belegzeile und wurde nicht unabhängig geprüft.",
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung"
+    },
+    {
+      "id": "afd-wolfsburg-facebook-2025-03-13-beleg-49",
+      "page_refs": [
+        238,
+        239
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "49",
+          "viewer_page": 239
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-wolfsburg",
+          "kind": "organization",
+          "name": "AfD Wolfsburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-wolfsburg-facebook-2025-03-13-beleg-49",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-wolfsburg",
+          "title": "Facebook-Eintrag zu Migration und Bevölkerungsaustausch (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-13",
+          "accessed_on": "2025-05-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Da sie nicht mehr von Deutschen, die noch alle Latten am Zaun haben, gewählt werden, wird das Volk halt ausgetauscht. Sie holen ihre Wähler einfach ins Land! Ja, das IST ein Bevölkerungsaustausch! Man braucht nicht mehr drum herum labern. Sie haben sich dazu entschieden, die Zusammensetzung der Bevölkerung zu ihren Gunsten zu verändern und nutzen Migration als Waffe gegen ihre Gegner. Wer das kritisiert, der ist ein Nazi. Man muss die Dinge beim Namen nennen: Sie haben die Wähler belogen und in dem Glauben gelassen, dass sie die Migration der Massen in unser Land beenden werden. Das Gegenteil ist der Fall! Es landen dauernd Flieger mit Nachschub. Sie werden gar nichts begrenzen. Sie haben euch krass belogen und tun alles, damit es mit der Masseneinwanderung weiter geht. Es sind Verbrecher! Nur warum stemmen sich die Menschen, nachdem ihnen so dreist vor Augen geführt wird, dass sie in allem belogen würden, nicht dagegen? Ist noch genug Kraft da, oder wird das Deutschland, wie wir es seit Jahrzehnten kennen, untergehen?",
+      "claim_in_filing": "Der Schriftsatz gibt eine Äußerung der AfD Wolfsburg über Migration und politische Gegner wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung der Schriftsatzseiten 238–239",
+      "notes": "Vollständiger Ziffer-(10)-Zitatblock auf S. 238; Belegzeile oben auf S. 239. Original-Facebook-Eintrag nicht unabhängig überprüft. Veröffentlichungsdatum nicht als gesonderter Ereignistag interpretiert."
+    },
+    {
+      "id": "robin-classen-facebook-2026-01-20",
+      "page_refs": [
+        333
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "355",
+          "viewer_page": 333
+        }
+      ],
+      "actors": [
+        {
+          "id": "robin-classen",
+          "kind": "person",
+          "name": "Robin Classen",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "robin-classen-facebook-2026-01-20",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "robin-classen",
+          "title": "Facebook-Eintrag zur Schicksalswahl in Rheinland-Pfalz (beschreibend)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-20",
+          "accessed_on": "2026-05-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Rheinland-Pfalz steht vor einer Schicksalswahl. Die von der Politik der Altparteien angerichteten Schäden in unserem Land treten immer offener zu Tage: […] eine überalterte Gesellschaft, die statt auf eigenen Nachwuchs auf den millionenfachen Import von Fremden setzt […] Nutzen Sie Ihr Stimmrecht, damit Sie und ihre Nachfahren weiter als Deutsche in Deutschland frei und selbstbestimmt an einem Ort leben können, den man noch als Heimat bezeichnen kann.",
+      "claim_in_filing": "Der Schriftsatz schreibt Classen die zitierte Äußerung über Migration und politische Teilhabe zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung der Schriftsatzseite 333",
+      "notes": "Gedruckte Auslassungen beibehalten; nur die Schriftsatzreproduktion bildgeprüft, nicht der ursprüngliche Facebook-Eintrag. Veröffentlichungsdatum nicht als gesonderter Ereignistag interpretiert."
     }
   ]
 }

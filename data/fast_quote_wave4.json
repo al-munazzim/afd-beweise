@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds je Fundstelle; Originalquellen nicht unabhängig geprüft.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-073-ref-12-01",
+      "entry_id": "filing-p072-073-b12",
+      "viewer_page": 73,
+      "beleg_number": "12"
+    },
+    {
+      "candidate_id": "page-068-ref-139-01",
+      "entry_id": "filing-p067-068-b139",
+      "viewer_page": 68,
+      "beleg_number": "139"
+    },
+    {
+      "candidate_id": "page-226-ref-43-03",
+      "entry_id": "filing-p226-b43-bitterfeld-wolfen",
+      "viewer_page": 226,
+      "beleg_number": "43"
+    },
+    {
+      "candidate_id": "page-247-ref-154-01",
+      "entry_id": "filing-p247-b154-renner",
+      "viewer_page": 247,
+      "beleg_number": "154"
+    },
+    {
+      "candidate_id": "page-251-ref-166-02",
+      "entry_id": "filing-p251-b166-gehrckens-interview",
+      "viewer_page": 251,
+      "beleg_number": "166"
+    },
+    {
+      "candidate_id": "page-185-ref-10-01",
+      "entry_id": "filing-p184-185-b10",
+      "viewer_page": 185,
+      "beleg_number": "10"
+    },
+    {
+      "candidate_id": "page-262-ref-187-02",
+      "entry_id": "filing-p262-b187",
+      "viewer_page": 262,
+      "beleg_number": "187"
+    },
+    {
+      "candidate_id": "page-289-ref-253-01",
+      "entry_id": "filing-p289-b253",
+      "viewer_page": 289,
+      "beleg_number": "253"
+    },
+    {
+      "candidate_id": "page-304-ref-207-02",
+      "entry_id": "filing-p304-b207-resolution-wir-sehen",
+      "viewer_page": 304,
+      "beleg_number": "207"
+    },
+    {
+      "candidate_id": "page-239-ref-49-01",
+      "entry_id": "afd-wolfsburg-facebook-2025-03-13-beleg-49",
+      "viewer_page": 239,
+      "beleg_number": "49"
+    },
+    {
+      "candidate_id": "page-333-ref-355-01",
+      "entry_id": "robin-classen-facebook-2026-01-20",
+      "viewer_page": 333,
+      "beleg_number": "355"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-078-ref-22-01",
+      "category": "screenshot_not_legible"
+    },
+    {
+      "candidate_id": "page-163-ref-164-01",
+      "category": "transcription_and_source_ambiguous"
+    },
+    {
+      "candidate_id": "page-205-ref-144-01",
+      "category": "source_platform_conflict"
+    },
+    {
+      "candidate_id": "page-233-ref-49-02",
+      "category": "separate_quote_blocks"
+    },
+    {
+      "candidate_id": "page-119-ref-175-04",
+      "category": "insufficient_quote_context"
+    },
+    {
+      "candidate_id": "page-178-ref-11-01",
+      "category": "existing_entry_overlap"
+    },
+    {
+      "candidate_id": "page-308-ref-62-02",
+      "category": "separate_speaker_turns"
+    },
+    {
+      "candidate_id": "page-316-ref-392-01",
+      "category": "separate_text_and_graphic"
+    },
+    {
+      "candidate_id": "page-330-ref-89-01",
+      "category": "separate_quote_blocks"
+    }
+  ]
+}

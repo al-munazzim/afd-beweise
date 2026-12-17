@@ -18,7 +18,7 @@ BASELINE_OTHER_CANDIDATES_SHA256 = '8fc0643b6b06218f51e31ba96e074b8ce8a816878122
 APPROVED_ENTRY_HASHES_SHA256 = 'b56b52e3749247efb6ef5854b4e27d4e73f990551c1222599a415cacdc7f68b7'
 APPROVED_GATE_SHA256 = 'ff6e2a6e92a8250fcf888772de90eabeece7f3d95f402091a2dc333d56610c68'
 APPROVED_AUDIT_RECORDS_SHA256 = '941f11b19a8731864187740305b236bc182a55df3dea1e013b912d6c40c81140'
-OTHER_CANDIDATES_SHA256 = 'ae1264ec80e51f8172f06e129a5cf5a152852bdaede9c3cf89d51346f5fb7cf5'
+OTHER_CANDIDATES_SHA256 = 'e05a89f75aad7535b41110d4e48952b2e9510b447a0bb89b06a9355d145b3d9e'
 BOUND_FIELDS = ('candidate_id', 'entry_id', 'old_candidate_status', 'new_candidate_status',
                 'entry_canonical_sha256', 'quote_utf8_sha256', 'image_sha256_by_page',
                 'first_pass_file_sha256', 'first_pass_decision_sha256', 'second_qc_file_sha256',
@@ -53,12 +53,14 @@ class WaveOneReleaseTests(unittest.TestCase):
         new_ids = {row['candidate_id'] for row in wave2['entries']}
         new_ids |= {row['candidate_id'] for row in json.loads(
             (ROOT / 'data/fast_quote_wave3.json').read_text())['entries']}
+        new_ids |= {row['candidate_id'] for row in json.loads(
+            (ROOT / 'data/fast_quote_wave4.json').read_text())['entries']}
         old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
         self.assertEqual(digest(old_candidates), OTHER_CANDIDATES_SHA256)
-        self.assertEqual(len(old_candidates), 897)
-        self.assertEqual(len(evidence), 562)
+        self.assertEqual(len(old_candidates), 886)
+        self.assertEqual(len(evidence), 573)
         self.assertEqual(len(candidates), 940)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
@@ -90,7 +92,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 562)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 573)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))

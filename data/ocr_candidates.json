@@ -146,8 +146,10 @@
       "beleg_number": "139",
       "image_sha256": "fb74f5ea752be815a22446be8d52368a239bdbd2f9503a6e46734f66c046abd0",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 139: Küble, Fabian: Tweet vom 31.01.2026, abgerufen am 09.02.2026 …",
-      "status": "ocr_unverified",
-      "batch_id": "ocr-pilot-001"
+      "status": "image_reviewed",
+      "batch_id": "ocr-pilot-001",
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-069-ref-7-01",
@@ -184,10 +186,10 @@
       "beleg_number": "12",
       "image_sha256": "31a88e46f3a610bb968f498589fb5f1026c0738c6201d27119fd5b344a2701af",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 12: Sven Tritschler: X-Beitrag vom 30.05.2026, abgerufen am 01.06.2026 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-001",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-074-ref-14-01",
@@ -896,10 +898,10 @@
       "beleg_number": "10",
       "image_sha256": "dcf149ce65e5747259e65a5ddb08670c766a4df5041073231348fba722d1aaa8",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 10: Haseloff, Daniel: Telegram- Beitrag vom 17.04.2025, abgerufen am 17.04.2025 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-186-ref-139-01",
@@ -1412,10 +1414,10 @@
       "beleg_number": "154",
       "image_sha256": "cc01a6b9d1a64b5944ba63e21526fca81f20cbffe1c6b429e6d10ee8a6095a5d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 154: Renner, Martin E., Facebook-Ein- trag vom 19.09.2022, abgerufen am 20.09.2022 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-pilot-003",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
-      "reviewed_on": "2026-12-15"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-248-ref-157-01",
@@ -1732,10 +1734,10 @@
       "beleg_number": "207",
       "image_sha256": "c9be0adaf2c13625f03a6257869caf9d211e0af8f146d6718642babc51d0d1fe",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 207; AfD Bayern: „Bayerische Resolu- …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-batch-005-pilot10",
-      "reviewed_on": "2026-12-15",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-307-ref-366-01",
@@ -4898,10 +4900,10 @@
       "beleg_number": "43",
       "image_sha256": "21c775eb3b6b0e9b2cfc16cb98dc843ee4b50798b1e7e63c3c6ff7b605f4d668",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 43: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 26.01.2025, abgerufen am 27.01.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-227-ref-168-04",
@@ -5060,10 +5062,10 @@
       "beleg_number": "166",
       "image_sha256": "9793c9b39ff1cf745d95d486fde8586f830332ebd28ced84a099daab824721d6",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 166: Youtube-Kanal Deutschland Ku- rier, Video: „‘Die Jugend wählt rechts!‘: Julia Gehrckens (Generation Deutschland) spricht Klartext!“, in: www.youtube.com vom 23.12.2025, ab- gerufen am 29.12.2025 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-252-ref-169-02",
@@ -5109,10 +5111,10 @@
       "beleg_number": "187",
       "image_sha256": "00a59e2d100fd41b82434afdeb9a2e97f94016412baef033ea63b0517724d86a",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 187: Generation Deutschland Nieder- sachsen: Tweet vom 26.02.2026, abgerufen am 12.03.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-266-ref-143-01",
@@ -5167,10 +5169,10 @@
       "beleg_number": "253",
       "image_sha256": "6cc23054558b3d30a48c2787584110329abf993c8784a281a5ab54a7e211b659",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 253: Boehringer, Peter: geteilter Te- legram-Beitrag vom 07.05.2025, abgerufen am 18.03.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-291-ref-86-02",
@@ -5301,10 +5303,10 @@
       "beleg_number": "355",
       "image_sha256": "9de5b667670cbb3508140f831075d951daa8493ecedd42dc03d58fa18a1b37c6",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 355: Classen, Robin: Facebook- Eintrag vom 20.01.2026, abgerufen am 04.05.2026 …",
-      "status": "needs_adjudication",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "reviewed_on": null,
+      "review_note": null
     },
     {
       "id": "page-339-ref-71-02",
@@ -9077,10 +9079,10 @@
       "beleg_number": "49",
       "image_sha256": "d951f095f4378e39ec593980c945b0b7b6ee16f113328d93dafe7e58a3d14f4c",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 49: AfD Wolfsburg: Facebook-Ein- trag vom 13.03.2025, abgerufen am 08.05.2025 …",
-      "status": "citation_checked",
+      "status": "image_reviewed",
       "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "review_note": null,
+      "reviewed_on": null
     },
     {
       "id": "page-247-ref-156-03",
