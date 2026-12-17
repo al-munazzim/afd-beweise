@@ -64,6 +64,10 @@ CREATE TABLE page_discovery_scans(page INTEGER PRIMARY KEY REFERENCES pages(page
                                   image_sha256 TEXT NOT NULL,
                                   status TEXT NOT NULL CHECK(status='image_sighted_for_anchor_discovery'),
                                   reviewer TEXT NOT NULL, reviewed_on TEXT NOT NULL, note TEXT NOT NULL);
+CREATE TABLE page_single_read_sightings(page INTEGER PRIMARY KEY REFERENCES pages(page),
+                                        image_sha256 TEXT NOT NULL,
+                                        status TEXT NOT NULL CHECK(status='image_sighted_single_read'),
+                                        reviewer TEXT NOT NULL, reviewed_on TEXT NOT NULL, note TEXT NOT NULL);
 CREATE TABLE page_discovery_evidence(evidence_id TEXT PRIMARY KEY REFERENCES evidence(id),
                                      citation_page INTEGER NOT NULL REFERENCES page_discovery_scans(page));
 CREATE INDEX filing_citations_by_number ON filing_citations(beleg_number);
@@ -159,13 +163,14 @@ def validate_page_discovery(conn, audit, entries, candidates, pages):
 
 
 def populate(conn, manifest, evidence, candidates=None, inventory=None, page_reviews=None,
-             page_scans=None, page_scan_audit=None, page_discovery_audit=None):
+             page_scans=None, page_scan_audit=None, page_discovery_audit=None, page_single_reads=None):
     candidates = candidates or {'schema_version': 1, 'entries': []}
     inventory = inventory or {'schema_version': 1, 'pages': [{'page': p['page'], 'image_sha256': p['sha256'], 'ocr_anchor_count': 0} for p in manifest['pages']]}
     page_reviews = page_reviews or {'schema_version': 1, 'completed_pages': []}
     page_scans = page_scans if page_scans is not None else {'schema_version': 1, 'scans': []}
     page_scan_audit = page_scan_audit if page_scan_audit is not None else {'schema_version': 1, 'entries': []}
     page_discovery_audit = page_discovery_audit if page_discovery_audit is not None else {'schema_version': 1, 'entries': []}
+    page_single_reads = page_single_reads if page_single_reads is not None else {'schema_version': 1, 'sightings': []}
     pages = manifest['pages']
     if len(pages) != 682 or [row['page'] for row in pages] != list(range(1, 683)):
         raise ValueError('Expected exactly 682 ordered pages')
@@ -245,6 +250,33 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
             raise ValueError(f'Invalid public page scan note: {number}')
         conn.execute('INSERT INTO page_discovery_scans VALUES (?,?,?,?,?,?)',
                      (number, row['image_sha256'], row['status'], row['reviewer'].strip(), row['reviewed_on'], note.strip()))
+    if (not isinstance(page_single_reads, dict) or set(page_single_reads) != {'schema_version', 'sightings'}
+            or type(page_single_reads['schema_version']) is not int or page_single_reads['schema_version'] != 1
+            or not isinstance(page_single_reads['sightings'], list)):
+        raise ValueError('Invalid single-read sightings document')
+    seen_single = set()
+    for row in page_single_reads['sightings']:
+        if not isinstance(row, dict) or set(row) != {'page', 'image_sha256', 'status', 'reviewer', 'reviewed_on', 'note'}:
+            raise ValueError('Invalid single-read sighting fields')
+        number = row['page']
+        if type(number) is not int or number not in range(1, 683) or number in seen_single or number in seen_scans:
+            raise ValueError(f'Invalid, duplicate or overlapping single-read page: {number}')
+        seen_single.add(number)
+        if row['image_sha256'] != pages[number - 1]['sha256']:
+            raise ValueError(f'Single-read image hash mismatch: {number}')
+        if row['status'] != 'image_sighted_single_read':
+            raise ValueError(f'Invalid single-read status: {number}')
+        handle = row['reviewer']
+        if (not isinstance(handle, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{2,63}', handle)
+                or handle.casefold() in {'qc', 'reviewer', 'bild-qc'}):
+            raise ValueError(f'Invalid single-read reviewer: {number}')
+        if not isinstance(row['reviewed_on'], str) or not row['reviewed_on']:
+            raise ValueError(f'Invalid single-read date: {number}')
+        day(row['reviewed_on'])
+        if row['note'] != 'Seite einmalig zur Ankersuche am Bild gesichtet; keine Vollseitenprüfung.':
+            raise ValueError(f'Invalid public single-read note: {number}')
+        conn.execute('INSERT INTO page_single_read_sightings VALUES (?,?,?,?,?,?)',
+                     (number, row['image_sha256'], row['status'], handle, row['reviewed_on'], row['note']))
     for entry in evidence['entries']:
         eid = entry['id']
         if entry['verification_status'] != 'reviewed':
@@ -391,6 +423,7 @@ def main():
     parser.add_argument('--page-reviews', required=True, type=Path)
     parser.add_argument('--page-scans', type=Path, default=Path('data/page_scans.json'))
     parser.add_argument('--page-scan-audit', type=Path, default=Path('data/page_scan_pilot_20261217_audit.json'))
+    parser.add_argument('--page-single-reads', type=Path, default=Path('data/page_single_read_sightings.json'))
     parser.add_argument('--page-discovery-audit', type=Path, default=Path('data/page_discovery_242a_quote_audit.json'))
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
@@ -401,6 +434,7 @@ def main():
     page_reviews = json.loads(args.page_reviews.read_text(encoding='utf-8'))
     page_scans = json.loads(args.page_scans.read_text(encoding='utf-8'))
     page_scan_audit = json.loads(args.page_scan_audit.read_text(encoding='utf-8'))
+    page_single_reads = json.loads(args.page_single_reads.read_text(encoding='utf-8'))
     page_discovery_audit = json.loads(args.page_discovery_audit.read_text(encoding='utf-8'))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temp = args.output.with_suffix('.part.sqlite')
@@ -408,7 +442,7 @@ def main():
     try:
         conn = sqlite3.connect(temp)
         try:
-            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews, page_scans, page_scan_audit, page_discovery_audit)
+            count = populate(conn, manifest, evidence, candidates, inventory, page_reviews, page_scans, page_scan_audit, page_discovery_audit, page_single_reads)
             active_candidates = conn.execute("SELECT COUNT(*) FROM ocr_candidates WHERE status IN ('ocr_unverified','citation_checked','needs_adjudication')").fetchone()[0]
         finally:
             conn.close()

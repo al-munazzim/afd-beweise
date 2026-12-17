@@ -38618,6 +38618,55 @@
       "verification_status": "reviewed",
       "reviewer": "Bildabgleich am Schriftsatz, 17.12.2026",
       "notes": "Zitatgrenzen, Zuschreibung und gedruckter Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p429-b406",
+      "page_refs": [
+        428,
+        429
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "406",
+          "viewer_page": 429
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-berlin",
+          "kind": "organization",
+          "name": "AfD Berlin",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-berlin-facebook-2023-05-08-beleg-406",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-berlin",
+          "title": "Facebook-Eintrag der AfD Berlin (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-05-08",
+          "accessed_on": "2023-05-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In #Berlin ist #Mohammed der beliebteste Namen für Jungen. Aber eine #Islamisierung findet nicht statt?",
+      "claim_in_filing": "Der Schriftsatz führt den Facebook-Eintrag von AfD Berlin unter Beleg 406 im Abschnitt AfD-Landesverband Berlin an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Abgleich, 17.12.2026",
+      "notes": "Vollständiger Zitatblock auf Viewer-S. 428; Quellenzeile zu Beleg 406 auf S. 429. Die Druckform „beliebteste Namen“ unverändert übernommen. Nur Schriftsatzbilder geprüft; Originalpost nicht unabhängig geprüft."
     }
   ]
 }

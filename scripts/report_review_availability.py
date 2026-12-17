@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only OCR-anchor availability and independent page-scan progress."""
+"""Read-only OCR-anchor availability and partitioned page-sighting progress."""
 import argparse
 from collections import Counter
 from datetime import date
@@ -38,6 +38,7 @@ def availability(root, counts=(10, 100)):
     ledger = load(root / 'data/ocr_candidates.json')
     evidence = load(root / 'data/evidence.json')
     scans = load(root / 'data/page_scans.json')['scans']
+    single = load(root / 'data/page_single_read_sightings.json')['sightings']
     reviews = load(root / 'data/page_reviews.json')
     completed = reviews['completed_pages']
     excluded = reviewed_ids(root / 'local/reviews', root / 'data/process_runs.json')
@@ -69,9 +70,15 @@ def availability(root, counts=(10, 100)):
         if source['viewer_page'] != row['viewer_page'] or source['cited_beleg_number'] != row['beleg_number']:
             raise ValueError('indexed candidate differs from raw identity')
     scan_pages = unique(scans, 'page', 'page scan')
+    single_pages = unique(single, 'page', 'single-read sighting')
+    if scan_pages & single_pages:
+        raise ValueError('overlapping page sighting lanes')
+    sighted = scan_pages | single_pages
     full_pages = unique(completed, 'page', 'completed page')
     if any(p not in pages or pages[p] != row['image_sha256'] or row['status'] != 'image_sighted_for_anchor_discovery' for row in scans for p in [row['page']]):
         raise ValueError('page scan image manifest or status mismatch')
+    if any(p not in pages or pages[p] != row['image_sha256'] or row['status'] != 'image_sighted_single_read' for row in single for p in [row['page']]):
+        raise ValueError('single-read image manifest or status mismatch')
     if not full_pages <= pages.keys():
         raise ValueError('completed page outside image manifest')
     for row in completed:
@@ -118,11 +125,13 @@ def availability(root, counts=(10, 100)):
                     'exclusion_overlap_raw_unindexed': len(local_ids & published_ids),
                     'fresh_ids': [r['id'] for r in selected],
                     'deficits': {str(n): max(0, n - len(selected)) for n in counts}},
-            'pages': {'total': len(pages), 'image_sighted': len(scan_pages),
+            'pages': {'total': len(pages), 'image_sighted': len(sighted),
+                      'independently_qc_audited': len(scan_pages), 'single_read': len(single_pages),
+                      'unsighted': len(pages.keys() - sighted),
                       'zero_ocr': len(zero), 'fully_completed': len(full_pages),
-                      'sighted_zero_ocr': len(scan_pages & zero),
-                      'sighted_with_ocr': len(scan_pages - zero),
-                      'sighted_fully_completed': len(scan_pages & full_pages),
+                      'sighted_zero_ocr': len(sighted & zero),
+                      'sighted_with_ocr': len(sighted - zero),
+                      'sighted_fully_completed': len(sighted & full_pages),
                       'zero_ocr_fully_completed': len(zero & full_pages)}}
 
 

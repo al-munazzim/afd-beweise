@@ -27,7 +27,12 @@ class OcrTriageCloseoutTests(unittest.TestCase):
         # The private historical worklist is optional in a fresh clone; its public
         # 455-ID status snapshot is checked against the exact released deltas below.
         self.assertEqual(sum(current['ledger_statuses'].values()), len(candidates))
-        self.assertEqual(len(load('page_scans')['scans']), current['page_sightings'])
+        qc = {row['page'] for row in load('page_scans')['scans']}
+        single = {row['page'] for row in load('page_single_read_sightings')['sightings']}
+        self.assertFalse(qc & single)
+        self.assertEqual(len(qc), current['page_sightings_independently_qc_audited'])
+        self.assertEqual(len(single), current['page_sightings_single_read'])
+        self.assertEqual(len(qc | single), current['page_sightings'])
         self.assertEqual(len(load('page_reviews')['completed_pages']), current['fully_reviewed_pages'])
         self.assertEqual(len(load('pages')['pages']), current['pages'])
         self.assertEqual(current['raw_ocr_anchors'], sum(

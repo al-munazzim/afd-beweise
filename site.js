@@ -392,7 +392,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=16e63379e4b9').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=83ddd120554d').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;
@@ -413,8 +413,12 @@
     setStat('stat-evidence-total', checked);
     setStat('stat-evidence-image-discovery', query('SELECT COUNT(*) AS n FROM page_discovery_evidence')[0].n);
     setStat('stat-pages-with-evidence', query('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages')[0].n);
-    // The exported count includes only page scans matched to the public QC attestation at build time.
-    setStat('stat-pages-discovery-sighted', query('SELECT COUNT(*) AS n FROM page_discovery_scans')[0].n);
+    // Disjoint sighting lanes; neither is full-page completion or quote approval.
+    const qcSighted = query('SELECT COUNT(*) AS n FROM page_discovery_scans')[0].n;
+    const singleSighted = query('SELECT COUNT(*) AS n FROM page_single_read_sightings')[0].n;
+    setStat('stat-pages-discovery-sighted', qcSighted + singleSighted);
+    setStat('stat-pages-discovery-qc', qcSighted);
+    setStat('stat-pages-discovery-single', singleSighted);
     if (hasCandidates) {
       setStat('stat-anchors-indexed', indexed);
       setStat('stat-anchors-promoted', counts.image_reviewed || 0);

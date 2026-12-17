@@ -117,9 +117,11 @@
             <div><dt>Ohne erkannten OCR-Anker</dt><dd id="stat-pages-without-anchors">–</dd></div>
             <div><dt>Mit einzeln geprüftem Anker</dt><dd id="stat-pages-anchor-reviewed">–</dd></div>
             <div><dt>Mit bildgeprüfter Fundstelle</dt><dd id="stat-pages-with-evidence">–</dd></div>
-            <div><dt>Zur Ankersuche am Bild gesichtet</dt><dd id="stat-pages-discovery-sighted">–</dd></div>
+            <div><dt>Zur Ankersuche am Bild gesichtet (gesamt)</dt><dd id="stat-pages-discovery-sighted">–</dd></div>
+            <div><dt>Historisch unabhängig QC-geprüfte Sichtungen</dt><dd id="stat-pages-discovery-qc">–</dd></div>
+            <div><dt>Neue einmalige Bildsichtungen (Single-Read)</dt><dd id="stat-pages-discovery-single">–</dd></div>
             <div><dt>Vollständig geprüft</dt><dd id="stat-pages-complete">–</dd></div>
-          </dl><details class="stat-help"><summary>Wann ist eine Seite fertig?</summary><p>Mit/ohne OCR-Anker teilt alle Seiten auf. Ankerprüfung, Fundstellen und die gesondert gegengeprüfte Bildsicht zur Ankersuche können sich auf derselben Seite überschneiden: diese Gruppen nicht addieren. Eine Bildsicht zählt erst mit separatem QC-Audit; sie ist keine vollständige Seitenprüfung und keine Zitatfreigabe. Erst eine datierte Vollseitenprüfung zählt als vollständig geprüft – auch Seiten ohne OCR-Treffer brauchen eine Bildsicht.</p></details></section>
+          </dl><details class="stat-help"><summary>Wann ist eine Seite fertig?</summary><p>Mit/ohne OCR-Anker teilt alle Seiten auf. Die 50 historischen QC-Sichtungen und 24 neuen Single-Reads sind disjunkte Teilmengen der 74 Sichtungen. Ankerprüfung und Fundstellen können sich mit Sichtungen überschneiden: diese Gruppen nicht addieren. Für die neuen Single-Reads liegt keine unabhängige Zweitprüfung vor. Eine Sichtung ist keine vollständige Seitenprüfung und keine Zitatfreigabe. Erst eine datierte Vollseitenprüfung zählt als vollständig geprüft – auch Seiten ohne OCR-Treffer brauchen eine Bildsicht.</p></details></section>
         </div>
         <p class="stats-note muted">Die Zählungen kommen aus der veröffentlichten SQLite-Datei. <a href="docs/process-model.md">Methodik und Status im Detail</a>.</p>
       </details>
@@ -152,7 +154,7 @@
       <p class="eyebrow">02 / Seitenindex</p>
       <h2 id="pages-title">Dokumentseiten</h2>
       <p id="coverage-status" class="summary" role="status">Lade Seitenabdeckung …</p>
-      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; eine einzelne geprüfte Fundstelle reicht dafür nicht. Seiten öffnen im internen Bildbrowser mit Vor-/Zurück-Navigation; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=16e63379e4b9" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
+      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; eine einzelne geprüfte Fundstelle reicht dafür nicht. Seiten öffnen im internen Bildbrowser mit Vor-/Zurück-Navigation; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=83ddd120554d" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -179,6 +181,6 @@
   </dialog>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=841e0afd6594" defer></script>
+  <script src="site.js?v=12a6ab3c12bc" defer></script>
 </body>
 </html>

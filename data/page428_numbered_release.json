@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "method": "Wiedergefundener OCR-Anker aus lokalem Rohinventar, individuell am Seitenbild geprüft; getrennt von 24 neuen einmaligen Seitensichtungen",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "entry_id": "filing-p429-b406",
+      "candidate_id": "page-429-ref-406-01",
+      "raw_ordinal": 659,
+      "disposition": "new_finding_from_recovered_raw_ocr_anchor",
+      "citation_page": 429,
+      "beleg_number": "406",
+      "page_refs": [
+        428,
+        429
+      ],
+      "image_sha256_by_page": {
+        "428": "5013d4d5ee38e3d75b645d3ca51095cda76554cc40d900c80c430e45e2b51db5",
+        "429": "19c0edb20433e28e4e4e8a0d051ec7dce234818c8923ea88ab72e0fdc0af1096"
+      },
+      "quote_sha256": "2f7c6dd975091a279b32159c7d170f07157324b1b503da9849cf517982f08742"
+    }
+  ]
+}

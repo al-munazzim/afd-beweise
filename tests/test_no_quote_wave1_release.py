@@ -80,14 +80,14 @@ class WaveOneReleaseTests(unittest.TestCase):
             (ROOT / 'data/fast_quote_wave8.json').read_text())['entries']}
         pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json', 'fast_quote_wave10.json', 'fast_quote_wave11.json')
                      for row in json.loads((ROOT / 'data' / name).read_text())['entries']}
-        old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids | wave8_ids | pilot_ids]
+        old_candidates = [c for c in candidates if c['id'] not in set(APPROVED) | new_ids | wave8_ids | pilot_ids | {'page-429-ref-406-01'}]
         self.assertEqual(digest(old_evidence), audit['baseline']['unchanged_evidence_canonical_sha256'])
         self.assertEqual(digest(old_evidence), BASELINE_OLD_ENTRIES_SHA256)
         self.assertEqual(digest(historical_candidates(old_candidates)),
                          '90b6dfab6c87bd13424d1e0c1059c032558af28f9030bc952333d8bba5ce0fe9')
         self.assertEqual(len(old_candidates), 784)
-        self.assertEqual(len(evidence), 750)
-        self.assertEqual(len(candidates), 940)
+        self.assertEqual(len(evidence), 751)
+        self.assertEqual(len(candidates), 941)
         self.assertEqual(set(audit['excluded_adjust_ids']),
                          {'page-203-ref-6-02', 'page-245-ref-152-01', 'page-433-ref-231-02'})
         by_id = {c['id']: c for c in candidates}
@@ -118,7 +118,7 @@ class WaveOneReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 750)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 751)
             for row in rows:
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed', None, None))

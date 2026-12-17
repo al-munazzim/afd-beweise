@@ -41,13 +41,13 @@ class ShortReleaseTests(unittest.TestCase):
                           'page-639-ref-278-02', 'page-221-ref-44-02', 'page-174-ref-137-03'])
         self.assertEqual({r['candidate_id'] for r in holds},
                          {'page-637-ref-274-05', 'page-583-ref-710-02'})
-        self.assertEqual(len(entries), 750)
+        self.assertEqual(len(entries), 751)
         self.assertEqual([e['id'] for e in entries[732:736]],
                          [r['entry_ids'][0] for r in promoted[:4]])
         self.assertEqual(digest([e for e in entries[:736] if e['id'] != 'filing-p174-b136' and e['id'] not in
                                  {r['entry_ids'][0] for r in promoted[:4]}]),
                          'e0433fde9ea5c90b43a0ecb7f64cebb001da01bdca00a84b01942634433ca1e4')
-        prior_candidates = [before_wave2(c) for c in ledger if c['id'] not in all_ids]
+        prior_candidates = [before_wave2(c) for c in ledger if c['id'] not in set(all_ids) | {'page-429-ref-406-01'}]
         from test_database import HOLD_RESCUE_BASELINE
         for candidate in prior_candidates:
             candidate.update(HOLD_RESCUE_BASELINE.get(candidate['id'], {}))
@@ -100,10 +100,10 @@ class ShortReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 750)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 751)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
                              {'ocr_unverified': 2, 'citation_checked': 231,
-                              'needs_adjudication': 38, 'image_reviewed': 667, 'rejected': 2})
+                              'needs_adjudication': 38, 'image_reviewed': 668, 'rejected': 2})
             self.assertEqual(db.execute("SELECT beleg_number FROM filing_citations WHERE evidence_id='filing-p174-b136' ORDER BY beleg_number").fetchall(), [('136',), ('137',)])
             for row in release['entries']:
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',

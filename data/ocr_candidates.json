@@ -9092,6 +9092,15 @@
       "batch_id": "ocr-index-009-250",
       "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
       "reviewed_on": "2026-12-16"
+    },
+    {
+      "id": "page-429-ref-406-01",
+      "viewer_page": 429,
+      "beleg_number": "406",
+      "image_sha256": "19c0edb20433e28e4e4e8a0d051ec7dce234818c8923ea88ab72e0fdc0af1096",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 406: AfD Berlin: Facebook-Eintrag vom 08.05.2023, abgerufen am 09.05.2023",
+      "status": "image_reviewed",
+      "batch_id": "ocr-recovered-p429-b406-20261217"
     }
   ]
 }

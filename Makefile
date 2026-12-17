@@ -59,7 +59,7 @@ index-candidates: deps
 	$(PYTHON) scripts/index_ocr_candidates.py --count $(COUNT) --batch-id $(BATCH_ID)
 
 database: deps
-	$(PYTHON) scripts/build_database.py --manifest data/pages.json --evidence data/evidence.json --candidates data/ocr_candidates.json --inventory data/ocr_inventory.json --page-reviews data/page_reviews.json --page-scans data/page_scans.json --page-scan-audit data/page_scan_pilot_20261217_audit.json --page-discovery-audit data/page_discovery_242a_quote_audit.json --output data/afd.sqlite
+	$(PYTHON) scripts/build_database.py --manifest data/pages.json --evidence data/evidence.json --candidates data/ocr_candidates.json --inventory data/ocr_inventory.json --page-reviews data/page_reviews.json --page-scans data/page_scans.json --page-scan-audit data/page_scan_pilot_20261217_audit.json --page-single-reads data/page_single_read_sightings.json --page-discovery-audit data/page_discovery_242a_quote_audit.json --output data/afd.sqlite
 
 test: deps
 	$(PYTHON) -m unittest discover -s tests -v
@@ -69,6 +69,7 @@ test: deps
 	$(PYTHON) -m json.tool data/ocr_inventory.json >/dev/null
 	$(PYTHON) -m json.tool data/page_reviews.json >/dev/null
 	$(PYTHON) -m json.tool data/page_scans.json >/dev/null
+	$(PYTHON) -m json.tool data/page_single_read_sightings.json >/dev/null
 	$(PYTHON) -m json.tool data/page_scan_pilot_20261217_audit.json >/dev/null
 	$(PYTHON) -m json.tool data/page_discovery_242a_quote_audit.json >/dev/null
 

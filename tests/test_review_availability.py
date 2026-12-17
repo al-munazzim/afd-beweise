@@ -30,6 +30,8 @@ class AvailabilityTests(unittest.TestCase):
         self.put('data/process_runs.json', {'runs': []})
         self.put('data/page_scans.json', {'schema_version': 1, 'scans': [
             {'page': 3, 'image_sha256': self.digests[3], 'status': 'image_sighted_for_anchor_discovery'}]})
+        self.put('data/page_single_read_sightings.json', {'schema_version': 1, 'sightings': [
+            {'page': 2, 'image_sha256': self.digests[2], 'status': 'image_sighted_single_read'}]})
         self.put('data/page_reviews.json', {'schema_version': 1, 'completed_pages': []})
 
     def candidate(self, ident, page, number):
@@ -95,10 +97,19 @@ class AvailabilityTests(unittest.TestCase):
         self.assertEqual(result['ocr']['local_exclusions_raw_unindexed'], 1)
         self.assertEqual(result['ocr']['published_pair_exclusions_raw_unindexed'], 1)
         self.assertEqual(result['ocr']['deficits'], {'1': 0, '10': 9})
-        self.assertEqual(result['pages']['image_sighted'], 1)
+        self.assertEqual(result['pages']['image_sighted'], 2)
+        self.assertEqual(result['pages']['independently_qc_audited'], 1)
+        self.assertEqual(result['pages']['single_read'], 1)
+        self.assertEqual(result['pages']['unsighted'], 1)
         self.assertEqual(result['pages']['zero_ocr'], 0)
         self.assertEqual(result['pages']['fully_completed'], 0)
-        self.assertEqual(result['pages']['sighted_with_ocr'], 1)
+        self.assertEqual(result['pages']['sighted_with_ocr'], 2)
+
+    def test_sighting_lanes_must_not_overlap(self):
+        self.put('data/page_single_read_sightings.json', {'schema_version': 1, 'sightings': [
+            {'page': 3, 'image_sha256': self.digests[3], 'status': 'image_sighted_single_read'}]})
+        with self.assertRaisesRegex(ValueError, 'overlapping'):
+            report.availability(self.root)
 
     def test_indexed_or_reserved_id_does_not_exclude_other_id_on_same_page(self):
         self.put('data/evidence.json', {'entries': []})

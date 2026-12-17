@@ -36,13 +36,13 @@ class AdjudicationWave2Tests(unittest.TestCase):
         self.assertEqual({row['candidate_id'] for row in no_quote}, NO_QUOTE)
         all_ids = [r['candidate_id'] for group in (mapped, no_quote, holds) for r in group]
         self.assertEqual(len(set(all_ids)), 27)
-        self.assertEqual(len(candidates), 940)
+        self.assertEqual(len(candidates), 941)
         self.assertNotIn('local/', release_text)
         self.assertNotIn('"quote"', release_text)
-        self.assertEqual(len(evidence), 750)
+        self.assertEqual(len(evidence), 751)
         self.assertEqual(digest(evidence[:736]),
                          'a9701fe00fc6572d159fac20f35485c8ce3eec1b9c88e1ed47f0b6ff3bdd7127')
-        prior_candidates = [dict(row) for row in candidates if row['id'] not in READY | {'page-353-ref-260-02'}]
+        prior_candidates = [dict(row) for row in candidates if row['id'] not in READY | {'page-353-ref-260-02', 'page-429-ref-406-01'}]
         for candidate in prior_candidates:
             candidate.update(HOLD_RESCUE_BASELINE.get(candidate['id'], {}))
         self.assertEqual(digest(prior_candidates),
@@ -85,10 +85,10 @@ class AdjudicationWave2Tests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 750)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 751)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
                              {'ocr_unverified': 2, 'citation_checked': 231,
-                              'needs_adjudication': 38, 'image_reviewed': 667, 'rejected': 2})
+                              'needs_adjudication': 38, 'image_reviewed': 668, 'rejected': 2})
             for row in release['entries']:
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed',))
