@@ -3431,10 +3431,8 @@
       "beleg_number": "257",
       "image_sha256": "e0d34d9ac7f7b5463608ffbcf785db9adaf447faaf4b3485a391686fc1dc743c",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 257: Hilmer, Olaf: Facebook vom 02.06.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-20261216-real100",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-20261216-real100"
     },
     {
       "id": "page-581-ref-580-01",
@@ -5737,10 +5735,8 @@
       "beleg_number": "446",
       "image_sha256": "8d395e6c9dccbcf2f703d6e8a76a158aed62ab212462ebad93f0c4657575fec6",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 446 AfD-Kreisverband Ostalb/ He- gel, Chris / Rentschar, Günter: Instagram-Eintrag vom 29.09.2025, abgerufen am 02.03.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-452-ref-416-03",
@@ -5878,10 +5874,8 @@
       "beleg_number": "686",
       "image_sha256": "a3feb4517f850adcabd931d324e961a6404f04758b73af2bc5b7736dd02d11c6",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 686: Springer, René: Retweet eines Tweets vom 22.08.2025, abgerufen am 24.10.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-523-ref-700-02",
@@ -5947,10 +5941,8 @@
       "beleg_number": "188",
       "image_sha256": "c55664b863fde8053478d0e9372c82d6811c2fe549ef44467df0ea916d0e98ad",
       "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 188: Holm, Leif-Erik: Facebook- Eintrag vom 20.07.2025, abgerufen am 09.02.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-541-ref-247-03",
@@ -6257,10 +6249,8 @@
       "beleg_number": "724",
       "image_sha256": "0cf6f5e2e6436b55919dba7f6c7948b1407c12242ad5fa46c6555eadf0cfb571",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 724: Moosdorf, Matthias: Tweet vom 05.11.2025, abgerufen am 06.01.2026 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-594-ref-228-04",
@@ -6341,10 +6331,8 @@
       "beleg_number": "679",
       "image_sha256": "06cabf2dffb953ff6701510b8c1a146db6fbd028460567fae55a28e702d88d3d",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 679: Ubbelohde, Carsten: Insta- gram-Eintrag vom 13.08.2025, abgerufen am 14.08.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-605-ref-743-02",
@@ -6414,10 +6402,8 @@
       "beleg_number": "738",
       "image_sha256": "daecfd2e58fbff66a38db638d6a5506d06747233cb7f7398805e3a569a801399",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 738: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 19.11.2025, abgerufen am 20.11.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-615-ref-711-02",
@@ -6436,10 +6422,8 @@
       "beleg_number": "665",
       "image_sha256": "8b934355e2808164b0aafe677ed82032e6efde381bede787df0430f0ecf42d70",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 665: AfD-Kreisverband Fries- land/Wittmund: Facebook-Eintrag vom 10.07.2025, abgerufen am 24.07.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-617-ref-535-03",
@@ -6529,10 +6513,8 @@
       "beleg_number": "633",
       "image_sha256": "6f04ba44b5d94aa294080f13f388bd91b48d6661dc1c58c9c58d2f8625ccd6f1",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 633: AfD-Kreisverband Stendal: Facebook-Eintrag vom 04.05.2025, abgerufen am 06.05.2025 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-008-300",
-      "reviewed_on": "2026-12-16",
-      "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-008-300"
     },
     {
       "id": "page-623-ref-723-03",
@@ -7465,10 +7447,8 @@
       "beleg_number": "259",
       "image_sha256": "da2299a4dce4857e84454ff699a7f189717790385856d113acfe8521cc9e9335",
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 259: Kraft, Rainer: Facebook-Ein- trag vom 20.05.2025, abgerufen am 01.04.2026 …",
-      "status": "citation_checked",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-372-ref-277-04",
@@ -8020,10 +8000,8 @@
       "beleg_number": "311",
       "image_sha256": "0b04001301fa227dba0be75d377fa8cc179b2411a2bc905749283d06d037334d",
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 311: Jan Moldenhauer, Facebook vom 19.03.2023 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-659-ref-315-03",
@@ -9170,10 +9148,8 @@
       "beleg_number": "60",
       "image_sha256": "eb3098b0472d38e66bdf4cefca04465e38312a5dc95d0b47975c5e86318e1ce9",
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 60: Drößler, Christopher: Redebei- trag in Sondershausen vom 13.01.2025; veröffentlicht in: www.tiktok.com am 20.01.2025, Kanal: „christopher_droessler“, abgerufen am 07.04.2024 …",
-      "status": "needs_adjudication",
-      "batch_id": "ocr-index-009-250",
-      "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
-      "reviewed_on": "2026-12-16"
+      "status": "image_reviewed",
+      "batch_id": "ocr-index-009-250"
     },
     {
       "id": "page-370-ref-98-02",

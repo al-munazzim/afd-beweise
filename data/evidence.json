@@ -29389,6 +29389,644 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung der Schriftsatzseite 333",
       "notes": "Gedruckte Auslassungen beibehalten; nur die Schriftsatzreproduktion bildgeprüft, nicht der ursprüngliche Facebook-Eintrag. Veröffentlichungsdatum nicht als gesonderter Ereignistag interpretiert."
+    },
+    {
+      "id": "filing-p357-b60",
+      "page_refs": [
+        357
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "60",
+          "viewer_page": 357
+        }
+      ],
+      "actors": [
+        {
+          "id": "christopher-droessler",
+          "kind": "person",
+          "name": "Christopher Drößler",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p357-b60",
+          "type": "video",
+          "platform": "TikTok",
+          "publisher_actor_id": null,
+          "title": "video von Christopher Drößler (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-20",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-13",
+      "occurred_end": "2025-01-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ihr alle wisst, Deutschland geht wirtschaftlich in den Niedergang. Wir werden durch die Masseneinwanderung überrannt. Gleichzeitig steht unser Land vor dem demografischen Niedergang. [...] Wir haben Masseneinwanderung von Leuten, die hier nicht hergehören. Ich bin froh, dass sich das Wort Remigration durchgesetzt hat auch auf dem Parteitag. Wie wir brauchen millionenfache Remigration! Mit millionenfacher Remigration haben wir Milliarden frei in Deutschland. [...] Millionenfache Remigration von denen, die nicht hingehören. Und danach Festung Europa",
+      "claim_in_filing": "Der Schriftsatz führt diesen Beitrag unter Beleg 60 an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Schriftsatzbildprüfung",
+      "notes": "Zitat und Beleg direkt an lokalen Schriftsatz-WebP geprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert. Gedrucktes Abrufdatum 07.04.2024 liegt vor Rede (13.01.2025) und Veröffentlichung (20.01.2025), daher accessed_on unbekannt; Beleg 213 danach ist anderer Facebook-Text."
+    },
+    {
+      "id": "filing-p367-368-b259",
+      "page_refs": [
+        367,
+        368
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "259",
+          "viewer_page": 368
+        }
+      ],
+      "actors": [
+        {
+          "id": "rainer-kraft",
+          "kind": "person",
+          "name": "Rainer Kraft",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p368-b259",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "rainer-kraft",
+          "title": "Facebook-Beitrag zu Gaza und Einwanderung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-20",
+          "accessed_on": "2026-04-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bundesregierung schleust Terror-Sympathisanten ein – der Zivilisationsbruch im Charterflug! Die Bundesregierung fliegt in geheimer Aktion sogenannte ‚Palästinenser‘ aus dem Gaza-Streifen ein – ausgerechnet aus einem Gebiet, das von einer islamischen Terrororganisation regiert wird. Gaza ist kein Flüchtlingslager – Gaza ist die Kaderschmiede des islamistischen Terrors und eine Brutstätte der Barbarei. […] Und genau aus diesem Biotop fliegt die Bundesregierung jetzt Menschen ein. Sie importiert Mord, Vergewaltigung und Inzucht. Menschen, die geprägt sind von einer Kultur, in der das Wort ‚Märtyrer‘ mehr zählt als das Leben selbst. In der Ehre durch Blutvergießen von Christen, Atheisten und Juden erlangt wird – nicht durch Arbeit, nicht durch Bildung, nicht durch Familie, nur durch tausendfachen Mord und Zerstörung. Kinder werden in Gaza nicht unterrichtet, sie werden in den Schulen für den Märtyrertod ausgebildet. Frauen lernen, wie man Sprengstoffwesten näht und wie die Kinder zu Märtyrern herangezogen werden. ‚Palästinenser‘ feiern auch jetzt schon auf Deutschlands Straßen den 7. Oktober […] Diese Regierung hat schon jetzt endgültig bewiesen: Sie steht nicht auf der Seite der Zivilisation. Sie importiert deren Feinde – mit Vorsatz. Die Einschleusung dieser Menschen ist ein Angriff auf unsere staatliche Ordnung! Was wir brauchen, ist keine Integration – sondern eine Verteidigung unserer Kultur mit allen Mitteln. Ein Zusammenleben mit den Feinden unserer Kultur ist schlicht nicht vorstellbar. Genug. Jetzt. Stopp der Einreise aus Hamas-Gebieten – sofort. Zerschlagung aller islamistischen Netzwerke und auslandsfinanzierten Moscheen in Deutschland – kompromisslos.",
+      "claim_in_filing": "Der Schriftsatz gibt diesen Facebook-Text Rainer Krafts unter Materialsammlung 21.05.2026, Beleg Nr. 259 wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Schriftsatzbildprüfung",
+      "notes": "Zitat und Beleg direkt an lokalen Schriftsatz-WebP geprüft; Originalpost, Accountidentität und Quellkontext nicht unabhängig verifiziert. Seitenübergreifender Block S.367–368; gedruckte Auslassungen erhalten. Postdatum nicht als Ereignisdatum verwendet."
+    },
+    {
+      "id": "filing-p451-b446-ostalb",
+      "page_refs": [
+        451
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "446",
+          "viewer_page": 451
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-ostalb",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Ostalb",
+          "role": "publisher"
+        },
+        {
+          "id": "chris-hegel",
+          "kind": "person",
+          "name": "Chris Hegel",
+          "role": "mentioned"
+        },
+        {
+          "id": "guenter-rentschar",
+          "kind": "person",
+          "name": "Günter Rentschar",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p451-b446-ostalb",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "afd-kreisverband-ostalb",
+          "title": "Instagram-Beitrag zu Minaretten und Muezzin-Ruf (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-29",
+          "accessed_on": "2026-03-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Für uns ist ganz klar, wir wollen kein Minarett und keinen Muezzin-Ruf in Deutschland und schon gar nicht im Ostalbkreis. Wo ein Minarett steht, da herrscht der Islam. Und wo der Islam herrscht, da soll früher oder später die Scharia gelten und der Muezzin zum Freitagsgebet rufen. Minarette sind nichts anderes als ein Zeichen der Landnahme dieser Religion mit dem Ziel neue Gebiete zu erobern. […] #islamisierung",
+      "claim_in_filing": "Der Schriftsatz stellt den Instagram-Wortlaut unter Chris Hegels Abschnitt dar; die Belegzeile nennt AfD-Kreisverband Ostalb, Chris Hegel und Günter Rentschar gemeinsam, ohne einen eindeutigen individuellen Originalautor zu belegen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Abgegrenzter Zitatblock und Beleg 446 auf S. 451 gelesen; Druckauslassung beibehalten. Die Personen sind nur als gemeinsam in der Belegzeile Genannte modelliert. Originalpost und Accountidentität nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p522-b686-afd-brandenburg",
+      "page_refs": [
+        522
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "686",
+          "viewer_page": 522
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-brandenburg",
+          "kind": "organization",
+          "name": "AfD Brandenburg",
+          "role": "attributed_author"
+        },
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie-und-meinungsfreiheit",
+          "label": "Demokratie und Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p522-b686-afd-brandenburg",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-brandenburg",
+          "title": "Tweet zu Meinungsfreiheit (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-22",
+          "accessed_on": "2025-10-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Demokratie ohne Meinungsfreiheit ist keine. Doch genau das erleben wir: Wer Kritik an Masseneinwanderung, an EU-Bürokratie oder an Regierungspolitik äußert, wird diffamiert, überwacht und mundtot gemacht. Statt offener Debatte gibt es Denkverbote. Statt Meinungsvielfalt herrscht Einschüchterung. Das ist keine Demokratie – das ist Gesinnungsdiktatur. Wir sagen: Echte Demokratie lebt von freier Rede – ohne Angst vor Stigmatisierung oder Geheimdienstüberwachung. Für uns ist das: #ExtremNormal.",
+      "claim_in_filing": "Der Schriftsatz gibt einen Beitrag der AfD Brandenburg wieder, den René Springer laut Belegzeile retweetete; Springer wird nicht als Originalautor des Wortlauts behandelt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-WebP-Bildprüfung, 17.12.2026",
+      "notes": "Vollständiger gedruckter Zitatblock (2) und Springers Retweet-Beleg 686 auf S. 522 gelesen; (1)/673 und (3)/689 sind andere Beiträge. Die Belegzeile dokumentiert den Retweet, nicht die unabhängige Prüfung des AfD-Brandenburg-Originalposts."
+    },
+    {
+      "id": "filing-p531-b188",
+      "page_refs": [
+        531
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "188",
+          "viewer_page": 531
+        }
+      ],
+      "actors": [
+        {
+          "id": "leif-erik-holm",
+          "kind": "person",
+          "name": "Leif-Erik Holm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "leif-erik-holm-facebook-2025-07-20-beleg-188",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "leif-erik-holm",
+          "title": "Facebook-Eintrag vom 20.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-20",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Blockwarte sind außer sich. [...] Es geht um Disziplinierung von renitenten Abweichlern, die keinen Bock auf den üblichen Ausgrenzungszirkus á la SED-Regime haben.",
+      "claim_in_filing": "Der Schriftsatz führt Holms Facebook-Wortlaut unter Absatz (2) als Beispiel einer Herabsetzung politischer Gegner an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Vollständiger abgegrenzter Block (2) einschließlich der gedruckten Auslassung [...] auf S. 531 bildlich geprüft. Die gedruckte Abrufangabe 09.02.2025 liegt vor dem Beitragsdatum 20.07.2025 und wurde nicht als verlässliches Zugriffsdatum übernommen. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p579-580-b257",
+      "page_refs": [
+        579,
+        580
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "257",
+          "viewer_page": 580
+        }
+      ],
+      "actors": [
+        {
+          "id": "olaf-hilmer",
+          "kind": "person",
+          "name": "Olaf Hilmer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "olaf-hilmer-facebook-2026-06-02-beleg-257",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "olaf-hilmer",
+          "title": "Facebook-Beitrag vom 02.06.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-02",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Richter decken Verfassungsschutz\n\nDie Entscheidung des Verwaltungsgerichts Hannover ist ein Skandal und ein weiterer Beleg für die politische Instrumentalisierung des Verfassungsschutzes.\n\nIch weise die haltlosen Vorwürfe, wonach unsere Partei verfassungsfeindlich sei, mit aller Entschiedenheit zurück. Die AfD Niedersachsen vertritt klar und deutlich die Interessen der Bürger und steht fest auf dem Boden des Grundgesetzes. Im Gegensatz zu manchen etablierten Parteien, die das Land kaputtregieren.\n\nWir lassen uns von dieser Entscheidung nicht einschüchtern und werden im Hauptsacheverfahren sowie mit allen Rechtsmitteln weiter gegen diese politische Verfolgung vorgehen.\n\nDie Wähler entscheiden über die Zukunft unseres Landes, nicht der Verfassungsschutz und schon gar nicht linke Aktivisten in Roben.",
+      "claim_in_filing": "Der Schriftsatz gibt Hilmers Facebook-Post zur Eilentscheidung des VG Hannover wieder und wertet seine Aussagen über Gericht und Verfassungsschutz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Facebook-Screenshot mit aufgeklapptem Posttext auf S. 579 bildlich geprüft, Belegzeile oben S. 580. Ausschließlich der Text des Posts, nicht die eigenständige Grafikbeschriftung oder der verlinkte NDR-Beitrag; Originalpost und Urheberschaft nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p593-b724",
+      "page_refs": [
+        593
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "724",
+          "viewer_page": 593
+        }
+      ],
+      "actors": [
+        {
+          "id": "matthias-moosdorf",
+          "kind": "person",
+          "name": "Matthias Moosdorf",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "matthias-moosdorf-x-2025-11-05-beleg-724",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "matthias-moosdorf",
+          "title": "Tweet zum Reichsbürger-Prozess Frankfurt (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-05",
+          "accessed_on": "2026-01-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die RAF sprach seinerzeit vom ‚Schweinestaat‘. Damals war das eine unzutreffende Übertreibung. Und heute? Gilt die Menschenwürde nur für islamische Messerterroristen?",
+      "claim_in_filing": "Der Schriftsatz deutet Moosdorfs Kommentar als Behauptung, die frühere Bezeichnung der Bundesrepublik als „Schweinestaat“ sei heute zutreffend.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Vollständig abgesetzter Kommentar Moosdorfs in Absatz (3) auf S. 593 vor Beleg 724 bildlich geprüft; nicht die Schilderung oder Urheberschaft des geteilten Beitrags. Originalpost nicht unabhängig überprüft."
+    },
+    {
+      "id": "filing-p604-b679",
+      "page_refs": [
+        604
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "679",
+          "viewer_page": 604
+        }
+      ],
+      "actors": [
+        {
+          "id": "carsten-ubbelohde",
+          "kind": "person",
+          "name": "Carsten Ubbelohde",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "carsten-ubbelohde-instagram-2025-08-13",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "carsten-ubbelohde",
+          "title": "Instagram-Eintrag vom 13.08.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-13",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Medien berichten parteiisch, oft staatstreu und sogar unwahr. Viele Bürger trauen sich, wie damals, nicht mehr, ihre Meinung öffentlich zu sagen. Der Opposition werden ihre Rechte beschnitten, wie damals. Linke Schlägerbanden werden geduldet, der ‚Verfassungsschutz‘ schikaniert wie früher die Stasi die Opposition und arbeitet der linksgrünen Staatsräson zu - wie damals unter der Staatspartei SED. Und die CDU ist zum Ja-Sager, zur Blockpartei ohne Rückgrat und ohne eine Alternative zu sein, verkümmert - wie damals!",
+      "claim_in_filing": "Der Schriftsatz führt Ubbelohdes DDR- und Stasi-Vergleich als Argument an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Vollständiger eingerückter Wortlaut und zugehörige Ubbelohde-Belegzeile auf S. 604 bildgeprüft. S. 605 führt dieselbe Belegnummer für von Storchs Instagram-Story zur Weiterverbreitung, nicht als Urheberin dieses Wortlauts. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p612-b738",
+      "page_refs": [
+        612
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "738",
+          "viewer_page": 612
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "kind": "organization",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p612-b738",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag vom 19.11.2025, Beleg 738 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-19",
+          "accessed_on": "2025-11-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der neue Sozialismus 2.0. Sie klingen, wie die Volkskammer der #DDR.",
+      "claim_in_filing": "Der Schriftsatz zitiert den AfD-Stadtverband Bitterfeld-Wolfen mit einem Vergleich zur DDR-Volkskammer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Eigenständiger gedruckter Wortlaut unter Nr. (9)/Beleg 738, getrennt von (8)/Beleg 737 und (10)/Beleg 741. Beleg 737 nennt denselben Verband, Publikations- und Abrufstag; ohne Postidentifikator ist nicht gesichert, ob es derselbe Originalpost ist. Die belegbezogene source.id behauptet keine separate Originalquelle. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p616-b665",
+      "page_refs": [
+        616
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "665",
+          "viewer_page": 616
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-friesland-wittmund",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Friesland/Wittmund",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-friesland-wittmund-facebook-2025-07-10",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-friesland-wittmund",
+          "title": "Facebook-Eintrag vom 10.07.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-10",
+          "accessed_on": "2025-07-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Im übrigen, die Buchstaben S, P und D findet man auch in NSDAP. Wehret den Anfängen.",
+      "claim_in_filing": "Der Schriftsatz zitiert den Verband im Zusammenhang mit einem NSDAP-Vergleich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Der kurze gesamte Block und die Quellenzeile zu Beleg 665 auf S. 616 bildgeprüft; vorheriger Küble-Abschnitt und folgender Goslar-Beleg 571 sind separat. Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p623-b633",
+      "page_refs": [
+        623
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "633",
+          "viewer_page": 623
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-stendal",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Stendal",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "afd-kreisverband-stendal-facebook-2025-05-04-b633",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-stendal",
+          "title": "Facebook-Eintrag vom 04.05.2025, Beleg 633 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-04",
+          "accessed_on": "2025-05-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Erich Mielke und Erich Honecker würden stolz auf Nancy Faeser sein.",
+      "claim_in_filing": "Der Schriftsatz gibt eine unter dem Stendaler Beleg wiedergegebene Aussage zu Mielke, Honecker und Faeser wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Nur der innere, klar abgegrenzte Satz des gedruckten Blocks (1) zitiert. Die umgebenden ++-Marken gehören nicht zum Satz; ihre Bedeutung und dessen ursprüngliche Urheberschaft sind nicht gesichert. Stendal nur als Beleg-Publisher, die drei genannten Personen nicht als Autoren modelliert. Block (2)/Beleg 723 ist separat. Originalgrafik oder -post nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p657-b311-konvolut",
+      "page_refs": [
+        657
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "311",
+          "viewer_page": 657
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisparteitag-magdeburg",
+          "kind": "organization",
+          "name": "AfD-Kreisparteitag Magdeburg",
+          "role": "attributed_author"
+        },
+        {
+          "id": "jan-moldenhauer",
+          "kind": "person",
+          "name": "Jan Moldenhauer",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "jan-moldenhauer-facebook-2023-03-19-b311",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-moldenhauer",
+          "title": "Facebook-Beitrag vom 19.03.2023 zu einem Kreisparteitagsbeschluss (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-03-19",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bekenntnis zum politischen Vorfeld der Partei und dessen Unterstützung (also u.a. Ein Prozent, PEGIDA, Zukunft Heimat, Institut für Staatspolitik",
+      "claim_in_filing": "Der Schriftsatz gibt ein Fragment eines von Moldenhauer berichteten Beschlusses des AfD-Kreisparteitages Magdeburg wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatz-Bildprüfung",
+      "notes": "Bildgeprüftes, im Druck unvollständig gesetztes Beschlussfragment mit offener Klammer; kein ergänzter Schluss. Der Kreisparteitag wird als Urheber des berichteten Beschlusses, Moldenhauer nur als berichtender Facebook-Publisher modelliert; exakter Originalbeschluss und Originalpost nicht unabhängig geprüft. Gleich nummerierter Materialsammlung-Beleg 311 auf S. 303 gehört zu einer anderen Sammlung."
     }
   ]
 }

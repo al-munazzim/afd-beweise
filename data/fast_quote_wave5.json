@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "method": "Einmaliger Abgleich des Schriftsatz-Seitenbilds je Fundstelle; Originalquellen nicht unabhängig geprüft.",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "candidate_id": "page-357-ref-60-04",
+      "entry_id": "filing-p357-b60",
+      "viewer_page": 357,
+      "beleg_number": "60"
+    },
+    {
+      "candidate_id": "page-368-ref-259-01",
+      "entry_id": "filing-p367-368-b259",
+      "viewer_page": 368,
+      "beleg_number": "259"
+    },
+    {
+      "candidate_id": "page-451-ref-446-04",
+      "entry_id": "filing-p451-b446-ostalb",
+      "viewer_page": 451,
+      "beleg_number": "446"
+    },
+    {
+      "candidate_id": "page-522-ref-686-03",
+      "entry_id": "filing-p522-b686-afd-brandenburg",
+      "viewer_page": 522,
+      "beleg_number": "686"
+    },
+    {
+      "candidate_id": "page-531-ref-188-03",
+      "entry_id": "filing-p531-b188",
+      "viewer_page": 531,
+      "beleg_number": "188"
+    },
+    {
+      "candidate_id": "page-580-ref-257-01",
+      "entry_id": "filing-p579-580-b257",
+      "viewer_page": 580,
+      "beleg_number": "257"
+    },
+    {
+      "candidate_id": "page-593-ref-724-03",
+      "entry_id": "filing-p593-b724",
+      "viewer_page": 593,
+      "beleg_number": "724"
+    },
+    {
+      "candidate_id": "page-604-ref-679-03",
+      "entry_id": "filing-p604-b679",
+      "viewer_page": 604,
+      "beleg_number": "679"
+    },
+    {
+      "candidate_id": "page-612-ref-738-03",
+      "entry_id": "filing-p612-b738",
+      "viewer_page": 612,
+      "beleg_number": "738"
+    },
+    {
+      "candidate_id": "page-616-ref-665-04",
+      "entry_id": "filing-p616-b665",
+      "viewer_page": 616,
+      "beleg_number": "665"
+    },
+    {
+      "candidate_id": "page-623-ref-633-02",
+      "entry_id": "filing-p623-b633",
+      "viewer_page": 623,
+      "beleg_number": "633"
+    },
+    {
+      "candidate_id": "page-657-ref-311-02",
+      "entry_id": "filing-p657-b311-konvolut",
+      "viewer_page": 657,
+      "beleg_number": "311"
+    }
+  ],
+  "holds": [
+    {
+      "candidate_id": "page-385-ref-217-01",
+      "category": "Urheberschaft ungeklärt"
+    },
+    {
+      "candidate_id": "page-395-ref-559-02",
+      "category": "offener Geschwisteranker derselben Seite/Belegnummer"
+    },
+    {
+      "candidate_id": "page-401-ref-605-01",
+      "category": "offener Geschwisteranker derselben Seite/Belegnummer"
+    },
+    {
+      "candidate_id": "page-434-ref-232-02",
+      "category": "getrennte Zitatblöcke"
+    },
+    {
+      "candidate_id": "page-447-ref-471-01",
+      "category": "Quellenidentität ungeklärt"
+    },
+    {
+      "candidate_id": "page-495-ref-237-03",
+      "category": "offener Geschwisteranker derselben Seite/Belegnummer"
+    },
+    {
+      "candidate_id": "page-548-ref-586-02",
+      "category": "Urheberrolle ungeklärt"
+    },
+    {
+      "candidate_id": "page-565-ref-787-01",
+      "category": "getrennte Redepassagen"
+    }
+  ]
+}
