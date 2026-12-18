@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "entry_id": "filing-p591-unnumbered-lipp-19-43",
+      "viewer_page": 591,
+      "citation_page": 591,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p591-unnumbered-mang-16211",
+      "viewer_page": 591,
+      "citation_page": 591,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p591-unnumbered-mang-16242",
+      "viewer_page": 591,
+      "citation_page": 591,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p190-unnumbered-atzinger-18-143",
+      "viewer_page": 190,
+      "citation_page": 190,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p190-unnumbered-atzinger-18-147",
+      "viewer_page": 190,
+      "citation_page": 190,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p118-unnumbered-ebner-steiner-18-130",
+      "viewer_page": 118,
+      "citation_page": 118,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p355-unnumbered-curio-20-178",
+      "viewer_page": 355,
+      "citation_page": 355,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p355-unnumbered-curio-20-211",
+      "viewer_page": 355,
+      "citation_page": 355,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p355-unnumbered-curio-21-15",
+      "viewer_page": 355,
+      "citation_page": 355,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p355-unnumbered-curio-21-18",
+      "viewer_page": 355,
+      "citation_page": 356,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p380-unnumbered-weiss-19-61",
+      "viewer_page": 380,
+      "citation_page": 380,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p380-unnumbered-weiss-19-69",
+      "viewer_page": 380,
+      "citation_page": 380,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p573-unnumbered-curio-21-96",
+      "viewer_page": 573,
+      "citation_page": 573,
+      "reference_kind": "parliamentary_record"
+    }
+  ],
+  "holds": []
+}

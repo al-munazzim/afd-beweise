@@ -38667,6 +38667,631 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatzbild-Abgleich, 17.12.2026",
       "notes": "Vollständiger Zitatblock auf Viewer-S. 428; Quellenzeile zu Beleg 406 auf S. 429. Die Druckform „beliebteste Namen“ unverändert übernommen. Nur Schriftsatzbilder geprüft; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p591-unnumbered-lipp-19-43",
+      "page_refs": [
+        591
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 591,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 19/43 vom 27.02.2025, S. 4788"
+        }
+      ],
+      "actors": [
+        {
+          "id": "oskar-lipp",
+          "kind": "person",
+          "name": "Oskar Lipp",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p591-unnumbered-lipp-19-43",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/43",
+          "identifier": "19/43",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-02-27",
+      "occurred_end": "2025-02-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es gibt Friedensverhandlungen zwischen den USA und Russland. Sie sabotieren das. Meine Damen und Herren, Sie wollen weiterhin den Endsieg. (Beifall bei der AfD […]",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Oskar Lipp zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p591-unnumbered-mang-16211",
+      "page_refs": [
+        591
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 591,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/117 vom 22.06.2022, S. 16211"
+        }
+      ],
+      "actors": [
+        {
+          "id": "ferdinand-mang",
+          "kind": "person",
+          "name": "Ferdinand Mang",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p591-unnumbered-mang-16211",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/117",
+          "identifier": "18/117",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-06-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-06-22",
+      "occurred_end": "2022-06-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diese Verfolgung Andersdenkender hat mittlerweile solche Züge angenommen, dass die Arbeiter sich nicht mehr trauen, offen ihre Meinung zu sagen, erst recht nicht in den SPD-kontrollierten Gewerkschaften. Solchen totalitären Meinungstotschlägern kehrt der Arbeiter den Rücken. Er soll linke Bonzen finanzieren, damit diese dann die Antifa auf ihn hetzen, weil er eine ‚falsche‘ Meinung hat. Tja, liebe SPD, das funktioniert halt nicht. Sie mögen mit Ihrem Medienimperium noch so viele Arbeiter, Angestellte und kleine mittelständische Unternehmer täuschen und Meinungsterror ausüben; aber über die Wirklichkeit werden Sie nicht hinwegtäuschen können",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Ferdinand Mang zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p591-unnumbered-mang-16242",
+      "page_refs": [
+        591
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 591,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/117 vom 22.06.2022, S. 16242"
+        }
+      ],
+      "actors": [
+        {
+          "id": "ferdinand-mang",
+          "kind": "person",
+          "name": "Ferdinand Mang",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p591-unnumbered-mang-16242",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/117",
+          "identifier": "18/117",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-06-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-06-22",
+      "occurred_end": "2022-06-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie können deshalb auch solche Anträge mit heuchlerischer Begründung durch den Landtag schicken, weil die Medien das Altparteienkartell konsequent schützen und uns, die AfD, die einzige patriotische Kraft, unterdrücken und totschweigen.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Ferdinand Mang zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p190-unnumbered-atzinger-18-143",
+      "page_refs": [
+        190
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 190,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/143 vom 18.04.2023, S. 20186"
+        }
+      ],
+      "actors": [
+        {
+          "id": "oskar-atzinger",
+          "kind": "person",
+          "name": "Oskar Atzinger",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p190-unnumbered-atzinger-18-143",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/143",
+          "identifier": "18/143",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-04-18",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-04-18",
+      "occurred_end": "2023-04-18",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich halte die Möglichkeit zur Ganztagsbetreuung für ein geeignetes Mittel, damit wieder mehr deutsche Kinder in Deutschland geboren werden, und somit dienlich, der Umvolkung entgegenzuwirken.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Oskar Atzinger zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p190-unnumbered-atzinger-18-147",
+      "page_refs": [
+        190
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 190,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/147 vom 14.06.2023, S. 20924 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "oskar-atzinger",
+          "kind": "person",
+          "name": "Oskar Atzinger",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p190-unnumbered-atzinger-18-147",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/147",
+          "identifier": "18/147",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-06-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-06-14",
+      "occurred_end": "2023-06-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wer nicht sieht, dass der Bevölkerungsaustausch in vollem Gange ist, der ist entweder blind oder blöd oder Erfüllungspolitiker der Besatzungsmacht.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Oskar Atzinger zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p118-unnumbered-ebner-steiner-18-130",
+      "page_refs": [
+        118
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 118,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/130 vom 13.12.2022, S. 18081"
+        }
+      ],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "kind": "person",
+          "name": "Katrin Ebner-Steiner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p118-unnumbered-ebner-steiner-18-130",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/130",
+          "identifier": "18/130",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-12-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-12-13",
+      "occurred_end": "2022-12-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland hat jetzt 84 Millionen Einwohner, aber der Kanzler will offenbar 90 Millionen, und das, obwohl unsere Familien, unsere Rentner und sogar der Mittelstand zusehen müssen, wie sie gerade einmal so über die Runden kommen. In dieser Situation stellt sich der deutsche Kanzler hin und will die behauptete Fachkräftezuwanderung erleichtern und so gut wie jedem Illegalen die deutsche Staatsbürgerschaft hinterherwerfen, meine Damen und Herren! Was soll es sonst sein als ein Bevölkerungsaustausch (Beifall bei der AfD) oder – in Neusprech, wie es die EU nennt – Replacement Migration?",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Katrin Ebner-Steiner zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p355-unnumbered-curio-20-178",
+      "page_refs": [
+        355
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 355,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/178 vom 27.06.2024, S. 22997"
+        }
+      ],
+      "actors": [
+        {
+          "id": "gottfried-curio",
+          "kind": "person",
+          "name": "Gottfried Curio",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p355-unnumbered-curio-20-178",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/178",
+          "identifier": "20/178",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-27",
+      "occurred_end": "2024-06-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Worum geht es? Ein ungebrochener Strom von asylfordernden Eindringlingen verletzt Deutschlands und Europas Grenzen, um hier widerrechtlich Wurzeln zu schlagen und sich versorgen zu lassen. […] Dass das längst nicht mehr finanzierbar ist, dass die Zahlen von mörderischen Messerattacken, grauenhaften Gruppenvergewaltigungen explodieren, dass die ganze soziale Infrastruktur längst nicht mehr mitmacht, dass das Bildungssystem darniederliegt – im Klassenzimmer heißt es: ‚Kann nit verstan‘, während dort Mobbing, Islamismus und Frauenverachtung regieren –, all das hätte längst bedeuten müssen: Schluss! Schluss mit jedem proaktiven Import von immer weiteren Glücksrittern! Schluss mit dem Import aus Gegenden, die zivilisatorisch derart problematisch sind! Sie erleben sich als hofierte wachsende Gruppe. Da bleibt man unwillig. Da offenbart sich die ganze schöne Integration als reine Phantasmagorie. Gesetzeswidrige Traditionen sind da oft tief eingeschliffen und im Zweifelsfall wichtiger als unsere Regeln, und in Umfragen sagen sie das auch selber ganz offen, meine Damen und Herren. […] Neben der fortschreitenden Mästung einer verfetteten Flüchtlingsindustrie ist es vor allem der Umbau der Wählerdemografie: weg von Deutschen, die noch ein Interesse an gedeihlicher Entwicklung ihres Vaterlands haben, hin zu einem komplett abhängigen und somit leicht führbaren Staatsprekariat, das selber mit genuin deutschen Interessen nichts am Hut hat. […] Den Deutschen aber zieht man dafür ihr Land unter den Füßen weg.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Gottfried Curio zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p355-unnumbered-curio-20-211",
+      "page_refs": [
+        355
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 355,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/211 vom 31.01.2025, S. 27594"
+        }
+      ],
+      "actors": [
+        {
+          "id": "gottfried-curio",
+          "kind": "person",
+          "name": "Gottfried Curio",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p355-unnumbered-curio-20-211",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/211",
+          "identifier": "20/211",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-31",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-31",
+      "occurred_end": "2025-01-31",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "SPD und Grüne wollen Migranten als Waffen gegen die eigene Bevölkerung einsetzen",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Gottfried Curio zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p355-unnumbered-curio-21-15",
+      "page_refs": [
+        355
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 355,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/15 vom 27.06.2025, S. 1393 ff."
+        }
+      ],
+      "actors": [
+        {
+          "id": "gottfried-curio",
+          "kind": "person",
+          "name": "Gottfried Curio",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p355-unnumbered-curio-21-15",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/15",
+          "identifier": "21/15",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-27",
+      "occurred_end": "2025-06-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Meine Damen und Herren, der Vorwandcharakter der ganzen Operation – Tarnname ‚Flüchtlingsschutz‘, Klarname ‚Ausländer-import‘ – wird aus der absurd gehäuften Inkaufnahme von Nachteilen für das Aufnahmeland klar: Jedes Jahr hohe zweistellige Milliardenbeträge für die ganze Veranstaltung, Kollaps des Wohnungsmarkts, Zusammenbruch des Bildungssystems, Totalverlust der inneren Sicherheit. […] Der Einbürgerungsautomatismus des illegalen Millionenheeres läuft weiter. […] Einbürgerung soll die weit überproportionale Ausländerkriminalität statistisch unsichtbar machen. […] Das Lebensgefühl für unsere Menschen in den Freibädern, in Kitas, in den Schulen, wo endlos gemobbt wird, des Nachts, an Bahnhöfen, für Frauen, das ist schon zerstört. Unsere Innenstädte erkennt man nicht mehr wieder. Das Staatsbürgerschaftsrecht ist inzwischen ausschließlich Mittel der Linken, das Ganze unumkehrbar zu machen. Die Identität unseres Landes wird zerstört.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Gottfried Curio zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p355-unnumbered-curio-21-18",
+      "page_refs": [
+        355,
+        356
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 356,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/18 vom 10.07.2025, S. 1705 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "gottfried-curio",
+          "kind": "person",
+          "name": "Gottfried Curio",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p355-unnumbered-curio-21-18",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/18",
+          "identifier": "21/18",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-10",
+      "occurred_end": "2025-07-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Findet Integration in diesem Land also überhaupt noch statt? Ja, in die Parallelgesellschaften streng antiwestlicher Provenienz, mit Frauenverachtung, Judenhass, Mobbing Andersgläubiger von Kindesbeinen in der Schulklasse an.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Gottfried Curio zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p380-unnumbered-weiss-19-61",
+      "page_refs": [
+        380
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 380,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Abgeordnetenhaus von Berlin, Plenarprotokoll 19/61 vom 13.02.2025, S. 6023"
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p380-unnumbered-weiss-19-61",
+          "type": "speech",
+          "platform": "Abgeordnetenhaus von Berlin",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/61",
+          "identifier": "19/61",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-02-13",
+      "occurred_end": "2025-02-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ja, über Syrer, Herr Kollege! Entspricht ja auch den Fakten!",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Thorsten Weiß zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p380-unnumbered-weiss-19-69",
+      "page_refs": [
+        380
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 380,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Abgeordnetenhaus von Berlin, Plenarprotokoll 19/69 vom 10.07.2025, S. 6889"
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p380-unnumbered-weiss-19-69",
+          "type": "speech",
+          "platform": "Abgeordnetenhaus von Berlin",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/69",
+          "identifier": "19/69",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-10",
+      "occurred_end": "2025-07-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Denn die Gewaltkriminalität auf unseren Straßen hat Ursachen, und sie hat Vornamen. Aber so, wie sich dieser Senat weigert, Vornamen zu nennen, so weigern Sie sich mit einer derart vorsätzlichen Ignoranz, das Problem krimineller Ausländer und Straftäter mit Migrationshintergrund überhaupt nur zu denken, dass man Sie für jeden Messerangriff, jeden sexuellen Übergriff und jede Schlägerei in einem Freibad mitverantwortlich machen muss.\n\n[…]\n\nDenn womit haben wir es zu tun? – Mit nicht weniger als einer importierten Gewaltkultur, mit einem rückständigen Ehrbegriff, der Ablehnung westlicher Ordnung, mit einer Messerkultur, mit Gruppengewalt. Das sieht man bei Clanstrukturen, bei islamistischen Aufmärschen wie der Gazademo, bei Angriffen in Freibädern und bei Gewalt gegen Lehrer und Polizei. Ohne eine umfassende Remigrationspolitik, so wie wir sie fordern, wird es keine innere Sicherheit geben.\n\n[…]\n\nWir brauchen zusätzlich zu dieser Novelle konsequente Massenabschiebungen straffälliger Ausländer, sofortige Rückführung von Gefährdern, ein Ende der Duldungskultur, eine massive Verschärfung des Bleiberechts und Programme und Anreize zur freiwilligen Rückkehr. Wissen Sie, Sie reden immer so viel von Toleranz und Vielfalt. Wir haben es in der Rede vorhin auch wieder gehört. Wissen Sie, was keine Vielfalt ist? Wenn Mädchen nicht mehr schwimmen gehen können, weil sie Angst haben, begrapscht zu werden, und wenn Senioren in der Bahn den Platz wechseln müssen, weil sie sich bedroht fühlen. Das ist keine Vielfalt, das ist Verdrängung und kulturfremde Landnahme.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Thorsten Weiß zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p573-unnumbered-curio-21-96",
+      "page_refs": [
+        573
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 573,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/96 vom 24.09.2026, S. 11786 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "gottfried-curio",
+          "kind": "person",
+          "name": "Gottfried Curio",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p573-unnumbered-curio-21-96",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/96",
+          "identifier": "21/96",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-09-24",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-09-24",
+      "occurred_end": "2026-09-24",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Beim Autor dieses Gesetzentwurfs mit seiner Anstiftung zu Straftaten von Minderjährigen sollte definitiv nicht von der Strafverfolgung abgesehen werden. […]\nDer Verfassungsschutz mit der Lizenz zum Fälschen entwertet die Wahrheit generell auch dort, wo er sie nie anfasst. So werden alle Beweismittel entwertet. Sie schreiben auf den Rechnern, die Sie dann auswerten wollen, gleich selbst. Keine Geheimpolizei, kein Polizeistaat könnte das schlüssiger erfinden.\n\nEs ist mehr als der totale Überwachungsstaat. Ziel ist der Staat der gesetzlich abgesicherten Lüge, der Staat als Betrüger und geheimer Manipulator. Nach Gestapo und Stasi plant jetzt diese Regierung, die Grundrechtsverletzungen zu systematisieren – manipulieren, sabotieren, täuschen. Mit diesen Zersetzungsmaßnahmen wird der Verfassungsschutz zur Stasi 2.0 umgebaut.",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Redeblock Gottfried Curio zu und nennt das Parlamentsprotokoll als Quellenverweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
     }
   ]
 }
