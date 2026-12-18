@@ -18,15 +18,15 @@ class SecondaryWaveTests(unittest.TestCase):
         wave = data('data/unnumbered_secondary_wave.json')
         entries = data('data/evidence.json')['entries']
         rows = wave['entries']
-        self.assertEqual(len(entries), 771)
+        self.assertEqual(len(entries), 780)
         self.assertEqual(len(rows), 6)
         self.assertEqual(wave['holds'], [])
         self.assertEqual(len({r['entry_id'] for r in rows}), 6)
         self.assertEqual([r['viewer_page'] for r in rows], [120, 120, 190, 424, 603, 614])
         self.assertEqual([r['reference_kind'] for r in rows], ['expert_report'] * 4 + ['filing_screenshot'] * 2)
-        self.assertEqual([e['id'] for e in entries[-6:]], [r['entry_id'] for r in rows])
+        self.assertEqual([e['id'] for e in entries[765:771]], [r['entry_id'] for r in rows])
         sources = set()
-        for row, e in zip(rows, entries[-6:]):
+        for row, e in zip(rows, entries[765:771]):
             c = e['unnumbered_citations'][0]
             self.assertEqual((c['viewer_page'], c['reference_kind']), (row['viewer_page'], row['reference_kind']))
             self.assertIn(c['viewer_page'], e['page_refs'])
@@ -36,14 +36,14 @@ class SecondaryWaveTests(unittest.TestCase):
             self.assertNotIn(e['sources'][0]['id'], sources)
             sources.add(e['sources'][0]['id'])
             self.assertGreater(len(e['quote']), 50)
-        self.assertEqual([e['actors'][0]['role'] for e in entries[-6:]],
+        self.assertEqual([e['actors'][0]['role'] for e in entries[765:771]],
                          ['speaker', 'speaker', 'attributed_author', 'attributed_author', 'attributed_author', 'publisher'])
-        self.assertEqual(entries[-2]['sources'][0]['published_on'], None)
-        self.assertNotIn('WILLKOMMEN IN DER DDR 2.0!', entries[-2]['quote'])
-        self.assertEqual(entries[-1]['actors'][0]['id'], 'afd-kreisverband-cloppenburg-vechta')
-        self.assertNotIn('peter-borbe', [a['id'] for a in entries[-1]['actors']])
-        self.assertEqual(entries[-1]['page_refs'], [614])
-        self.assertEqual(data('data/ocr_triage_closeout.json')['current_public_inventory']['findings'], 771)
+        self.assertEqual(entries[769]['sources'][0]['published_on'], None)
+        self.assertNotIn('WILLKOMMEN IN DER DDR 2.0!', entries[769]['quote'])
+        self.assertEqual(entries[770]['actors'][0]['id'], 'afd-kreisverband-cloppenburg-vechta')
+        self.assertNotIn('peter-borbe', [a['id'] for a in entries[770]['actors']])
+        self.assertEqual(entries[770]['page_refs'], [614])
+        self.assertEqual(data('data/ocr_triage_closeout.json')['current_public_inventory']['findings'], 780)
         self.assertEqual(data('data/ocr_triage_closeout.json')['original_455']['concrete_blocked_cases'], 44)
 
     def test_enum_and_sql_constraint(self):
@@ -56,8 +56,8 @@ class SecondaryWaveTests(unittest.TestCase):
         with sqlite3.connect(ROOT / 'data/afd.sqlite') as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 771)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 23)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 32)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 942)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_single_read_sightings').fetchone()[0], 40)
             with self.assertRaises(sqlite3.IntegrityError):

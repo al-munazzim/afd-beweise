@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "entry_id": "filing-p283-unnumbered-baumann-20-178",
+      "viewer_page": 283,
+      "citation_page": 283,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p283-unnumbered-baumann-21-31",
+      "viewer_page": 283,
+      "citation_page": 283,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p366-unnumbered-koenig-20-176",
+      "viewer_page": 366,
+      "citation_page": 366,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p366-unnumbered-kotre-20-177",
+      "viewer_page": 366,
+      "citation_page": 366,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p351-unnumbered-beckamp-20-176",
+      "viewer_page": 351,
+      "citation_page": 351,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p351-unnumbered-beckamp-20-183",
+      "viewer_page": 351,
+      "citation_page": 352,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p587-unnumbered-komning-20-210",
+      "viewer_page": 587,
+      "citation_page": 587,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p587-unnumbered-koppehel-8-82-01",
+      "viewer_page": 587,
+      "citation_page": 587,
+      "reference_kind": "parliamentary_record"
+    },
+    {
+      "entry_id": "filing-p587-unnumbered-koppehel-8-82-02",
+      "viewer_page": 587,
+      "citation_page": 587,
+      "reference_kind": "parliamentary_record"
+    }
+  ],
+  "holds": []
+}

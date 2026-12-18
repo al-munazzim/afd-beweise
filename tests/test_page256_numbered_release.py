@@ -29,7 +29,7 @@ class Page256NumberedReleaseTests(unittest.TestCase):
                           row['beleg_number'], row['page_refs']),
                          (ENTRY_ID, CANDIDATE_ID, 257, '175', [256, 257]))
         evidence = load('evidence')['entries']
-        self.assertEqual(len(evidence), 771)
+        self.assertEqual(len(evidence), 780)
         self.assertEqual(evidence[745]['id'], ENTRY_ID)
         self.assertEqual(len({entry['id'] for entry in evidence}), len(evidence))
         entry = evidence[745]
@@ -55,7 +55,7 @@ class Page256NumberedReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{DATA / "afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 771)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 942)
             self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                         (CANDIDATE_ID,)).fetchone(), ('image_reviewed',))

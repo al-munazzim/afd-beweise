@@ -39634,6 +39634,439 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
       "notes": "Der veröffentlichende Account ist belegt; die Signatur „-Peter Borbe-“ belegt keine persönliche Urheberschaft oder Veröffentlichung durch ihn. Beleg 566 gehört zu einem anderen Beitrag; Originalpost nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p283-unnumbered-baumann-20-178",
+      "page_refs": [
+        283
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 283,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/178 vom 27.06.2024, S. 23033 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernd-baumann",
+          "kind": "person",
+          "name": "Bernd Baumann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p283-unnumbered-baumann-20-178",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/178",
+          "identifier": "20/178",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-27",
+      "occurred_end": "2024-06-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die große Mehrheit hierzulande, 80 Prozent, lehnt diese Masseneinwanderung aus Orient und Afrika ab; sie macht ihnen Angst. Die Deutschen fühlen sich fremd, fremd im eigenen Land; sie sagen es offen in allen Umfragen. Denn kulturelle Parallelgesellschaften breiten sich aus, immer rasanter, oft richtige Gegengesellschaften, die unserer Kultur feindlich gegenüberstehen, die ganze Stadtteile abschotten, das Kalifat ausrufen, Clanherrschaften errichten, die Hamasmorde bejubeln. Dabei sind es nicht Migranten aus europäischen Ländern, die diese Probleme verursachen. Es sind auch nicht Vietnamesen, Inder oder Chinesen. Es geht nicht um die Ausländer, es geht um Migranten aus ganz bestimmten Herkunftsgebieten im Orient und Afrika mit fremden Männlichkeitsvorstellungen, einer viel zu hohen Gewaltbereitschaft. […] Dazu kommen noch kulturell ganz andere Frauenbilder. Frauen gelten in diesen Kulturen oft als etwas Minderwertiges, über das Männer beliebig verfügen können. Das zeigen all die Ehrenmorde, Zwangsehen, Kinderehen, Vielehen, Vergewaltigungen. […] Das Individuum kann immer auch anders sein; aber die Gesamtmuster bleiben erschreckend. Sie gefährden unsere Sicherheit, verhindern Integration, zerstören den Zusammenhalt unserer Gesellschaft. Und sie entfremden uns unsere Heimat, meine Damen und Herren. […] Im Orient und Afrika dominiert eine vollkommen andere Kultur mit anderen, zutiefst verinnerlichten Normen und Werten. Zwischen den Familien herrscht oft Misstrauen – gegenseitiges Belauern, Machtkämpfe, wenn nötig auch mit Gewalt. Das müssen die Männer dann unter sich ausmachen. Frauen haben kaum Rechte, werden weggesperrt und müssen sich verhüllen. […] Es ist immer das Gleiche, nicht weil einzelne Familien so bösartig sind, sondern weil es die kulturellen Muster sind, die das bewirken. […] Unterentwicklung und Zurückbleiben dieser Länder haben mit kulturellen Normen und Werten zu tun",
+      "claim_in_filing": "Der Schriftsatz schreibt Bernd Baumann diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Gedruckte Auslassungszeichen unverändert übernommen. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p283-unnumbered-baumann-21-31",
+      "page_refs": [
+        283
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 283,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/31 vom 09.10.2025, S. 3215 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernd-baumann",
+          "kind": "person",
+          "name": "Bernd Baumann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p283-unnumbered-baumann-21-31",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/31",
+          "identifier": "21/31",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-09",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-09",
+      "occurred_end": "2025-10-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Heute geht es um das zentrale Problem dieses Landes: die massenhafte illegale Einwanderung aus fremden Kulturen mit weitenteils furchtbaren Konsequenzen. Denn allzu viele – es ist so – plündern unseren Sozialstaat; die meisten leben von Bürgergeld und Sozialleistungen. Allzu viele überziehen unser Land mit furchtbarer Gewalt – mit schrecklichen Morden, Messerattacken, Vergewaltigungen –, massenhaft. Jeden Tag ist das so. Daher die Angst in deutschen Bussen und Bahnen, die Angst auf Volksfesten und Veranstaltungen, die Angst in Schwimmbädern und Schulen. Dazu die Machtdemonstrationen: Zehntausende Deutschlandhasser und Judenhasser auf unseren Straßen",
+      "claim_in_filing": "Der Schriftsatz schreibt Bernd Baumann diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p366-unnumbered-koenig-20-176",
+      "page_refs": [
+        366
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 366,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/176 vom 14.06.2024, S. 22812."
+        }
+      ],
+      "actors": [
+        {
+          "id": "joern-koenig",
+          "kind": "person",
+          "name": "Jörn König",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p366-unnumbered-koenig-20-176",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/176",
+          "identifier": "20/176",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-14",
+      "occurred_end": "2024-06-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Auch aufgrund eines millionenfachen Zuzugs, unter denen viele Messermänner sind, haben wir heute etwa 14 000 Messerdelikte pro Jahr in Deutschland. Genaue Zahlen werden nicht herausgegeben und vertuscht.",
+      "claim_in_filing": "Der Schriftsatz schreibt Jörn König diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p366-unnumbered-kotre-20-177",
+      "page_refs": [
+        366
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 366,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/177 vom 26.06.2024, S. 22880"
+        }
+      ],
+      "actors": [
+        {
+          "id": "steffen-kotre",
+          "kind": "person",
+          "name": "Steffen Kotré",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p366-unnumbered-kotre-20-177",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/177",
+          "identifier": "20/177",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-26",
+      "occurred_end": "2024-06-26",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Den Zusammenhalt unseres Landes greift die Massenmigration mit ihrer Einwanderung von Messern und von Gewalt an. Sie schadet, und sie tötet – zum Beispiel in Mannheim: Der Polizistenmörder hätte eigentlich schon längst abgeschoben werden müssen. Oder denken wir zum Beispiel an Gera und andere Orte, wo Migrantenmobs in antideutschem Rassismus unsere Jugendlichen quälen oder Mädchen vergewaltigen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Steffen Kotré diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p351-unnumbered-beckamp-20-176",
+      "page_refs": [
+        351
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 351,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/176 vom 14.06.2024, S. 22803"
+        }
+      ],
+      "actors": [
+        {
+          "id": "roger-beckamp",
+          "kind": "person",
+          "name": "Roger Beckamp",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p351-unnumbered-beckamp-20-176",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/176",
+          "identifier": "20/176",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-14",
+      "occurred_end": "2024-06-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wissen Sie, was das nachhaltigste Mittel für einen menschenwürdiges Leben bedürftiger Einheimischer und für eine angemessene Wohnraumversorgung ist? [...] Die Lösung für eine menschenwürdige Unterbringung von Einheimischen in unserem Land heißt Remigration, und zwar massenhaft.",
+      "claim_in_filing": "Der Schriftsatz schreibt Roger Beckamp diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Gedruckte Auslassungszeichen unverändert übernommen. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p351-unnumbered-beckamp-20-183",
+      "page_refs": [
+        351,
+        352
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 352,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/183 vom 10.09.2024, S. 23839"
+        }
+      ],
+      "actors": [
+        {
+          "id": "roger-beckamp",
+          "kind": "person",
+          "name": "Roger Beckamp",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p351-unnumbered-beckamp-20-183",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/183",
+          "identifier": "20/183",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-09-10",
+      "occurred_end": "2024-09-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Einheimischen zahlen die Mieten für die Wohnungen, die sie nachher selber niemals bewohnen können. Es ist Ihre Massenmigration, die dazu führt, dass Remigration erst erforderlich wird, meine Damen und Herren. Derzeit heißt es: Der Talahon sitzt im Luxusneubau, und der Einheimische bezahlt es [...]und findet selbst keine Wohnung.",
+      "claim_in_filing": "Der Schriftsatz schreibt Roger Beckamp diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Gedruckte Auslassungszeichen unverändert übernommen. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p587-unnumbered-komning-20-210",
+      "page_refs": [
+        587
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 587,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/210 vom 30.01.2025, S. 27224"
+        }
+      ],
+      "actors": [
+        {
+          "id": "enrico-komning",
+          "kind": "person",
+          "name": "Enrico Komning",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p587-unnumbered-komning-20-210",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/210",
+          "identifier": "20/210",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-30",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-30",
+      "occurred_end": "2025-01-30",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Herr Minister, Sie haben dieses Land – zumindest mit Eventualvorsatz und aus niederen Beweggründen – an die Wand gefahren. [...] Und warum das alles? Nicht wegen Ihrer absoluten Ahnungslosigkeit in Sachen Wirtschaftspolitik, nicht einmal wegen Ihrer abstrusen Klimareligion. Nein, es ging und geht Ihnen immer um Ihren autoritären Machtanspruch [...].",
+      "claim_in_filing": "Der Schriftsatz schreibt Enrico Komning diesen Redeblock zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger gedruckter Zitatblock. Gedruckte Auslassungszeichen unverändert übernommen. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p587-unnumbered-koppehel-8-82-01",
+      "page_refs": [
+        587
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 587,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag von Sachsen-Anhalt, Stenografischer Bericht 8/82 vom 22.01.2025, S. 59"
+        }
+      ],
+      "actors": [
+        {
+          "id": "nadine-koppehel",
+          "kind": "person",
+          "name": "Nadine Koppehel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p587-unnumbered-koppehel-8-82",
+          "type": "speech",
+          "platform": "Landtag von Sachsen-Anhalt",
+          "publisher_actor_id": null,
+          "title": "Zwischenrufe im Stenografischen Bericht 8/82",
+          "identifier": "8/82",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-22",
+      "occurred_end": "2025-01-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die haben wir doch schon!",
+      "claim_in_filing": "Der Schriftsatz schreibt Nadine Koppehel diesen Zwischenruf zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger Zwischenruf; nicht Teil der Rede von Andreas Silbersack und nicht mit dem anderen Zwischenruf verbunden. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p587-unnumbered-koppehel-8-82-02",
+      "page_refs": [
+        587
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 587,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag von Sachsen-Anhalt, Stenografischer Bericht 8/82 vom 22.01.2025, S. 59"
+        }
+      ],
+      "actors": [
+        {
+          "id": "nadine-koppehel",
+          "kind": "person",
+          "name": "Nadine Koppehel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p587-unnumbered-koppehel-8-82",
+          "type": "speech",
+          "platform": "Landtag von Sachsen-Anhalt",
+          "publisher_actor_id": null,
+          "title": "Zwischenrufe im Stenografischen Bericht 8/82",
+          "identifier": "8/82",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-22",
+      "occurred_end": "2025-01-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Haben wir doch schon nicht mehr!",
+      "claim_in_filing": "Der Schriftsatz schreibt Nadine Koppehel diesen Zwischenruf zu und nennt den Parlamentsnachweis ohne Belegnummer.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
+      "notes": "Eigenständiger Zwischenruf; nicht Teil der Rede von Andreas Silbersack und nicht mit dem anderen Zwischenruf verbunden. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
     }
   ]
 }

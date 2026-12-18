@@ -39,7 +39,7 @@ class HoldRescueReleaseTests(unittest.TestCase):
                          {row['candidate_id'] for row in load('final_quote_leads_release')['holds']}
                          & set(IDS))
         evidence = load('evidence')['entries']
-        self.assertEqual(len(evidence), 771)
+        self.assertEqual(len(evidence), 780)
         self.assertEqual([row['id'] for row in evidence[743:745]], list(IDS.values()))
         self.assertEqual(len({row['id'] for row in evidence}), len(evidence))
         self.assertEqual(canonical_sha(evidence[:743]), BASELINE_EVIDENCE_CANONICAL_SHA)
@@ -82,7 +82,7 @@ class HoldRescueReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 771)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
             for cid, eid in IDS.items():
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (cid,)).fetchone(), ('image_reviewed', None, None))
