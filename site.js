@@ -310,7 +310,8 @@
       }
       const unnumbered = query('SELECT viewer_page,reference_kind,reference_text FROM unnumbered_citations WHERE evidence_id=? ORDER BY viewer_page', [row.id]);
       for (const citation of unnumbered) {
-        li.append(element('p', `Quellenverweis ohne Belegnummer: ${citation.reference_text} · Dokumentseite ${citation.viewer_page}`, 'muted'));
+        const kindLabel = {parliamentary_record: 'Parlamentsprotokoll', parliamentary_document: 'Parlamentsdrucksache', party_program: 'Parteiprogramm', expert_report: 'Gutachten (Sekundärreferenz)', filing_screenshot: 'Screenshot im Schriftsatz'}[citation.reference_kind];
+        li.append(element('p', `Quellenverweis ohne Belegnummer (${kindLabel}): ${citation.reference_text} · Dokumentseite ${citation.viewer_page}`, 'muted'));
       }
       li.append(element('p', `Vorgang: ${row.occurred_start || 'Datum unbekannt'}${row.occurred_end && row.occurred_end !== row.occurred_start ? ' bis ' + row.occurred_end : ''} (${row.date_basis === 'primary_checked' ? 'Primärquelle' : 'laut Schriftsatz'})`, 'muted'));
       if (row.notes) li.append(element('p', `Prüfhinweis: ${row.notes}`, 'muted'));
@@ -392,7 +393,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=b4c38d50c165').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=0440d14c3e44').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;

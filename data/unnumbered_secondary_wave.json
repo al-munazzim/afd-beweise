@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "scope": "Sechs am Schriftsatzbild gelesene unnummerierte Sekundärverweise; keine Originalquelle unabhängig geprüft. Keine OCR-Anker- oder Seiten-Sichtungs-Promotion.",
+  "entries": [
+    {
+      "entry_id": "filing-p120-unnumbered-gnauck-prenzlau-2023",
+      "viewer_page": 120,
+      "reference_kind": "expert_report"
+    },
+    {
+      "entry_id": "filing-p120-unnumbered-gnauck-wahlkampf-2024",
+      "viewer_page": 120,
+      "reference_kind": "expert_report"
+    },
+    {
+      "entry_id": "filing-p190-unnumbered-bachmann-compact-2022",
+      "viewer_page": 190,
+      "reference_kind": "expert_report"
+    },
+    {
+      "entry_id": "filing-p424-unnumbered-baum-telegram-2024",
+      "viewer_page": 424,
+      "reference_kind": "expert_report"
+    },
+    {
+      "entry_id": "filing-p603-unnumbered-sichert-facebook-caption",
+      "viewer_page": 603,
+      "reference_kind": "filing_screenshot"
+    },
+    {
+      "entry_id": "filing-p614-unnumbered-afd-cloppenburg-vechta-facebook-2026",
+      "viewer_page": 614,
+      "reference_kind": "filing_screenshot"
+    }
+  ],
+  "holds": []
+}

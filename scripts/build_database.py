@@ -14,7 +14,7 @@ PAGE_URL = re.compile(r'^https://can-puvg-dfssae-ddlrt\.lovable\.app/__l5e/asset
 HASH = re.compile(r'^[a-f0-9]{64}$')
 TYPES = {'social-post', 'video', 'speech', 'interview', 'press', 'party-document', 'other', 'unknown'}
 ROLES = {'attributed_author', 'speaker', 'mentioned', 'publisher'}
-REFERENCE_KINDS = {'parliamentary_record', 'parliamentary_document', 'party_program'}
+REFERENCE_KINDS = {'parliamentary_record', 'parliamentary_document', 'party_program', 'expert_report', 'filing_screenshot'}
 
 SCHEMA = '''
 PRAGMA foreign_keys=ON;
@@ -46,7 +46,7 @@ CREATE TABLE filing_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
                               PRIMARY KEY(evidence_id,collection,beleg_number,viewer_page));
 CREATE TABLE unnumbered_citations(evidence_id TEXT NOT NULL REFERENCES evidence(id),
                                   viewer_page INTEGER NOT NULL REFERENCES pages(page),
-                                  reference_kind TEXT NOT NULL CHECK(reference_kind IN ('parliamentary_record','parliamentary_document','party_program')),
+                                  reference_kind TEXT NOT NULL CHECK(reference_kind IN ('parliamentary_record','parliamentary_document','party_program','expert_report','filing_screenshot')),
                                   reference_text TEXT NOT NULL,
                                   PRIMARY KEY(evidence_id,viewer_page,reference_kind,reference_text));
 CREATE TABLE ocr_candidates(id TEXT PRIMARY KEY, viewer_page INTEGER NOT NULL REFERENCES pages(page),

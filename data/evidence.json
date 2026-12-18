@@ -39346,6 +39346,294 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatzbild-Abgleich, 18.12.2026",
       "notes": "Vollständiger deutscher Zitatblock und unmittelbar folgende Belegzeile auf Viewer-S. 674 bildgeprüft. iROZHLAS ist ein sekundärer Nachrichtenbeitrag, kein geprüftes Originalprotokoll; der deutsche Abdruck im Schriftsatz ist nicht der Wortlaut der tschechischen Artikelfassung. Rede und Plenarprotokoll nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p120-unnumbered-gnauck-prenzlau-2023",
+      "page_refs": [
+        120
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 120,
+          "reference_kind": "expert_report",
+          "reference_text": "Gutachten V, S. 194 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "hannes-gnauck",
+          "kind": "person",
+          "name": "Hannes Gnauck",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p120-unnumbered-gnauck-prenzlau-2023",
+          "type": "speech",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Rede bei der Kundgebung Prenzlau vom 17.04.2023",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-04-17",
+      "occurred_end": "2023-04-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Altparteienregierungen von Bund, Land betreiben hier einen Bevölkerungsaustausch und sie werden nicht ruhen, bis jeder Winkel unseres Landes und jedes friedliche Dorf mit illegalen Migranten vollgestopft ist",
+      "claim_in_filing": "Der Schriftsatz schreibt Hannes Gnauck diese Rede bei einer Kundgebung in Prenzlau zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Redeblock über Gutachten V als Sekundärreferenz im Schriftsatzbild gelesen; Rede und Gutachten nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p120-unnumbered-gnauck-wahlkampf-2024",
+      "page_refs": [
+        120
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 120,
+          "reference_kind": "expert_report",
+          "reference_text": "Gutachten V, S. 121 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "hannes-gnauck",
+          "kind": "person",
+          "name": "Hannes Gnauck",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p120-unnumbered-gnauck-wahlkampf-2024",
+          "type": "speech",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Rede bei einer Wahlkampfveranstaltung vom 11.08.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-08-11",
+      "occurred_end": "2024-08-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und wir müssen auch wieder entscheiden dürfen, wer überhaupt zu diesem Volk gehört und wer nicht. Es gehört mehr dazu, Deutscher zu sein, als einfach nur ‘ne Staatsbürgerurkunde in der Hand zu haben. Dieses Volk hier, das ist gewachsen durch jahrhundertelange Tradition, durch gemeinsame Brauchtümer, durch gemeinsame Geschichte und auch gemeinsame Schicksalsschläge. Und wir sind verpflichtet, diese Geschichte, diese Brauchtümer und diesen Geist des Deutschen zu bewahren. Uns alle hier auf diesem Marktplatz […] verbindet viel mehr als nur eine gemeinsame Sprache. Uns verbindet ein unsichtbares Band, was man einfach nicht erklären muss. […] Jeden Einzelnen von euch verbindet mehr mit mir als irgendeinen Syrer oder irgendeinen Afghanen und das muss ich nicht erklären, das ist einfach ein Naturgesetz und darauf können wir alle verdammt stolz sein.",
+      "claim_in_filing": "Der Schriftsatz schreibt Hannes Gnauck diese Rede bei einer Wahlkampfveranstaltung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Redeblock über Gutachten V als Sekundärreferenz im Schriftsatzbild gelesen; Rede und Gutachten nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p190-unnumbered-bachmann-compact-2022",
+      "page_refs": [
+        190
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 190,
+          "reference_kind": "expert_report",
+          "reference_text": "Gutachten V, S. 134"
+        }
+      ],
+      "actors": [
+        {
+          "id": "carolin-bachmann",
+          "kind": "person",
+          "name": "Carolin Bachmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p190-unnumbered-bachmann-compact-2022",
+          "type": "press",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "COMPACT-Gastbeitrag vom 08.10.2022",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-10-08",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Gegenwärtig leben in Deutschland laut Statistischem Bundesamt beinahe 12 Millionen Ausländer. Dazu kommen gute 22 Millionen Menschen mit Migrationshintergrund. Die Deutschen hingegen werden jedes Jahr weniger. Aktuell leben in Deutschland - diese Angabe stammt wieder vom Statistischen Bundesamt - knapp 60 Millionen Deutsche.",
+      "claim_in_filing": "Der Schriftsatz schreibt Carolin Bachmann diesen Wortlaut in einem COMPACT-Gastbeitrag zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Nur der vier Sätze umfassende COMPACT-Block; der folgende gerichtliche Auszug bleibt wegen offener Quellenidentität getrennt und unveröffentlicht. Original und Gutachten nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p424-unnumbered-baum-telegram-2024",
+      "page_refs": [
+        424
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 424,
+          "reference_kind": "expert_report",
+          "reference_text": "Gutachten V, S. 456 f., 475"
+        }
+      ],
+      "actors": [
+        {
+          "id": "christina-baum",
+          "kind": "person",
+          "name": "Christina Baum",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p424-unnumbered-baum-telegram-2024",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "christina-baum",
+          "title": "Telegram-Beitrag vom 25.04.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-25",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Erst vor wenigen Tagen, schrieb ich auf meinen Kanälen, dass die Integration von den meisten muslimischen Zuwanderern in unser christliches Abendland gescheitert ist. Wie hart trifft mich nun die Aussage des Staatsschutzes, dass selbst er eingestehen muss, dass nicht mal mehr unsere Kinder in den Schulen vor der Scharia sicher sind. […] Deutsche Mädchen ohne Kopftuch werden von radikalen Muslimen ermahnt, regelrechte Parallelgesellschaften tummeln sich auf den Schulhöfen, sehr drohende und teilweise gewalttätige Muslime testen ihre Grenzen aus.[…] Wollt ihr ein Kalifat in Deutschland, archaische Kulturen, Frauen, die sich auf unseren Straßen nicht mehr sicher fühlen können? […] Solange der Anteil islamischer Bürger die Minderheit darstellt, mag das Zusammenleben funktionieren. Doch jetzt, wo sich die Verhältnisse ändern, zeigt der Islam sein wahres Gesicht. Andersgläubige werden nicht geduldet. Das Ziel ist die Unterwerfung unter den Islam",
+      "claim_in_filing": "Der Schriftsatz schreibt Christina Baum diesen Telegram-Beitrag zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Telegram-Zitat mit gedruckten Auslassungen; Gutachten ist Sekundärreferenz. Originalbeitrag und Gutachten nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p603-unnumbered-sichert-facebook-caption",
+      "page_refs": [
+        603
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 603,
+          "reference_kind": "filing_screenshot",
+          "reference_text": "Facebook-Screenshot S. 603; Capture 15.06.2026 09:15; eingeblendete URL https://www.facebook.com/ ohne Beitrags-Permalink"
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p603-unnumbered-sichert-facebook",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Bildschirmaufnahme: Caption von Martin Sichert",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wird Dein Kind bald auch überwacht?\nSachsens Innenminister Armin Schuster (CDU) zeigt, welchen Geistes Kind er ist: Nun sollen bereits 12-Jährige vom sächsischen Verfassungsschutz beobachtet werden, u.a. weil sie gegen den CSD protestieren.\nWisst Ihr, wer noch systematisch Kinder überwachte, ausspionierte und manipulierte? Genau, die Stasi. Willkommen in der DDR 2.0!",
+      "claim_in_filing": "Der Schriftsatz zeigt diesen Caption-Text in einer Bildschirmaufnahme eines Facebook-Beitrags von Martin Sichert.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Nur die Caption, nicht die separat gesetzte Grafikbeschriftung. „2 Std.“ und Capture-Zeit sind kein gesichertes Veröffentlichungsdatum; Originalbeitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p614-unnumbered-afd-cloppenburg-vechta-facebook-2026",
+      "page_refs": [
+        614
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 614,
+          "reference_kind": "filing_screenshot",
+          "reference_text": "Facebook-Screenshot S. 614, Account AfD Cloppenburg / Vechta; Einführung S. 613 Abs. (2)"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-cloppenburg-vechta",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Cloppenburg-Vechta",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p614-unnumbered-afd-cloppenburg-vechta-facebook-2026",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-cloppenburg-vechta",
+          "title": "Facebook-Beitrag des Accounts AfD Cloppenburg / Vechta vom 05.06.2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-05",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‼️ Zustände wie in einer Bananenrepublik?\nIn Rheinland-Pfalz ist die Demokratie gefallen!\nDie offizielle Koalition von CDU und SPD bildet ein Kartell, zusammen mit der nominalen Oppositionspartei der Grünen, die faktisch jedoch nicht opponiert, sondern mit der Regierung konspiriert - mit dem einzigen Ziel, die andere Oppositionspartei, die AfD, nach Strich und Faden zu schikanieren.\n\nDer AfD steht aufgrund der Kräfteverhältnisse im Parlament in drei Ausschüssen der Vorsitz zu - Bildung, Kultur und Wirtschaft. In allen 3 Ausschüssen ließen die anderen Parteien die AfD-Kandidaten durchfallen. Auch bei den Stellvertreterposten in 3 weiteren Ausschüssen bekamen die AfDler keinerlei Stimmen des Kartells.\n\nIm Landtag selbst wurde die Zahl der Vizepräsidenten von zwei auf drei erhöht, von der Opposition sitzt dort aber kein Vertreter der stärksten Kraft, sondern eine Grüne. Und die CDU stellt nicht nur den Präsidenten, sondern auch noch einen Vizeposten. Das Präsidium besteht also aus 4 Personen, dennoch geht die AfD mit ihren 19,5% leer aus, während die Grünen mit ihren 7,9% dabei sind.\n\nAuch eine Verfassungsänderung brachte das schwarz-rot-grüne Kartell noch durch, um die Hürde für Untersuchungsausschüsse hochzusetzen, damit die AfD keine durchsetzen kann. Zustände wie in einer Bananenrepublik!?\n-Peter Borbe-",
+      "claim_in_filing": "Der Schriftsatz zeigt diesen Beitrag unter dem Facebook-Account AfD Cloppenburg / Vechta; die Signatur wird im Text abgedruckt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
+      "notes": "Der veröffentlichende Account ist belegt; die Signatur „-Peter Borbe-“ belegt keine persönliche Urheberschaft oder Veröffentlichung durch ihn. Beleg 566 gehört zu einem anderen Beitrag; Originalpost nicht unabhängig geprüft."
     }
   ]
 }
