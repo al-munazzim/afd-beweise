@@ -729,14 +729,31 @@ class DatabaseTests(unittest.TestCase):
         qc = {r['page'] for r in json.loads((ROOT / 'data/page_scans.json').read_text())['scans']}
         inventory = {r['page']: r for r in json.loads((ROOT / 'data/ocr_inventory.json').read_text())['pages']}
         self.assertEqual(len(rows), len({r['page'] for r in rows}))
-        self.assertEqual(len(rows), 24)
+        self.assertEqual(len(rows), 40)
         self.assertFalse({r['page'] for r in rows} & qc)
-        self.assertTrue(all(inventory[r['page']]['ocr_anchor_count'] == 0 for r in rows))
+        new_zero = {70, 189, 283, 306, 334, 366, 446, 587}
+        new_ocr = {96, 173, 205, 351, 545, 637, 659, 674}
+        new = [r for r in rows if r['reviewed_on'] == '2026-12-18']
+        self.assertEqual({r['page'] for r in new}, new_zero | new_ocr)
+        self.assertEqual({r['page'] for r in new if inventory[r['page']]['ocr_anchor_count'] == 0}, new_zero)
+        self.assertEqual({r['page'] for r in new if inventory[r['page']]['ocr_anchor_count'] > 0}, new_ocr)
+        manifest = {r['page']: r['sha256'] for r in json.loads((ROOT / 'data/pages.json').read_text())['pages']}
+        self.assertTrue(all(r['image_sha256'] == manifest[r['page']] for r in new))
+        self.assertEqual({r['reviewer'] for r in new if r['page'] in new_zero}, {'sa-4-6050ba7a'})
+        self.assertEqual({r['reviewer'] for r in new if r['page'] in new_ocr}, {'sa-5-2e5acb15'})
+        self.assertTrue(all(r['status'] == 'image_sighted_single_read' and
+                            r['note'] == 'Seite einmalig zur Ankersuche am Bild gesichtet; keine Vollseitenprüfung.'
+                            for r in new))
+        self.assertTrue(all(inventory[r['page']]['ocr_anchor_count'] == 0 for r in rows if r not in new))
+        self.assertEqual(len(qc | {r['page'] for r in rows}), 90)
+        self.assertEqual(len([r for r in new if inventory[r['page']]['ocr_anchor_count'] > 0]), 8)
+        self.assertEqual(len(json.loads((ROOT / 'data/page_reviews.json').read_text())['completed_pages']), 0)
+        self.assertEqual(len(json.loads((ROOT / 'data/evidence.json').read_text())['entries']), 764)
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(set(db.execute('SELECT page,image_sha256 FROM page_single_read_sightings')),
                              {(r['page'], r['image_sha256']) for r in rows})
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_discovery_scans').fetchone()[0], 50)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM page_single_read_sightings').fetchone()[0], 24)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM page_single_read_sightings').fetchone()[0], 40)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 764)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 941)
