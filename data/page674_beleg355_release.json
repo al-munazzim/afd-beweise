@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "method": "Wiedergefundener Roh-OCR-Anker, eigenständiger deutscher Zitatblock und unmittelbar folgender Beleg 355 am Schriftsatzbild geprüft; keine Vollseitenprüfung",
+  "original_source_verification": "filing_only",
+  "entries": [
+    {
+      "entry_id": "filing-p674-b355",
+      "candidate_id": "page-674-ref-355-02",
+      "raw_ordinal": 1115,
+      "disposition": "new_finding_from_recovered_raw_ocr_anchor",
+      "citation_page": 674,
+      "beleg_number": "355",
+      "page_refs": [
+        674
+      ],
+      "image_sha256_by_page": {
+        "674": "85b05d5f46239d0950cc2bdd166efc93b0fad7c51d14021dd72608bf67f0a9f1"
+      },
+      "quote_sha256": "ff902eb4c474c8ee16d8381377766f70f6a3285f61012f50bc3327a88e2ec48f"
+    }
+  ]
+}

@@ -39292,6 +39292,60 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatzbild-Lesung, private Seitenleads",
       "notes": "Vollständiger, eigenständig gedruckter Redeblock und Protokollzeile am Schriftsatzbild geprüft; Originalprotokoll nicht unabhängig geprüft. Kein gedruckter Beleg Nr."
+    },
+    {
+      "id": "filing-p674-b355",
+      "page_refs": [
+        674
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "355",
+          "viewer_page": 674
+        }
+      ],
+      "actors": [
+        {
+          "id": "tomio-okamura",
+          "kind": "person",
+          "name": "Tomio Okamura",
+          "role": "speaker"
+        },
+        {
+          "id": "irozhlas",
+          "kind": "organization",
+          "name": "iROZHLAS",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "irozhlas-okamura-kontroverze-2025-11-05",
+          "type": "press",
+          "platform": "iROZHLAS",
+          "publisher_actor_id": "irozhlas",
+          "title": "Romský holokaust, venčení prasat u mešit, Ukrajinci, co berou práci. Připomeňte si Okamurovy kontroverze",
+          "identifier": null,
+          "url": "https://www.irozhlas.cz/zpravy-domov/tomio-okamura-predseda-poslanecke-snemovny-kontroverzni-vyroky_2511052353_tec",
+          "archive_url": null,
+          "published_on": "2025-11-05",
+          "accessed_on": "2026-11-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn mich als kleinen Jungen ein gleichgeschlechtliches Paar adoptiert hätte, würde ich lieber aus dem Fenster springen.",
+      "claim_in_filing": "Der Schriftsatz schreibt Tomio Okamura während einer Parlamentsdebatte diese Äußerung zu und verweist dafür unter Beleg 355 auf einen iROZHLAS-Artikel.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Schriftsatzbild-Abgleich, 18.12.2026",
+      "notes": "Vollständiger deutscher Zitatblock und unmittelbar folgende Belegzeile auf Viewer-S. 674 bildgeprüft. iROZHLAS ist ein sekundärer Nachrichtenbeitrag, kein geprüftes Originalprotokoll; der deutsche Abdruck im Schriftsatz ist nicht der Wortlaut der tschechischen Artikelfassung. Rede und Plenarprotokoll nicht unabhängig geprüft."
     }
   ]
 }

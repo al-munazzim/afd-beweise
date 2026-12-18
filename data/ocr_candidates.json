@@ -9101,6 +9101,15 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 406: AfD Berlin: Facebook-Eintrag vom 08.05.2023, abgerufen am 09.05.2023",
       "status": "image_reviewed",
       "batch_id": "ocr-recovered-p429-b406-20261217"
+    },
+    {
+      "id": "page-674-ref-355-02",
+      "viewer_page": 674,
+      "beleg_number": "355",
+      "image_sha256": "85b05d5f46239d0950cc2bdd166efc93b0fad7c51d14021dd72608bf67f0a9f1",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 355: iROZHLAS vom 05.11.2025: „Romský holokaust, venčení prasat u mešit, Ukrajinci, co berou práci. Připomeňte si Okamurovy kontroverze“, in: www.irozhlas.cz, abgerufen am 05.11.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "ocr-recovered-p674-b355-20261218"
     }
   ]
 }

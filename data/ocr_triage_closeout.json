@@ -38,12 +38,12 @@
     "concrete_blocked_cases": 44
   },
   "current_public_inventory": {
-    "findings": 764,
-    "selected_ocr_anchors": 941,
+    "findings": 765,
+    "selected_ocr_anchors": 942,
     "raw_ocr_anchors": 1117,
     "pages": 682,
     "ledger_statuses": {
-      "image_reviewed": 668,
+      "image_reviewed": 669,
       "citation_checked": 231,
       "ocr_unverified": 2,
       "needs_adjudication": 38,
@@ -65,6 +65,7 @@
     "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 44 konkret blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen.",
     "Vier eigenständig am Schriftsatzbild geprüfte Zitatblöcke ohne gedruckte Belegnummer sind als getrennte Fundstellen mit unnummeriertem Quellenverweis erfasst; kein OCR-Anker wurde dadurch befördert. Der längere Drucksachenauszug auf Viewer-Seite 428 bleibt wegen seiner noch festzulegenden Zitatgrenze zurückgestellt.",
     "Beleg 406 auf Viewer-Seiten 428–429 ist ein eigenständiges, am Schriftsatzbild geprüftes Zitat mit wiedergefundenem Roh-OCR-Anker (ID page-429-ref-406-01, Rohordinal 659); keine zusätzliche Seiten-Sichtung, kein neues historisches 455er-Urteil. Die Originalquelle bleibt ungeprüft.",
-    "13 weitere eigenständig gedruckte Parlamentszitate ohne Belegnummer sind als getrennte Fundstellen mit unnummeriertem Protokollverweis erfasst; darunter eine Protokollzeile auf der Folgeseite 356. Originalprotokolle nicht unabhängig geprüft; OCR-Anker und Seitensichtungen unverändert."
+    "13 weitere eigenständig gedruckte Parlamentszitate ohne Belegnummer sind als getrennte Fundstellen mit unnummeriertem Protokollverweis erfasst; darunter eine Protokollzeile auf der Folgeseite 356. Originalprotokolle nicht unabhängig geprüft; OCR-Anker und Seitensichtungen unverändert.",
+    "Der wiedergefundene Roh-OCR-Anker page-674-ref-355-02 (Rohordinal 1115) zu Beleg 355 auf Viewer-S. 674 trägt eine eigenständige bildgeprüfte Fundstelle; Belege 354, 356 und 357 bleiben getrennt. iROZHLAS ist eine sekundäre Nachrichtenquelle, keine unabhängig geprüfte Parlamentsrede. Keine zusätzliche Seitensichtung oder Vollseitenfreigabe."
   ]
 }

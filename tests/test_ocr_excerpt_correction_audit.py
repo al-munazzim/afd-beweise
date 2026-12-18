@@ -63,7 +63,7 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(digest(canonical(entries)), ENTRY_DIGEST)
         ledger = json.loads(LEDGER.read_text(encoding='utf-8'))['entries']
-        self.assertEqual(len(ledger), 941)
+        self.assertEqual(len(ledger), 942)
         self.assertEqual(len({row['id'] for row in ledger}), len(ledger))
         by_id = {row['id']: row for row in ledger}
         promoted = {row['candidate_id'] for row in json.loads(
@@ -92,7 +92,7 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
         pilot_ids = {row['candidate_id'] for name in ('multiquote_pilot_release.json', 'multiquote_wave9_release.json', 'fast_quote_wave10.json', 'fast_quote_wave11.json')
                      for row in json.loads((ROOT / 'data' / name).read_text())['entries']}
         self.assertEqual(digest(canonical(historical_candidates([row for row in ledger if row['id'] not in
-                         IDS | promoted | wave2 | wave3 | wave4 | wave5 | wave6 | wave7 | wave8 | pilot_ids | {'page-429-ref-406-01'}]))),
+                         IDS | promoted | wave2 | wave3 | wave4 | wave5 | wave6 | wave7 | wave8 | pilot_ids | {'page-429-ref-406-01', 'page-674-ref-355-02'}]))),
                          '6acf9e9160b08059897cd9c5ca41d21b265bb478d9f66bb85d108b2d5a17dac7')
         self.assertEqual(digest(canonical([{key: value for key, value in row.items()
                                             if key != 'ocr_excerpt'}
