@@ -95,7 +95,11 @@ Vier Fälle zurückgestellt: Für 71 und 86 fehlt ein Nachweistyp für Verwaltun
 
 23 neue Fundstellen, davon 17 ohne Belegnummer; sechs OCR-Anker nachgetragen. Sechs Treffer waren reine Quellenzeilen. Rang 210 bleibt zurückgestellt: Auf S. 507 steht Beleg 165 zweimal. Der einzige OCR-Anker gehört zur Sammelzeile, nicht zur Einzelzeile unter dem Zitat. Vor einer Freigabe müssen beide Vorkommen getrennt abbildbar sein. Keine externe Quellenprüfung.
 
-Fortsetzung: `local/reviews/wave02/in9.json` bis `in11.json` (Ränge 221–293, zwei Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+### Block 221–250
+
+26 neue Fundstellen, davon zehn ohne Belegnummer; 16 OCR-Anker nachgetragen. Zwei Überschriften wurden ausgeschlossen. Rang 246 enthält einen bereits auf S. 359 erfassten Redeschluss; die abweichende Anrede vor der Auslassung ist bei einem späteren Abgleich der Abdrucke zu beachten. Rang 244 bleibt zurückgestellt: Für die unnummerierte Materialsammlung fehlt ein passender Nachweistyp. Keine externe Quellenprüfung.
+
+Fortsetzung: `local/reviews/wave02/in10.json` und `in11.json` (Ränge 251–293, ein Block zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
 
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 

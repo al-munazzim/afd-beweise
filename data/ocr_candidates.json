@@ -9782,6 +9782,150 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 752: Reichardt, Martin: Tweet vom 07.12.2025, abgerufen am 08.12.2025 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-517-ref-631-03",
+      "viewer_page": 517,
+      "beleg_number": "631",
+      "image_sha256": "52ad9166c5bb8995440d67d6077c03a2d4dcc489527de1858bc58329ec104255",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 631: Bernhard, Marc: Instagram- Eintrag vom 04.05.2025, abgerufen am 18.09.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-519-ref-771-01",
+      "viewer_page": 519,
+      "beleg_number": "771",
+      "image_sha256": "03cb0b265684fdf24641982839e63a1c46efd31b5c64c94d375d80b60bcce373",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 771: Marxen, Johannes: geteilter Facebook-Eintrag vom 19.01.2026, abgerufen am 02.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-524-ref-677-04",
+      "viewer_page": 524,
+      "beleg_number": "677",
+      "image_sha256": "b1a4dcc5f9c193ac5292a7ad79533e0b1c9d232b5dca577cd0c3d53600968945",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 677: Springer, Rene: Tweet vom 07.08.2025, abgerufen am 11.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-526-ref-810-01",
+      "viewer_page": 526,
+      "beleg_number": "810",
+      "image_sha256": "69791345ffe93c3c00b34151bcf487b67ae51685a525ff11fe70b944353e22e5",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 810: Teske, Robert: Retweet eines Tweets vom 09.04.2026, abgerufen am 20.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-530-ref-256-01",
+      "viewer_page": 530,
+      "beleg_number": "256",
+      "image_sha256": "4110be6390cc56563fd720d80d3da2cf40e88dbdfdaa5a4f2a6d353ffbb3be80",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 256: Nolte, Jan: Facebook-Eintrag vom 10.12.2025, abgerufen am 15.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-532-ref-593-01",
+      "viewer_page": 532,
+      "beleg_number": "593",
+      "image_sha256": "72c5793b017bfb919929c990bf9ceb1f5e1b30cbd76424765b37bd628d2754d9",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 593: Kramer, Nikolaus: Tweet vom 15.02.2025, abgerufen am 20.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-542-ref-654-01",
+      "viewer_page": 542,
+      "beleg_number": "654",
+      "image_sha256": "c621c8f30e992a89e3f2c34e4e810a7ea29b593bc673b3813bbf0c68aa6f4711",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 654: AfD Rheinland-Pfalz: Face- book-Eintrag vom 26.05.2025, abgerufen am 15.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-544-ref-725-01",
+      "viewer_page": 544,
+      "beleg_number": "725",
+      "image_sha256": "df8c43ce7e50e9c54fbbea4460e425180630d8ae61c4e3f6c6eea0fb2b60e0fd",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 725: Lohr, Damian: Facebook-Ein- trag vom 07.11.2025, abgerufen am 25.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-550-ref-253-03",
+      "viewer_page": 550,
+      "beleg_number": "253",
+      "image_sha256": "910ab504d959e2430912d3e39165fe485b690f7b219955b557e48a670c5ddbf3",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 253: Droese, Siegbert: Tweet vom 03.01.2026, abgerufen am 05.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-553-ref-722-01",
+      "viewer_page": 553,
+      "beleg_number": "722",
+      "image_sha256": "0470cd1bf1887dbb9cee606d156c42623cfb9268dacdd8a2123cdb4cb7bedcd7",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 722: Kirchner, Oliver: Rede vom 31.10.2025; veröffentlicht in: www.youtube.com am 01.11.2025, Kanal: „SIDAR“, abgerufen am 20.11.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-559-ref-270-01",
+      "viewer_page": 559,
+      "beleg_number": "270",
+      "image_sha256": "ca2085a4bb5b4f7f908bcb0804d3850d9ef8bf3d03c63a0bb927047cedb7020e",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 270: Höcke, Björn: Facebook-Ein- trag vom 11.09.2025, abgerufen am 20.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-562-ref-249-01",
+      "viewer_page": 562,
+      "beleg_number": "249",
+      "image_sha256": "71327dac5ff19e8561ba99afce710ec99d21fd9b32295cca2ccb72ed245dbc2b",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 249: Höcke, Björn: Aussagen im Rahmen der Landespressekonferenz der AfD; veröffentlicht in: www.y- outube.com, Kanal: „Oscar am Freitag-TV“ vom 02.12.2025, abgerufen am 03.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-564-ref-786-02",
+      "viewer_page": 564,
+      "beleg_number": "786",
+      "image_sha256": "74cecbbd07c71bb9d973cd5e70fa548ac58f86dd89ec9d1b61f099aab18dfb91",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 786: Höcke, Björn: Aussagen auf der Veranstaltung „Parlamentarischer Frühschoppen“ am 14.02.2026; veröf- fentlicht in: www.youtube.com am 14.02.2026, Kanal: „AfD-Fraktion Land- tag Bayern“, abgerufen am 17.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-567-ref-197-05",
+      "viewer_page": 567,
+      "beleg_number": "197",
+      "image_sha256": "f3248ab2c8d789126c4f92b75aa9e0c7126b9ba36262036675da63672c0b5171",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 197: Abicht, Jan: Facebook-Eintrag vom 05.08.2025, abgerufen am 14.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-570-ref-646-01",
+      "viewer_page": 570,
+      "beleg_number": "646",
+      "image_sha256": "6666a5eff9cdf9ff49f6f1ed6c970008b8b673740796a6d2319e0f3cd5dd71bb",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 646: Balzer, Rainer: Facebook-Ein- trag vom 21.05.2025, abgerufen am 17.09.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-576-ref-582-01",
+      "viewer_page": 576,
+      "beleg_number": "582",
+      "image_sha256": "12e7d313cb73536c0e1704dbae58b7c2e56e5d660ea467ff6b39a5e1904a060b",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 582: Ebenberger, Tobias: Bewer- bungsrede; veröffentlicht in: www.youtube.com am 09.01.2025, Kanal: „AfD Landesverband NRW“, abgerufen am 03.02.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }

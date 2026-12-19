@@ -51852,6 +51852,1347 @@
           "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/51 vom 19.12.2025, S. 6140"
         }
       ]
+    },
+    {
+      "id": "filing-p517-b631-marc-bernhard",
+      "page_refs": [
+        517
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "631",
+          "viewer_page": 517
+        }
+      ],
+      "actors": [
+        {
+          "id": "marc-bernhard",
+          "name": "Marc Bernhard",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p517-b631-marc-bernhard",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "marc-bernhard",
+          "title": "Instagram-Eintrag von Marc Bernhard",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-04",
+          "accessed_on": "2025-09-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn es darum geht, die politische Opposition auf antidemokratische Weise endlich loszuwerden, sind sich Staatsfunk und alle Kartellparteien einig – wie das in sozialistischen Diktaturen eben so üblich ist.",
+      "claim_in_filing": "Bernhard wirft Rundfunk und Parteien vor, die Opposition beseitigen zu wollen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p517-unnumbered-markus-frohnmaier-21-56",
+      "page_refs": [
+        517
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "markus-frohnmaier",
+          "name": "Markus Frohnmaier",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p517-unnumbered-markus-frohnmaier-21-56",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/56",
+          "identifier": "21/56",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-29",
+      "occurred_end": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Darum auch stellen wir diese Fragen – Fragen, die notwendig sind, weil es immerhin um nicht weniger geht als um das Geld unserer deutschen Bürger. Dieses Geld werden wir auch in Zukunft vor einer räuberischen Regierung schützen, die dieses Geld mit beiden Händen durch die Welt verteilt.",
+      "claim_in_filing": "Frohnmaier kritisiert die Verwendung deutscher Steuergelder im Ausland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 517,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/56 vom 29.01.2026, S. 6749 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p519-b771-stephan-protschka",
+      "page_refs": [
+        519
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "771",
+          "viewer_page": 519
+        }
+      ],
+      "actors": [
+        {
+          "id": "stephan-protschka",
+          "name": "Stephan Protschka",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "johannes-marxen",
+          "name": "Johannes Marxen",
+          "kind": "person",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p519-b771-stephan-protschka",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "johannes-marxen",
+          "title": "Von Johannes Marxen geteilter Facebook-Beitrag von Stephan Protschka",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-19",
+          "accessed_on": "2026-02-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Abstimmung im Bundestag zum Antifa-Verbot - und wieder zeigt sich: Die Altparteien sind eins. Union, SPD, Grüne und Linke stimmen geschlossen dagegen. Egal ob rot, grün oder schwarz - am Ende ist es dieselbe Linie. Dieselben Netzwerke. Dieselbe politische Richtung. Nur eine Partei stimmt für ein Verbot: die AfD. Während draußen über Gewalt, Extremismus und linke Straßentrupps diskutiert wird, schützt das politische Establishment seine ideologischen Vorfeldorganisationen weiter mit Samthandschuhen. Altparteien = Einheitsfront. Opposition = allein auf weiter Flur. Der Bundestag liefert einmal mehr den Beweis: Unterschiedliche Logos - gleiche Politik.",
+      "claim_in_filing": "Protschka bezeichnet die übrigen Parteien wegen ihres Abstimmungsverhaltens zu einem Antifa-Verbot als Einheitsfront.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Beleg dokumentiert die Weiterverbreitung durch Johannes Marxen am 19.01.2026."
+    },
+    {
+      "id": "filing-p519-unnumbered-ruben-rupp-17-112",
+      "page_refs": [
+        519
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "ruben-rupp",
+          "name": "Ruben Rupp",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p519-unnumbered-ruben-rupp-17-112",
+          "type": "speech",
+          "platform": "Landtag Baden-Württemberg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 17/112",
+          "identifier": "17/112",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-18",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-12-18",
+      "occurred_end": "2024-12-18",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das, was die CORRECTIV-Lüge und Sie, die Kartellparteien, der AfD immer wieder unterstellen, ist die Unwahrheit. […] Für die AfD bedeutet Remigration eine längst überfällige große Rückführung millionenfach illegaler, krimineller Terroristen, nicht mehr Asylberechtigten und Sozialbetrüger.",
+      "claim_in_filing": "Rupp weist Vorwürfe zurück und erläutert, welche Gruppen die AfD nach seiner Darstellung zurückführen will.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 519,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Baden-Württemberg, Plenarprotokoll 17/112 vom 18.12.2024, S. 6766"
+        }
+      ]
+    },
+    {
+      "id": "filing-p520-unnumbered-christoph-maier-18-123",
+      "page_refs": [
+        520
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "christoph-maier",
+          "name": "Christoph Maier",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p520-unnumbered-christoph-maier-18-123",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/123",
+          "identifier": "18/123",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-09-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-09-27",
+      "occurred_end": "2022-09-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Würzburger Stadtrat […] hat in diesem Jahr verboten, das mittlerweile bekannte Lied ‚Layla‘ auf dem städtischen Kiliani-Volksfest zu spielen, und maßte sich damit an, als Sittenpolizei aufzutreten. […] Doch die Geschichte unseres Landes zeigt, dass diese Methoden nicht neu sind. Auch zu Zeiten des DDR-Unrechtsstaates arbeitete das politische Regime darauf hin, die Opposition zu unterdrücken und die Gesellschaft nach einem vermeintlich gesellschaftlichen Ideal umzugestalten. Wer abwich oder eine Meinung vertrat, die nicht dem Willen des Systems entsprach, […] wurde radikal bekämpft.",
+      "claim_in_filing": "Maier vergleicht das Verbot des Liedes „Layla“ beim Würzburger Volksfest mit der Unterdrückung abweichender Meinungen in der DDR.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 520,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/123 vom 27.09.2022, S. 17037"
+        }
+      ]
+    },
+    {
+      "id": "filing-p524-b677-rene-springer",
+      "page_refs": [
+        524
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "677",
+          "viewer_page": 524
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-springer",
+          "name": "René Springer",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p524-b677-rene-springer",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-springer",
+          "title": "Tweet von René Springer",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-07",
+          "accessed_on": "2025-08-11",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn Redefreiheit die ‚wehrhafte Demokratie‘ gefährdet, handelt es sich um keine vollwertige Demokratie, zumal ‚gefährliches Reden‘ ein politischer Kampfbegriff ist, der willkürlich ausgelegt werden kann. Worauf das hinausläuft, ist eine ähnliche Situation wie in der DDR der 80er-Jahre.",
+      "claim_in_filing": "Springer vergleicht Einschränkungen der Redefreiheit mit den Verhältnissen in der DDR der 1980er-Jahre.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p525-unnumbered-rene-springer-21-29",
+      "page_refs": [
+        525
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "rene-springer",
+          "name": "René Springer",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p525-unnumbered-rene-springer-21-29",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/29",
+          "identifier": "21/29",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-26",
+      "occurred_end": "2025-09-26",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das war kein Betriebsunfall. Das ist politisch genau so gewollt von Ihnen. […] Die Wahrheit ist erschreckend einfach: Sie, die Altparteien, wollen die Masseneinwanderung, weil Sie Deutschland und alles Deutsche tief im Innern verabscheuen.",
+      "claim_in_filing": "Springer wirft anderen Parteien vor, aus Abneigung gegen Deutschland Masseneinwanderung zu wollen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Anfang steht auch auf S. 137; nach der Auslassung folgt hier ein anderer Redeausschnitt.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 525,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/29 vom 26.09.2025, S. 3054 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p526-unnumbered-hans-christoph-berndt-8-27",
+      "page_refs": [
+        526
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "name": "Hans-Christoph Berndt",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p526-unnumbered-hans-christoph-berndt-8-27",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/27",
+          "identifier": "8/27",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-29",
+      "occurred_end": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie steht es um die Meinungsfreiheit im Land? Angesichts eines Parteienkartells, das die eigene Macht über alles stellt, kommt es mehr denn je auf die vierte Gewalt an: die Medien, die freien Medien. Leider ist es ein Kennzeichen ‚unserer Demokratie‘, dass die etablierten Medien nichts mehr davon wissen wollen, dass sich ein Journalist mit keiner Sache gemein machen sollte. Im öffentlich-rechtlichen Rundfunk und in den alteingesessenen Medien – wie ‚Spiegel‘, ‚Süddeutsche Zeitung‘ oder ‚Lausitzer Rundschau‘ – gilt Haltung als Tugend. In der DDR hieß das ‚Parteilichkeit‘. Das Ergebnis war damals wie heute: Hofberichterstattung, Belehrung, Kampf gegen die Opposition.",
+      "claim_in_filing": "Berndt vergleicht die Haltung etablierter Medien mit der Parteilichkeit in der DDR.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 526,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/27 vom 29.01.2026, S. 6"
+        }
+      ]
+    },
+    {
+      "id": "filing-p526-b810-dominik-kaufner",
+      "page_refs": [
+        526
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "810",
+          "viewer_page": 526
+        }
+      ],
+      "actors": [
+        {
+          "id": "dominik-kaufner",
+          "name": "Dominik Kaufner",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "robert-teske",
+          "name": "Robert Teske",
+          "kind": "person",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p526-b810-dominik-kaufner",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "robert-teske",
+          "title": "Retweet von Robert Teske zum Tweet von Dominik Kaufner",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-09",
+          "accessed_on": "2026-04-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kritische deutsche Infrastruktur im Bereich der Energieversorgung wurde also an einen amerikanischen Oligarchen verscherbelt, genaue Hintergründe darf der deutsche Pleb aber nicht wissen. Man kann es nicht anders sagen: unser Staat wird von Leuten regiert, die Deutschland auf ewig als Vasall der Amerikaner sehen wollen – und gerade jetzt, wo beispielsweise Spanien oder Frankreich vorpreschen und die Hegemonie der USA schwindet, noch den letzten Rest an Teilsouveränität abgeben. Dass dieser Landesverrat als Status-Quo-Politik normalisiert wurde, ist nicht zuletzt das Ergebnis der komplett verinnerlichten Schuldrolle. Damit muss endlich Schluss sein.",
+      "claim_in_filing": "Kaufner kritisiert den Verkauf von Energieinfrastruktur und wirft der Regierung vor, deutsche Souveränität zugunsten der USA aufzugeben.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Beleg dokumentiert die Weiterverbreitung durch Robert Teske am 09.04.2026."
+    },
+    {
+      "id": "filing-p527-unnumbered-lena-kotre-8-19",
+      "page_refs": [
+        527
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "name": "Lena Kotré",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p527-unnumbered-lena-kotre-8-19",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/19",
+          "identifier": "8/19",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-24",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-24",
+      "occurred_end": "2025-09-24",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Hier wird mit dem deutschen Pass Wahlpolitik betrieben. Parteien, die immer weniger Rückhalt im eigenen Volk haben, hoffen auf neue Wähler aus dem Ausland. 2023 machten eingebürgerte Syrer 0,3 % der Neuwähler aus – das weiß das Parteienkartell ganz genau. Anstatt Politik für das eigene Volk zu machen, werden neue Wähler importiert. Was normalerweise den Straftatbestand des Hochverrats erfüllen sollte, geht in dieser neuen Demokratie als Politik durch.",
+      "claim_in_filing": "Kotré wirft Parteien vor, durch Einbürgerungen neue Wähler gewinnen zu wollen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 527,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/19 vom 24.09.2025, S. 18"
+        }
+      ]
+    },
+    {
+      "id": "filing-p530-b256-jan-nolte",
+      "page_refs": [
+        529,
+        530
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "256",
+          "viewer_page": 530
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-nolte",
+          "name": "Jan Nolte",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p530-b256-jan-nolte",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-nolte",
+          "title": "Facebook-Eintrag von Jan Nolte",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-10",
+          "accessed_on": "2025-12-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland ist formal eine Demokratie. Die demokratischen Prozesse werden aber durch ein Establishment behindert, das nicht gewillt ist, eine neue Gewichtung der Machtverhältnisse zu akzeptieren. Das führt dazu, dass wir in einem demokratischen Land Phänomene haben, die man eher in einem Staat erwarten würde, der von einem autoritären Regime regiert wird, das merkt, dass es keinen Rückhalt im Volk mehr hat",
+      "claim_in_filing": "Nolte wirft dem Establishment vor, demokratische Machtverschiebungen zu behindern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p532-b593-nikolaus-kramer",
+      "page_refs": [
+        532
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "593",
+          "viewer_page": 532
+        }
+      ],
+      "actors": [
+        {
+          "id": "nikolaus-kramer",
+          "name": "Nikolaus Kramer",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p532-b593-nikolaus-kramer",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "nikolaus-kramer",
+          "title": "Tweet von Nikolaus Kramer",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-15",
+          "accessed_on": "2026-03-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die ‚starke Demokratie’ ist nur das was Scholz und die linksideologischen Machteliten hier hineininterpretieren. Demokratie bedeutet für sie das ausschließen von mehr als 20% des Wählerwillens. Demokratie ist für sie kein Verfahren der fairen Machtverteilung, sondern ein ideologischer Kampfbegriff zur Sicherung der eigenen Pfründe. Sie reklamieren die ‚Demokratie’ für sich und meinen am Ende nur Stabilisierung der eigenen linken Herrschaft.",
+      "claim_in_filing": "Kramer wirft Scholz und politischen Eliten vor, den Demokratiebegriff zur Sicherung ihrer Macht einzusetzen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p542-b654-afd-rheinland-pfalz",
+      "page_refs": [
+        541,
+        542
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "654",
+          "viewer_page": 542
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-rheinland-pfalz",
+          "name": "AfD Rheinland-Pfalz",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p542-b654-afd-rheinland-pfalz",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-rheinland-pfalz",
+          "title": "Facebook-Eintrag von AfD Rheinland-Pfalz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-26",
+          "accessed_on": "2026-04-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die AfD wird vom Brandmauerkartell mit polizeistaatlichen Methoden bekämpft, weil wir uns konsequent für Meinungsfreiheit und Demokratie einsetzen und die Probleme unseres Landes beim Namen nennen.",
+      "claim_in_filing": "Die AfD Rheinland-Pfalz wirft ihren Gegnern vor, sie mit polizeistaatlichen Methoden zu bekämpfen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p544-b725-damian-lohr",
+      "page_refs": [
+        543,
+        544
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "725",
+          "viewer_page": 544
+        }
+      ],
+      "actors": [
+        {
+          "id": "damian-lohr",
+          "name": "Damian Lohr",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p544-b725-damian-lohr",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "damian-lohr",
+          "title": "Facebook-Eintrag von Damian Lohr",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-07",
+          "accessed_on": "2026-03-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Demokratie in Gefahr! Die Altparteien in Rheinland-Pfalz schmieden ein skandalöses Lex AfD! Mit der Änderung des Abgeordneten- und Fraktionsgesetzes will der Landtagspräsident nach Gusto entscheiden, wer ‚verfassungsfeindlich’ ist - und AfD-Mitarbeiter einfach rauswerfen! Das ist politische Willkür, Berufsverbote und ein Angriff auf den Wettbewerb! Die Kartellparteien können uns nicht mit Argumenten schlagen - also greifen sie zur Macht der Gesetze! […] Das ist kein Rechtsstaat, das ist Parteienfilz!",
+      "claim_in_filing": "Lohr kritisiert die gesetzlichen Änderungen zur Überprüfung von Mitarbeitern als willkürliche Benachteiligung der AfD.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p550-b253",
+      "page_refs": [
+        550
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "253",
+          "viewer_page": 550
+        }
+      ],
+      "actors": [
+        {
+          "id": "siegbert-droese",
+          "name": "Siegbert Droese",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p550-b253",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "siegbert-droese",
+          "title": "Tweet über die Altparteien",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-03",
+          "accessed_on": "2026-03-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Genau dieses System haben die Politverbrecher aus den Altparteien auch für Deutschland vorgesehen.",
+      "claim_in_filing": "Droese bezeichnet Politiker der Altparteien als „Politverbrecher“.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p553-b722",
+      "page_refs": [
+        552,
+        553
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "722",
+          "viewer_page": 553
+        }
+      ],
+      "actors": [
+        {
+          "id": "oliver-kirchner",
+          "name": "Oliver Kirchner",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "sidar",
+          "name": "SIDAR",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ueberwachung",
+          "label": "Überwachung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p553-b722",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "sidar",
+          "title": "Rede vom 31.10.2025 auf dem Kanal SIDAR",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-01",
+          "accessed_on": "2025-11-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-31",
+      "occurred_end": "2025-10-31",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Man wird die Störer auch nicht unbedingt verhaften. Es gibt feinere Möglichkeiten, jemanden unschädlich zu machen, aber die geheimen Verbote, das Beobachten, der Argwohn, die Angst, das Isolieren und Ausgrenzen, das Brandmarken und Mundtot machen derer, die sich selbst nicht anpassen, das wird wiederkommen, glaub mir. Man wird Einrichtungen schaffen, die viel effektiver arbeiten, viel feiner als die Stasi. Auch das ständige Lügen wird wiederkommen, die Desinformation, der Nebel, in dem alles seine Kontur verliert. Vielen Dank für diese Worte an Bärbel Boley, die damals schon geahnt hat, was uns heute erwartet. Bärbel Boley würde vermutlich heute unter uns sein und mit Sicherheit gegen diese Kriegsmarionetten demonstrieren.",
+      "claim_in_filing": "Kirchner schreibt Bärbel Boley Aussagen über Überwachung und Ausgrenzung zu und überträgt sie auf die Gegenwart.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Schreibweise „Boley“ wie gedruckt. Zitat auf Seite 552, Beleg auf Seite 553."
+    },
+    {
+      "id": "filing-p559-b270",
+      "page_refs": [
+        558,
+        559
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "270",
+          "viewer_page": 559
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "name": "Björn Höcke",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p559-b270",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bjoern-hoecke",
+          "title": "Facebook-Eintrag zum Beschluss des BGH",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-11",
+          "accessed_on": "2025-10-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Man muss die Opposition nicht verbieten, man muss sie nur zum Schweigen bringen. Der Beschluß des BGH eine Allerweltsfloskel (‚Alles für D....‘), die seit Jahrhunderten im deutschen Sprachraum von unterschiedlichsten Personen und politischen Gruppierungen verwendet wurde, unter Strafe zu stellen, trifft nicht nur mich persönlich als Vorsitzenden der mit Abstand stärksten Kraft und Oppositionsführer in Thüringen, sondern die gesamte parlamentarische und außerparlamentarische Opposition in Deutschland. Er stellt einen folgenreichen Eingriff in die Meinungsfreiheit dar. Wer in frei gehaltener Rede nicht mehr ungezwungen seine Muttersprache verwenden und die Liebe zum Vaterland ohne Angst vor Strafverfolgung ausdrücken darf, dem soll es offenbar unmöglich gemacht werden, sich politisch für das eigene Land einzusetzen. Opposition muß man nicht verbieten, man muß sie nur zum Schweigen bringen.",
+      "claim_in_filing": "Höcke bezeichnet den BGH-Beschluss als Eingriff in die Meinungsfreiheit und bezieht ihn auf die gesamte Opposition.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p562-b249",
+      "page_refs": [
+        562
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "249",
+          "viewer_page": 562
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "name": "Björn Höcke",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "oscaramfreitagtv",
+          "name": "OscarAmFreitagTV",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p562-b249",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "oscaramfreitagtv",
+          "title": "Landespressekonferenz der AfD auf dem Kanal „Oscar am Freitag-TV“",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-02",
+          "accessed_on": "2025-12-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Karlsruhe hat ja in den letzten Jahren auch einen deutlichen Schwenk in Richtung Ausurteilung von Regierungspositionen getätigt. Ich darf nur an das, in meinen Augen, skandalöse Klimaurteil erinnern oder auch an die Corona-Urteile, die gefällt worden sind. Von daher müssen wir davon ausgehen, und gerade vor dem Hintergrund der Diskussion über die Besetzung des Bundesverfassungsgerichts, dass wir es dort auch mit einem Altparteienbuch-Parteigericht zu tun haben, das uns nicht recht geben wird, das ist das eine. Also diese Gesinnungstendenz in der Justiz ist beim Bundesverfassungsgericht ganz, ganz deutlich erkennbar",
+      "claim_in_filing": "Höcke wirft dem Bundesverfassungsgericht eine Orientierung an Regierungspositionen vor.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Schlusspunkt steht außerhalb der Anführungszeichen. Kanal im Beleg: „Oscar am Freitag-TV“."
+    },
+    {
+      "id": "filing-p564-b786",
+      "page_refs": [
+        564
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "786",
+          "viewer_page": 564
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "name": "Björn Höcke",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-fraktion-landtag-bayern",
+          "name": "AfD-Fraktion Landtag Bayern",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p564-b786",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-fraktion-landtag-bayern",
+          "title": "Parlamentarischer Frühschoppen am 14.02.2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-14",
+          "accessed_on": "2026-02-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-14",
+      "occurred_end": "2026-02-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich habe ja gelernt in den letzten Jahren, trotz des Druckes, der auf unsere Partei im Allgemeinen und auf mich im Besonderen ausgeübt wird, immer öfter auch über das zu lachen, was versucht wird im Bereich ‚unserer Demokratie‘ eingetragenes Markenzeichen.",
+      "claim_in_filing": "Höcke spricht über Druck auf die AfD und sich selbst und bezeichnet „unsere Demokratie“ als eingetragenes Markenzeichen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Zeitangabe im Schriftsatz: ab Min. 29:36."
+    },
+    {
+      "id": "filing-p567-b197",
+      "page_refs": [
+        567
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "197",
+          "viewer_page": 567
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-abicht",
+          "name": "Jan Abicht",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p567-b197",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-abicht",
+          "title": "Facebook-Eintrag zu Sprechverboten",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-05",
+          "accessed_on": "2025-08-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Was nach DDR klingt, ist längst deutsche Realität. Ich sage klar: Wir brauchen keine Sprechverbote, keine Meinungs-Gestapo und keine moralischen Tribunale.",
+      "claim_in_filing": "Abicht zieht einen DDR-Vergleich und spricht sich gegen Sprechverbote aus.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p570-b646",
+      "page_refs": [
+        569,
+        570
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "646",
+          "viewer_page": 570
+        }
+      ],
+      "actors": [
+        {
+          "id": "rainer-balzer",
+          "name": "Rainer Balzer",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p570-b646",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "rainer-balzer",
+          "title": "Facebook-Eintrag zur GEW und einem AfD-Verbot",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-21",
+          "accessed_on": "2025-09-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Linker Irrsinn an den Schulen! Die GEW […] fordert jetzt ernsthaft ein Verbot der AfD! Statt sich um die Interessen der Lehrkräfte und eine starke Bildung zu kümmern, marschiert die GEW im ideologischen Gleichschritt Richtung Meinungsdiktatur. Ein Verbot der AfD? Das ist DDR 2.0 – und ein Frontalangriff auf Millionen von Bürgern, die zur AfD stehen oder sie wählen! So sieht also ‚Demokratiebildung‘ nach linker Lesart aus: Wer anders denkt, wird ausgegrenzt!",
+      "claim_in_filing": "Balzer kritisiert die der GEW zugeschriebene Forderung nach einem AfD-Verbot und vergleicht ein Verbot mit der DDR.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p576-b582",
+      "page_refs": [
+        575,
+        576
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "582",
+          "viewer_page": 576
+        }
+      ],
+      "actors": [
+        {
+          "id": "tobias-ebenberger",
+          "name": "Tobias Ebenberger",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-landesverband-nrw",
+          "name": "AfD Landesverband NRW",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p576-b582",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-landesverband-nrw",
+          "title": "Bewerbungsrede auf dem Kanal AfD Landesverband NRW",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-09",
+          "accessed_on": "2025-02-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Abendländische Werte werden verspottet. Denkt mal an die Olympiafeier, die Transenparade in Paris. Der Schutzraum Familien wird völlig, völlig, völlig zerlegt. Ich sage eine derart aus dem Fugen geratene Gesellschaft, in der Kinder nicht einmal mehr wissen sollen, ob sie Mädchen oder Jungs sind, ist eine wehrlose Gesellschaft. Und das, liebe Freunde, sollen wir sein. Wehrlos ausgeliefert, damit man uns mit Pandemieverträgen und digitalen Währungen weiter entmündigen kann. […] Deutschland ist zu einer Hauptbasis der Feinde der Freiheit verkommen.",
+      "claim_in_filing": "Ebenberger verbindet Kritik an der Olympiafeier in Paris mit Aussagen über Familie, Pandemieverträge und digitale Währungen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Zitat auf Seite 575, Beleg auf Seite 576."
+    },
+    {
+      "id": "filing-p580-unnumbered-karsten-hilse-20-154",
+      "page_refs": [
+        580
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "karsten-hilse",
+          "name": "Karsten Hilse",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p580-unnumbered-karsten-hilse-20-154",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/154",
+          "identifier": "20/154",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-02-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-02-22",
+      "occurred_end": "2024-02-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diese sukzessive Zerstörung Deutschlands erfolgt auch nicht aus Dummheit, sondern in böswilliger Absicht. Jeder normal denkende Bürger in Deutschland weiß: Die die meisten grünen Kommunisten haben weder einen Berufs- noch ein Studienabschluss und laufen Ihnen und Ihresgleichen wie geistig minderbemittelte Claqueure hinterher. Sie sind von Hass auf Deutschland zerfressen und haben zum Ziel, unser Deutschland bis zur Unkenntlichkeit zu transformieren – gelenkt von Sozialisten aus Brüssel und Washington – seiner Seele, seiner Identität und seiner Wirtschaftskraft beraubt.",
+      "claim_in_filing": "Hilse wirft den von ihm als „grüne Kommunisten“ Bezeichneten vor, Deutschland absichtlich zu schaden.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Die Wortfolge „Die die meisten“ und die Seitenangabe entsprechen dem Abdruck.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 580,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/154 vom 22.02.2024, S. 19596 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p580-unnumbered-karsten-hilse-20-169",
+      "page_refs": [
+        580
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "karsten-hilse",
+          "name": "Karsten Hilse",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p580-unnumbered-karsten-hilse-20-169",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/169",
+          "identifier": "20/169",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-15",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-05-15",
+      "occurred_end": "2024-05-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir debattieren heute zum wiederholten Mal, wie in den von grünen Kommunisten geführten Ministerien getrickst, gelogen und betrogen wird. Dabei werden nicht nur die Menschen im Land und die Opposition im Parlament belogen, sondern auch noch die eigenen Koalitionäre, die feigen Demokraten, die wieder einmal wie Deppen dastehen, weil sie selbstverständlich nicht nur mitverantwortlich sind für das Desaster im Land, sondern auch dafür, dass die grünen Kommunisten überhaupt in die Lage versetzt wurden, ihr Vernichtungswerk vollführen zu können.",
+      "claim_in_filing": "Hilse wirft grün geführten Ministerien Täuschung vor und macht die Koalitionspartner mitverantwortlich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 580,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/169 vom 15.05.2024, S. 19596 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p581-unnumbered-karsten-hilse-21-22",
+      "page_refs": [
+        581
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "karsten-hilse",
+          "name": "Karsten Hilse",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p581-unnumbered-karsten-hilse-21-22",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/22",
+          "identifier": "21/22",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-12",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-12",
+      "occurred_end": "2025-09-12",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zitat Norbert Bolz: ‚Man sollte Linke nicht pauschal beurteilen, denn sie setzen sich aus zwei völlig unterschiedlichen Gruppen zusammen: den Dummen und den Bösartigen.‘ […] Seit die Kommunisten Anfang der 80er-Jahre die damals junge Partei der Grünen kaperten und damit aus einer Umwelt- und Friedenspartei eine kommunistische Partei mit kranken Pädophilen und waschechten Nationalsozialisten formten, haben sie die einstigen Ziele der Grünen in ihr Gegenteil verkehrt. Die Umwelt zerstören sie rücksichtslos mit immer größeren Wind- und Solarindustriegebieten, und sie sind gleichzeitig zu den schlimmsten Kriegstreibern mutiert. […] Nun ist es der Klimawiderstand: parlamentarische Initiativen der Abgeordneten, flankiert von Terroranschlägen der faschistischen Hilfsgruppen, um die Menschen in Angst und Schrecken zu versetzen und die Regierung zu zwingen, den wahnwitzigen Forderungen zu folgen. Das ist es, was Sozialisten und Kommunisten immer machen: Wenn die Menschen ihnen nicht freiwillig folgen, greifen sie zu Gewalt und Terror, um sie auf Linie zu bringen. Aber glücklicherweise erkennen immer mehr Menschen gerade im Osten, aber auch im ländlichen Bereich im Westen, dass die Grünen eine Ansammlung von naturwissenschaftlich unterdurchschnittlich gebildeten und bösartigen Ideologen sind. Sie sind eine Gefahr für die Demokratie, weil sie versuchen, ihre Ziele mit allen Mitteln durchzusetzen, sei es mit von Steuergeldern bezahlten NGOs, korrupten Medien und Wissenschaftlern oder auch mit Gewalt. Und um den Gewalttätern die moralische Legitimation zu geben, werden Andersdenkende verleumdet und entmenschlicht.",
+      "claim_in_filing": "Hilse zitiert zunächst Norbert Bolz und bezeichnet die Grünen im weiteren Redebeitrag als Gefahr für die Demokratie.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Nur der eingangs als Binnenzitat markierte Satz wird Norbert Bolz zugeschrieben. Die Sprecherzuordnung folgt der Überschrift auf Seite 580.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 581,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/22 vom 12.09.2025, S. 2297"
+        }
+      ]
+    },
+    {
+      "id": "filing-p581-unnumbered-karsten-hilse-20-181",
+      "page_refs": [
+        581
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "karsten-hilse",
+          "name": "Karsten Hilse",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p581-unnumbered-karsten-hilse-20-181",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/181",
+          "identifier": "20/181",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-07-04",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-07-04",
+      "occurred_end": "2024-07-04",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Eine ehemalige Bundestagsabgeordnete sagte mir schon in der letzten Legislatur, dass, seit Merkel die Macht in der CDU an sich gerissen hat, diese von linken und grünen Spinnern geflutet wurde, mit den dramatischen Folgen, wie wir sie heute sehen: durchdrungen von irren Kriegstreibern, von hochkorrupten Entscheidungsträgern auf allen Ebenen – siehe Maskendeals, Gentherapiedeals –, kriminellen Schleusern, vor allem vollkommen irren Weltenrettern. Aber, liebe Bürger, diese Leute wollen nicht die Welt retten, sie wollen Sie ausnehmen wie eine Weihnachtsgans und mit deutschem Geld die sowieso schon prall gefüllten Taschen ihrer Auftraggeber und zu einem nicht unerheblichen Teil die eigenen Taschen füllen.",
+      "claim_in_filing": "Hilse beruft sich auf eine ehemalige Bundestagsabgeordnete, kritisiert die Entwicklung der CDU und erhebt Bereicherungsvorwürfe.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Die Sprecherzuordnung folgt der Überschrift auf Seite 580.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 581,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/181 vom 04.07.2024, S. 23556"
+        }
+      ]
     }
   ]
 }
