@@ -103,7 +103,13 @@ Vier Fälle zurückgestellt: Für 71 und 86 fehlt ein Nachweistyp für Verwaltun
 
 20 neue Fundstellen, davon neun ohne Belegnummer; elf OCR-Anker nachgetragen. Vier Treffer waren bereits erfasst, vier lieferten kein eigenständiges Zitat. Zwei Zuordnungen bleiben offen: Auf S. 590 stimmen bei Beleg 621 die Plattformangaben nicht überein (Facebook/Telegram); auf S. 603–604 weicht der Vorname bei Beleg 602 ab (Udo/Uwe Stein). Keine externe Quellenprüfung.
 
-Fortsetzung: `local/reviews/wave02/in11.json` (Ränge 281–293, 13 Vorschläge). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+### Abschluss der Rangliste (281–293)
+
+Drei neue Fundstellen aus zwei Rängen: zwei getrennte Passagen zu Beleg 309 und eine zu Beleg 332. Elf Vorschläge lieferten kein eigenständiges Zitat. Bei Rang 290 gehören die beiden in indirekte Rede eingebetteten Fragmente auf S. 671 zu Beleg 347, nicht 348. Die Quellenzeile bleibt als geprüfter Verweis ohne eigenes Zitat erfasst.
+
+Alle 293 Vorschläge der eingefrorenen Liste wurden am Schriftsatzbild gesichtet. Die Bilanz zählt jeden Rang einmal: 208 lieferten 211 neue Fundstellen, 13 waren bereits abgedeckt (darunter ein zusätzlicher Seitenverweis im Pilot), 59 lagen außerhalb des Suchziels und 13 bleiben zurückgestellt. Von 831 auf 1.042 Fundstellen: neun neue im [Pilot](../data/short_pilot.json), 202 im [Freigabeprotokoll](../data/discovery_release.json). Letzteres umfasst 273 Ränge: die 20 erneut geprüften Kandidaten aus der zweiten Sichtung und die Ränge 41–293. Die vier frühen Rückstellungen (18, 23, 34, 35) betreffen Beitragsgrenzen und Sprecherzuordnung und kommen zu den neun späteren hinzu.
+
+Die Rangliste ist abgearbeitet, nicht das gesamte Dokument. Die 13 Rückstellungen sind keine zusätzliche Kategorie im OCR-Register. Die Originalquellen wurden nicht unabhängig geprüft.
 
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 

@@ -10025,6 +10025,24 @@
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 276: Höcke, Björn: „Wehrpflichtdebatte: die Zukunft der Thüringer Jugend muss der Frieden, nicht der Krieg sein“ vom 03.12.2025, veröffentlicht in: www.youtube.com, Kanal: „AfD-Fraktion Thürin- gen“ , abgerufen am …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-656-ref-309-02",
+      "viewer_page": 656,
+      "beleg_number": "309",
+      "image_sha256": "116250f4ce607cf79c0b5636c0e8d80ff9433a4644f8d91747c340f93f31c63e",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 309: Benedikt Kaiser: „Die Partei und ihr Vorfeld“, Schnellroda, 2022 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-666-ref-332-02",
+      "viewer_page": 666,
+      "beleg_number": "332",
+      "image_sha256": "0525669753f045dcad3ef8322825d32adfbfca4ed22f4eff1cb34ae3a31a1606",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 332: Kaufner, Dominik: „Jungeuropa Verlagstreffen 2026 — Gespräche Teil 2 - Dr. Dominik Kaufner, Susannen Dagen und andere“ vom 08.05.2026, veröffentlicht in: www.youtube.com, Kanal: „Schmidtkes Welt“, abgerufen a …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }

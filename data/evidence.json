@@ -54218,6 +54218,166 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Als Kanal nennt der Schriftsatz „AfD-Fraktion Thüringen“."
+    },
+    {
+      "id": "filing-p656-b309-s66",
+      "page_refs": [
+        656
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "309",
+          "viewer_page": 656
+        }
+      ],
+      "actors": [
+        {
+          "id": "benedikt-kaiser",
+          "name": "Benedikt Kaiser",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "mosaik-rechte",
+          "label": "Mosaik-Rechte und politisches Vorfeld"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p656-b309-s66",
+          "type": "other",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Die Partei und ihr Vorfeld",
+          "identifier": "Schnellroda, 2022, S. 66",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "als wirkungsmächtiger Schutzraum für die gesamten beteiligten patriotischen Milieus angesehen werden kann",
+      "claim_in_filing": "Der Schriftsatz zitiert Kaisers Beschreibung des Mosaiks als Schutzraum.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eingebettetes Teilzitat mit Buchseitenangabe S. 66. Nur am Schriftsatzbild geprüft."
+    },
+    {
+      "id": "filing-p656-b309-s81",
+      "page_refs": [
+        656
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "309",
+          "viewer_page": 656
+        }
+      ],
+      "actors": [
+        {
+          "id": "benedikt-kaiser",
+          "name": "Benedikt Kaiser",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "mosaik-rechte",
+          "label": "Mosaik-Rechte und politisches Vorfeld"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p656-b309-s81",
+          "type": "other",
+          "platform": null,
+          "publisher_actor_id": null,
+          "title": "Die Partei und ihr Vorfeld",
+          "identifier": "Schnellroda, 2022, S. 81",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "die professionelle Vernetzung der Konstruktiven, die Förderung des Nachwuchses, eine loyale und dadurch tragfähige Verzahnung mit den Vorfeldstrukturen, die Verbreitung entsprechender Periodika und Literatur oder auch solidarische Unterstützung für Opfer des politischen Gegners",
+      "claim_in_filing": "Kaiser nennt Vernetzung, Nachwuchsförderung und weitere Nahziele des Mosaiks.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Abgesetztes Zitat mit Buchseitenangabe S. 81. Nur am Schriftsatzbild geprüft."
+    },
+    {
+      "id": "filing-p666-b332-kaufner",
+      "page_refs": [
+        666
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "332",
+          "viewer_page": 666
+        }
+      ],
+      "actors": [
+        {
+          "id": "dominik-kaufner",
+          "name": "Dominik Kaufner",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "schmidtkes-welt",
+          "name": "Schmidtkes Welt",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p666-b332",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "schmidtkes-welt",
+          "title": "Jungeuropa Verlagstreffen 2026 – Gespräche Teil 2 – Dr. Dominik Kaufner, Susannen Dagen und andere",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-08",
+          "accessed_on": "2026-05-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-05-02",
+      "occurred_end": "2026-05-02",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es geht natürlich darum, Leute kennenzulernen oder wiederzusehen. Es ist ein Vernetzungstreffen, kann man in gewisser Weise sagen. Es gibt natürlich auch politische Vorträge. Die sind auch interessant und Podiumsdiskussionen. Aber ich glaube, für ganz viele Leute kann man sagen, man geht her, um Leute zu treffen, sich mit denen zu unterhalten und Kontakte auszubauen.",
+      "claim_in_filing": "Dominik Kaufner beschreibt das Jungeuropa-Verlagstreffen als Gelegenheit zur Vernetzung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Interview mit Sebastian Schmidtke am Rande des Treffens in Altenburg am 02.05.2026. Veröffentlichung auf dem Kanal Schmidtkes Welt am 08.05.2026. Nur am Schriftsatzbild geprüft."
     }
   ]
 }

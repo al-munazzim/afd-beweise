@@ -54,10 +54,10 @@ class Page428Beleg406ReleaseTests(unittest.TestCase):
             self.assertEqual(db.execute('SELECT status,viewer_page,beleg_number FROM ocr_candidates WHERE id=?', (ID,)).fetchone(),
                              ('image_reviewed', 429, '406'))
             self.assertEqual(db.execute('SELECT page FROM evidence_pages WHERE evidence_id=? ORDER BY page', (ENTRY,)).fetchall(), [(428,), (429,)])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1039)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 1043)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1042)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 1045)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'image_reviewed': 826, 'citation_checked': 198, 'needs_adjudication': 17, 'rejected': 2})
+                             {'image_reviewed': 828, 'citation_checked': 198, 'needs_adjudication': 17, 'rejected': 2})
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_single_read_sightings').fetchone()[0], 40)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_discovery_scans').fetchone()[0], 50)
             self.assertEqual(db.execute("SELECT COUNT(*) FROM page_progress WHERE full_review_status='complete'").fetchone()[0], 0)
