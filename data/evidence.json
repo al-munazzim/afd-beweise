@@ -50690,6 +50690,1168 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Der Schriftsatz nennt Sellner als Verfasser und Manuel Schneider als Weiterverbreiter des Tweets. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p496-b240",
+      "page_refs": [
+        496
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 496,
+          "beleg_number": "240",
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p496-b240",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag zur Einbürgerungspolitik (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-03",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Im Jahr 2025 erreichte Deutschland einen traurigen Rekord: Rund 332.500 Ausländer erhielten die deutsche Staatsbürgerschaft. Dies markiert den fünften Anstieg in Folge. Die meisten Einbürgerungen betreffen Menschen aus Syrien, der Türkei und Russland. […] Die AfD fordert einen sofortigen Einbürgerungsstopp. Wir benötigen eine strikte Rückkehr zum Prinzip der einfachen Staatsbürgerschaft und müssen sicherstellen, dass der deutsche Pass nur an Menschen vergeben wird, die unsere Werte teilen. Alles andere ist Verrat am eigenen Volk.",
+      "claim_in_filing": "Der AfD-Bundesverband fordert einen Einbürgerungsstopp und die Rückkehr zur einfachen Staatsbürgerschaft.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p498-b702",
+      "page_refs": [
+        498
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 498,
+          "beleg_number": "702",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "goetz-froemming",
+          "kind": "person",
+          "name": "Götz Frömming",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p498-b702",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "goetz-froemming",
+          "title": "Tweet zu Absprachen in Nordrhein-Westfalen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-15",
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In der Marktwirtschaft nennt man solche Absprachen ein Kartell. Wenn die Altparteien mit diesem Begriff nicht bezeichnet werden wollen, sollten sie auf solche kartellartigen Absprachen einfach verzichten.",
+      "claim_in_filing": "Frömming bezeichnet Absprachen gegen einen AfD-Oberbürgermeister in Nordrhein-Westfalen als kartellartig.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p499-unnumbered-alice-weidel-20-150",
+      "page_refs": [
+        498,
+        499
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p499-unnumbered-alice-weidel-20-150",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/150",
+          "identifier": "20/150",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-31",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-01-31",
+      "occurred_end": "2024-01-31",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es brennt in Deutschland. Und diese Regierung aus überforderten Fehlbesetzungen und starrsinnigen Ideologen ist der Brandstifter. […] Ihre Hilfsstasi ‚Correctiv‘, eine der vielen Nichtregierungsorganisationen, die von Ihrer Regierung mit reichlich Steuergeld versorgt wird, hat Ihnen dafür die Vorlage geliefert mit unglaublichen Lügen, Verleumdung und übelster Nachrede. […] Sie können Deutschland nicht gut regieren, und Sie wollen es nicht. Sie richten es zugrunde. Und ich sage Ihnen auch, warum: Weil Sie Ihr eigenes Land, weil Sie Deutschland hassen. Diese Regierung hasst Deutschland.",
+      "claim_in_filing": "Weidel wirft der Bundesregierung vor, Deutschland zu hassen, und kritisiert die Förderung von Correctiv.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 499,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bundestag, Plenarprotokoll 20/150 vom 31.01.2024, S. 19128 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p499-unnumbered-alice-weidel-20-184",
+      "page_refs": [
+        499
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie-und-meinungsfreiheit",
+          "label": "Demokratie und Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p499-unnumbered-alice-weidel-20-184",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/184",
+          "identifier": "20/184",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-11",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-09-11",
+      "occurred_end": "2024-09-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Herr Hofreiter von den Grünen hat mit seiner Forderung, die Plattform X zu verbieten, die hässliche Fratze des totalitären Ungeistes aufgezeigt, der Sie beherrscht. (Beifall bei der AfD) Das heißt auch: Sie halten die Meinungsfreiheit für gefährlicher als den schrankenlosen Import von Mördern und Terroristen. […] Mit fadenscheinigen Manipulationen wollen Ihre Genossen und Kollegen in Sachsen und Thüringen diesen Wählerbetrug fortsetzen und die Kraft, der ein Drittel der Wähler einen ganz klaren Auftrag gegeben hat, mit allen Mitteln von der Regierung und ihren Rechten fernhalten. Ihre demokratische Mitte, die Sie dafür konstruiert haben, ist so demokratisch wie das mittlere D der DDR.",
+      "claim_in_filing": "Weidel kritisiert die Forderung nach einem Verbot von X und spricht im Zusammenhang mit Sachsen und Thüringen von Wählerbetrug.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Beifallsvermerk ist Teil des abgedruckten Protokolls.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 499,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bundestag, Plenarprotokoll 20/184 vom 11.09.2024, S. 23860 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p499-unnumbered-alice-weidel-21-3",
+      "page_refs": [
+        499
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie-und-meinungsfreiheit",
+          "label": "Demokratie und Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p499-unnumbered-alice-weidel-21-3",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/3",
+          "identifier": "21/3",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-14",
+      "occurred_end": "2025-05-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Extremist ist, wer unsere freiheitlich demokratische Grundordnung – Sie schreien die ganze Zeit; aber ich weiß, dass Sie das trifft –, den Pluralismus, demokratische Grundprinzipien, bürgerliche Freiheiten und die Meinungsfreiheit abschaffen will. Der ist ein Extremist! (Beifall bei der AfD) Um diese verlogene linke Doppelmoral aufrechtzuerhalten, planen Sie unter dem falschen Etikett des Kampfes gegen Hass und Hetze einen Angriff auf die Meinungsfreiheit, der sogar die Exzesse der Ampel noch übertrifft. Sie wollen die Bürger einschüchtern und zum Schweigen bringen, damit Sie noch eine Weile auf den alten, falschen Pfaden weitermachen und sich im Glanz der Macht sonnen können. Demselben Zweck dient die martialische Rhetorik, mit der Sie Kriegsstimmung verbreiten, um von den Problembergen und Konflikten im Inland abzulenken. […] Sie aber haben keine Antworten; denn Ihre Regierung ist nicht eine Regierung für die Bürger, sondern eine Regierung für Kriegstreiberei und den eigenen Machterhalt.",
+      "claim_in_filing": "Weidel wirft der Regierung vor, die Meinungsfreiheit einzuschränken und die eigene Macht sichern zu wollen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Beifallsvermerk ist Teil des abgedruckten Protokolls.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 499,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/3 vom 14.05.2025, S. 90"
+        }
+      ]
+    },
+    {
+      "id": "filing-p500-unnumbered-alice-weidel-21-17",
+      "page_refs": [
+        500
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p500-unnumbered-alice-weidel-21-17",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/17",
+          "identifier": "21/17",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-09",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-09",
+      "occurred_end": "2025-07-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ihr eklatantester Wortbruch bleibt die Demontage der Schuldenbremse; die haben Sie in grüner Kumpanei mit einem beispiellosen Staatsstreich unter Missbrauch des abgewählten Bundestages noch vor Ihrer Wahl zum Kanzler ausgehebelt.",
+      "claim_in_filing": "Weidel bezeichnet das Vorgehen bei der Änderung der Schuldenbremse als Staatsstreich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 500,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/17 vom 09.07.2025, S. 1576 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p501-b253",
+      "page_refs": [
+        501
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 501,
+          "beleg_number": "253",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13"
+        }
+      ],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        },
+        {
+          "id": "welt",
+          "kind": "organization",
+          "name": "WELT",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "verfassungsschutz",
+          "label": "Verfassungsschutz"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p501-b253",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "welt",
+          "title": "Aussagen in „BURGARD“, Kanal „WELT Nachrichtensender“",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-04",
+          "accessed_on": "2025-12-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Dieser Verfassungsschutz, diese schmierigen Stasi-Spitzel. Schauen Sie sich doch mal diesen Verfassungsschutzpräsidenten in Thüringen, diesen Kramer, wie der aussieht. Was das für Leute sind",
+      "claim_in_filing": "Weidel vergleicht Mitarbeiter des Verfassungsschutzes mit Stasi-Spitzeln und kommentiert das Aussehen des Thüringer Verfassungsschutzpräsidenten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p503-unnumbered-stephan-brandner-20-157",
+      "page_refs": [
+        503
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p503-unnumbered-stephan-brandner-20-157",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/157",
+          "identifier": "20/157",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-02-02",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-02-02",
+      "occurred_end": "2024-02-02",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Mit jeder Stimme für die Altparteien wählen sie die politischen Kräfte, die unser Land hassen und zerstören wollen.",
+      "claim_in_filing": "Brandner wirft den von ihm als Altparteien bezeichneten politischen Kräften vor, das Land zu hassen und zerstören zu wollen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 503,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bundestag, Plenarprotokoll 20/157 vom 02.02.2024, S. 19444"
+        }
+      ]
+    },
+    {
+      "id": "filing-p504-unnumbered-stephan-brandner-20-169",
+      "page_refs": [
+        504
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p504-unnumbered-stephan-brandner-20-169",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/169",
+          "identifier": "20/169",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-16",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-05-16",
+      "occurred_end": "2024-05-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir sind die Demokraten. Wenn ich in dieses Halbrund hineinschaue, kann ich vor der Regierungsbank und nicht etwa auf der Regierungsbank eine einzige Grundgesetzfraktion sehen, nämlich die AfD. Wir haben keine verurteilten Verfassungsbrecher in den Reihen wie ansonsten Sie alle. Merkel, Scholz, Seehofer, Lindner, Habeck, Ramelow: alle verurteilte Verfassungsbrecher. […] Wir sind die aktiven, optimistischen Demokraten, während Sie alle hier von den deutschen demokratischen Altfraktionen sich zum Schein so bezeichnen wie die Gott sei Dank untergegangene Deutsche Demokratische Republik. […] Meine Damen und Herren, wir waren an dem Punkt angelangt, dass die Deutsche Demokratische Republik genau wie die deutschen demokratischen Altparteien sich als demokratisch bezeichnet haben, es aber nicht sind.",
+      "claim_in_filing": "Brandner bezeichnet die AfD als einzige Grundgesetzfraktion und vergleicht den Demokratieanspruch anderer Fraktionen mit dem der DDR.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 504,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/169 vom 16.05.2024, S. 21706 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p504-unnumbered-stephan-brandner-20-157",
+      "page_refs": [
+        504
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p504-unnumbered-stephan-brandner-20-157",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/157",
+          "identifier": "20/157",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-03-14",
+      "occurred_end": "2024-03-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Regierung ruft auf – die Regierung, die uns hier verunglimpft – zu Protesten draußen, zu Demonstrationen gegen die Opposition. Das sind totalitäre Züge, die dieser Staat inzwischen angenommen hat. ([…] Zuruf von der AfD: Das ist DDR 2.0!) Und das müssen die Menschen, die Völker der Welt, die heute hoffentlich auf diesen Staat schauen, einmal mitbekommen. Das ist keine Vorzeigedemokratie. Das ist inzwischen ein totalitärer Staat geworden, in dem Machtmissbrauch von oben betrieben wird, um die einzige Oppositionskraft im Deutschen Bundestag überall zu bekämpfen.",
+      "claim_in_filing": "Brandner wirft der Bundesregierung vor, zu Protesten gegen die Opposition aufzurufen, und bezeichnet den Staat als totalitär.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der eingeklammerte Zuruf ist der AfD, nicht Brandner persönlich zugeordnet. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 504,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/157 vom 14.03.2024, S. 20140 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p506-unnumbered-stephan-brandner-20-182",
+      "page_refs": [
+        505,
+        506
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p506-unnumbered-stephan-brandner-20-182",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/182",
+          "identifier": "20/182",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-07-05",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-07-05",
+      "occurred_end": "2024-07-05",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Unser Gesetzentwurf beschäftigt sich mit dem dunkelsten Kapitel der deutschen Nachkriegsgeschichte, der Coronazeit. […] Richter wurden angeklagt und verurteilt, weil sie für Menschen eingetreten sind, Ärzte, weil sie helfen wollten und Atteste für Patienten ausgestellt haben, um sie, wie nun alle wissen – was aber während der Coronazeit von den Coronahysterikern um Spahn, Lauterbach und Merkel stets in Abrede gestellt wurde –, vor Impfungen mit schweren Nebenwirkungen zu schützen, die sogar bis zum Tode führen können. Berufliche und bürgerliche Existenzen wurden zerstört, Demonstranten verprügelt und verfolgt, Zulassungen entzogen, Richter nach Jahrzehnten tadellosen Verhaltens aus dem Dienst entlassen, weil sie Bürger vor Maßnahmen schützten, die sogar Minister Lauterbach inzwischen als schwachsinnig bezeichnet. Und wenn Lauterbach sagt, dass etwas schwachsinnig sei, dann muss es ja stimmen. Wer sonst kennt sich mit Schwachsinnsmaßnahmen so gut aus wie er? […] Mörder, Totschläger, Vergewaltiger werden in Deutschland nicht so hart bestraft wie die Helden der irren Coronazeit. ‚Wir werden einander viel verzeihen müssen‘, hatte Jens Spahn, der damalige Gesundheitsminister, der sich in dunkelster Coronazeit eine schicke Millionenvilla in Luxuslage zulegte, gesagt. Ich habe damals schon nicht verstanden, warum wir Bürger den Technokraten und Polittätern, die jahrelang wissend das Grundgesetz und die Grundrechte mit Füßen getreten haben, Millionen Bürger und deren Kinder drangsalierten und einsperrten, sie quasidiktatorisch unterdrückten und mit sinnlosen, willkürlichen und gefährlichen Maßnahmen – Stichworte ‚Schulschließungen‘, ‚Gewerbeschließungen‘, ‚Masken- und Impfzwang‘ – überzogen, etwas verzeihen sollten. Im Gegenteil: Aus meiner Sicht ist da Verzeihen nicht angesagt. Die Regierenden von damals und deren Vollstrecker gehören nach meiner Auffassung in den Knast, meine Damen und Herren. Zu verzeihen haben wir Bürger den Politikern und ihren willigen Vollstreckern also nichts. Der Staat und dessen Täter haben um Verzeihung zu bitten. Das ist unsere feste Überzeugung.",
+      "claim_in_filing": "Brandner kritisiert die Corona-Maßnahmen und fordert Haft für die damaligen Regierungsverantwortlichen und diejenigen, die die Maßnahmen durchsetzten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Ein durchgehender Redeblock über den Seitenwechsel; die Aussage Spahns ist ein Binnenzitat. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 506,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/182 vom 05.07.2024, S. 23710"
+        }
+      ]
+    },
+    {
+      "id": "filing-p507-unnumbered-stephan-brandner-21-13",
+      "page_refs": [
+        506,
+        507
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p507-unnumbered-stephan-brandner-21-13",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/13",
+          "identifier": "21/13",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-25",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-25",
+      "occurred_end": "2025-06-25",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir wollen – und das braucht es, meine Damen und Herren – eine gründliche, schonungslose und auch strafrechtliche Behandlung der grundgesetz- und menschenfeindlichen Maßnahmen der Coronazeit. Das braucht es hier und jetzt, (Beifall bei der AfD) damit sich das, was in den Jahren 2020 bis 2023 an bis dahin undenkbaren Zwangsmaßnahmen eines außer Rand und Band geratenen Staates geschehen ist, nie wiederholt. ‚Nie wieder!‘ ist jetzt sozusagen, meine Damen und Herren. (Beifall bei der AfD) Über 80 Millionen Betroffene in Deutschland. Die gesamte Bevölkerung wurde Geisel und Opfer einer politischen Kaste, die man nicht mehr ‚Kartellparteien‘ nennen darf. (Heiterkeit bei Abgeordneten der AfD) […] Sie haben Deutschland wirtschaftlich und gesellschaftlich in Grund und Boden, in Schutt und Asche regiert. […] Wir erinnern uns: Merkel und die Ministerpräsidenten regierten an der Verfassung vorbei, eine Art Seuchenpolitbüro. Staatsfunk und Medien verteidigten das kritiklos. Jede diktatorisch anmutende Maßnahme wurde verteidigt und gutgeheißen.",
+      "claim_in_filing": "Brandner fordert eine strafrechtliche Aufarbeitung der Corona-Maßnahmen und kritisiert die Rolle von Regierung und Medien.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Protokollangabe steht auf der Folgeseite. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 507,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/13 vom 25.06.2025, S. 1049 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p507-unnumbered-stephan-brandner-21-44",
+      "page_refs": [
+        507
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p507-unnumbered-stephan-brandner-21-44",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/44",
+          "identifier": "21/44",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-27",
+      "occurred_end": "2025-11-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wo sind die Ermittlungsverfahren und Anklagen, Verurteilungen gegen Merkel, die millionenfachen Rechtsbruch in Deutschland zu verantworten hat? Hunderttausende Straftaten hat sie durch ihre Politik möglich gemacht: Morde, Totschlagsdelikte, Vergewaltigungen, Raub, Diebstähle, Körperverletzungen. Auch ihre Spießgesellen in CDU, CSU, SPD, FDP, bei Grünen und Linken – alle laufen noch frei herum. Nicht ein einziges Ermittlungsverfahren ist eingeleitet worden dank den weisungsgebundenen Staatsanwaltschaften, die Sie im Griff haben. Wo sind Ermittlungsverfahren und Anklagen, Verurteilungen gegen Lauterbach, Spahn und Co wegen denkbarer Impfdelikte, wegen toten, wegen lebenslänglich leidenden Impfopfern, wegen veruntreutem Steuergeld und Korruption? Nichts passiert, alles Fehlanzeige dank der Ihren Weisungen unterliegenden Staatsanwaltschaften. (Beifall bei Abgeordneten der AfD) Ich sage Ihnen eines: In einem funktionierenden Rechtsstaat – in einem funktionierenden Rechtsstaat! – würden fast alle, die ich gerade genannt habe, in Untersuchungshaft sitzen, mindestens, und das schon sehr lange. Und für einen funktionierenden Rechtsstaat kämpfen wir hier und auch in Zukunft.",
+      "claim_in_filing": "Brandner wirft den Staatsanwaltschaften politische Abhängigkeit vor und spricht sich für Untersuchungshaft für mehrere Politiker aus.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 507,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/44 vom 27.11.2025, S. 5111"
+        }
+      ]
+    },
+    {
+      "id": "filing-p508-unnumbered-stephan-brandner-21-19",
+      "page_refs": [
+        508
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p508-unnumbered-stephan-brandner-21-19",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/19",
+          "identifier": "21/19",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-11",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-11",
+      "occurred_end": "2025-07-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sehr viel Schatten gab es hingegen auf der anderen Seite – sozusagen eine strukturelle politische Sonnenfinsternis auf der Seite derer, die man nicht mehr ‚Kartellparteien‘ nennen darf, – [Vizepräsident Omid Nouripour: So ist es, Herr Brandner.] – obwohl sie sich den Staat und, wie wir heute erfahren haben, auch das Bundesverfassungsgericht zur Beute gemacht haben.",
+      "claim_in_filing": "Brandner wirft anderen Parteien vor, sich den Staat und das Bundesverfassungsgericht zur Beute gemacht zu haben.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Einschub in eckigen Klammern ist Omid Nouripour zugeordnet. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 508,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/19 vom 11.07.2025, S. 1926 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p508-unnumbered-stephan-brandner-21-4",
+      "page_refs": [
+        508
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p508-unnumbered-stephan-brandner-21-4",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/4",
+          "identifier": "21/4",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-16",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-16",
+      "occurred_end": "2025-05-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "[…] nur auf ihren Vorteil bedachter Kartellparteien, die sich den Staat gemeinschaftlich zur Beute gemacht haben und daher die Opposition verbieten lassen wollen. Es gäbe auch keine Geheimdienste mit Zehntausenden Mitarbeitern und Spitzeln, die unbequeme Personen und Parteien gnadenlos ausforschen, verfolgen, deren Räume und Wohnungen verwanzen, sie öffentlich diffamieren, stigmatisieren, drangsalieren und zersetzen. […] Die Feinde der Demokratie und die Totengräber des Rechtsstaats sind diejenigen, die ihre eigentlich nur auf Zeit verliehene Macht zementieren und ausnutzen und einen demokratischen Staat ausplündern und von innen zersetzen und die Opposition unterdrücken. Das sind die wahren Feinde der Demokratie, und das ist nicht die AfD.",
+      "claim_in_filing": "Brandner wirft anderen Parteien vor, ihre Macht zu sichern und die Opposition zu unterdrücken.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 508,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/4 vom 16.05.2025, S. 341"
+        }
+      ]
+    },
+    {
+      "id": "filing-p510-b243-kay-gottschalk",
+      "page_refs": [
+        509,
+        510
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "243",
+          "viewer_page": 510
+        }
+      ],
+      "actors": [
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p510-b243-kay-gottschalk",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kay-gottschalk",
+          "title": "Tweet zur Beurteilung von Sicherheitsbehörden (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-02",
+          "accessed_on": "2026-06-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Perfidität liegt darin, dass wir Männer einerseits zu den Wurzeln unserer Männlichkeit zurückkehren müssen, um das Unrechtssystem, das über unseren Köpfen still und heimlich installiert wurde, mit der erforderlichen Härte, Entschlossenheit und Rücksichtslosigkeit zu überwinden. […] Und wenn dann der rechte Zeitpunkt gekommen ist, müssen wir das Richtige tun, ohne dabei selbst zum Tyrannen zu werden. Das wird vermutlich die schwierigste Aufgabe von allen sein. Zu jener Zeit wird die Aufarbeitung der Komplizenschaft der Sicherheitsbehörden von besonderer Bedeutung sein. Die Rolle jedes Polizisten, Geheimdienstmitarbeiters und Staatsanwalts wird einzeln betrachtet und nach neuen juristischen Normen, unseren Normen, beurteilt werden müssen. Jeder, der sich an diesem Unrechtssystem beteiligt hat, egal ob aktiv oder passiv, wird die Konsequenzen seines Handelns zu spüren bekommen.",
+      "claim_in_filing": "Gottschalk kündigt an, das Verhalten von Angehörigen der Sicherheitsbehörden und der Staatsanwaltschaft nach neuen Normen zu beurteilen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p509-unnumbered-kay-gottschalk-21-40",
+      "page_refs": [
+        509
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "kay-gottschalk",
+          "kind": "person",
+          "name": "Kay Gottschalk",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p509-unnumbered-kay-gottschalk-21-40",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/40",
+          "identifier": "21/40",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-13",
+      "occurred_end": "2025-11-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich hätte mir vor 20 Jahren jedenfalls nicht vorstellen können, meine Damen und Herren, was an opportunistischem Verhalten in unserem Lande mittlerweile bis in die höchsten Bankabteilungen anzutreffen ist. Aber das muss wohl in den Genen unserer Nation oder zumindest bei der sogenannten demokratischen Mitte liegen. Insofern ist dieses dauernde Postulieren von ‚Nie wieder!‘ für mich zwiespältig und, wenn ich Sie so betrachte, lächerlich. Die Nazis hätten es nicht besser gemacht; sie würden sagen: Kein Konto für AfDler, auch kein Postbankkonto für zum Beispiel Tino Chrupalla. – Leider kein Einzelerlebnis; denn die Diskriminierung der AfD zieht immer weitere Kreise: […] Alles von der sogenannten selbsternannten demokratischen Mitte aufgebauter Erpressungsdruck. Ein Missbrauch des Verfassungsschutzes trägt hier weiterhin dazu bei. Auch Redaktionen in den Öffentlich-Rechtlichen werden auf Linie gebracht. […] Da bleibt fast die Frage: Wie weit ist es denn noch bis zur Einführung einer Armbinde für AfDler hier im Parlament? […] Sie wollen Demokraten sein? Schauen Sie mal in den Spiegel, was Sie dann für eine hässliche Fratze entdecken!",
+      "claim_in_filing": "Gottschalk vergleicht den Umgang von Banken mit AfD-Mitgliedern mit dem Vorgehen der Nationalsozialisten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 509,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/40 vom 13.11.2025, S. 4634 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p510-unnumbered-katrin-ebner-steiner-18-110",
+      "page_refs": [
+        510
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "kind": "person",
+          "name": "Katrin Ebner-Steiner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p510-unnumbered-katrin-ebner-steiner-18-110",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/110",
+          "identifier": "18/110",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-04-05",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-04-05",
+      "occurred_end": "2022-04-05",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Während Ludwig II. Bayern in ein attraktives Reiseziel verwandelt hat, wird unsere Heimat unter Markus I. – gewandet in einen herrschaftlichen Umhang aus schwarzem Filz – zu einer Art Korruptionserlebnispark nach dem Vorbild führender Bananenrepubliken.",
+      "claim_in_filing": "Ebner-Steiner vergleicht Bayern unter Markus I. mit einem Korruptionserlebnispark.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 510,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/110 vom 05.04.2022, S. 14980"
+        }
+      ]
+    },
+    {
+      "id": "filing-p510-unnumbered-katrin-ebner-steiner-18-107",
+      "page_refs": [
+        510
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "kind": "person",
+          "name": "Katrin Ebner-Steiner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p510-unnumbered-katrin-ebner-steiner-18-107",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/107",
+          "identifier": "18/107",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-03-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-03-10",
+      "occurred_end": "2022-03-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "schwarz-rot-grün-gelb-orange Regenbogenfront der Einheitsmeinungsparteien Deutschlands",
+      "claim_in_filing": "Ebner-Steiner bezeichnet mehrere Parteien anhand ihrer Farben als Regenbogenfront der Einheitsmeinungsparteien.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Schriftsatz gibt nur die zitierte Wortgruppe wieder. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 510,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/107 vom 10.03.2022, S. 14670"
+        }
+      ]
+    },
+    {
+      "id": "filing-p512-b683-stefan-moeller",
+      "page_refs": [
+        511,
+        512
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "683",
+          "viewer_page": 512
+        }
+      ],
+      "actors": [
+        {
+          "id": "stefan-moeller",
+          "kind": "person",
+          "name": "Stefan Möller",
+          "role": "attributed_author"
+        },
+        {
+          "id": "beatrix-von-storch",
+          "kind": "person",
+          "name": "Beatrix von Storch",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p512-b683-stefan-moeller",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "beatrix-von-storch",
+          "title": "Retweet von Beatrix von Storch zu einem Beitrag von Stefan Möller zum Wahlausschluss (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-18",
+          "accessed_on": "2025-10-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das #Verwaltungsgericht macht den Weg frei - für das Ende von freien Wahlen. Für das Gericht genügt es, wenn ein politisch von der Regierung abhängiger #Verfassungsschutz die Opposition zum #Verdachtsfall erklärt. Dann kann der #Wahlausschluss durch ein Gremium, was von politischen Gegnern besetzt ist, kommen. Man wird auf die #Wahlprüfung verwiesen, die jahrelang dauert. Die Konsequenz: Wenn du an Wahlen teilnehmen willst, musst du dich an die politischen Leitplanken der Herrschenden halten. So handelt kein #Rechtsstaat, sondern ein #Gesinnungsstaat.",
+      "claim_in_filing": "Möller sieht freie Wahlen durch den Ausschluss von Kandidaten gefährdet. Laut Schriftsatz verbreitete Beatrix von Storch den Beitrag per Retweet weiter.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beleg 683 nennt den Retweet, nicht die Erstveröffentlichung. Der folgende OVG-Text gehört nicht zum Zitat. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p514-unnumbered-martin-reichardt-20-149",
+      "page_refs": [
+        513,
+        514
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "martin-reichardt",
+          "kind": "person",
+          "name": "Martin Reichardt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p514-unnumbered-martin-reichardt-20-149",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/149",
+          "identifier": "20/149",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-01-30",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-01-30",
+      "occurred_end": "2024-01-30",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir von der AfD stehen als einzige Fraktion zur Demokratie, zur Meinungsfreiheit und zum Grundgesetz. Die internationalen Sozialisten der Ampel haben den Begriff der Demokratie so weit ausgehöhlt, dass de facto nur noch jene, die sich ihrem Meinungsdiktat unterwerfen, als Demokraten gelten. […] Heute vor 91 Jahren übernahmen die Nationalsozialisten die Macht in Deutschland und zerstörten unsere Demokratie. Daher ist es heute besonders notwendig, vor einer neuerlichen Zerstörung unserer Demokratie durch die internationalen Sozialisten von SPD und Grünen zu warnen. […] Es sind doch Ihre Fraktionen, die der linken Blockparteien, die uns aus dem demokratischen Diskurs ausschließen. Das tun doch Sie! Wenn ich jetzt eine Replik liefere, dann stellen Sie sich mit einer weinerlichen Zwischenfrage hierhin und wollen den Leuten erzählen, Sie seien Demokraten. Nein, gerade Sie Grüne nicht. Sie gehen zurück auf K-Grüppler, die Kommunisten geworden sind, weil sie wussten, wie die Kommunisten von Mao bis Pol Pot mit politischen Gegnern umgehen, meine Damen und Herren. Das sind Ihre Traditionen, und darum sind Sie von den Grünen unser politischer Hauptgegner. Es ist daher gerade heute notwendig, vor der Zerstörung unserer Demokratie durch die internationalen Sozialisten zu warnen. Dabei sind willfährige Steigbügelhalter aber leider auch skrupellose Machtpolitiker von FDP und CDU/CSU. Ich sage Ihnen: Hören Sie auf, linke Totalitaristen zu unterstützen und zu hofieren!",
+      "claim_in_filing": "Reichardt bezeichnet die AfD als einzige demokratische Fraktion und warnt vor einer Zerstörung der Demokratie durch SPD und Grüne.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 514,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/149 vom 30.01.2024, S. 19003 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p514-b752-martin-reichardt",
+      "page_refs": [
+        514
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "752",
+          "viewer_page": 514
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-reichardt",
+          "kind": "person",
+          "name": "Martin Reichardt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p514-b752-martin-reichardt",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "martin-reichardt",
+          "title": "Tweet zu Polizeigewerkschaft und Verfassungsschutz (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-07",
+          "accessed_on": "2025-12-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn @derspiegel berichtet, dass die Polizeigewerkschaft den Verfassungsschutz verteidigt, dann ist das etwa so - als wenn 1988 im Neuen Deutschland ein Vertreter des FDGB die Stasi gelobt hätte! Sprich: ein Machtkartell beweihräuchert sich gegenseitig!",
+      "claim_in_filing": "Reichardt vergleicht die Verteidigung des Verfassungsschutzes durch eine Polizeigewerkschaft mit einem Lob der Stasi durch einen FDGB-Vertreter.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p516-unnumbered-markus-frohnmaier-21-51",
+      "page_refs": [
+        516
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "markus-frohnmaier",
+          "kind": "person",
+          "name": "Markus Frohnmaier",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p516-unnumbered-markus-frohnmaier-21-51",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/51",
+          "identifier": "21/51",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-19",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-12-19",
+      "occurred_end": "2025-12-19",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ihre antidemokratischen, ja bösartigen Umtriebe bleiben auch jenseits des Atlantiks nicht verborgen. […] Amerika hat kein Interesse an europäischer und deutscher Selbstaufgabe. Anders als Sie wollen die USA kein Europa, kein Deutschland, das zu einem autoritären, islamisierten, bündnisunfähigen Moloch verkommt.",
+      "claim_in_filing": "Frohnmaier äußert sich zur Haltung der USA gegenüber Europa und Deutschland und warnt vor einer autoritären Entwicklung und Islamisierung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 516,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/51 vom 19.12.2025, S. 6140"
+        }
+      ]
     }
   ]
 }

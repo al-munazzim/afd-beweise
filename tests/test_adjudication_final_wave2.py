@@ -86,10 +86,10 @@ class AdjudicationWave2Tests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 970)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 993)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
                              {'citation_checked': 198,
-                              'needs_adjudication': 17, 'image_reviewed': 793, 'rejected': 2})
+                              'needs_adjudication': 17, 'image_reviewed': 799, 'rejected': 2})
             for row in release['entries']:
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed',))

@@ -44,12 +44,12 @@
     }
   },
   "current_public_inventory": {
-    "findings": 970,
-    "selected_ocr_anchors": 1010,
+    "findings": 993,
+    "selected_ocr_anchors": 1016,
     "raw_ocr_anchors": 1117,
     "pages": 682,
     "ledger_statuses": {
-      "image_reviewed": 793,
+      "image_reviewed": 799,
       "citation_checked": 198,
       "needs_adjudication": 17,
       "rejected": 2
@@ -66,7 +66,7 @@
     "citation_checked bestätigt eine am Bild geprüfte Belegzeile oder ein fehlendes eigenständiges vollständiges Druckzitat im bearbeiteten Fall; es widerlegt kein mögliches Zitat in einer nicht separat geprüften Originalquelle.",
     "OCR-Ankerstatus und Fundstellen sind überlappende, nicht addierbare Einheiten: Ein Anker kann mehrere Fundstellen tragen; eine Fundstelle kann mehrere Belege haben.",
     "Zwei im historischen Zitat-Leads-Release als Hold geführte IDs wurden später als Fundstellen freigegeben; der historische Release-Schnappschuss bleibt mit 23 Holds unverändert. Ein weiterer nummerierter Seitenfund zu Beleg 175 teilt Quelle und Beleg mit einem bestehenden Eintrag und erzeugt keinen neuen OCR-Anker.",
-    "90 Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen: 50 historische unabhängig QC-auditierte und 40 disjunkte einmalige Bildsichtungen ohne Zweit-QC (davon 16 neue Sichtungen am 2026-12-18, acht mit OCR-Ankern). Die bildentdeckte Fundstelle ist bereits in den 970 enthalten; ein öffentlicher Bildhash allein beweist die privaten Bildbytes nicht.",
+    "90 Seiten-Sichtungen sind weder Vollseitenabschlüsse noch zusätzliche Fundstellen: 50 historische unabhängig QC-auditierte und 40 disjunkte einmalige Bildsichtungen ohne Zweit-QC (davon 16 neue Sichtungen am 2026-12-18, acht mit OCR-Ankern). Die bildentdeckte Fundstelle ist bereits in den 993 enthalten; ein öffentlicher Bildhash allein beweist die privaten Bildbytes nicht.",
     "Prüfung am Schriftsatzbild bestätigt keine Originalquelle, keine Echtheit des Schriftsatzes und keine vollständige Rechteprüfung. Die 44 vor der Nachprüfung blockierten Fälle sind keine Behauptung, alle 455 Fälle oder 682 Seiten seien geschlossen.",
     "Vier eigenständig am Schriftsatzbild geprüfte Zitatblöcke ohne gedruckte Belegnummer sind als getrennte Fundstellen mit unnummeriertem Quellenverweis erfasst; kein OCR-Anker wurde dadurch befördert. Der längere Drucksachenauszug auf Viewer-Seite 428 bleibt wegen seiner noch festzulegenden Zitatgrenze zurückgestellt.",
     "Beleg 406 auf Viewer-Seiten 428–429 ist ein eigenständiges, am Schriftsatzbild geprüftes Zitat mit wiedergefundenem Roh-OCR-Anker (ID page-429-ref-406-01, Rohordinal 659); keine zusätzliche Seiten-Sichtung, kein neues historisches 455er-Urteil. Die Originalquelle bleibt ungeprüft.",

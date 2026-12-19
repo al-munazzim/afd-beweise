@@ -9728,6 +9728,60 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 111: Schneider, Manuel: Retweet eines Tweets vom 05.11.2025, abgerufen am 19.12.2025 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-496-ref-240-03",
+      "viewer_page": 496,
+      "beleg_number": "240",
+      "image_sha256": "f001bc626cbc3795f7bd8161428cb97ba6bb788a892945a3d88ba8fc83f5f446",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 240: AfD: Facebook-Eintrag vom 03.06.2026, abgerufen am 12.08.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-498-ref-702-01",
+      "viewer_page": 498,
+      "beleg_number": "702",
+      "image_sha256": "99e082b073bb255f08bd6e111066d320f09775d1e9a7b73b6be74b8d264a903e",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 702: Frömming, Götz: Tweet vom 15.09.2025, abgerufen am 27.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-501-ref-253-01",
+      "viewer_page": 501,
+      "beleg_number": "253",
+      "image_sha256": "9ad824bfa90c29e1641d20b292b7f43f5d2273cc330cc500eca20f034eefb08e",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 253: Weidel, Alice: Aussagen in „BURGARD“; veröffentlicht in: www.youtube.com am 04.12.2025, Kanal „WELT Nachrichtensender“, abgerufen am 05.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-510-ref-243-01",
+      "viewer_page": 510,
+      "beleg_number": "243",
+      "image_sha256": "fc964ea2a034a3a552799433f0de9dd270c8ed681f1e6bfe651e9e8509302c9d",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 243: Gottschalk, Kay: Tweet vom 02.06.2026, abgerufen am 08.06.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-512-ref-683-01",
+      "viewer_page": 512,
+      "beleg_number": "683",
+      "image_sha256": "267630e2c9c736d53817ba43a08dbc50dfe02a4a6712f94f51b2d3cbd8f87b23",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 683: Storch, Beatrix von: Retweet eines Tweets vom 18.08.2025, abgerufen am 27.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-514-ref-752-04",
+      "viewer_page": 514,
+      "beleg_number": "752",
+      "image_sha256": "d2bfb2bb9411407bd85872764937f5253d7e85add0bdec7ddf6824dfc5a04ed4",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 752: Reichardt, Martin: Tweet vom 07.12.2025, abgerufen am 08.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }

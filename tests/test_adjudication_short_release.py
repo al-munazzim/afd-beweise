@@ -101,10 +101,10 @@ class ShortReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 970)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 993)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
                              {'citation_checked': 198,
-                              'needs_adjudication': 17, 'image_reviewed': 793, 'rejected': 2})
+                              'needs_adjudication': 17, 'image_reviewed': 799, 'rejected': 2})
             self.assertEqual(db.execute("SELECT viewer_page, beleg_number FROM filing_citations WHERE evidence_id='filing-p174-b136' ORDER BY viewer_page, beleg_number").fetchall(),
                              [(174, '136'), (174, '137'), (175, '136'), (175, '137')])
             for row in release['entries']:

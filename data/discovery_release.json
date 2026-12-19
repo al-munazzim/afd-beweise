@@ -170,13 +170,43 @@
     187,
     188,
     189,
-    190
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220
   ],
   "outcomes": {
-    "ready": 128,
-    "outside": 30,
+    "ready": 151,
+    "outside": 36,
     "already_covered": 7,
-    "hold": 5
+    "hold": 6
   },
   "new_anchors": [
     "page-153-ref-42-02",
@@ -238,7 +268,13 @@
     "page-455-ref-465-01",
     "page-457-ref-411-02",
     "page-462-ref-235-02",
-    "page-464-ref-111-01"
+    "page-464-ref-111-01",
+    "page-496-ref-240-03",
+    "page-498-ref-702-01",
+    "page-501-ref-253-01",
+    "page-510-ref-243-01",
+    "page-512-ref-683-01",
+    "page-514-ref-752-04"
   ],
   "entries": [
     {
@@ -1018,6 +1054,133 @@
       "candidate_ids": [
         "page-464-ref-111-01"
       ]
+    },
+    {
+      "rank": 194,
+      "entry_id": "filing-p496-b240",
+      "candidate_ids": [
+        "page-496-ref-240-03"
+      ]
+    },
+    {
+      "rank": 196,
+      "entry_id": "filing-p498-b702",
+      "candidate_ids": [
+        "page-498-ref-702-01"
+      ]
+    },
+    {
+      "rank": 197,
+      "entry_id": "filing-p499-unnumbered-alice-weidel-20-150",
+      "candidate_ids": []
+    },
+    {
+      "rank": 198,
+      "entry_id": "filing-p499-unnumbered-alice-weidel-20-184",
+      "candidate_ids": []
+    },
+    {
+      "rank": 199,
+      "entry_id": "filing-p499-unnumbered-alice-weidel-21-3",
+      "candidate_ids": []
+    },
+    {
+      "rank": 200,
+      "entry_id": "filing-p500-unnumbered-alice-weidel-21-17",
+      "candidate_ids": []
+    },
+    {
+      "rank": 201,
+      "entry_id": "filing-p501-b253",
+      "candidate_ids": [
+        "page-501-ref-253-01"
+      ]
+    },
+    {
+      "rank": 204,
+      "entry_id": "filing-p503-unnumbered-stephan-brandner-20-157",
+      "candidate_ids": []
+    },
+    {
+      "rank": 205,
+      "entry_id": "filing-p504-unnumbered-stephan-brandner-20-169",
+      "candidate_ids": []
+    },
+    {
+      "rank": 206,
+      "entry_id": "filing-p504-unnumbered-stephan-brandner-20-157",
+      "candidate_ids": []
+    },
+    {
+      "rank": 207,
+      "entry_id": "filing-p506-unnumbered-stephan-brandner-20-182",
+      "candidate_ids": []
+    },
+    {
+      "rank": 208,
+      "entry_id": "filing-p507-unnumbered-stephan-brandner-21-13",
+      "candidate_ids": []
+    },
+    {
+      "rank": 209,
+      "entry_id": "filing-p507-unnumbered-stephan-brandner-21-44",
+      "candidate_ids": []
+    },
+    {
+      "rank": 211,
+      "entry_id": "filing-p508-unnumbered-stephan-brandner-21-19",
+      "candidate_ids": []
+    },
+    {
+      "rank": 212,
+      "entry_id": "filing-p508-unnumbered-stephan-brandner-21-4",
+      "candidate_ids": []
+    },
+    {
+      "rank": 213,
+      "entry_id": "filing-p510-b243-kay-gottschalk",
+      "candidate_ids": [
+        "page-510-ref-243-01"
+      ]
+    },
+    {
+      "rank": 214,
+      "entry_id": "filing-p509-unnumbered-kay-gottschalk-21-40",
+      "candidate_ids": []
+    },
+    {
+      "rank": 215,
+      "entry_id": "filing-p510-unnumbered-katrin-ebner-steiner-18-110",
+      "candidate_ids": []
+    },
+    {
+      "rank": 216,
+      "entry_id": "filing-p510-unnumbered-katrin-ebner-steiner-18-107",
+      "candidate_ids": []
+    },
+    {
+      "rank": 217,
+      "entry_id": "filing-p512-b683-stefan-moeller",
+      "candidate_ids": [
+        "page-512-ref-683-01"
+      ]
+    },
+    {
+      "rank": 218,
+      "entry_id": "filing-p514-unnumbered-martin-reichardt-20-149",
+      "candidate_ids": []
+    },
+    {
+      "rank": 219,
+      "entry_id": "filing-p514-b752-martin-reichardt",
+      "candidate_ids": [
+        "page-514-ref-752-04"
+      ]
+    },
+    {
+      "rank": 220,
+      "entry_id": "filing-p516-unnumbered-markus-frohnmaier-21-51",
+      "candidate_ids": []
     }
   ]
 }
