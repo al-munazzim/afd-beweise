@@ -80,11 +80,41 @@
     97,
     98,
     99,
-    100
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
   ],
   "outcomes": {
-    "ready": 57,
-    "outside": 13,
+    "ready": 82,
+    "outside": 18,
     "already_covered": 6,
     "hold": 4
   },
@@ -117,7 +147,15 @@
     "page-212-ref-340-02",
     "page-224-ref-11-01",
     "page-243-ref-150-03",
-    "page-249-ref-162-03"
+    "page-249-ref-162-03",
+    "page-265-ref-191-02",
+    "page-279-ref-197-01",
+    "page-281-ref-201-01",
+    "page-284-ref-81-02",
+    "page-304-ref-34-01",
+    "page-308-ref-353-01",
+    "page-313-ref-285-03",
+    "page-332-ref-378-04"
   ],
   "entries": [
     {
@@ -480,6 +518,147 @@
       "candidate_ids": [
         "page-257-ref-175-01"
       ]
+    },
+    {
+      "rank": 102,
+      "entry_id": "filing-p265-b191",
+      "candidate_ids": [
+        "page-265-ref-191-02"
+      ]
+    },
+    {
+      "rank": 103,
+      "entry_id": "filing-p279-b197",
+      "candidate_ids": [
+        "page-279-ref-197-01"
+      ]
+    },
+    {
+      "rank": 104,
+      "entry_id": "filing-p281-b201",
+      "candidate_ids": [
+        "page-281-ref-201-01"
+      ]
+    },
+    {
+      "rank": 106,
+      "entry_id": "filing-p284-b81",
+      "candidate_ids": [
+        "page-284-ref-81-02"
+      ]
+    },
+    {
+      "rank": 107,
+      "entry_id": "filing-p286-unnumbered-weidel-protocol-20-184",
+      "candidate_ids": []
+    },
+    {
+      "rank": 108,
+      "entry_id": "filing-p288-unnumbered-brandner-protocol-20-181",
+      "candidate_ids": []
+    },
+    {
+      "rank": 111,
+      "entry_id": "filing-p294-unnumbered-hohloch-protocol-7-107",
+      "candidate_ids": []
+    },
+    {
+      "rank": 112,
+      "entry_id": "filing-p295-unnumbered-hohloch-protocol-8-27",
+      "candidate_ids": []
+    },
+    {
+      "rank": 113,
+      "entry_id": "filing-p295-unnumbered-hohloch-protocol-8-19",
+      "candidate_ids": []
+    },
+    {
+      "rank": 114,
+      "entry_id": "filing-p298-unnumbered-reichardt-protocol-20-167",
+      "candidate_ids": []
+    },
+    {
+      "rank": 115,
+      "entry_id": "filing-p301-unnumbered-rupp-protocol-17-87",
+      "candidate_ids": []
+    },
+    {
+      "rank": 116,
+      "entry_id": "filing-p302-unnumbered-ruben-rupp-17-112",
+      "candidate_ids": []
+    },
+    {
+      "rank": 117,
+      "entry_id": "filing-p304-b34",
+      "candidate_ids": [
+        "page-304-ref-34-01"
+      ]
+    },
+    {
+      "rank": 118,
+      "entry_id": "filing-p303-unnumbered-lars-haise-21-14",
+      "candidate_ids": []
+    },
+    {
+      "rank": 120,
+      "entry_id": "filing-p306-unnumbered-katrin-ebner-steiner-18-130",
+      "candidate_ids": []
+    },
+    {
+      "rank": 121,
+      "entry_id": "filing-p306-unnumbered-katrin-ebner-steiner-18-140",
+      "candidate_ids": []
+    },
+    {
+      "rank": 122,
+      "entry_id": "filing-p306-unnumbered-afd-fraktion-bayerischer-landtag-19-7446",
+      "candidate_ids": []
+    },
+    {
+      "rank": 123,
+      "entry_id": "filing-p308-b353",
+      "candidate_ids": [
+        "page-308-ref-353-01"
+      ]
+    },
+    {
+      "rank": 124,
+      "entry_id": "filing-p309-unnumbered-hans-christoph-berndt-8-27",
+      "candidate_ids": []
+    },
+    {
+      "rank": 125,
+      "entry_id": "filing-p312-unnumbered-lena-kotre-8-6",
+      "candidate_ids": []
+    },
+    {
+      "rank": 126,
+      "entry_id": "filing-p312-unnumbered-lena-kotre-8-24",
+      "candidate_ids": []
+    },
+    {
+      "rank": 127,
+      "entry_id": "filing-p313-b285",
+      "candidate_ids": [
+        "page-313-ref-285-03"
+      ]
+    },
+    {
+      "rank": 128,
+      "entry_id": "filing-p325-unnumbered-stephan-bothe-19-46",
+      "candidate_ids": []
+    },
+    {
+      "rank": 129,
+      "entry_id": "filing-p332-b378",
+      "candidate_ids": [
+        "page-332-ref-378-04"
+      ]
+    },
+    {
+      "rank": 130,
+      "entry_id": "filing-p333-unnumbered-nicole-hoechst-21-62",
+      "candidate_ids": []
     }
   ]
 }

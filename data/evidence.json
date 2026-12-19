@@ -46817,6 +46817,1392 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Zuordnung und Gesprächsdatum auf S. 255; letzter eigenständiger Zitatblock auf S. 257 zu Beleg 175, getrennt vom vorherigen Beitrag. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p265-b191",
+      "page_refs": [
+        265
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 265,
+          "beleg_number": "191",
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27"
+        }
+      ],
+      "actors": [
+        {
+          "id": "benjamin-steiner",
+          "kind": "person",
+          "name": "Benjamin Steiner",
+          "role": "speaker"
+        },
+        {
+          "id": "nach-vorn",
+          "kind": "organization",
+          "name": "Nach Vorn‘",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p265-b191",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "nach-vorn",
+          "title": "Zwischen Bewegung und Partei: Generation Deutschland im Gespräch",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-23",
+          "accessed_on": "2026-02-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-23",
+      "occurred_end": "2026-02-23",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Also ich fange mal kurz an, ich halte mich kurz. Was schon angesprochen wurde, es ist egal, wo du herkommst. Also nach dem, nicht… [Anm.: Behr lacht und rudert abbügelnd mit den Armen, alle lachen] Also, also… [Anm.: Einblendung eines Testbilds mit Piepton]. Es ist eben nicht relevant, ob du jetzt Arbeiterkind bist, ob du eben aus irgendeiner Schicht oder Klasse oder sowas kommst, wie reich du bist, was sonst dein Hintergrund in dieser Hinsicht ist, sondern wichtig ist eben, stehst du für Deutschland ein und möchtest du mit uns zusammen für diese Grundwerte, für die wir eintreten, nämlich eine Wiedererlangung deutscher Identität, deutschen Selbstbewusstseins und eben einfach eine selbstbewusste deutsche Nation durch diese Politik mit uns tragen.",
+      "claim_in_filing": "Benjamin Steiner spricht im Interview über Herkunft, soziale Stellung und deutsche Identität.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beleg 191 betrifft Steiners Antwort, nicht den vorangehenden Beitrag unter Beleg 190. Die eckigen Anmerkungen stehen im Schriftsatz. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p279-b197",
+      "page_refs": [
+        279
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 279,
+          "beleg_number": "197",
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p279-b197",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Beitrag zur Aufnahme von Asylbewerbern aus dem Iran (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-20",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "2015 darf sich nicht wiederholen: Keine Aufnahme von Asylbewerbern aus dem Iran!",
+      "claim_in_filing": "Die AfD fordert, keine Asylbewerber aus dem Iran aufzunehmen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Eintrag unter Ziffer (14), Beleg 197. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p281-b201",
+      "page_refs": [
+        280,
+        281
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 281,
+          "beleg_number": "201",
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p281-b201",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Beitrag zu einem Angriff in Magdeburg (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-20",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Magdeburg hat ein 20-jähriger Afghane zwei Frauen im Alter von 26 und 21 Jahren auf offener Straße brutal attackiert. […] Erst nach diesem zweiten schweren Übergriff erließ das Amtsgericht Magdeburg Haftbefehl wegen des Verdachts des versuchten Totschlags. Dieser Vorfall zeigt die gefährliche Ohnmacht unseres staatlichen Sicherheitsapparates unter der etablierten Politik. Eine bloße mündliche Ansprache an einen gewaltbereiten Straftäter ist völlig wirkungslos und gefährdet das Leben unschuldiger Bürger auf dramatische Weise. Frauen können sich im öffentlichen Raum kaum noch sicher bewegen, während Behörden mit Samthandschuhen agieren, anstatt die einheimische Bevölkerung konsequent vor dieser importierten Gewalt zu schützen.",
+      "claim_in_filing": "Der AfD-Bundesverband kritisiert nach einem Angriff in Magdeburg das Vorgehen der Behörden und äußert sich zur Sicherheit von Frauen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Zitat auf S. 280, zugehörige Belegzeile oben auf S. 281. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p284-b81",
+      "page_refs": [
+        284
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 284,
+          "beleg_number": "81",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernd-baumann",
+          "kind": "person",
+          "name": "Bernd Baumann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p284-b81",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "bernd-baumann",
+          "title": "Videobeitrag auf dem Kanal „Dr. Bernd Baumann“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-15",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und das Ur-Elend der EU, das zeigt sich hier an den EU-Außengrenzen. Hier strömt praktisch jeder Afrikaner rein, der will und der die Schlepper bezahlen kann. […] Aber die Griechen entlasten sich ja leicht und schicken die Leute einfach weiter, vor allem zu uns, nach Deutschland. Da bleibt die Hauptbelastung hängen, bei uns, mit diesen ganzen, nicht ungefährlichen, jungen Männern. […] Jetzt neuerdings also auch noch Ägypter, die vom afrikanischen Kontinent zu uns wollen. Ein weiteres überbevölkertes Land mit über 120 Millionen Einwohnern vor der Haustür der EU. […] Und es sind vor allem junge Männer, die zu uns drängen, die zu uns wollen. In unseren Sozialstaat, der ihnen bis zum Lebensende ein Vielfaches an Versorgung garantiert von dem, was sie in ihrem orientalischen Heimatland je erreichen könnten",
+      "claim_in_filing": "Bernd Baumann spricht über die EU-Außengrenzen, Migration aus Afrika und Sozialleistungen in Deutschland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Videobeitrag unter Ziffer (4), Beleg 81; die Auslassungen sind gedruckt. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p286-unnumbered-weidel-protocol-20-184",
+      "page_refs": [
+        285,
+        286
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker",
+          "aliases": [
+            "Weidel"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p286-unnumbered-weidel-protocol-20-184",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/184",
+          "identifier": "20/184",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-11",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-09-11",
+      "occurred_end": "2024-09-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Gegen explodierende Migrantenkriminalität helfen nur sofortige robuste Maßnahmen: ein striktes Moratorium für Einwanderung, Aufnahme- und Einbürgerungsstopp von allen Migranten für mindestens fünf Jahre […] Sie halten die Meinungsfreiheit für gefährlicher als den schrankenlosen Import von Mördern und Terroristen",
+      "claim_in_filing": "Alice Weidel fordert ein Einwanderungsmoratorium sowie einen Aufnahme- und Einbürgerungsstopp.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Redeeinleitung auf S. 285, Zitat und Protokollfundstelle auf S. 286. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 286,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/184 vom 11.09.2024, S. 23860 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p288-unnumbered-brandner-protocol-20-181",
+      "page_refs": [
+        288
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-brandner",
+          "kind": "person",
+          "name": "Stephan Brandner",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p288-unnumbered-brandner-protocol-20-181",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/181",
+          "identifier": "20/181",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-07-04",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-07-04",
+      "occurred_end": "2024-07-04",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie haben damit Frauen und Kinder migrantischen Straftätern zum Fraß vorgeworfen und tun jetzt so, als hätten Sie damit überhaupt nichts zu tun. […] Denn Tatsache ist, dass Sie verantwortlich sind für in den letzten Jahren Zigtausende erstochene, ermordete, totgetretene, vergewaltigte und verletzte Opfer von Migranten, die alle noch unverletzt leben würden, wären Sie der AfD und unseren Forderungen gefolgt und nicht Frau Merkel und ihrem kriminellen Multikultiwahn.",
+      "claim_in_filing": "Stephan Brandner macht andere Parteien für Gewalttaten gegen Frauen und Kinder verantwortlich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Bundestagsrede unter Ziffer (2) mit eigener Protokollfundstelle. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 288,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/181 vom 04.07.2024, S. 23445"
+        }
+      ]
+    },
+    {
+      "id": "filing-p294-unnumbered-hohloch-protocol-7-107",
+      "page_refs": [
+        293,
+        294
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "dennis-hohloch",
+          "kind": "person",
+          "name": "Dennis Hohloch",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p294-unnumbered-hohloch-protocol-7-107",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 7/107",
+          "identifier": "7/107",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es gibt diejenigen in unserem Land, die zu unserem Land, zu unserer Identität und zu unserem Volk stehen, das Eigene bewahren wollen und für die die Sicherheit in diesem Land wichtig ist, dass sie auf die Straße gehen können, ohne Angst zu haben, abgestochen zu werden, dass sie zur Fußball-EM fahren können ohne Messerattacken und Gruppenvergewaltigungen.\n\nEs gibt diejenigen wie Sie, die Massenmigration nicht nur stützen, sondern wollen, denen Gender-Mainstreaming wichtiger ist als alle anderen Themen in diesem Land, die sich für das Klima einsetzen und damit eigentlich nur eines erreichen: dass der Strom teuer wird und dass wir uns nichts mehr leisten können.",
+      "claim_in_filing": "Dennis Hohloch stellt Auffassungen zu Identität und öffentlicher Sicherheit den migrations- und klimapolitischen Positionen seiner Adressaten gegenüber.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beide Absätze gehören zu Ziffer (3) auf S. 293. Die Fundstelle auf S. 294 nennt zwei Sitzungstage, keinen einzelnen Redetag. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 294,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 7/107 vom 18./19.06.2024, S. 103"
+        }
+      ]
+    },
+    {
+      "id": "filing-p295-unnumbered-hohloch-protocol-8-27",
+      "page_refs": [
+        295
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "dennis-hohloch",
+          "kind": "person",
+          "name": "Dennis Hohloch",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p295-unnumbered-hohloch-protocol-8-27",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/27",
+          "identifier": "8/27",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-29",
+      "occurred_end": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir haben es mit einer kulturfremden Einwanderung in unser Land zu tun. Wir haben mittlerweile 12 Millionen Ausländer!\n(Beifall AfD)\nGucken Sie sich die Zahlen des Statistischen Bundesamtes an: Wir haben kulturfremde Einwanderung aus Zentralafrika, aus der Subsahara und aus dem arabischen Raum. […] Ja, meine Damen und Herren, wenn wir Masseneinwanderung aus der Subsahara, aus Zentralafrika und aus Arabien haben, wo sind da die gemeinsamen Werte?\n(Beifall AfD)\nDie Religion kann es nicht sein; das Rollenverständnis von Mann und Frau kann es nicht sein, denn es ist ein durch und durch patriarchalisches Verständnis, das diese Familien in unser Land bringen. Da gibt es keine gemeinsamen Werte, auf die Sie bauen können, meine Damen und Herren.",
+      "claim_in_filing": "Dennis Hohloch spricht über Einwanderung und stellt gemeinsame Werte in Bezug auf Religion und Geschlechterrollen infrage.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beide Beifallsvermerke stehen im gedruckten Redeblock. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 295,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/27 vom 29.01.2026, S. 23 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p295-unnumbered-hohloch-protocol-8-19",
+      "page_refs": [
+        295
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "dennis-hohloch",
+          "kind": "person",
+          "name": "Dennis Hohloch",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p295-unnumbered-hohloch-protocol-8-19",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/19",
+          "identifier": "8/19",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-24",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "3,5 Millionen sogenannte Flüchtlinge leben in Deutschland. Der geringste Teil davon ist nach dem Grundgesetz anerkannt. Der größte Teil besitzt eine Duldung – das sind die, die Sie immer auf den Straßen sehen: diejenigen, die andere Leute abmessern oder mit Autos in irgendwelche Veranstaltungen fahren.",
+      "claim_in_filing": "Dennis Hohloch bringt Menschen mit Duldung mit Messerangriffen und Angriffen mit Autos in Verbindung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Einleitung nennt den 26.03.2025, die Protokollzeile den 24.09.2025. Wegen des Widerspruchs bleibt das Rededatum offen. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 295,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/19 vom 24.09.2025, S. 18"
+        }
+      ]
+    },
+    {
+      "id": "filing-p298-unnumbered-reichardt-protocol-20-167",
+      "page_refs": [
+        298
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "martin-reichardt",
+          "kind": "person",
+          "name": "Martin Reichardt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p298-unnumbered-reichardt-protocol-20-167",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/167",
+          "identifier": "20/167",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-04-26",
+      "occurred_end": "2024-04-26",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Jugend sieht, […] dass ganze Heere unintegrierbarer, häufig krimineller Asylforderer, die durch Ihre Politik der offenen Grenzen ins Land geholt werden, wohl dazu führen, dass man auf Schulhöfen belästigt oder zusammengeschlagen wird, aber dass dadurch niemals ein Beitrag zur deutschen Renten- und Sozialversicherung entsteht.",
+      "claim_in_filing": "Martin Reichardt verknüpft die Asylpolitik mit Gewalt auf Schulhöfen und Beiträgen zur Sozialversicherung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Ziffer (3) mit eigener Bundestagsfundstelle, getrennt von der folgenden Wahlkampfrede. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 298,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/167 vom 26.04.2024, S. 21546"
+        }
+      ]
+    },
+    {
+      "id": "filing-p301-unnumbered-rupp-protocol-17-87",
+      "page_refs": [
+        301
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "ruben-rupp",
+          "kind": "person",
+          "name": "Ruben Rupp",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p301-unnumbered-rupp-protocol-17-87",
+          "type": "speech",
+          "platform": "Landtag Baden-Württemberg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 17/87",
+          "identifier": "17/87",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-02-01",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-02-01",
+      "occurred_end": "2024-02-01",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Erst jetzt merken Sie, dass Millionen sogenannter Flüchtlinge einfach nur unsere Sozialsysteme plündern wollen. Glückwunsch zu dieser Erkenntnis nach einem Jahrzehnt des Nichtstuns, nach einem Jahrzehnt Migrantengewaltexplosion und dem Ausplündern deutscher Sozialkassen durch illegale Migranten.",
+      "claim_in_filing": "Ruben Rupp unterstellt Millionen Flüchtlingen, deutsche Sozialleistungen ausnutzen zu wollen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Landtagsrede unter Ruben Rupp (1). Die Teilzitate der Einleitung sind im Redeblock enthalten; Beleg 230 gehört zum vorherigen Instagram-Eintrag. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 301,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Baden-Württemberg, Plenarprotokoll 17/87 vom 01.02. 2024, S. 5179"
+        }
+      ]
+    },
+    {
+      "id": "filing-p302-unnumbered-ruben-rupp-17-112",
+      "page_refs": [
+        302
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "ruben-rupp",
+          "name": "Ruben Rupp",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p302-unnumbered-ruben-rupp-17-112",
+          "type": "speech",
+          "platform": "Landtag Baden-Württemberg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 17/112",
+          "identifier": "17/112",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-18",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-12-18",
+      "occurred_end": "2024-12-18",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Baschar al-Assad wurde gestürzt. Deshalb gratulieren wir den Syrern zu ihrer neu erlangten Freiheit und fordern sie zur umgehenden Ausreise aus Deutschland auf. Bauen Sie Ihr Land wieder auf! Ihre Heimat ruft, und vielleicht schaffen Sie es ja noch vor Weihnachten nach Damaskus. In diesem Sinn auch schon mal von der AfD frohe Weihnachten. Denn der Fluchtgrund für die Syrer ist entfallen. Jetzt ist es an der Zeit für eine groß angelegte Remigrationsoffensive. […] Für die AfD bedeutet Remigration eine längst überfällige große Rückführung millionenfach illegaler, krimineller Terroristen, nicht mehr Asylberechtigten und Sozialbetrüger. […] Zugegeben: Eine Million Syrer zügig zurück in ihre Heimat zu bringen, ist nicht einfach. Deshalb müssen Landes- und Bundesregierung umgehend alles Erforderliche in die Wege leiten, um die Rückkehr der Syrer umzusetzen. Denn Asyl ist Schutz auf Zeit. Diese Zeit ist seit über einer Woche abgelaufen. Jetzt heißt es: Abflug, aber zügig. […] Die Rückkehr in die Heimat ist übrigens auch für die über 1,2 Millionen Ukrainer, die in Deutschland leben, absehbar. […] Da die Rückführung einer sehr großen Zahl von Menschen durch Flugzeuge weder finanziell noch logistisch darstellbar ist – wieder mitschreiben, CDU, das werden wir bestimmt bald von Ihnen hören – und zu teuer ist, brauchen wir millionenfache Rückführungen per Schiff. […] Die millionenfache Remigration von Syrern und Ukrainern reicht bei Weitem noch nicht aus. […] Wir brauchen endlich eine groß angelegte Remigrationsstrategie, die nicht nur abgelehnte Asylbewerber umfasst. […] Wir haben neben den kriminellen Ausländern und Terroristen auch einen von den Kartellparteien geduldeten Sozialtourismus, der seinesgleichen sucht. Etwa 50 % der Bürgergeldempfänger sind Ausländer, mindestens 75 % der Bürgergeldempfänger haben einen Migrationshintergrund. Das kostet uns jedes Jahr Milliarden. […] Es ist keinem normal arbeitenden Menschen vermittelbar, wieso er faule migrantische Sozialbetrüger durchfüttern soll. Schluss damit! […] Wir halten also fest: Nur die AfD will ernsthaft die Einwanderung in die Sozialsysteme bekämpfen sowie Illegale und Kriminelle abschieben, denn nur wir lassen die Abschiebeschiffe zur millionenfachen Rückführung auslaufen. […] Remigration jetzt, Festung Europa jetzt!",
+      "claim_in_filing": "Rupp fordert die Rückkehr von Syrern und Ukrainern sowie weitere Rückführungen in Millionenhöhe.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Redeblock vor dem Retweet; die wiederkehrenden Einzelwörter stammen in anderen Einträgen aus anderen Quellen. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 302,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Baden-Württemberg, Plenarprotokoll 17/112 vom 18.12.2024, S. 6766 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p304-b34",
+      "page_refs": [
+        303,
+        304
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "34",
+          "viewer_page": 304
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-fraktion-baden-wuerttemberg",
+          "name": "AfD-Fraktion im Landtag Baden-Württemberg",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p304-b34",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-fraktion-baden-wuerttemberg",
+          "title": "Facebook-Eintrag zur Kriminalstatistik",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-08-21",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‚Ach wie gut, dass niemand weiß, dass ich Mohammed heiß!‘ Mohammed – das Rumpelstilzchen im besten Deutschland aller Zeiten! […] Die Nennung der Vornamen würde den Migrationshintergrund der Täter unmissverständlich offenlegen. Was steckt wirklich dahinter? Innenminister Thomas Strobl und Ministerpräsident Winfried Kretschmann versuchen verzweifelt, die Realität zu verschleiern. Indem sie von ‚Einzelfällen‘ sprechen, leugnen sie die systematische Gewalt, die von Migranten ausgeht – selbst wenn diese in dritter Generation in Deutschland leben oder durch die seit 2025 erleichterte Einbürgerung im Schnellverfahren einen deutschen Pass erhalten haben. In der polizeilichen Kriminalstatistik tauchen diese Täter dann als ‚Deutsche‘ auf, doch ihre Vornamen würden die Wahrheit ans Licht bringen: Es handelt sich um Menschen mit Migrationshintergrund, deren Integration offensichtlich gescheitert ist",
+      "claim_in_filing": "Die Fraktion behauptet, die Vornamen von Tätern gäben Aufschluss über deren Migrationshintergrund.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Ein Facebook-Zitat über S. 303–304 einschließlich der Binnenzitate; Beleg 34 auf S. 304, nicht Beleg 207. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p303-unnumbered-lars-haise-21-14",
+      "page_refs": [
+        303
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "lars-haise",
+          "name": "Lars Haise",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p303-unnumbered-lars-haise-21-14",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/14",
+          "identifier": "21/14",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nachhaltig ist bei der Bahn derzeit nur eines wirklich, nämlich die Gewaltkriminalität. Mehr als 600 Messerangriffe hat es 2024 in Bahnhöfen und in Zügen gegeben. Das bedeutet: Fast zweimal pro Tag attackiert eine Messerfachkraft einen unschuldigen Menschen",
+      "claim_in_filing": "Haise nennt Zahlen zu Messerangriffen an Bahnhöfen und in Zügen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Protokollverweis ohne Sitzungsdatum; getrennt vom nachfolgenden Tweet. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 303,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/14,S. 1259 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p306-unnumbered-katrin-ebner-steiner-18-130",
+      "page_refs": [
+        305,
+        306
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "name": "Katrin Ebner-Steiner",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p306-unnumbered-katrin-ebner-steiner-18-130",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/130",
+          "identifier": "18/130",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-12-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-12-13",
+      "occurred_end": "2022-12-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "[…] knapp 80 % der arbeitssuchenden Ausländer in Deutschland verfügen über keinerlei beruflichen Bildungsabschluss. (Beifall bei der AfD) Diese Menschen braucht der deutsche Arbeitsmarkt nicht, meine Damen und Herren. Diese Menschen machen unsere Städte zu Slums, die den Steuerzahler Milliarden kosten und das Land weiter in ein einziges Illerkirchberg verwandeln. [...] Ihre geist- und kenntnislose Migrationspolitik schafft nur eines: ein Millionenheer von Habe- und Taugenichtsen, die nicht nur den sozialen Frieden, sondern letztlich sogar das ganze Land gefährden. (Beifall bei der AfD - Unruhe bei den GRÜNEN und der SPD) Setzen Sie sich also unverzüglich dafür ein, die millionenfache, unqualifizierte Einwanderung in unsere Sozialsysteme abzustellen, die bestehenden Pull-Faktoren zu beseitigen, und folgen Sie unserem Vorschlag! Die AfD steht für eine Minus-Zuwanderung […] Ihr Staatsminister Bernreiter hat mir 2015 im ‚Weißbräu‘ in Deggendorf versichert: ‚Da kommen keine Menschenfresser.‘ – Vielleicht keine Menschenfresser; aber Vergewaltiger, Messerstecher und Mörder sind gekommen. Ohne sie würde die kleine Ece aus Illerkirchberg noch leben, meine Damen und Herren!",
+      "claim_in_filing": "Ebner-Steiner spricht über berufliche Qualifikation, Zuwanderung und Gewalttaten und fordert eine Minus-Zuwanderung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Redeblock ab S. 305 mit eingebettetem Bernreiter-Zitat auf S. 306; andere Passage als filing-p118-unnumbered-ebner-steiner-18-130. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 306,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/130 vom 13.12.2022, S. 18081 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p306-unnumbered-katrin-ebner-steiner-18-140",
+      "page_refs": [
+        305,
+        306
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "name": "Katrin Ebner-Steiner",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p306-unnumbered-katrin-ebner-steiner-18-140",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/140",
+          "identifier": "18/140",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-03-28",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-03-28",
+      "occurred_end": "2023-03-28",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Entgrenzende Masseninvasion in unsere Sozialsysteme und die Aufgabe der nationalen Souveränität über unsere Grenzen […] Die Deutschen fliehen vor der höchsten Steuer- und Abgabenlast, einer jugendgefährdenden Identitätspolitik und der massiv angestiegenen Gewaltkriminalität. Über sieben Gruppenvergewaltigungen im Jahr sowie Tausende von ‚Einzelfällen‘ von ‚Messerfachkräften‘ und ‚Axtexperten‘ sind wesentliches Resultat Ihrer Politik.",
+      "claim_in_filing": "Ebner-Steiner führt Gewaltkriminalität auf die von ihr kritisierte Politik zurück.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Zweiter Redeblock unter Ebner-Steiner mit eigenem Protokollverweis. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 306,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/140 vom 28.03.2023, S. 19521 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p306-unnumbered-afd-fraktion-bayerischer-landtag-19-7446",
+      "page_refs": [
+        306
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "afd-fraktion-bayerischer-landtag",
+          "name": "AfD-Fraktion im Bayerischen Landtag",
+          "kind": "organization",
+          "role": "attributed_author"
+        },
+        {
+          "id": "katrin-ebner-steiner",
+          "name": "Katrin Ebner-Steiner",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "christoph-maier",
+          "name": "Christoph Maier",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "martin-boehm",
+          "name": "Martin Böhm",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "richard-graupner",
+          "name": "Richard Graupner",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "johannes-meier",
+          "name": "Johannes Meier",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "markus-walbrunn",
+          "name": "Markus Walbrunn",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "joerg-baumann",
+          "name": "Jörg Baumann",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "florian-koehler",
+          "name": "Florian Köhler",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p306-unnumbered-afd-fraktion-bayerischer-landtag-19-7446",
+          "type": "party-document",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Sommer, Sonne, sexuelle Belästigung? Harte Strafen, Remigration und Freibadverbot für Täter! – Antragsbegründung",
+          "identifier": "19/7446",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-09",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-09",
+      "occurred_end": "2025-07-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Eine konsequente Remigration ist die Lösung, um solche Vorfälle [Sexualstraftaten in Schwimmbädern] zu verhindern. Bayern muss Vorreiter einer migrationspolitischen Wende werden.",
+      "claim_in_filing": "Die Antragsteller fordern Remigration zur Verhinderung von Sexualstraftaten in Schwimmbädern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Nur die Antragsbegründung, nicht der zuvor zitierte Beschlusstext. Datum des Dringlichkeitsantrags. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 306,
+          "reference_kind": "parliamentary_document",
+          "reference_text": "Bayerischer Landtag, Drucksache 19/7446, S. 1 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p308-b353",
+      "page_refs": [
+        308
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "353",
+          "viewer_page": 308
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-springer",
+          "name": "René Springer",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p308-b353",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-springer",
+          "title": "Tweet zu Bildungssystem und Remigration",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-19",
+          "accessed_on": "2026-01-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Staat hat die Wahl: entweder er senkt die Mindestanforderungen an das Bildungssystem so weit, dass selbst Drittweltländer uns in 1-2 Generationen überholt haben, oder er sorgt für konsequente Remigration ausländischer Staatsbürger. Multikulti oder Fortentwicklung – man kann nur eines davon haben.",
+      "claim_in_filing": "Springer stellt niedrigere Bildungsanforderungen und Remigration als Alternativen dar.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Tweet am Seitenanfang mit eigener Belegzeile 353. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p309-unnumbered-hans-christoph-berndt-8-27",
+      "page_refs": [
+        309
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "name": "Hans-Christoph Berndt",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p309-unnumbered-hans-christoph-berndt-8-27",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/27",
+          "identifier": "8/27",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-29",
+      "occurred_end": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Messerangriff am 30. Juni 2025 ist in einem Land, in dem wir täglich zwei Messerattacken haben, wirklich kein Einzelfall. Und er ist die Folge […] einer kulturfremden Einwanderung. Ich frage Sie: Sind Sie für Kinderehe, Verwandtenehe, Schächten? (Zuruf von der AfD: Ja!) Was ist die Rolle der Frau, die Sie sehen? Sind Sie für das Aufhängen von Homosexuellen? Sind Sie für Antisemitismus? Sind Sie für Gewaltausübung in Schulen? Sind Sie für Machogehabe und eine Kultur des Messers? Sind Sie für Parallelgesellschaften? Ja oder nein? Wir sind dagegen!",
+      "claim_in_filing": "Berndt führt einen Messerangriff auf Einwanderung zurück und stellt Fragen zu gesellschaftlichen Praktiken.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der protokollierte Zuruf ist nicht Berndt zugeschrieben. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 309,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/27 vom 29.01.2026, S. 31"
+        }
+      ]
+    },
+    {
+      "id": "filing-p312-unnumbered-lena-kotre-8-6",
+      "page_refs": [
+        311,
+        312
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "name": "Lena Kotré",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p312-unnumbered-lena-kotre-8-6",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/6",
+          "identifier": "8/6",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-23",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-23",
+      "occurred_end": "2025-01-23",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die illegale Masseneinwanderung hat unser Land weiterhin vollkommen im Würgegriff. Messerangriffe, Massenvergewaltigungen, Raubdelikte – all das ist an der Tagesordnung. Die Täter sind oftmals Migranten, die in dieses Land gekommen sind und vorgegeben haben, hier Schutz zu suchen. Schauen wir uns die Täterprofile an, stellen wir fest, dass es sich überwiegend um den typischen 2015er handelt: schwarze Haare, dunkler Teint, südländisches Äußeres. – Nach dieser Beschreibung wurde in der Vergangenheit noch öffentlich gefahndet. Heute werden die Täter in den Medien als ‚Mann‘, ‚Jugendgruppen‘ oder schlicht ‚Jugendliche‘ bezeichnet – wenn überhaupt. Man sagt so wenig und doch so viel. Jeder weiß, welche Tätergruppen die Kriminalstatistiken in den letzten Jahren dominierten. Doch sie dominieren nicht nur die Kriminalstatistiken, sie dominieren mittlerweile ganze Stadtteile. (Beifall AfD) Ihr Gebaren ist Machtdemonstration und Landnahme. Die Bedrohungslage ist gravierender, als so mancher wahrhaben will. Deshalb kann es nur einen Weg geben: die Rückabwicklung der Masseneinwanderung, kurz Remigration. […] Die Bevölkerung möchte keine Messermigranten. Die Bevölkerung möchte keine Massenvergewaltiger in diesem Land. Sie haben das Land zu verlassen, ohne Wenn und Aber […] Stellen Sie doch einmal das Eigene über das Fremde – und nicht andersherum, meine Damen und Herren.",
+      "claim_in_filing": "Kotré beschreibt Täterprofile und fordert die Rückabwicklung der Masseneinwanderung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Zusammenhängender Redeblock ab S. 311 mit Auslassung und gemeinsamem Protokollverweis auf S. 312. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 312,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/6 vom 23.01.2025, S. 5, 7"
+        }
+      ]
+    },
+    {
+      "id": "filing-p312-unnumbered-lena-kotre-8-24",
+      "page_refs": [
+        312
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "name": "Lena Kotré",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p312-unnumbered-lena-kotre-8-24",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/24",
+          "identifier": "8/24",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-12-18",
+      "occurred_end": "2025-12-19",
+      "date_precision": "range",
+      "date_basis": "attributed_in_filing",
+      "quote": "[…] ja, ‚bis die Startbahn glüht‘ – so werden wir abschieben. Wenn Sie mir jetzt sagen, es gehe um Menschen, die abgeschoben werden sollen, dann erzählen Sie mir nichts Neues. Es geht aber ganz genauso auch um Menschen, die hier seit 2015 kontinuierlich zum Opfer von Messermigration, von Gewaltmigration werden. Es geht um Menschenleben, die noch existieren könnten, hätte man seit 2015 kontinuierlich und konsequent abgeschoben, bis die Startbahn glüht. (Beifall AfD) Dann wären viele Menschen noch am Leben. Seit 2015 haben wir eine hohe Zahl von Opfern dieser importierten Gewalt zu beklagen.",
+      "claim_in_filing": "Kotré stellt einen Zusammenhang zwischen unterbliebenen Abschiebungen und Gewalttaten her.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Das Protokoll nennt zwei Sitzungstage, keinen einzelnen Redetag. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 312,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/24 vom 18./19.12.2025, S. 74 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p313-b285",
+      "page_refs": [
+        313
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "285",
+          "viewer_page": 313
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bremen",
+          "name": "AfD Bremen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p313-b285",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-bremen",
+          "title": "Tweet zu kultureller Bereicherung und Kriminalität",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-30",
+          "accessed_on": "2026-03-31",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Wahrheit ist unbequem: Die so oft beschworene kulturelle Bereicherung entpuppt sich mehr und mehr als trojanisches Pferd einer unkontrollierten Kriminalitätswelle.",
+      "claim_in_filing": "AfD Bremen verbindet kulturelle Bereicherung mit einer Kriminalitätswelle.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigener Tweet zu Beleg 285, getrennt vom Facebook-Eintrag. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p325-unnumbered-stephan-bothe-19-46",
+      "page_refs": [
+        324,
+        325
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "stephan-bothe",
+          "name": "Stephan Bothe",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p325-unnumbered-stephan-bothe-19-46",
+          "type": "speech",
+          "platform": "Niedersächsischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/46",
+          "identifier": "19/46",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-08-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-08-29",
+      "occurred_end": "2024-08-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Aber heute geht es um die Ursache des islamistischen Terrors in unserem Land. Und die Ursache für den Terroranschlag am vergangenen Freitag liegt in einer in der Geschichte beispiellosen unverantwortlichen Massenmigration nach Deutschland und Europa. Das Ergebnis dieser illegalen Massenmigration sind islamistischer Terror, Kriminalität und zügellose Migrantengewalt auf unseren Straßen. […] Da wird die soziale Hängematte für Islamisten schon bei der Ankunft ausgebreitet. […] Der Grund für die allermeisten Migranten, die aktuell über das Asylrecht nach Deutschland kommen – das zeigen die Zahlen deutlich – , heißt ‚Bürgergeld‘ und nichts anderes. […] Deutschland ist ein Rechtsstaat mit einer geschichtlich gewachsenen Nation und kein Experimentierlabor für grüne Ideologen. Daher darf unser Land nicht zu einem freien Siedlungsgebiet für illegale Migranten aus der ganzen Welt verkommen",
+      "claim_in_filing": "Bothe führt islamistischen Terror auf Migration zurück und nennt Bürgergeld als Migrationsmotiv.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Sprecher auf S. 324, vollständiger Redeblock und Protokoll auf S. 325. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 325,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Niedersächsischer Landtag, Plenarprotokoll 19/46 vom 29.08.2024, S. 3763 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p332-b378",
+      "page_refs": [
+        332
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "378",
+          "viewer_page": 332
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernd-schattner",
+          "name": "Bernd Schattner",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-bildung",
+          "label": "Migration und Bildung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p332-b378",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "bernd-schattner",
+          "title": "Videobeitrag zur Beschulung Jugendlicher",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-09",
+          "accessed_on": "2026-04-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jugendliche, die kein Anrecht, kein Bleiberecht haben, würde ich überhaupt nicht nach deutschem Schulrecht beschulen. Diese Kinder sollten so beschult werden, dass mit dem, was sie hier lernen, sie in ihrer Heimat was anfangen können. Und das glaube ich in Syrien oder Afghanistan was ganz anderes wie bei uns.",
+      "claim_in_filing": "Schattner fordert für Jugendliche ohne Bleiberecht eine am Herkunftsland ausgerichtete Beschulung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Videobeitrag im Facebook-Eintrag; datiert ist die Veröffentlichung. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p333-unnumbered-nicole-hoechst-21-62",
+      "page_refs": [
+        333
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "nicole-hoechst",
+          "name": "Nicole Höchst",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kultur",
+          "label": "Migration und Kultur"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p333-unnumbered-nicole-hoechst-21-62",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/62",
+          "identifier": "21/62",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-05",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-03-05",
+      "occurred_end": "2026-03-05",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die allererste Pflicht einer Regierung ist es doch, ihr Volk vor äußerer Aggression zu schützen und seine Überlebensfähigkeit und seine Lebensweise zu garantieren. […] Der Wertewesten ist autoimmungeschwächt: durch woke eingesteuerten Selbsthass, Unterwerfung des Eigenen unter Fremdes, permanenten Klassen- und Geschlechterkampf, durch ungesteuerte Einwanderung von Menschen aus massiv inkompatiblen Kulturkreisen und Prägungen, durch Schwinden der inneren Sicherheit",
+      "claim_in_filing": "Höchst nennt Einwanderung und abnehmende innere Sicherheit als Gründe für eine Schwächung des Westens.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Zweiter Redeblock unter Höchst mit eigener Protokollstelle. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 333,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/62 vom 05.03.2026, S. 7433"
+        }
+      ]
     }
   ]
 }

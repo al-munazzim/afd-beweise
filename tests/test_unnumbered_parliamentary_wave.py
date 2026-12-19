@@ -17,8 +17,8 @@ class ParliamentaryWaveTests(unittest.TestCase):
                          [591] * 3 + [190] * 2 + [118] + [355] * 4 + [380] * 2 + [573])
         self.assertNotIn('"quote"', json.dumps(wave))
         with sqlite3.connect(ROOT / 'data/afd.sqlite') as db:
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 899)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 56)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 924)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 73)
             for row in wave['entries']:
                 e = entries[row['entry_id']]
                 self.assertEqual(set(row), {'entry_id', 'viewer_page', 'citation_page', 'reference_kind'})

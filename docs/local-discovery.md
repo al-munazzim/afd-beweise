@@ -79,7 +79,11 @@ Basis: `46d0ee6`, Rangfolge aus `short01` wie oben. [Freigabeprotokoll](../data/
 
 Vier Fälle zurückgestellt: Für 71 und 86 fehlt ein Nachweistyp für Verwaltungsvorgänge. Bei 75 vor einer Zusammenführung S. 199–200 gegen S. 355 abgleichen (überlappender Redebeitrag). Bei 78 widersprechen sich die Quellenangaben; der bestehende offene Hinweis bleibt bestehen. Das Freigabeprotokoll zählt kumulativ seit `46d0ee6`.
 
-Fortsetzung: `local/reviews/wave02/in5.json` bis `in11.json` (Ränge 101–293, sechs Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+### Block 101–130
+
+25 neue Fundstellen aus 30 Vorschlägen, fünf ohne eigenständige relevante Äußerung, keine weiteren Rückstellungen. Acht OCR-Anker nachgetragen. Eingebettete Teilzitate auf S. 301 und 303–304 wurden nicht separat gezählt. Auf S. 295 weichen Einleitung und Protokollzeile voneinander ab; das Rededatum bleibt offen. Prüfung nur am Schriftsatz, nicht an den Originalquellen.
+
+Fortsetzung: `local/reviews/wave02/in6.json` bis `in11.json` (Ränge 131–293, fünf Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
 
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 

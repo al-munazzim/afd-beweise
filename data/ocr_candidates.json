@@ -9449,6 +9449,78 @@
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 162: Youtube-Kanal AfD TV, Li- vestream: „Gründung der AfD-Jugendorganisation live aus Gießen! — AfD TV“, in: www.youtube.com vom 29.11.2025, abgerufen am 01.12.2025 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-265-ref-191-02",
+      "viewer_page": 265,
+      "beleg_number": "191",
+      "image_sha256": "14de0bcb7b0955d1e338988947ef1d7f71d5495c92d5a86b502aeeb60d97b26e",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 191: Youtube-Kanal Nach Vorn‘, Vi- deo: „Zwischen Bewegung und Partei: Generation Deutschland im Ge- spräch“, in: www.youtube.com vom 23.02.2026, abgerufen am 24.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-279-ref-197-01",
+      "viewer_page": 279,
+      "beleg_number": "197",
+      "image_sha256": "8271a3c1a1728361ec4b4af9e89a182e99f757a7cf46c7ba69b75bf998e967f1",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 197: AfD: Facebook-Eintrag vom 20.03.2026, abgerufen am 12.08.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-281-ref-201-01",
+      "viewer_page": 281,
+      "beleg_number": "201",
+      "image_sha256": "141e38279d3c402634d44ed185972b6ba932b6d62727f2e97fe456e39c2ba7fc",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 201: AfD: Facebook-Eintrag vom 20.06.2026, abgerufen am 12.08.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-284-ref-81-02",
+      "viewer_page": 284,
+      "beleg_number": "81",
+      "image_sha256": "add8fddd28556a2cc9466871ca19776ee79f8d065e3a6ed0edb69ed98c6009d2",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 81: Baumann, Bernd: Videobeitrag, veröffentlicht in: Facebook-Eintrag vom 15.08.2025, Kanal: „Dr. Bernd Baumann“, abgerufen am 09.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-304-ref-34-01",
+      "viewer_page": 304,
+      "beleg_number": "34",
+      "image_sha256": "c9be0adaf2c13625f03a6257869caf9d211e0af8f146d6718642babc51d0d1fe",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 34: AfD-Fraktion im Landtag von Baden-Württemberg: Facebook-Eintrag vom 21.08.2024, abgerufen am 26.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-308-ref-353-01",
+      "viewer_page": 308,
+      "beleg_number": "353",
+      "image_sha256": "b373ffab0fb4346efbc0fed65d1d42ae999520c4ff2fc576b1ba9509690a275d",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 353: Springer, René: Tweet vom 19.01.2026, abgerufen am 30.01.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-313-ref-285-03",
+      "viewer_page": 313,
+      "beleg_number": "285",
+      "image_sha256": "dad08b05b4bc5a3bdf37a48c1faedaf29aa3392ede1c1d38431c30f32e7cb32b",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 285: AfD Bremen: Tweet vom 30.07.2025, abgerufen am 31.03.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-332-ref-378-04",
+      "viewer_page": 332,
+      "beleg_number": "378",
+      "image_sha256": "5f02fe14291c2b30a7d45c964bb2de8c190e08625bee99b1bb921b18ea4fdaa3",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 378: Schattner, Bernd: Videobei- trag; veröffentlicht in: Facebook-Eintrag vom 09.03.2026, abgerufen am 24.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }
