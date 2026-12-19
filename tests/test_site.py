@@ -13,7 +13,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('id="stat-evidence-image-discovery"', html)
         self.assertIn('davon durch Seitenbildsuche erschlossen', html)
         self.assertIn("setStat('stat-evidence-image-discovery', query('SELECT COUNT(*) AS n FROM page_discovery_evidence')[0].n)", js)
-        self.assertIn(r'(\d+[a-z]?)', js)
+        self.assertIn(r'(\d+[a-z*]?)', js)
 
     def test_result_section_precedes_document_pages(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')

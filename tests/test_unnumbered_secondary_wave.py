@@ -18,7 +18,7 @@ class SecondaryWaveTests(unittest.TestCase):
         wave = data('data/unnumbered_secondary_wave.json')
         entries = data('data/evidence.json')['entries']
         rows = wave['entries']
-        self.assertEqual(len(entries), 780)
+        self.assertEqual(len(entries), 831)
         self.assertEqual(len(rows), 6)
         self.assertEqual(wave['holds'], [])
         self.assertEqual(len({r['entry_id'] for r in rows}), 6)
@@ -43,20 +43,20 @@ class SecondaryWaveTests(unittest.TestCase):
         self.assertEqual(entries[770]['actors'][0]['id'], 'afd-kreisverband-cloppenburg-vechta')
         self.assertNotIn('peter-borbe', [a['id'] for a in entries[770]['actors']])
         self.assertEqual(entries[770]['page_refs'], [614])
-        self.assertEqual(data('data/ocr_triage_closeout.json')['current_public_inventory']['findings'], 780)
+        self.assertEqual(data('data/ocr_triage_closeout.json')['current_public_inventory']['findings'], 831)
         self.assertEqual(data('data/ocr_triage_closeout.json')['original_455']['concrete_blocked_cases'], 44)
 
     def test_enum_and_sql_constraint(self):
         kinds = data('data/evidence.schema.json')['$defs']['entry']['properties']['unnumbered_citations']['items']['properties']['reference_kind']['enum']
         self.assertEqual(kinds, ['parliamentary_record', 'parliamentary_document', 'party_program', 'expert_report', 'filing_screenshot'])
-        entry = copy.deepcopy(data('data/evidence.json')['entries'][-1])
+        entry = copy.deepcopy(data('data/evidence.json')['entries'][770])
         entry['unnumbered_citations'][0]['reference_kind'] = 'made_up'
         with sqlite3.connect(':memory:') as db, self.assertRaises(ValueError):
             populate(db, data('data/pages.json'), {'schema_version': 2, 'entries': [entry]})
         with sqlite3.connect(ROOT / 'data/afd.sqlite') as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 831)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 32)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 942)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_single_read_sightings').fetchone()[0], 40)

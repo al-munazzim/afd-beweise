@@ -308,7 +308,7 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
         conn.executemany('INSERT INTO evidence_pages VALUES (?,?)', [(eid, n) for n in refs])
         for citation in entry['filing_citations']:
             if (citation['viewer_page'] not in refs or not citation['collection'].strip()
-                    or not re.fullmatch(r'\d+[a-z]?', citation['beleg_number'])):
+                    or not re.fullmatch(r'\d+[a-z*]?', citation['beleg_number'])):
                 raise ValueError(f'Invalid filing citation: {eid}')
             conn.execute('INSERT INTO filing_citations VALUES (?,?,?,?,?)', (
                 eid, citation['collection'], day(citation['collection_date']),
@@ -359,11 +359,12 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
             insert_consistent(conn, 'topics', 'id,label', (topic['id'], topic['label']), topic['id'])
             conn.execute('INSERT INTO evidence_topics VALUES (?,?)', (eid, topic['id']))
     validate_page_discovery(conn, page_discovery_audit, evidence['entries'], candidates, pages)
+    by_anchor = {r['id']: r for r in candidates['entries']}
     seen_candidate_ids = set()
     for row in candidates['entries']:
         candidate_id, number = row['id'], row['viewer_page']
         match = re.fullmatch(r'page-(\d{3})-ref-(\d+)-(\d{2})', candidate_id)
-        if not match or int(match.group(1)) != number or match.group(2) != row['beleg_number']:
+        if not match or int(match.group(1)) != number or match.group(2) != row['beleg_number'].removesuffix('*'):
             raise ValueError(f'Candidate ID/page/Beleg mismatch: {candidate_id}')
         if candidate_id in seen_candidate_ids or number not in range(1, 683):
             raise ValueError(f'Duplicate or invalid OCR candidate: {candidate_id}')
@@ -387,7 +388,15 @@ def populate(conn, manifest, evidence, candidates=None, inventory=None, page_rev
             (number, row['beleg_number'])).fetchone()
         if row['status'] == 'image_reviewed' and not checked_citation:
             raise ValueError(f'Promoted candidate without matching checked citation: {candidate_id}')
-        if row['status'] in {'ocr_unverified', 'citation_checked', 'needs_adjudication'} and checked_citation:
+        # Repeated labels can cite a repost without printing the quote again.
+        if 'distinct_from' in row:
+            sibling = by_anchor.get(row['distinct_from'])
+            if not (checked_citation and row['status'] == 'citation_checked' and sibling
+                    and sibling['status'] == 'image_reviewed' and sibling['viewer_page'] == number
+                    and sibling['beleg_number'] == row['beleg_number']
+                    and sibling['ocr_excerpt'] != row['ocr_excerpt']):
+                raise ValueError(f'Invalid separate occurrence: {candidate_id}')
+        elif row['status'] in {'ocr_unverified', 'citation_checked', 'needs_adjudication'} and checked_citation:
             raise ValueError(f'OCR candidate already has a checked citation: {candidate_id}')
         conn.execute('INSERT INTO ocr_candidates VALUES (?,?,?,?,?,?,?,?,?)',
                      (candidate_id, number, row['beleg_number'], row['ocr_excerpt'], row['status'],

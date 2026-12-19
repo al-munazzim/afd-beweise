@@ -56,11 +56,11 @@ class Beleg355ReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{DATA / "afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 831)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 942)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'image_reviewed': 669, 'citation_checked': 231, 'needs_adjudication': 38,
-                              'ocr_unverified': 2, 'rejected': 2})
+                             {'image_reviewed': 725, 'citation_checked': 198, 'needs_adjudication': 17,
+                              'rejected': 2})
             self.assertEqual(db.execute('SELECT status,viewer_page,beleg_number FROM ocr_candidates WHERE id=?',
                                         (ID,)).fetchone(), ('image_reviewed', 674, '355'))
             self.assertEqual(db.execute('SELECT page FROM evidence_pages WHERE evidence_id=?', (ENTRY,)).fetchall(), [(674,)])

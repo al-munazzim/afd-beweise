@@ -1,3 +1,4 @@
+from filing_history import before_recheck_candidates, before_recheck_evidence
 """Public-only regression for the two image-resolved historical holds."""
 import hashlib
 import json
@@ -38,12 +39,12 @@ class HoldRescueReleaseTests(unittest.TestCase):
         self.assertEqual({row['candidate_id'] for row in rows},
                          {row['candidate_id'] for row in load('final_quote_leads_release')['holds']}
                          & set(IDS))
-        evidence = load('evidence')['entries']
-        self.assertEqual(len(evidence), 780)
+        evidence = before_recheck_evidence(load('evidence')['entries'])
+        self.assertEqual(len(evidence), 831)
         self.assertEqual([row['id'] for row in evidence[743:745]], list(IDS.values()))
         self.assertEqual(len({row['id'] for row in evidence}), len(evidence))
         self.assertEqual(canonical_sha(evidence[:743]), BASELINE_EVIDENCE_CANONICAL_SHA)
-        candidates = {row['id']: row for row in load('ocr_candidates')['entries']}
+        candidates = {row['id']: row for row in before_recheck_candidates(load('ocr_candidates')['entries'])}
         restored = [dict(row) for row in candidates.values() if row['id'] not in {'page-429-ref-406-01', 'page-674-ref-355-02'}]
         from test_database import HOLD_RESCUE_BASELINE
         for row in restored:
@@ -82,7 +83,7 @@ class HoldRescueReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 831)
             for cid, eid in IDS.items():
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (cid,)).fetchone(), ('image_reviewed', None, None))

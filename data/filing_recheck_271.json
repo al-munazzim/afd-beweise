@@ -1,0 +1,1751 @@
+{
+  "schema_version": 1,
+  "baseline": "770b8e7c4e83e64416084e5fcb78400fa1abe9de",
+  "original_source_verification": "filing_only",
+  "reviewed_on": "2026-12-19",
+  "entries": [
+    {
+      "candidate_id": "page-055-ref-42-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-055-ref-42-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-057-ref-154-02",
+      "previous_status": "citation_checked",
+      "decision": "already_covered",
+      "entry_ids": [
+        "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger"
+      ]
+    },
+    {
+      "candidate_id": "page-062-ref-3-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-071-ref-9-02",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-072-ref-10-01",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-072-ref-11-02",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-073-ref-13-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-074-ref-14-01",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p074-b14"
+      ]
+    },
+    {
+      "candidate_id": "page-076-ref-18-02",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-077-ref-19-01",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-077-ref-20-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p077-b20"
+      ]
+    },
+    {
+      "candidate_id": "page-077-ref-21-03",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-078-ref-22-01",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-080-ref-26-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-080-ref-27-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-085-ref-28-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-086-ref-29-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-086-ref-30-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-086-ref-31-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-087-ref-32-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-33-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-34-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-35-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-36-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-37-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-38-06",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-088-ref-39-07",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-40-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-41-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-42-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-43-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-44-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-45-06",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-089-ref-46-07",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-47-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-48-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-49-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-50-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-51-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-52-06",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-090-ref-53-07",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-54-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-55-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-56-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-57-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-58-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-59-06",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-091-ref-60-07",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-092-ref-61-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-092-ref-62-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-092-ref-63-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-092-ref-64-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-092-ref-65-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-092-ref-67-07",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-093-ref-68-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-093-ref-69-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-093-ref-70-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-093-ref-71-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-093-ref-72-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-094-ref-73-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-094-ref-74-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-094-ref-75-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-094-ref-78-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-095-ref-79-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-095-ref-80-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-095-ref-81-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-095-ref-82-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-095-ref-83-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-095-ref-84-06",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-85-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-87-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-88-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-89-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-90-06",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-91-07",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-096-ref-92-08",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-097-ref-93-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-097-ref-94-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-097-ref-95-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-098-ref-96-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-101-ref-401-03",
+      "previous_status": "needs_adjudication",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p268-b401"
+      ]
+    },
+    {
+      "candidate_id": "page-117-ref-19-01",
+      "previous_status": "ocr_unverified",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-119-ref-175-04",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p119-b175"
+      ]
+    },
+    {
+      "candidate_id": "page-119-ref-43-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-122-ref-11-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p122-b11"
+      ]
+    },
+    {
+      "candidate_id": "page-141-ref-14-01",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p141-b14-kaufner-1",
+        "filing-p141-b14-kaufner-2"
+      ]
+    },
+    {
+      "candidate_id": "page-153-ref-128-01",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p153-b128"
+      ]
+    },
+    {
+      "candidate_id": "page-161-ref-29-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "afd-rheinland-pfalz-facebook-2024-05-07-umvolkung"
+      ]
+    },
+    {
+      "candidate_id": "page-161-ref-29-03",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "bernd-schattner-facebook-2024-05-07-umvolkung"
+      ]
+    },
+    {
+      "candidate_id": "page-162-ref-41-01",
+      "previous_status": "ocr_unverified",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-163-ref-164-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p163-b164"
+      ]
+    },
+    {
+      "candidate_id": "page-172-ref-27-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-173-ref-133-03",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p173-b133"
+      ]
+    },
+    {
+      "candidate_id": "page-173-ref-134-04",
+      "previous_status": "citation_checked",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p173-b133"
+      ]
+    },
+    {
+      "candidate_id": "page-173-ref-50-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p173-b50"
+      ]
+    },
+    {
+      "candidate_id": "page-174-ref-135-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-175-ref-136-01",
+      "previous_status": "citation_checked",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p174-b136"
+      ]
+    },
+    {
+      "candidate_id": "page-175-ref-137-02",
+      "previous_status": "citation_checked",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p174-b136"
+      ]
+    },
+    {
+      "candidate_id": "page-188-ref-125-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-191-ref-141-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-191-ref-48-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-200-ref-78-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p200-b78"
+      ]
+    },
+    {
+      "candidate_id": "page-201-ref-3-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p201-b3"
+      ]
+    },
+    {
+      "candidate_id": "page-203-ref-143-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-205-ref-144-01",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-205-ref-15-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-208-ref-17-03",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "mary-khan-hohloch-telegram-2025-08-06"
+      ]
+    },
+    {
+      "candidate_id": "page-208-ref-17-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-209-ref-28-02",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-209-ref-28-03",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-220-ref-25-02",
+      "previous_status": "needs_adjudication",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p185-b6"
+      ]
+    },
+    {
+      "candidate_id": "page-225-ref-4-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-225-ref-5-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-226-ref-70-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-226-ref-71-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-229-ref-21-01",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-230-ref-46-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-231-ref-68-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p231-b68"
+      ]
+    },
+    {
+      "candidate_id": "page-235-ref-42-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p235-b42"
+      ]
+    },
+    {
+      "candidate_id": "page-243-ref-148-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-243-ref-149-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-244-ref-170-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-245-ref-146-02",
+      "previous_status": "needs_adjudication",
+      "decision": "already_covered",
+      "entry_ids": [
+        "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger"
+      ]
+    },
+    {
+      "candidate_id": "page-247-ref-155-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p247-b155"
+      ]
+    },
+    {
+      "candidate_id": "page-248-ref-157-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p248-b157"
+      ]
+    },
+    {
+      "candidate_id": "page-250-ref-163-01",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p250-b163"
+      ]
+    },
+    {
+      "candidate_id": "page-251-ref-167-03",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "julia-gehrckens-instagram-2026-01-12-bild",
+        "julia-gehrckens-instagram-2026-01-12-text"
+      ]
+    },
+    {
+      "candidate_id": "page-257-ref-176-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p257-b176"
+      ]
+    },
+    {
+      "candidate_id": "page-257-ref-177-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-258-ref-178-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-259-ref-182-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-260-ref-183-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-262-ref-186-01",
+      "previous_status": "citation_checked",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-291-ref-86-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p291-b86"
+      ]
+    },
+    {
+      "candidate_id": "page-307-ref-366-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-320-ref-75-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-320-ref-90-03",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "thomas-de-jesus-fernandes-instagram-2025-09-08-milei"
+      ]
+    },
+    {
+      "candidate_id": "page-331-ref-89-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-351-ref-58-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-351-ref-58-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-351-ref-58-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-351-ref-58-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-351-ref-58-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-353-ref-260-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p353-b260"
+      ]
+    },
+    {
+      "candidate_id": "page-353-ref-345-03",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p353-b345"
+      ]
+    },
+    {
+      "candidate_id": "page-357-ref-202-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "rene-dierkes-fr-montage-2024-05-01"
+      ]
+    },
+    {
+      "candidate_id": "page-357-ref-202-03",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "rene-dierkes-freilich-2024-05-02"
+      ]
+    },
+    {
+      "candidate_id": "page-359-ref-379-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p359-b379"
+      ]
+    },
+    {
+      "candidate_id": "page-360-ref-357-01",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p360-b357-stern"
+      ]
+    },
+    {
+      "candidate_id": "page-370-ref-348-03",
+      "previous_status": "needs_adjudication",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p593-b765"
+      ]
+    },
+    {
+      "candidate_id": "page-374-ref-351-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "carina-schiessl-x-2026-01-13"
+      ]
+    },
+    {
+      "candidate_id": "page-382-ref-196-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-383-ref-265-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-385-ref-178-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-385-ref-217-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "martina-boeswald-facebook-2025-12-09-weihnachtsmaerkte"
+      ]
+    },
+    {
+      "candidate_id": "page-385-ref-72-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-388-ref-78-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-393-ref-384-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "gabrielle-mailbeck-instagram-2026-03-18"
+      ]
+    },
+    {
+      "candidate_id": "page-399-ref-198-03",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-438-ref-460-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-449-ref-469-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p449-b469"
+      ]
+    },
+    {
+      "candidate_id": "page-451-ref-130-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-452-ref-443-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-483-ref-196-02",
+      "previous_status": "needs_adjudication",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p567-b196"
+      ]
+    },
+    {
+      "candidate_id": "page-507-ref-165-01",
+      "previous_status": "needs_adjudication",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-514-ref-616-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p514-b616"
+      ]
+    },
+    {
+      "candidate_id": "page-528-ref-175-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-530-ref-159-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-541-ref-635-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-541-ref-635-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-544-ref-579-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-545-ref-630-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-545-ref-669-03",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p545-b669-jf",
+        "filing-p545-b669-grafik"
+      ]
+    },
+    {
+      "candidate_id": "page-545-ref-789-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-546-ref-248-01",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "jan-bollinger-facebook-2023-04-19-text",
+        "jan-bollinger-facebook-2023-04-19-grafik"
+      ]
+    },
+    {
+      "candidate_id": "page-547-ref-663-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "jan-bollinger-facebook-2025-07-04-1",
+        "jan-bollinger-facebook-2025-07-04-2"
+      ]
+    },
+    {
+      "candidate_id": "page-548-ref-581-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p548-b581"
+      ]
+    },
+    {
+      "candidate_id": "page-548-ref-586-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p548-b586"
+      ]
+    },
+    {
+      "candidate_id": "page-549-ref-651-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-554-ref-240-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-560-ref-701-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-564-ref-770-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p564-b770"
+      ]
+    },
+    {
+      "candidate_id": "page-567-ref-182-02",
+      "previous_status": "citation_checked",
+      "decision": "already_covered",
+      "entry_ids": [
+        "filing-p483-b182"
+      ]
+    },
+    {
+      "candidate_id": "page-567-ref-182-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-568-ref-810-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-570-ref-168-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "christina-baum-rede-2025-05-25-injektion"
+      ]
+    },
+    {
+      "candidate_id": "page-574-ref-189-01",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-574-ref-219-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-583-ref-601-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p583-b601"
+      ]
+    },
+    {
+      "candidate_id": "page-583-ref-710-02",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p583-b710"
+      ]
+    },
+    {
+      "candidate_id": "page-585-ref-614-01",
+      "previous_status": "needs_adjudication",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p585-b614"
+      ]
+    },
+    {
+      "candidate_id": "page-589-ref-660-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-590-ref-621-02",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-590-ref-776-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-592-ref-771-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-597-ref-156-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-598-ref-608-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-598-ref-766-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-604-ref-602-01",
+      "previous_status": "needs_adjudication",
+      "decision": "hold",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-605-ref-679-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-605-ref-743-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-617-ref-535-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-619-ref-758-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-620-ref-589-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-622-ref-538-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-622-ref-577-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-623-ref-531-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-632-ref-259-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-633-ref-261-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-634-ref-262-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-635-ref-264-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-635-ref-266-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-636-ref-268-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-637-ref-270-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-637-ref-271-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-637-ref-272-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-637-ref-273-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-637-ref-274-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-638-ref-275-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-639-ref-279-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-639-ref-280-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-640-ref-282-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-641-ref-286-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-641-ref-287-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-646-ref-291-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-648-ref-295-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-649-ref-297-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-649-ref-298-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-650-ref-299-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-650-ref-300-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-650-ref-301-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-651-ref-304-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-651-ref-305-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-652-ref-306-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-653-ref-307-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-659-ref-313-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-659-ref-314-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-659-ref-315-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-659-ref-316-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-659-ref-317-05",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-660-ref-318-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-660-ref-319-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-660-ref-828-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-661-ref-321-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-662-ref-323-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-662-ref-324-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-662-ref-325-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-662-ref-326-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-663-ref-313-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-663-ref-327-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-663-ref-888-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-665-ref-329-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-665-ref-330-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-666-ref-331-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-667-ref-333-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-668-ref-335-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-668-ref-336-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-668-ref-337-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-668-ref-338-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-669-ref-339-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-669-ref-340-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-670-ref-344-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-671-ref-346-02",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-671-ref-347-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-671-ref-348-04",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-672-ref-349-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-672-ref-351-03",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "euronews-baudet-2021-12-16"
+      ]
+    },
+    {
+      "candidate_id": "page-673-ref-353-02",
+      "previous_status": "citation_checked",
+      "decision": "new_findings",
+      "entry_ids": [
+        "filing-p673-b353"
+      ]
+    },
+    {
+      "candidate_id": "page-674-ref-354-01",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    },
+    {
+      "candidate_id": "page-674-ref-356-03",
+      "previous_status": "citation_checked",
+      "decision": "not_quote_in_filing",
+      "entry_ids": []
+    }
+  ]
+}

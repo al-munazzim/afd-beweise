@@ -1,0 +1,582 @@
+{
+  "baseline": "770b8e7c4e83e64416084e5fcb78400fa1abe9de",
+  "evidence_sha256": "bcd997d3e6fb78c7d0fded27f6f028b20eec9a5a282aa33f8ab0d241dc8ff491",
+  "candidates_sha256": "e47b3d9f573bbb7374d6ef6238ab178be052584f8d03e8b60e9837f9ef801b96",
+  "evidence": {
+    "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger": {
+      "page_refs": [
+        56,
+        57
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "146",
+          "viewer_page": 57
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "kind": "person",
+          "name": "Jean-Pascal Hohm",
+          "role": "speaker"
+        },
+        {
+          "id": "hessencam",
+          "kind": "organization",
+          "name": "hessencam",
+          "role": "publisher"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger",
+          "type": "speech",
+          "platform": "YouTube",
+          "publisher_actor_id": "hessencam",
+          "title": "Redebeitrag bei Generation Deutschland auf Achse (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-26",
+          "accessed_on": "2026-04-27",
+          "verification": "filing_only"
+        }
+      ],
+      "quote": "Wenn die zehntausenden Abschiebeflieger ihren Dienst verrichtet haben und dafür gesorgt wird, dass die ethnokulturelle Identität unseres Volkes erhalten wird, dann können wir über alles diskutieren. Aber solange dieses kleinste Ziel – dieser Kernauftrag unserer Partei – nicht erreicht ist, muss alles andere hintangestellt werden. Denn es gibt keine politische Kraft in diesem Land, die so entschieden und als einzige mit aller Entschlossenheit dafür kämpft, dass eben Deutschland das Land der Deutschen bleibt und wo es das nicht mehr ist – Köln – wieder wird.",
+      "notes": "Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz auf Bildseite(n) 57; Belegzeile auf Bildseite 57 geprüft. Einführung und Attribution auf Bildseite 56, Wortlaut und Beleg 146 auf Bildseite 57 geprüft. Daneben Beleg 154 (Joachim Paul, Facebook) als weitere Quelle derselben Passage; keine Zuschreibung des Zitats an Paul. Originalvideo nicht unabhängig geprüft; Veröffentlichungsdatum des YouTube-Videos ist nicht Rededatum."
+    },
+    "filing-p268-b401": {
+      "page_refs": [
+        267,
+        268
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "401",
+          "viewer_page": 268
+        }
+      ],
+      "notes": "Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz auf Bildseite(n) 268; Belegzeile auf Bildseite 268 geprüft. Wortlaut, Rolle und Beleggrenze am WebP geprüft. Instagram-Veröffentlichungsdatum ist kein gesichertes Datum der Rede. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig verifiziert."
+    },
+    "filing-p483-b182": {
+      "page_refs": [
+        483
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "182",
+          "viewer_page": 483
+        }
+      ]
+    },
+    "filing-p593-b765": {
+      "page_refs": [
+        593
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "765",
+          "viewer_page": 593
+        }
+      ]
+    },
+    "filing-p567-b196": {
+      "page_refs": [
+        567
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "196",
+          "viewer_page": 567
+        }
+      ]
+    },
+    "filing-p185-b6": {
+      "page_refs": [
+        160,
+        185
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "6",
+          "viewer_page": 160
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "6",
+          "viewer_page": 185
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-aust",
+          "kind": "person",
+          "name": "René Aust",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD Nordrhein-Westfalen",
+          "role": "publisher"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p185-b6",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-aust",
+          "title": "X-Beitrag René Aust vom 11.06.2025 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-11",
+          "accessed_on": "2025-06-20",
+          "verification": "filing_only"
+        },
+        {
+          "id": "source-p160-b6",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-nordrhein-westfalen",
+          "title": "X-Retweet des René-Aust-Beitrags durch AfD Nordrhein-Westfalen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-06-20",
+          "verification": "filing_only"
+        }
+      ],
+      "notes": "Derselbe vollständig gedruckte Originalsatz auf S. 160 und 185; die Quellenbezeichnungen unterscheiden Tweet und Retweet. Tweetdatum ist nicht zwingend Retweetdatum. Nur Schriftsatzbilder geprüft, Original-X-Posts nicht unabhängig verifiziert. Keine Freigabe ohne erneute unabhängige QC des exakten korrigierten Eintrags."
+    },
+    "filing-p174-b136": {
+      "page_refs": [
+        174
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "136",
+          "viewer_page": 174
+        },
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "137",
+          "viewer_page": 174
+        }
+      ],
+      "notes": "Abgegrenzter erster Redeblock S. 174 ab 5:54:20, Video- und Transkriptbeleg dort geprüft; separate Fragmente und wiederholte Belegzeilen S. 175 nicht angehängt. Originalvideo, Transkript und Sprecheridentität nicht unabhängig geprüft. Dieselbe Rede ist auf S. 174 zusätzlich mit Beleg 137 (Transkript desselben Videos) nachgewiesen; keine zweite Aussage."
+    }
+  },
+  "candidates": [
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft."
+      },
+      "ids": [
+        "page-055-ref-42-01",
+        "page-062-ref-3-01",
+        "page-072-ref-10-01",
+        "page-077-ref-19-01",
+        "page-078-ref-22-01",
+        "page-085-ref-28-01",
+        "page-086-ref-29-01",
+        "page-087-ref-32-01",
+        "page-088-ref-33-01",
+        "page-089-ref-40-01",
+        "page-090-ref-47-01",
+        "page-091-ref-54-01",
+        "page-092-ref-61-01",
+        "page-093-ref-68-01",
+        "page-094-ref-73-01",
+        "page-095-ref-79-01",
+        "page-096-ref-85-01",
+        "page-097-ref-93-01",
+        "page-172-ref-27-02",
+        "page-174-ref-135-01",
+        "page-188-ref-125-01",
+        "page-191-ref-141-03",
+        "page-203-ref-143-01",
+        "page-229-ref-21-01",
+        "page-243-ref-148-01",
+        "page-258-ref-178-01",
+        "page-260-ref-183-01",
+        "page-262-ref-186-01",
+        "page-351-ref-58-01",
+        "page-382-ref-196-01",
+        "page-385-ref-178-03",
+        "page-438-ref-460-01",
+        "page-451-ref-130-01",
+        "page-528-ref-175-02",
+        "page-530-ref-159-02",
+        "page-544-ref-579-02",
+        "page-545-ref-630-02",
+        "page-554-ref-240-02",
+        "page-597-ref-156-03",
+        "page-598-ref-608-02",
+        "page-605-ref-679-01",
+        "page-622-ref-538-02",
+        "page-623-ref-531-05",
+        "page-632-ref-259-01",
+        "page-633-ref-261-02",
+        "page-634-ref-262-01",
+        "page-635-ref-264-02",
+        "page-637-ref-270-01",
+        "page-638-ref-275-01",
+        "page-641-ref-286-02",
+        "page-646-ref-291-01",
+        "page-648-ref-295-01",
+        "page-649-ref-297-01",
+        "page-650-ref-299-01",
+        "page-651-ref-304-02",
+        "page-652-ref-306-01",
+        "page-653-ref-307-01",
+        "page-659-ref-313-01",
+        "page-661-ref-321-02",
+        "page-662-ref-323-01",
+        "page-663-ref-327-01",
+        "page-665-ref-329-01",
+        "page-666-ref-331-01",
+        "page-667-ref-333-01",
+        "page-668-ref-335-01",
+        "page-669-ref-339-01",
+        "page-672-ref-349-01",
+        "page-674-ref-354-01",
+        "page-055-ref-42-02",
+        "page-071-ref-9-02",
+        "page-072-ref-11-02",
+        "page-073-ref-13-02",
+        "page-076-ref-18-02",
+        "page-080-ref-26-02",
+        "page-086-ref-30-02",
+        "page-088-ref-34-02",
+        "page-089-ref-41-02",
+        "page-090-ref-48-02",
+        "page-091-ref-55-02",
+        "page-092-ref-62-02",
+        "page-093-ref-69-02",
+        "page-094-ref-74-02",
+        "page-095-ref-80-02",
+        "page-096-ref-87-03",
+        "page-097-ref-94-02",
+        "page-225-ref-4-03",
+        "page-243-ref-149-02",
+        "page-244-ref-170-01",
+        "page-388-ref-78-01",
+        "page-567-ref-182-03",
+        "page-568-ref-810-01",
+        "page-589-ref-660-02",
+        "page-592-ref-771-02",
+        "page-598-ref-766-01",
+        "page-605-ref-743-02",
+        "page-619-ref-758-01",
+        "page-620-ref-589-03",
+        "page-622-ref-577-01",
+        "page-635-ref-266-04",
+        "page-637-ref-272-03",
+        "page-637-ref-273-04",
+        "page-637-ref-274-05",
+        "page-639-ref-280-04",
+        "page-649-ref-298-02",
+        "page-650-ref-300-02",
+        "page-651-ref-305-03",
+        "page-659-ref-314-02",
+        "page-659-ref-316-04"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
+        "reviewed_on": "2026-12-15"
+      },
+      "ids": [
+        "page-074-ref-14-01",
+        "page-141-ref-14-01",
+        "page-153-ref-128-01",
+        "page-250-ref-163-01"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen."
+      },
+      "ids": [
+        "page-098-ref-96-01",
+        "page-307-ref-366-01",
+        "page-617-ref-535-03",
+        "page-230-ref-46-03"
+      ]
+    },
+    {
+      "fields": {
+        "status": "ocr_unverified"
+      },
+      "ids": [
+        "page-117-ref-19-01",
+        "page-162-ref-41-01"
+      ]
+    },
+    {
+      "fields": {
+        "status": "needs_adjudication",
+        "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
+        "reviewed_on": "2026-12-15"
+      },
+      "ids": [
+        "page-122-ref-11-01",
+        "page-161-ref-29-01",
+        "page-163-ref-164-01",
+        "page-173-ref-133-03",
+        "page-200-ref-78-01",
+        "page-245-ref-146-02",
+        "page-248-ref-157-01"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen.",
+        "reviewed_on": "2026-12-15"
+      },
+      "ids": [
+        "page-175-ref-136-01"
+      ]
+    },
+    {
+      "fields": {
+        "status": "needs_adjudication",
+        "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft."
+      },
+      "ids": [
+        "page-205-ref-144-01",
+        "page-209-ref-28-02",
+        "page-399-ref-198-03",
+        "page-507-ref-165-01",
+        "page-574-ref-189-01",
+        "page-590-ref-621-02",
+        "page-604-ref-602-01",
+        "page-209-ref-28-03"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Am Seitenbild geprüft; an diesem Beleg kein eigenständiges vollständiges Druckzitat. Originalquelle nicht unabhängig geprüft.",
+        "reviewed_on": "2026-12-16"
+      },
+      "ids": [
+        "page-353-ref-260-02"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Am Seitenbild geprüfte Belegzeile; kein freigegebener vollständiger Zitatblock. Originalquelle nicht unabhängig geprüft.",
+        "reviewed_on": "2026-12-16"
+      },
+      "ids": [
+        "page-357-ref-202-02",
+        "page-546-ref-248-01",
+        "page-547-ref-663-02",
+        "page-567-ref-182-02",
+        "page-057-ref-154-02",
+        "page-077-ref-20-02",
+        "page-119-ref-175-04",
+        "page-173-ref-134-04",
+        "page-175-ref-137-02",
+        "page-208-ref-17-03",
+        "page-291-ref-86-02",
+        "page-359-ref-379-02",
+        "page-393-ref-384-02"
+      ]
+    },
+    {
+      "fields": {
+        "status": "needs_adjudication",
+        "review_note": "Am Seitenbild geprüft; Zuordnung, Zitatgrenze oder Quellenmetadaten bleiben in kuratierter Prüfung. Originalquelle nicht unabhängig geprüft.",
+        "reviewed_on": "2026-12-16"
+      },
+      "ids": [
+        "page-374-ref-351-01",
+        "page-514-ref-616-01",
+        "page-548-ref-581-01",
+        "page-564-ref-770-01",
+        "page-570-ref-168-02",
+        "page-583-ref-601-01",
+        "page-201-ref-3-01",
+        "page-220-ref-25-02",
+        "page-231-ref-68-01",
+        "page-257-ref-176-02",
+        "page-357-ref-202-03",
+        "page-370-ref-348-03",
+        "page-385-ref-217-01",
+        "page-449-ref-469-02",
+        "page-483-ref-196-02",
+        "page-545-ref-669-03",
+        "page-548-ref-586-02",
+        "page-583-ref-710-02"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben."
+      },
+      "ids": [
+        "page-077-ref-21-03",
+        "page-080-ref-27-03",
+        "page-086-ref-31-03",
+        "page-088-ref-35-03",
+        "page-089-ref-42-03",
+        "page-090-ref-49-03",
+        "page-091-ref-56-03",
+        "page-092-ref-63-03",
+        "page-093-ref-70-03",
+        "page-094-ref-75-03",
+        "page-095-ref-81-03",
+        "page-096-ref-88-04",
+        "page-097-ref-95-03",
+        "page-205-ref-15-03",
+        "page-208-ref-17-04",
+        "page-226-ref-71-05",
+        "page-257-ref-177-03",
+        "page-259-ref-182-03",
+        "page-331-ref-89-01",
+        "page-351-ref-58-02",
+        "page-383-ref-265-03",
+        "page-385-ref-72-02",
+        "page-545-ref-789-01",
+        "page-549-ref-651-01",
+        "page-574-ref-219-02",
+        "page-636-ref-268-02",
+        "page-637-ref-271-02",
+        "page-639-ref-279-03",
+        "page-640-ref-282-02",
+        "page-641-ref-287-03",
+        "page-650-ref-301-03",
+        "page-659-ref-315-03",
+        "page-660-ref-318-01",
+        "page-662-ref-324-02",
+        "page-663-ref-313-02",
+        "page-665-ref-330-02",
+        "page-668-ref-336-02",
+        "page-669-ref-340-02",
+        "page-671-ref-346-02",
+        "page-674-ref-356-03",
+        "page-088-ref-38-06",
+        "page-088-ref-39-07",
+        "page-089-ref-43-04",
+        "page-089-ref-44-05",
+        "page-089-ref-45-06",
+        "page-090-ref-52-06",
+        "page-090-ref-53-07",
+        "page-091-ref-57-04",
+        "page-091-ref-59-06",
+        "page-091-ref-60-07",
+        "page-092-ref-64-04",
+        "page-092-ref-65-05",
+        "page-092-ref-67-07",
+        "page-094-ref-78-05",
+        "page-095-ref-82-04",
+        "page-095-ref-84-06",
+        "page-096-ref-92-08",
+        "page-225-ref-5-05",
+        "page-452-ref-443-01",
+        "page-541-ref-635-04",
+        "page-560-ref-701-02",
+        "page-590-ref-776-05",
+        "page-660-ref-319-04",
+        "page-660-ref-828-03",
+        "page-662-ref-325-03",
+        "page-662-ref-326-04",
+        "page-663-ref-888-03",
+        "page-668-ref-337-03",
+        "page-668-ref-338-04",
+        "page-670-ref-344-03",
+        "page-671-ref-347-03",
+        "page-671-ref-348-04",
+        "page-088-ref-36-04",
+        "page-088-ref-37-05",
+        "page-089-ref-46-07",
+        "page-090-ref-50-04",
+        "page-090-ref-51-05",
+        "page-091-ref-58-05",
+        "page-093-ref-71-04",
+        "page-093-ref-72-05",
+        "page-095-ref-83-05",
+        "page-096-ref-89-05",
+        "page-096-ref-90-06",
+        "page-096-ref-91-07",
+        "page-119-ref-43-02",
+        "page-191-ref-48-02",
+        "page-226-ref-70-04",
+        "page-320-ref-75-01",
+        "page-351-ref-58-03",
+        "page-351-ref-58-04",
+        "page-351-ref-58-05",
+        "page-541-ref-635-05",
+        "page-659-ref-317-05"
+      ]
+    },
+    {
+      "fields": {
+        "status": "needs_adjudication",
+        "review_note": "Am Seitenbild geprüft; Zuordnung oder Freigabe offen.",
+        "reviewed_on": "2026-12-16"
+      },
+      "ids": [
+        "page-101-ref-401-03",
+        "page-161-ref-29-03",
+        "page-247-ref-155-02",
+        "page-585-ref-614-01",
+        "page-235-ref-42-02"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Schriftsatz-Bildprüfung: An dieser Belegstelle kein eigenständiges vollständiges Druckzitat; nur Paraphrase, eingebettete Fragmente oder wiederholte Belegzeile. Ob die Originalquelle ein Zitat enthält, ist gesondert zu prüfen.",
+        "reviewed_on": "2026-12-16"
+      },
+      "ids": [
+        "page-173-ref-50-02"
+      ]
+    },
+    {
+      "fields": {
+        "status": "citation_checked",
+        "review_note": "Am Seitenbild geprüfte Belegzeile; kein eigenständiges Zitat freigegeben.",
+        "reviewed_on": "2026-12-16"
+      },
+      "ids": [
+        "page-251-ref-167-03",
+        "page-320-ref-90-03",
+        "page-353-ref-345-03",
+        "page-360-ref-357-01",
+        "page-672-ref-351-03",
+        "page-673-ref-353-02"
+      ]
+    }
+  ]
+}

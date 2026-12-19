@@ -1,3 +1,4 @@
+from filing_history import before_recheck_candidates, before_recheck_evidence
 """Public-only regression for the seven-finding adjudication release."""
 import hashlib
 import json
@@ -25,8 +26,8 @@ class AdjudicationWave2Tests(unittest.TestCase):
         data = ROOT / 'data'
         release_text = (data / 'adjudication_final_wave2.json').read_text(encoding='utf-8')
         release = json.loads(release_text)
-        evidence = json.loads((data / 'evidence.json').read_text())['entries']
-        candidates = json.loads((data / 'ocr_candidates.json').read_text())['entries']
+        evidence = before_recheck_evidence(json.loads((data / 'evidence.json').read_text())['entries'])
+        candidates = before_recheck_candidates(json.loads((data / 'ocr_candidates.json').read_text())['entries'])
         by_id = {row['id']: row for row in candidates}
         mapped = release['entries']
         no_quote = release['not_quote_in_filing']
@@ -39,7 +40,7 @@ class AdjudicationWave2Tests(unittest.TestCase):
         self.assertEqual(len(candidates), 942)
         self.assertNotIn('local/', release_text)
         self.assertNotIn('"quote"', release_text)
-        self.assertEqual(len(evidence), 780)
+        self.assertEqual(len(evidence), 831)
         self.assertEqual(digest(evidence[:736]),
                          'a9701fe00fc6572d159fac20f35485c8ce3eec1b9c88e1ed47f0b6ff3bdd7127')
         prior_candidates = [dict(row) for row in candidates if row['id'] not in READY | {'page-353-ref-260-02', 'page-429-ref-406-01', 'page-674-ref-355-02'}]
@@ -85,10 +86,10 @@ class AdjudicationWave2Tests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 831)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'ocr_unverified': 2, 'citation_checked': 231,
-                              'needs_adjudication': 38, 'image_reviewed': 669, 'rejected': 2})
+                             {'citation_checked': 198,
+                              'needs_adjudication': 17, 'image_reviewed': 725, 'rejected': 2})
             for row in release['entries']:
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed',))

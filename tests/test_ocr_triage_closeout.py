@@ -48,10 +48,10 @@ class OcrTriageCloseoutTests(unittest.TestCase):
             'citation_without_quote': 3, 'hold': 3})
         self.assertEqual(sum(original['baseline_private_triage_verdicts'].values()), original['total'])
         self.assertEqual(original['total'], 455)
-        self.assertEqual(original['current_public_ledger_statuses'], {
+        self.assertEqual(original['before_recheck'], {
             'image_reviewed': 182, 'citation_checked': 231,
             'needs_adjudication': 38, 'ocr_unverified': 2, 'rejected': 2})
-        self.assertEqual(sum(original['current_public_ledger_statuses'].values()), original['total'])
+        self.assertEqual(sum(original['before_recheck'].values()), original['total'])
         self.assertEqual({row['candidate_id']: row['entry_id'] for row in rescued}, {
             'page-457-ref-149-01': 'filing-p457-b149',
             'page-566-ref-814-01': 'filing-p566-b814'})
@@ -59,9 +59,16 @@ class OcrTriageCloseoutTests(unittest.TestCase):
         self.assertTrue({row['candidate_id'] for row in rescued} <= historical_hold_ids)
         self.assertTrue({row['candidate_id'] for row in rescued} <=
                         {row['id'] for row in candidates if row['status'] == 'image_reviewed'})
-        self.assertEqual(original['current_public_ledger_statuses']['image_reviewed'] - len(rescued), 180)
-        self.assertEqual(original['current_public_ledger_statuses']['needs_adjudication'] + len(rescued), 40)
-        for status, count in original['current_public_ledger_statuses'].items():
+        self.assertEqual(original['before_recheck']['image_reviewed'] - len(rescued), 180)
+        self.assertEqual(original['before_recheck']['needs_adjudication'] + len(rescued), 40)
+        recheck = load('filing_recheck_271')['entries']
+        delta = collections.Counter(original['before_recheck'])
+        live = {r['id']: r['status'] for r in candidates}
+        for row in recheck:
+            delta[row['previous_status']] -= 1
+            delta[live[row['candidate_id']]] += 1
+        self.assertEqual(+delta, original['current_public_ledger_statuses'])
+        for status, count in (+delta).items():
             self.assertLessEqual(count, current['ledger_statuses'][status])
         leads = original['quote_candidate_followup']
         self.assertEqual(leads['baseline'], original['baseline_private_triage_verdicts']['quote_candidate'])
@@ -103,6 +110,7 @@ class OcrTriageCloseoutTests(unittest.TestCase):
                          len(live_holds | adjudication_hold_ids) + original['other_baseline_holds'])
         self.assertEqual(original['concrete_blocked_cases'], 44)
         by_id = {row['id']: row['status'] for row in candidates}
+        by_id.update({r['candidate_id']: r['previous_status'] for r in recheck})
         self.assertTrue(all(by_id[row['candidate_id']] == 'image_reviewed' for row in promoted))
         self.assertTrue(all(by_id[row['candidate_id']] != 'image_reviewed'
                             for wave in waves for row in wave['holds']))

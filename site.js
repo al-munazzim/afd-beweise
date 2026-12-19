@@ -134,7 +134,7 @@
   }
 
   function exhibitNumber(needle) {
-    const match = needle.match(/^(?:beleg\s*(?:nr\.?|nummer)?\s*[:#-]?\s*)?(\d+[a-z]?)$/i);
+    const match = needle.match(/^(?:beleg\s*(?:nr\.?|nummer)?\s*[:#-]?\s*)?(\d+[a-z*]?)$/i);
     return match ? match[1] : null;
   }
 
@@ -204,10 +204,12 @@
     if (!hasCandidates || $('review-status').value === 'image_reviewed' || ['actor', 'source-type', 'platform', 'publisher', 'topic', 'from-year', 'to-year'].some(id => $(id).value)) return null;
     const needle = $('search').value.trim().slice(0, 100).toLocaleLowerCase('de');
     const number = exhibitNumber(needle);
-    return needle
+    const status = $('review-status').value;
+    const filter = needle
       ? {sql: `(instr(${germanLower('c.ocr_excerpt')},?)>0 OR CAST(c.viewer_page AS TEXT)=?${number === null ? '' : ' OR c.beleg_number=?'})`,
          args: number === null ? [needle, needle] : [needle, needle, number]}
       : {sql: '1=1', args: []};
+    return status ? {sql: `c.status=? AND (${filter.sql})`, args: [status, ...filter.args]} : filter;
   }
 
   function renderTimeline(current, reviewedTotal, candidateTotal) {
@@ -264,13 +266,16 @@
       $('entry-next').disabled = true;
       return;
     }
-    const reviewedTotal = $('review-status').value === 'ocr_unverified' ? 0
+    const reviewedTotal = ['ocr_unverified', 'citation_checked', 'needs_adjudication'].includes($('review-status').value) ? 0
       : query(`SELECT COUNT(*) AS n FROM evidence e ${current.sql}`, current.args)[0].n;
     const candidateQuery = candidateFilter();
-    const candidateTotal = candidateQuery
-      ? query(`SELECT COUNT(*) AS n FROM ocr_candidates c WHERE ${activeCandidates} AND ${candidateQuery.sql}`, candidateQuery.args)[0].n : 0;
+    const byStatus = candidateQuery
+      ? query(`SELECT c.status, COUNT(*) AS n FROM ocr_candidates c WHERE ${activeCandidates} AND ${candidateQuery.sql} GROUP BY c.status`, candidateQuery.args) : [];
+    const candidateTotal = byStatus.reduce((n, row) => n + row.n, 0);
     const total = reviewedTotal + candidateTotal;
-    $('database-summary').textContent = `Aktuelle Suche: ${total.toLocaleString('de-DE')} Treffer = ${reviewedTotal.toLocaleString('de-DE')} Fundstellen + ${candidateTotal.toLocaleString('de-DE')} OCR-Hinweise ohne freigegebenes Zitat.`;
+    const labels = {citation_checked: 'geprüfte Verweise ohne eigenes Zitat', needs_adjudication: 'offene Zuordnungen', ocr_unverified: 'ungeprüfte OCR-Verweise'};
+    const summary = [`${reviewedTotal.toLocaleString('de-DE')} Fundstellen`, ...byStatus.map(row => `${row.n} ${labels[row.status]}`)];
+    $('database-summary').textContent = `Aktuelle Suche: ${total.toLocaleString('de-DE')} Treffer = ${summary.join(' + ')}.`;
     if (entryOffset >= total) entryOffset = Math.max(0, Math.ceil(total / entryBatch) - 1) * entryBatch;
     renderTimeline(current, reviewedTotal, candidateTotal);
     const rows = reviewedTotal && entryOffset < reviewedTotal
@@ -347,7 +352,7 @@
     }
     const displayed = rows.length + candidates.length;
     $('entry-status').textContent = total
-      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · Am Bild geprüfte Fundstellen: ${reviewedTotal} · OCR-Verweise ohne freigegebenes Zitat: ${candidateTotal}.`
+      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · ${summary.join(' · ')}.`
       : 'Keine Fundstellen zu dieser Suche.';
     $('entry-page-status').textContent = total ? `Seite ${Math.floor(entryOffset / entryBatch) + 1} von ${Math.ceil(total / entryBatch)}` : 'Keine Treffer';
     $('entry-prev').disabled = entryOffset === 0;
@@ -393,7 +398,7 @@
   }
   Promise.all([
     initSqlJs({locateFile: filename => `vendor/sql.js/${filename}`}),
-    fetch('data/afd.sqlite?v=4caf71ac6ab6').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
+    fetch('data/afd.sqlite?v=c3bdc505b70b').then(response => { if (!response.ok) throw Error('SQLite nicht verfügbar'); return response.arrayBuffer(); })
   ]).then(([SQL, bytes]) => {
     db = new SQL.Database(new Uint8Array(bytes));
     totalPages = query('SELECT COUNT(*) AS n FROM pages')[0].n;

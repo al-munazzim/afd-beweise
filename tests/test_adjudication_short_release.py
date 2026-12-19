@@ -1,3 +1,4 @@
+from filing_history import before_recheck_candidates, before_recheck_evidence
 """Active short-adjudication release, independently of private working files."""
 import hashlib
 import json
@@ -26,8 +27,8 @@ class ShortReleaseTests(unittest.TestCase):
     def test_exact_public_mapping_and_preserved_rows(self):
         data = ROOT / 'data'
         release = json.loads((data / 'adjudication_short_release.json').read_text())
-        entries = json.loads((data / 'evidence.json').read_text())['entries']
-        ledger = json.loads((data / 'ocr_candidates.json').read_text())['entries']
+        entries = before_recheck_evidence(json.loads((data / 'evidence.json').read_text())['entries'])
+        ledger = before_recheck_candidates(json.loads((data / 'ocr_candidates.json').read_text())['entries'])
         by_id = {e['id']: e for e in entries}
         candidates = {c['id']: c for c in ledger}
         promoted = release['entries']
@@ -41,7 +42,7 @@ class ShortReleaseTests(unittest.TestCase):
                           'page-639-ref-278-02', 'page-221-ref-44-02', 'page-174-ref-137-03'])
         self.assertEqual({r['candidate_id'] for r in holds},
                          {'page-637-ref-274-05', 'page-583-ref-710-02'})
-        self.assertEqual(len(entries), 780)
+        self.assertEqual(len(entries), 831)
         self.assertEqual([e['id'] for e in entries[732:736]],
                          [r['entry_ids'][0] for r in promoted[:4]])
         self.assertEqual(digest([e for e in entries[:736] if e['id'] != 'filing-p174-b136' and e['id'] not in
@@ -100,11 +101,12 @@ class ShortReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 780)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 831)
             self.assertEqual(dict(db.execute('SELECT status,COUNT(*) FROM ocr_candidates GROUP BY status')),
-                             {'ocr_unverified': 2, 'citation_checked': 231,
-                              'needs_adjudication': 38, 'image_reviewed': 669, 'rejected': 2})
-            self.assertEqual(db.execute("SELECT beleg_number FROM filing_citations WHERE evidence_id='filing-p174-b136' ORDER BY beleg_number").fetchall(), [('136',), ('137',)])
+                             {'citation_checked': 198,
+                              'needs_adjudication': 17, 'image_reviewed': 725, 'rejected': 2})
+            self.assertEqual(db.execute("SELECT viewer_page, beleg_number FROM filing_citations WHERE evidence_id='filing-p174-b136' ORDER BY viewer_page, beleg_number").fetchall(),
+                             [(174, '136'), (174, '137'), (175, '136'), (175, '137')])
             for row in release['entries']:
                 self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                             (row['candidate_id'],)).fetchone(), ('image_reviewed',))

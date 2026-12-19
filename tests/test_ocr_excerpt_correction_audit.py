@@ -1,3 +1,4 @@
+from filing_history import before_recheck_candidates
 from test_database import historical_candidates
 """Hermetic public regression for eleven navigation-only OCR excerpt corrections."""
 import hashlib
@@ -62,7 +63,7 @@ class OcrExcerptCorrectionAuditTests(unittest.TestCase):
         self.assertEqual(set(ids), IDS)
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(digest(canonical(entries)), ENTRY_DIGEST)
-        ledger = json.loads(LEDGER.read_text(encoding='utf-8'))['entries']
+        ledger = before_recheck_candidates(json.loads(LEDGER.read_text(encoding='utf-8'))['entries'])
         self.assertEqual(len(ledger), 942)
         self.assertEqual(len({row['id'] for row in ledger}), len(ledger))
         by_id = {row['id']: row for row in ledger}

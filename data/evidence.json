@@ -777,7 +777,8 @@
       "id": "jean-pascal-hohm-youtube-2026-02-26-abschiebeflieger",
       "page_refs": [
         56,
-        57
+        57,
+        245
       ],
       "filing_citations": [
         {
@@ -785,6 +786,24 @@
           "collection_date": "2026-05-21",
           "beleg_number": "146",
           "viewer_page": 57
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "154",
+          "viewer_page": 57
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "146",
+          "viewer_page": 245
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "154",
+          "viewer_page": 245
         }
       ],
       "actors": [
@@ -798,6 +817,12 @@
           "id": "hessencam",
           "kind": "organization",
           "name": "hessencam",
+          "role": "publisher"
+        },
+        {
+          "id": "joachim-paul",
+          "kind": "person",
+          "name": "Joachim Paul",
           "role": "publisher"
         }
       ],
@@ -820,18 +845,31 @@
           "published_on": "2026-02-26",
           "accessed_on": "2026-04-27",
           "verification": "filing_only"
+        },
+        {
+          "id": "source-p245-b154-paul",
+          "type": "speech",
+          "platform": "Facebook",
+          "publisher_actor_id": "joachim-paul",
+          "title": "Videobeitrag zu Hohms Rede vom 13.02.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-20",
+          "accessed_on": "2026-03-26",
+          "verification": "filing_only"
         }
       ],
       "occurred_start": "2026-02-13",
       "occurred_end": "2026-02-13",
       "date_precision": "day",
       "date_basis": "attributed_in_filing",
-      "quote": "Wenn die zehntausenden Abschiebeflieger ihren Dienst verrichtet haben und dafür gesorgt wird, dass die ethnokulturelle Identität unseres Volkes erhalten wird, dann können wir über alles diskutieren. Aber solange dieses kleinste Ziel – dieser Kernauftrag unserer Partei – nicht erreicht ist, muss alles andere hintangestellt werden. Denn es gibt keine politische Kraft in diesem Land, die so entschieden und als einzige mit aller Entschlossenheit dafür kämpft, dass eben Deutschland das Land der Deutschen bleibt und wo es das nicht mehr ist – Köln – wieder wird.",
+      "quote": "Und deswegen sollten wir den Blick voll und ganz auf das richten, was vor uns liegt, und das ist der Kampf um unsere Heimat. […] Und das muss der kleinste gemeinsame Nenner sein, darum geht’s: Unser Deutschland, was seit Jahrhunderten unser Deutschland ist, auch in Zukunft unser Deutschland bleibt und Deutschland bleibt es nur, wenn dieses Land auch das Land der Deutschen bleibt. Wenn die zehntausenden Abschiebeflieger ihren Dienst verrichtet haben und dafür gesorgt wird, dass die ethnokulturelle Identität unseres Volkes erhalten wird, dann können wir über alles diskutieren. Aber solange dieses kleinste Ziel – dieser Kernauftrag unserer Partei – nicht erreicht ist, muss alles andere hintangestellt werden. Denn es gibt keine politische Kraft in diesem Land, die so entschieden und als einzige mit aller Entschlossenheit dafür kämpft, dass eben Deutschland das Land der Deutschen bleibt und wo es das nicht mehr ist – Köln – wieder wird.",
       "claim_in_filing": "Der Schriftsatz ordnet die Passage Jean-Pascal Hohms Rede vom 13.02.2026 zu (Materialsammlung 21.05.2026, Beleg Nr. 146).",
       "editorial_assessment": null,
       "verification_status": "reviewed",
       "reviewer": "Agentenprüfung und Koordinator-Bildabgleich 15.12.2026",
-      "notes": "Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz auf Bildseite(n) 57; Belegzeile auf Bildseite 57 geprüft. Einführung und Attribution auf Bildseite 56, Wortlaut und Beleg 146 auf Bildseite 57 geprüft. Daneben Beleg 154 (Joachim Paul, Facebook) als weitere Quelle derselben Passage; keine Zuschreibung des Zitats an Paul. Originalvideo nicht unabhängig geprüft; Veröffentlichungsdatum des YouTube-Videos ist nicht Rededatum."
+      "notes": "Einführung S. 56, kürzere Wiedergabe ab „Wenn die zehntausenden“ auf S. 57, längere Fassung mit gedruckter Auslassung auf S. 245. Beide Seiten nennen Beleg 146 und 154. Videos nicht unabhängig geprüft."
     },
     {
       "id": "thorsten-weiss-x-2025-08-15",
@@ -5988,6 +6026,7 @@
     {
       "id": "filing-p268-b401",
       "page_refs": [
+        101,
         267,
         268
       ],
@@ -5997,6 +6036,12 @@
           "collection_date": "2026-05-21",
           "beleg_number": "401",
           "viewer_page": 268
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "401",
+          "viewer_page": 101
         }
       ],
       "actors": [
@@ -6033,7 +6078,7 @@
       "editorial_assessment": null,
       "verification_status": "reviewed",
       "reviewer": "image-review-ocr-batch-004-part-9",
-      "notes": "Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz auf Bildseite(n) 268; Belegzeile auf Bildseite 268 geprüft. Wortlaut, Rolle und Beleggrenze am WebP geprüft. Instagram-Veröffentlichungsdatum ist kein gesichertes Datum der Rede. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig verifiziert."
+      "notes": "Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz auf Bildseite(n) 268; Belegzeile auf Bildseite 268 geprüft. Wortlaut, Rolle und Beleggrenze am WebP geprüft. Instagram-Veröffentlichungsdatum ist kein gesichertes Datum der Rede. Nur Schriftsatzbild geprüft; Originalquelle nicht unabhängig verifiziert. Auf S. 101 ist nur der erste Satz wiedergegeben."
     },
     {
       "id": "filing-p279-b198",
@@ -17049,7 +17094,8 @@
     {
       "id": "filing-p483-b182",
       "page_refs": [
-        483
+        483,
+        567
       ],
       "filing_citations": [
         {
@@ -17057,6 +17103,12 @@
           "collection_date": "2026-02-13",
           "beleg_number": "182",
           "viewer_page": 483
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "182",
+          "viewer_page": 567
         }
       ],
       "actors": [
@@ -24684,6 +24736,7 @@
     {
       "id": "filing-p593-b765",
       "page_refs": [
+        370,
         593
       ],
       "filing_citations": [
@@ -24692,6 +24745,12 @@
           "collection_date": "2026-05-21",
           "beleg_number": "765",
           "viewer_page": 593
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "348",
+          "viewer_page": 370
         }
       ],
       "actors": [
@@ -25939,6 +25998,7 @@
     {
       "id": "filing-p567-b196",
       "page_refs": [
+        483,
         567
       ],
       "filing_citations": [
@@ -25947,6 +26007,12 @@
           "collection_date": "2026-02-13",
           "beleg_number": "196",
           "viewer_page": 567
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "196",
+          "viewer_page": 483
         }
       ],
       "actors": [
@@ -26441,7 +26507,8 @@
       "id": "filing-p185-b6",
       "page_refs": [
         160,
-        185
+        185,
+        220
       ],
       "filing_citations": [
         {
@@ -26455,6 +26522,12 @@
           "collection_date": "2026-02-13",
           "beleg_number": "6",
           "viewer_page": 185
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "25",
+          "viewer_page": 220
         }
       ],
       "actors": [
@@ -26468,6 +26541,12 @@
           "id": "afd-nordrhein-westfalen",
           "kind": "organization",
           "name": "AfD Nordrhein-Westfalen",
+          "role": "publisher"
+        },
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
           "role": "publisher"
         }
       ],
@@ -26498,6 +26577,19 @@
           "published_on": null,
           "accessed_on": "2025-06-20",
           "verification": "filing_only"
+        },
+        {
+          "id": "source-p220-b25-weiss",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Retweet des Aust-Tweets vom 11.06.2025 durch Thorsten Weiß (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2025-07-04",
+          "verification": "filing_only"
         }
       ],
       "occurred_start": null,
@@ -26509,7 +26601,7 @@
       "editorial_assessment": null,
       "verification_status": "reviewed",
       "reviewer": "Privater Korrekturvorschlag aus Bildnachprüfung; unabhängige Zweit-QC ausstehend",
-      "notes": "Derselbe vollständig gedruckte Originalsatz auf S. 160 und 185; die Quellenbezeichnungen unterscheiden Tweet und Retweet. Tweetdatum ist nicht zwingend Retweetdatum. Nur Schriftsatzbilder geprüft, Original-X-Posts nicht unabhängig verifiziert. Keine Freigabe ohne erneute unabhängige QC des exakten korrigierten Eintrags."
+      "notes": "Derselbe vollständig gedruckte Originalsatz auf S. 160 und 185; die Quellenbezeichnungen unterscheiden Tweet und Retweet. Tweetdatum ist nicht zwingend Retweetdatum. Nur Schriftsatzbilder geprüft, Original-X-Posts nicht unabhängig verifiziert. Keine Freigabe ohne erneute unabhängige QC des exakten korrigierten Eintrags. S. 220: weitere Wiedergabe durch Thorsten Weiß."
     },
     {
       "id": "filing-p505-b242a-brandner-video",
@@ -28486,7 +28578,8 @@
     {
       "id": "filing-p174-b136",
       "page_refs": [
-        174
+        174,
+        175
       ],
       "filing_citations": [
         {
@@ -28500,6 +28593,18 @@
           "collection_date": "2026-11-27",
           "beleg_number": "137",
           "viewer_page": 174
+        },
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "136",
+          "viewer_page": 175
+        },
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "137",
+          "viewer_page": 175
         }
       ],
       "actors": [
@@ -28534,7 +28639,7 @@
       ],
       "quote": "Wie es Björn Höcke vor wenigen Monaten rezitiert hat, ‚Jugend muss durch Jugend geführt werden‘, und dieses Prinzip muss unser Leitstern sein. Diese Jugendorganisation muss Souveränität besitzen, Autonomie in ihren Entscheidungen und Handlungen. Und diese Jugendorganisation, liebe Freunde, muss die Speerspitze der jungen Rechten in Deutschland sein",
       "claim_in_filing": "Der Schriftsatz gibt einen Abschnitt aus Kevin Dorows Bewerbungsrede wieder (Belegkonvolut 27.11.2026, Beleg Nr. 136; daneben Transkript Nr. 137).",
-      "notes": "Abgegrenzter erster Redeblock S. 174 ab 5:54:20, Video- und Transkriptbeleg dort geprüft; separate Fragmente und wiederholte Belegzeilen S. 175 nicht angehängt. Originalvideo, Transkript und Sprecheridentität nicht unabhängig geprüft. Dieselbe Rede ist auf S. 174 zusätzlich mit Beleg 137 (Transkript desselben Videos) nachgewiesen; keine zweite Aussage.",
+      "notes": "Vollständiger erster Redeblock S. 174. Die Belege auf S. 175 betreffen die kürzere Wiederholung des ersten Satzes mit abweichender Zeichensetzung auf S. 174. Video und Transkript nicht unabhängig geprüft.",
       "occurred_start": null,
       "occurred_end": null,
       "date_precision": "unknown",
@@ -40067,6 +40172,2944 @@
       "verification_status": "reviewed",
       "reviewer": "Schriftsatzbild-Lesung, private Seitenleads, 18.12.2026",
       "notes": "Eigenständiger Zwischenruf; nicht Teil der Rede von Andreas Silbersack und nicht mit dem anderen Zwischenruf verbunden. Nur Wiedergabe im Schriftsatzbild geprüft; Originalprotokoll und Sprecherkontext nicht unabhängig verifiziert. Keine gedruckte Belegnummer."
+    },
+    {
+      "id": "filing-p074-b14",
+      "page_refs": [
+        74
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "14",
+          "viewer_page": 74
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p074-b14",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "X-Beitrag des Deutschland Kurier zum Interview mit Kotré (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-30",
+          "accessed_on": "2026-06-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das rechte Vorfeld muss in ganz Europa massiv unterstützt werden",
+      "claim_in_filing": "Der abgebildete Deutschland-Kurier-Beitrag schreibt die Aussage Lena Kotré zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz, 19.12.2026",
+      "notes": "Binnenzitat im Begleittext, nicht das Interviewtranskript unter Nr. 15. X-Beitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p077-b20",
+      "page_refs": [
+        77,
+        79
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "20",
+          "viewer_page": 77
+        },
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "24",
+          "viewer_page": 79
+        }
+      ],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p077-b20",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "lena-kotre",
+          "title": "X-Beitrag von Lena Kotré zu Bovino (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-31",
+          "accessed_on": "2026-06-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Besonders spannend fand ich den Austausch mit dem ehemaligen Offizier der US-Border-Patrol unter Trump, Gregory Bovino, der durch seine öffentlichkeitswirksame Amtsführung Millionen Illegale in den USA zur freiwilligen Ausreise motiviert hat, zusätzlich zu den üblichen Abschiebungen.",
+      "claim_in_filing": "Der Schriftsatz gibt Kotrés Kommentar zum Gespräch mit Gregory Bovino wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz, 19.12.2026",
+      "notes": "Wortlaut nach S. 79, Beleg 24; derselbe Absatz im Screenshot auf S. 77, Beleg 20. X-Beitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p119-b175",
+      "page_refs": [
+        119
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "175",
+          "viewer_page": 119
+        }
+      ],
+      "actors": [
+        {
+          "id": "katrin-ebner-steiner",
+          "kind": "person",
+          "name": "Katrin Ebner-Steiner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "katrin-ebner-steiner-tweet-2026-04-30",
+          "type": "social-post",
+          "platform": "X (als Tweet bezeichnet)",
+          "publisher_actor_id": "katrin-ebner-steiner",
+          "title": "Tweet vom 30.04.2026 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-30",
+          "accessed_on": "2026-04-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bevölkerungsaustausch",
+      "claim_in_filing": "Der Schriftsatz ordnet den Ausdruck einem Tweet von Katrin Ebner-Steiner vom 30.04.2026 zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung und Zweitlesung am Schriftsatz",
+      "notes": "Eigenständiges Einwortzitat unter (5). Der Schriftsatz gibt keinen weiteren Wortlaut dieses Tweets wieder. Original nicht geprüft."
+    },
+    {
+      "id": "filing-p122-b11",
+      "page_refs": [
+        122
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "11",
+          "viewer_page": 122
+        }
+      ],
+      "actors": [
+        {
+          "id": "maximilian-kneller",
+          "name": "Maximilian Kneller",
+          "kind": "person",
+          "aliases": [],
+          "role": "publisher"
+        },
+        {
+          "id": "krautzone",
+          "name": "krautzone",
+          "kind": "organization",
+          "aliases": [],
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": null,
+          "publisher_actor_id": "maximilian-kneller",
+          "title": "Repost",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-30",
+          "accessed_on": "2025-07-04",
+          "verification": "filing_only",
+          "id": "filing-p122-b11-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Bevölkerungsaustausch findet nicht statt!",
+      "claim_in_filing": "Der Schriftsatz beschreibt Knellers Repost vom 30.06.2025 und deutet die Aussage zur krautzone-Grafik ausdrücklich als ironisch gemeint und das Gegenteil besagend.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Knellers Repost vom 30.06.2025: „Ein Bevölkerungsaustausch findet nicht statt!“ ist die zitierte Aussage zum krautzone-Post, nicht Knellers eigene Rede."
+    },
+    {
+      "id": "filing-p141-b14-kaufner-1",
+      "page_refs": [
+        140,
+        141
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "14",
+          "viewer_page": 141
+        }
+      ],
+      "actors": [
+        {
+          "id": "dominik-kaufner",
+          "kind": "person",
+          "name": "Dominik Kaufner",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p141-b14-kaufner-1",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "dominik-kaufner",
+          "title": "Kaufner, Dominik: Tweets vom 08.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-08",
+          "accessed_on": "2025-07-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Lieber Kollege, ich werde mich sicherlich nicht von der Schicksalsfrage unseres Landes und Europas - dem Gelingen der Remigration - distanzieren, nur weil das bestimmte Juristen anraten. Dieses Gebaren ist vollkommen unpolitisch und wirkt hinsichtlich vergangener Äußerungen (nicht zuletzt Ihr eigenes Buch!) äußerst befremdlich. Dass die Gerichte eindeutig in eine antideutsche Richtung neigen, ist ja nicht erst seit gestern so. Und dass hysterisch an der Massenmigration und dem demographischen Umbau unseres Landes festgehalten bzw. der verfassungspolitischen Absicherung des ‚Offene Gesellschaft‘-Experiments gearbeitet wird, sowieso. Dazu brauchte man wohl nicht erst die farbrevolutionsartigen NGO-Aufmärsche vergangenes Jahr bezüglich des ‚Geheimtreffens‘",
+      "claim_in_filing": "Der Schriftsatz schreibt Dominik Kaufner die Ablehnung einer Distanzierung von der Remigration zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung R3",
+      "notes": "Zitatblock 1 vor der ersten Belegzeile 14 auf S. 141; Kontext auf S. 140. Nur die Wiedergabe im Schriftsatz geprüft, nicht der Originalpost."
+    },
+    {
+      "id": "filing-p141-b14-kaufner-2",
+      "page_refs": [
+        140,
+        141
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "14",
+          "viewer_page": 141
+        }
+      ],
+      "actors": [
+        {
+          "id": "dominik-kaufner",
+          "kind": "person",
+          "name": "Dominik Kaufner",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p141-b14-kaufner-2",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "dominik-kaufner",
+          "title": "Kaufner, Dominik: Tweets vom 08.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-08",
+          "accessed_on": "2025-07-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ja. Demographie ist Schicksal – Ihre Rede, oder? Der Erhalt der europäischen Völker in Europa ist eine existenzielle Frage, nicht bloß eine verfassungsrechtliche. Und alles, was ich konsumiere, ist legal – so legal wie Sellners Remigrationskonzept gemäß seines Buches.",
+      "claim_in_filing": "Laut Schriftsatz bezeichnet Dominik Kaufner Sellners Remigrationskonzept als legal.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung R3",
+      "notes": "Zitatblock 2 vor der ersten Belegzeile 14 auf S. 141; Kontext auf S. 140. Nur die Wiedergabe im Schriftsatz geprüft, nicht der Originalpost."
+    },
+    {
+      "id": "filing-p153-b128",
+      "page_refs": [
+        153
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "128",
+          "viewer_page": 153
+        }
+      ],
+      "actors": [
+        {
+          "id": "tommy-thormann",
+          "kind": "person",
+          "name": "Tommy Thormann",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "generation-deutschland",
+          "label": "Generation Deutschland"
+        }
+      ],
+      "sources": [
+        {
+          "id": "tommy-thormann-instagram-2026-06-02",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "tommy-thormann",
+          "title": "Instagram-Eintrag vom 02.06.2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-06-02",
+          "accessed_on": "2026-06-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "I [Herz] Hatespeech",
+      "claim_in_filing": "Laut Schriftsatz veröffentlichte Tommy Thormann auf Instagram zwei Fotos, auf denen er mit einem T-Shirt mit dieser Aufschrift posierte.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokaler Bildabgleich",
+      "notes": "Aufschrift und Belegzeile auf Seite 153 bildgeprüft. [Herz] wie gedruckt. Thormann ist als Veröffentlichender der Fotos genannt, nicht als Urheber der Aufschrift. Originalbeitrag nicht geprüft."
+    },
+    {
+      "id": "afd-rheinland-pfalz-facebook-2024-05-07-umvolkung",
+      "page_refs": [
+        161
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "29",
+          "viewer_page": 161
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "413",
+          "viewer_page": 161
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-rheinland-pfalz",
+          "kind": "organization",
+          "name": "AfD Rheinland-Pfalz",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "umvolkung",
+          "label": "Umvolkung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "afd-rheinland-pfalz-facebook-2024-05-07-umvolkung",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-rheinland-pfalz",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-07",
+          "accessed_on": "2026-04-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es gibt hier nichts zu sehen. Eine Umvolkung findet nicht statt. Bitte gehen Sie weiter.",
+      "claim_in_filing": "Der Schriftsatz nennt die AfD Rheinland-Pfalz als Veröffentlicherin des Beitrags (Nr. 29, 413).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "bernd-schattner-facebook-2024-05-07-umvolkung",
+      "page_refs": [
+        161
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "29",
+          "viewer_page": 161
+        }
+      ],
+      "actors": [
+        {
+          "id": "bernd-schattner",
+          "kind": "person",
+          "name": "Bernd Schattner",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "umvolkung",
+          "label": "Umvolkung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bernd-schattner-facebook-2024-05-07-umvolkung",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "bernd-schattner",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-07",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es gibt hier nichts zu sehen. Eine Umvolkung findet nicht statt. Bitte gehen Sie weiter.",
+      "claim_in_filing": "Der Schriftsatz nennt Bernd Schattner als weiteren Veröffentlicher des Beitrags der AfD Rheinland-Pfalz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p163-b164",
+      "page_refs": [
+        162,
+        163
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "164",
+          "viewer_page": 163
+        }
+      ],
+      "actors": [
+        {
+          "id": "nicole-hoechst",
+          "kind": "person",
+          "name": "Nicole Höchst",
+          "role": "attributed_author"
+        },
+        {
+          "id": "journalistenwatch",
+          "name": "Journalistenwatch",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "nicole-hoechst",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-15",
+          "accessed_on": "2026-04-23",
+          "verification": "filing_only",
+          "id": "filing-p163-b164-s1"
+        },
+        {
+          "type": "press",
+          "platform": "www.journalistenwatch.com",
+          "publisher_actor_id": "journalistenwatch",
+          "title": "Höchst brisant: Höchst brisant: Kalergi, der Große Austausch und ein verdeckter Völkermord",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-15",
+          "accessed_on": null,
+          "verification": "filing_only",
+          "id": "filing-p163-b164-s2"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Was wäre, wenn wir gerade lustvoll hypermoralisch sediert an unserer eigenen Auslöschung mitwirken? Was wäre, wenn der ‚Große Austausch‘ ungleich umfassender wäre, weil er hypothetisch auf die Auslöschung aller Europäer abzielen würde – überall auf der Welt? Was wäre, wenn sie nicht unmittelbar getötet würden (‚auch wenn sie zunehmend tatsächlich ermordet, vergewaltigt, misshandelt, verfolgt, gedemütigt und dem Hass der aufgezwungenen kolonialen Besatzer ausgesetzt wären – vor allem durch die eigenen Regierungen‘, so Camus) – sondern stattdessen durch ‚Ersatzmigration‘ verdrängt und eben ‚ersetzt‘ würden? Was wäre, wenn neben allen rechtsstaatlichen, technologischen, medialen und bildhaften ‚Errungenschaften‘ der Moderne gerade die des Völkermords die verblüffendste wären? Was wäre, wenn sie auf Werbung, ‚Kommunikation‘, Dauerberieselung durch Musik, Unterhaltung, Trancezuständen, Drogen und der vollständigen Kontrolle eines genozidalen Blocks über Schulen, Universitäten, Justiz, Medien, organische Intellektuelle sowie Netzwerke aus Denunziation, Diffamierung, Hetzkampagnen und Belästigungsmilizen aufbaute? […] Hypothese 4 schließlich sieht die bevölkerungsersetzende Entwicklung […] als Umsetzung eines lange gefassten Plans, der auf Vordenker wie Richard von Coudenhove-Kalergi zurückgeht, der 1925 in ‚Praktischer Idealismus‘ […] schrieb: ‚Der Mensch der fernen Zukunft wird Mischling sein. Die eurasisch-negroide Zukunftsrasse, äußerlich der altägyptischen ähnlich, wird die Vielfalt der Völker durch eine Vielfalt der Persönlichkeiten ersetzen.‘ […] Dennoch kann man Kalergis Arbeit als geistige Grundlage für den ‚Großen Austausch‘ durch bewusste ethnische Vermischung und Bevölkerungsumgestaltung lesen. […] Was wäre, wenn Eliten das als Teil der EU-Integration umsetzten, um eine ‚eurasisch-negroide Zukunftsrasse‘ frei nach Kalergi zu schaffen? […] Die aktuelle Demografie-Entwicklung – sinkende einheimische Geburtenrate und die anhaltende Nettozuwanderung aus Afrika, Naher Osten, Asien – führt langfristig zu genau dieser gemischten Bevölkerungsstruktur. […] Kalergi hat eine langfristige demografische Entwicklung prognostiziert (gemischte Bevölkerung durch Globalisierung, sinkende Vorurteile, Migrationstrends). […] Die Politik in Brüssel und den nationalen Regierungen der EU hat längst Maßnahmen getroffen, die diese Entwicklung ermöglichen und fördern, und keineswegs verhindern – durch Familiennachzug, Asylrecht, Arbeitsmigration, begrenzte Rückführungen. Ebenfalls Fakt. Wenn die Politik das nicht wollte, hätte sie andere Maßnahmen ergriffen (striktere Grenzen, keine Familienzusammenführung, massive Rückführungen, pronatalistische Politik mit sehr hohem Erfolg). Und da das Ergebnis Kalergis Prognose äußerlich entspricht, liegt nahe, dass es zumindest bewusst in Kauf genommen oder sogar gewollt ist. […] Ob diese These zutrifft, hängt davon ab, ob man die offiziellen Erklärungen akzeptiert oder für vorgeschoben hält. Beides ist möglich; ein endgültiger Beweis für die eine oder andere Sicht fehlt. Und es gibt tatsächlich eine politische Steuerung von Migration in Europa. Sie entsteht aus EU-Freizügigkeit, Asylrecht, Familiennachzug, Arbeitsmigration, nationalen Entscheidungen. Diese Politik wird meist mit wirtschaftlichen, humanitären oder rechtlichen Argumenten begründet und natürlich nicht mit Kalergis Idee. Ob ihre langfristigen demografischen Folgen ausreichend bedacht wurden, ist eine legitime politische Streitfrage. Aber die Steuerung selbst lässt sich anhand konkreter Gesetze und Institutionen sehr klar nachvollziehen. Die Frage, die wir stellen müssen, lautet: Wird hier gezielt Politik gegen Europäer gemacht, oder sind dies alles nur Folgen eines Politikversagens? […] Also, was stimmt nun? Sie haben Recht: Der worst-case eines großen Plans klingt viel zu ungeheuerlich und monströs, um wahr zu sein. […] Was wäre aber, wenn es auch hier genau wahr wäre und das, was hier vor sich ginge, genau den perfiden Plan folgt? Wären wir dann nicht verpflichtet, diesem antidemokratischen und selbstzerstörerischen Tun ein demokratisches Ende zu setzen? Wenn Sie all das für Quatsch halten oder es ganz grandios finden, die Heimat ihrer Großeltern und Enkelkindern Fremden zu hinterlassen, die keinen Bezug zu diesem Land, unserem Traditionen und unserem Erbe haben und dessen Zerstörung gleichgültig in Kauf nehmen, dann wählen Sie einfach weiter die Kartellparteien. Für alle anderen gibt es eine Alternative.",
+      "claim_in_filing": "Höchsts Journalistenwatch-Kolumne vom 15.03.2026 reicht von „Was wäre, wenn wir gerade“ bis „eine Alternative.“; Nr. 164 nennt auch Facebook und für Journalistenwatch einen früheren Abruf 23.04.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Höchsts Journalistenwatch-Kolumne vom 15.03.2026 reicht von „Was wäre, wenn wir gerade“ bis „eine Alternative.“; Nr. 164 nennt auch Facebook und für Journalistenwatch einen früheren Abruf 23.04.2025."
+    },
+    {
+      "id": "filing-p173-b133",
+      "page_refs": [
+        173
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "133",
+          "viewer_page": 173
+        },
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "134",
+          "viewer_page": 173
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "attributed_author"
+        },
+        {
+          "id": "berliner-zeitung",
+          "name": "Berliner Zeitung",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        },
+        {
+          "id": "tagesschau",
+          "name": "tagesschau",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "generation-deutschland",
+          "label": "Generation Deutschland"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "platform": "Berliner Zeitung",
+          "publisher_actor_id": "berliner-zeitung",
+          "title": "Björn Höcke bedient sich eines Leitsatzes der Hitlerjugend",
+          "identifier": null,
+          "url": "https://www.berliner-zeitung.de/news/bjoern-hoecke-bedient-sich-eines-leitsatzes-der-hitlerjugend-li.2347879",
+          "archive_url": null,
+          "published_on": "2025-08-08",
+          "accessed_on": null,
+          "verification": "filing_only",
+          "id": "filing-p173-b133-s1"
+        },
+        {
+          "type": "press",
+          "platform": "tagesschau",
+          "publisher_actor_id": "tagesschau",
+          "title": "Auf Radikalkurs",
+          "identifier": null,
+          "url": "https://www.tagesschau.de/investigativ/kontraste/afd-jugend-104.html",
+          "archive_url": null,
+          "published_on": "2025-09-18",
+          "accessed_on": null,
+          "verification": "filing_only",
+          "id": "filing-p173-b133-s2"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Jugend muss durch Jugend geführt werden",
+      "claim_in_filing": "Der Schriftsatz schreibt Björn Höcke diesen Satz zur AfD-Jugendorganisation auf X am 01.08.2025 zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Berliner Zeitung vom 08.08.2025 belegt Höckes X-Satz „Jugend muss durch Jugend geführt werden“ mit Nr. 134 zusammen."
+    },
+    {
+      "id": "filing-p173-b50",
+      "page_refs": [
+        173
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "50",
+          "viewer_page": 173
+        }
+      ],
+      "actors": [
+        {
+          "id": "welt",
+          "kind": "organization",
+          "name": "WELT",
+          "role": "publisher"
+        },
+        {
+          "id": "kevin-dorow",
+          "kind": "person",
+          "name": "Kevin Dorow",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "platform": "www.welt.de",
+          "publisher_actor_id": "welt",
+          "title": "‚Vernünftig, zwischen dem ‚Passdeutschen‘ und dem ‚Volksdeutschen‘ zu unterscheiden‘",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-16",
+          "accessed_on": null,
+          "verification": "filing_only",
+          "id": "filing-p173-b50-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der ‚Volkstumsbezogene Vaterlandsbegriff‘ seiner Burschenschaft sage aus, ‚dass Deutscher ist, wer zur deutschen Volksgemeinschaft gehört‘. Auch deutsche Minderheiten im Ausland könnten ‚Teile der deutschen Volksgemeinschaft‘ sein. Es gehe um eine ‚Form von Schicksalsgemeinschaft‘. Die AfD wolle nichts daran ändern, dass alle deutschen Staatsbürger dieselbe Rechte genießen. Man müsse dennoch zwischen Staatsvolk und Volk trennen. ‚Sehr wohl möglich‘ sei es außerdem, ‚Menschen, die kein Interesse daran haben, sich zu assimilieren, unter bestimmten Bedingungen dazu zu bringen, dass sie freiwillig das Land wieder verlassen.‘",
+      "claim_in_filing": "Eigenständiger WELT-Block über Dorow von „Der ‚Volkstumsbezogene Vaterlandsbegriff‘“ bis „wieder verlassen.‘“; indirekte Rede der Zeitung, kein durchgehender Dorow-O-Ton.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Eigenständiger WELT-Block über Dorow von „Der ‚Volkstumsbezogene Vaterlandsbegriff‘“ bis „wieder verlassen.‘“; indirekte Rede der Zeitung, kein durchgehender Dorow-O-Ton."
+    },
+    {
+      "id": "filing-p200-b78",
+      "page_refs": [
+        200
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "78",
+          "viewer_page": 200
+        }
+      ],
+      "actors": [
+        {
+          "id": "tucker-carlson",
+          "kind": "person",
+          "name": "Tucker Carlson",
+          "role": "speaker"
+        },
+        {
+          "id": "torsten-czuppon",
+          "kind": "person",
+          "name": "Torsten Czuppon",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p200-b78",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "torsten-czuppon",
+          "title": "Facebook-Eintrag von Torsten Czuppon vom 24.07.2025 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-24",
+          "accessed_on": "2025-08-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Verändert man die Bevölkerung eines Landes, verändert man das Land. Wenn die aktuellen Geburtenraten und der Zustrom von Nichtdeutschen weitergehen, wird es in 100 Jahren mehrheitlich nicht mehr deutsch sein, das ist die Definition von Bevölkerungsaustausch (Replacement)",
+      "claim_in_filing": "Dem Schriftsatz zufolge teilte Torsten Czuppon einen Beitrag des Deutschland-Kuriers mit einem Tucker Carlson zugeschriebenen Zitat.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Anderer teilender Account als auf S. 232 und 221. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p201-b3",
+      "page_refs": [
+        200,
+        201
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "3",
+          "viewer_page": 201
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-muenchen-ost",
+          "kind": "organization",
+          "name": "AfD-Kreisverband München-Ost",
+          "role": "publisher",
+          "aliases": [
+            "AfD-Kreisverband München Ost"
+          ]
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p201-b3",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-muenchen-ost",
+          "title": "Vom AfD-Kreisverband München Ost geteilter Facebook-Eintrag vom 29.03.2023 (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-03-29",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Humza Yousaf ist vor wenigen Tagen in Schottland zum ersten muslimischen Ministerpräsident gewählt worden. Wir sehen daher, dass die Zurückdrängung der europäischen Völker überall auf Hochtouren läuft. In Deutschland leistete bekanntlich die Massenmigrations-Kanzlerin Merkel dazu einen erheblichen Beitrag, als sie 2015 illegal Millionen von Wirtschaftsmigranten einwandern ließ. […] Folgen sind steigende Kriminalität, Wohnungsknappheit, Einwanderung in die Sozialsysteme ohne adäquate Gegenleistung und eine Gesellschaft, in der man als Einheimischer ein Fremder im eigenen Land ist. Die Identität der eigenen Nation und des eigenen Volkes erhalten zu wollen, ist ein natürliches und überlebensnotwendiges Verlangen eines jedes Menschen. Die Vertreter der Massenmigration wollen all jenes zerstören, um sich durch einen globalen Einheitsbrei effektivere Kontroll- und Machtausübungsmöglichkeiten zu verschaffen. Denn ohne Identität, nationales und kulturelles Selbstbewusstsein sind die Massen leichter zu kontrollieren. […] Wenn das Treiben der Regierenden und Lobbyisten der Atlantik-Brücke nicht gestoppt wird, wird auch unser Deutschland in wenigen Jahren nicht mehr existieren und künftige Generationen würden einer unsicheren und ungewissen Zukunft entgegen blicken. […] Wir haben nur dieses eine Deutschland, holen wir es uns zurück!",
+      "claim_in_filing": "Der Schriftsatz schreibt Rene Dierkes diesen Kommentar zur Wahl Humza Yousafs zum schottischen Ministerpräsidenten zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Schriftsatz-WebP-Bildprüfung",
+      "notes": "Zitatblock auf S. 200 unter 14) (1), Beleg auf S. 201. Das Datum bezeichnet das Teilen durch den Kreisverband, nicht zwingend die Erstveröffentlichung. Originalbeitrag nicht unabhängig geprüft."
+    },
+    {
+      "id": "mary-khan-hohloch-telegram-2025-08-06",
+      "page_refs": [
+        208
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "17",
+          "viewer_page": 208
+        }
+      ],
+      "actors": [
+        {
+          "id": "mary-khan-hohloch",
+          "name": "Mary Khan-Hohloch",
+          "aliases": [
+            "Mary Khan"
+          ],
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "mary-khan-hohloch-telegram-2025-08-06",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "mary-khan-hohloch",
+          "title": "Telegram-Beitrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-06",
+          "accessed_on": "2025-08-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zwischen 2014 und 2023 ist die Zahl der Ausländer in Deutschland um 8,7 Millionen gestiegen. Im gleichen Zeitraum ist die Zahl der Deutschen ohne Migrationshintergrund um rund 1 Million gesunken. […] Nicht durch natürlichen Wandel, sondern durch eine massive, politisch gewollte Zuwanderung. Statt unser Land für unsere Kindern zu erhalten, wird es durch offene Grenzen und falsche Anreize systematisch umgeformt. […] Wir fordern: Grenzen sichern, Rückführung statt Neubürger. Demographie durch Familien stärken – nicht durch Migration ersetzen! Die AfD steht für den Erhalt unserer Heimat – nicht für ihren Umbau!",
+      "claim_in_filing": "Der Schriftsatz schreibt diesen Telegram-Beitrag Mary Khan-Hohloch zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung R2",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Erste Belegzeile Nr. 17 (Khan, Mary); die zweite betrifft einen Repost. „unsere Kindern“ wie gedruckt."
+    },
+    {
+      "id": "filing-p231-b68",
+      "page_refs": [
+        231
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "68",
+          "viewer_page": 231
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtraete-heidelberg",
+          "kind": "organization",
+          "name": "AfD-Stadträte Heidelberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p388-b68",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtraete-heidelberg",
+          "title": "Facebook-Eintrag zur Einreise und Inhaftierung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-17",
+          "accessed_on": "2025-09-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Trotz Masseneinbürgerungen steigt der Anteil an Ausländern unter den Inhaftierten auf ca. 50%. Die Häftlinge mit Doppelpass werden als ‚Deutsche‘ gezählt.",
+      "claim_in_filing": "Der Schriftsatz sieht in der Aussage der Heidelberger Fraktion eine Zuordnung Eingebürgerter zu Ausländern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Seitenbildprüfung",
+      "notes": "Wortlaut und Belegzeile auf S. 231 bildgeprüft. Nur die Wiedergabe im Schriftsatz geprüft, nicht die Originalquelle."
+    },
+    {
+      "id": "filing-p235-b42",
+      "page_refs": [
+        235
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "42",
+          "viewer_page": 235
+        }
+      ],
+      "actors": [
+        {
+          "id": "tucker-carlson",
+          "kind": "person",
+          "name": "Tucker Carlson",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-offenbach-land",
+          "name": "AfD Offenbach-Land",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-p235-b42",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-offenbach-land",
+          "title": "AfD Offenbach-Land, geteilter Facebook-Eintrag vom 24.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-24",
+          "accessed_on": "2025-07-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‘Verändert man die Bevölkerung eines Landes, verändert man das Land. Wenn die aktuellen Geburtenraten und der Zustrom von Nichtdeutschen weitergehen, wird es in 100 Jahren mehrheitlich nicht mehr deutsch sein, das ist die Definition von Bevölkerungsaustausch (Replacement).‘ Tucker Carlson im Interview mit Paul Ronzheimer am 20.07.2025",
+      "claim_in_filing": "Der Schriftsatz führt unter AfD-Kreisverband Offenbach-Land einen geteilten Facebook-Eintrag mit einem Tucker Carlson zugeschriebenen Interviewzitat an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung des Schriftsatzes, S. 235",
+      "notes": "Vollständiger Beitragsblock einschließlich Zuschreibung. Nur der Text bis einschließlich „(Replacement).“ wird Carlson zugeschrieben. Der 20.07.2025 steht in der Interviewangabe, der 24.07.2025 in der Facebook-Belegzeile. Weder Interview noch Beitrag unabhängig geprüft."
+    },
+    {
+      "id": "filing-p247-b155",
+      "page_refs": [
+        247
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "155",
+          "viewer_page": 247
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-richard-behr",
+          "kind": "person",
+          "name": "Jan Richard Behr",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "jan-richard-behr",
+          "title": "Tweets",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-11",
+          "accessed_on": "2025-06-12",
+          "verification": "filing_only",
+          "id": "filing-p247-b155-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "1. Thema Remigration: Hier liegt Kubitschek richtig. Falsch ist Krahs Affirmation des linken Strohmanns, dass die Forderung nach Remigration eine Zweiklassengesellschaft der Staatsbürger implizieren würde. […]\n\nStattdessen muss der Begriff genutzt werden, um unser politisches Ziel zu beschreiben, so viele wie notwendig, immer gemäß unseres Programmes, abzuschieben, damit die relative ethnokulturelle Homogenität sichergestellt werden kann.",
+      "claim_in_filing": "Behrs Tweets vom 11.06.2025 erscheinen als ein durchgehend geklammerter Block von „1. Thema Remigration“ bis „sichergestellt werden kann.“",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Behrs Tweets vom 11.06.2025 erscheinen als ein durchgehend geklammerter Block von „1. Thema Remigration“ bis „sichergestellt werden kann.“"
+    },
+    {
+      "id": "filing-p248-b157",
+      "page_refs": [
+        247,
+        248
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "157",
+          "viewer_page": 248
+        }
+      ],
+      "actors": [
+        {
+          "id": "patrick-heinz",
+          "kind": "person",
+          "name": "Patrick Heinz",
+          "role": "speaker"
+        },
+        {
+          "id": "junge-alternative-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "Junge Alternative Nordrhein-Westfalen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ja-nrw-telegram-2024-04-06",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "junge-alternative-nordrhein-westfalen",
+          "title": "Junge Alternative Nordrhein-Westfalen: Telegram-Beitrag vom 06.04.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-06",
+          "accessed_on": "2024-04-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Männer setzen Grenzen, nicht nur bei ihren Frauen und Kindern, sondern im wahrsten Sinne des Wortes bei ihren Landesgrenzen. Wenn ein Volk, wie etwa jetzt, durch Migration massiv bedroht wird, dann sind es die echten Männer, die eine rote Linie ziehen und ihr Volk, ihre Ältesten, ihre Familien, ihre Frauen verteidigen wollen. Es sind die Feiglinge einer Gesellschaft, die den Kopf in den Sand stecken und so tun, als gäbe es gar keine Gefahr, in der Hoffnung verschont zu bleiben. Ich garantiere euch, hätte man nicht mindestens seit den 60ern versucht, uns die traditionelle Männlichkeit zu nehmen und das Männlichkeitsbewusstsein zu tilgen, dann gäbe es heute weder illegale noch kriminelle Migranten. Intoleranz ist männlich. Intoleranz ist das, was uns als Volk dazu verholfen hat, über Jahrhunderte zu wachsen und zu gedeihen. Deswegen sei intolerant! Ein Mann, der alles toleriert, steht für nichts.",
+      "claim_in_filing": "Der Schriftsatz ordnet die Äußerung unter Punkt 3 (1) Patrick Heinz zu und verweist auf einen Telegram-Beitrag der Jungen Alternative Nordrhein-Westfalen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Bildprüfung",
+      "notes": "Der Zitatblock beginnt auf Seite 247 und endet auf Seite 248 vor Beleg 157. Der Telegram-Beitrag wurde nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p250-b163",
+      "page_refs": [
+        249,
+        250
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "163",
+          "viewer_page": 250
+        }
+      ],
+      "actors": [
+        {
+          "id": "reinhild-goes",
+          "name": "Reinhild Goes",
+          "kind": "person",
+          "aliases": [],
+          "role": "publisher"
+        },
+        {
+          "id": "krautzone",
+          "name": "krautzone",
+          "kind": "organization",
+          "aliases": [],
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "reinhild-goes",
+          "title": "Instagram-Story",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-27",
+          "accessed_on": "2026-04-28",
+          "verification": "filing_only",
+          "id": "filing-p250-b163-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Überfremdung nimmt weiter Fahrt auf",
+      "claim_in_filing": "„Überfremdung nimmt weiter Fahrt auf“ ist die ausdrücklich zitierte vollständige Überschrift der Europakarte im von Goes kommentarlos geteilten Krautzone-Post vom 19.04.2026; Rest Zusammenfassung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. „Überfremdung nimmt weiter Fahrt auf“ ist die ausdrücklich zitierte vollständige Überschrift der Europakarte im von Goes kommentarlos geteilten Krautzone-Post vom 19.04.2026; Rest Zusammenfassung."
+    },
+    {
+      "id": "julia-gehrckens-instagram-2026-01-12-bild",
+      "page_refs": [
+        251
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "167",
+          "viewer_page": 251
+        }
+      ],
+      "actors": [
+        {
+          "id": "julia-gehrckens",
+          "kind": "person",
+          "name": "Julia Gehrckens",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnic-identity",
+          "label": "Ethnische Zugehörigkeit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "julia-gehrckens-instagram-2026-01-12-bild",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "julia-gehrckens",
+          "title": "Instagram-Story",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-12",
+          "accessed_on": "2026-01-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "WHITE GIRL WINTER",
+      "claim_in_filing": "Der Schriftsatz nennt Julia Gehrckens als Verbreiterin eines unkommentiert geteilten Beitrags von „generationremigration“ vom 11.01.2026. Wiedergegeben ist die Bildaufschrift.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "julia-gehrckens-instagram-2026-01-12-text",
+      "page_refs": [
+        251
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "167",
+          "viewer_page": 251
+        }
+      ],
+      "actors": [
+        {
+          "id": "julia-gehrckens",
+          "kind": "person",
+          "name": "Julia Gehrckens",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnic-identity",
+          "label": "Ethnische Zugehörigkeit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "julia-gehrckens-instagram-2026-01-12-text",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "julia-gehrckens",
+          "title": "Instagram-Story",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-12",
+          "accessed_on": "2026-01-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ski season is open",
+      "claim_in_filing": "Der Schriftsatz nennt Julia Gehrckens als Verbreiterin eines unkommentiert geteilten Beitrags von „generationremigration“ vom 11.01.2026. Wiedergegeben ist der Begleittext.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p257-b176",
+      "page_refs": [
+        257
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "176",
+          "viewer_page": 257
+        }
+      ],
+      "actors": [
+        {
+          "id": "franz-schmid",
+          "name": "Franz Schmid",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "helmut-strauf",
+          "name": "Helmut Strauf",
+          "kind": "person",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "voelkischer-volksbegriff",
+          "label": "Völkischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p257-b176",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "helmut-strauf",
+          "title": "Instagram-Story vom 22.05.2026",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-22",
+          "accessed_on": "2026-05-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es waren Türken. Ein Stück Papier und deutsche Kreissäle machen einen nicht zum Deutschen!",
+      "claim_in_filing": "Der Schriftsatz zitiert Franz Schmid aus einem Tweet vom 15.07.2023 und berichtet, Helmut Strauf habe Schmids Story dazu unkommentiert geteilt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokaler Bildabgleich",
+      "notes": "Die Belegzeile bezeichnet Straufs Instagram-Story, nicht den ursprünglichen Tweet. Wortlaut und Belegzeile auf Seite 257 bildgeprüft. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p291-b86",
+      "page_refs": [
+        291
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "86",
+          "viewer_page": 291
+        }
+      ],
+      "actors": [
+        {
+          "id": "sven-tritschler",
+          "kind": "person",
+          "name": "Sven Tritschler",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p291-b86",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "sven-tritschler",
+          "title": "Facebook-Eintrag vom 31.08.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-31",
+          "accessed_on": "2025-10-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Gestochen werden im Park",
+      "claim_in_filing": "Der Schriftsatz nennt dies als Überschrift einer von Sven Tritschler veröffentlichten Collage mit einer Biene und einem Meme.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Lokale Seitenbildprüfung",
+      "notes": "Wortlaut und Belegzeile auf S. 291 bildgeprüft. Nur die Wiedergabe im Schriftsatz geprüft, nicht die Originalquelle."
+    },
+    {
+      "id": "thomas-de-jesus-fernandes-instagram-2025-09-08-milei",
+      "page_refs": [
+        320
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "90",
+          "viewer_page": 320
+        }
+      ],
+      "actors": [
+        {
+          "id": "thomas-de-jesus-fernandes",
+          "kind": "person",
+          "name": "Thomas de Jesus Fernandes",
+          "role": "publisher"
+        },
+        {
+          "id": "milei-auf-deutsch",
+          "name": "Milei auf Deutsch",
+          "kind": "organization",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "thomas-de-jesus-fernandes-instagram-2025-09-08-milei",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "thomas-de-jesus-fernandes",
+          "title": "Instagram-Story",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-08",
+          "accessed_on": "2025-09-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Migration ist kein Problem, das Problem ist die Invasion",
+      "claim_in_filing": "Der Schriftsatz nennt Fernandes als Veröffentlicher der Story des Kanals „Milei auf Deutsch“ und zitiert die Bildbeschriftung, nicht eine Aussage Mileis.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p353-b260",
+      "page_refs": [
+        353
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "260",
+          "viewer_page": 353
+        }
+      ],
+      "actors": [
+        {
+          "id": "albert-breininger",
+          "kind": "person",
+          "name": "Albert Breininger",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "albert-breininger",
+          "title": "Geteilter Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-26",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only",
+          "id": "filing-p353-b260-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Messer-Fachkräfte",
+      "claim_in_filing": "„Messer-Fachkräfte“ steht allein unter (1) vor Nr. 260, Breiningers geteiltem Facebook-Eintrag vom 26.05.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. „Messer-Fachkräfte“ steht allein unter (1) vor Nr. 260, Breiningers geteiltem Facebook-Eintrag vom 26.05.2025."
+    },
+    {
+      "id": "filing-p353-b345",
+      "page_refs": [
+        353
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "345",
+          "viewer_page": 353
+        }
+      ],
+      "actors": [
+        {
+          "id": "albert-breininger",
+          "kind": "person",
+          "name": "Albert Breininger",
+          "role": "publisher"
+        },
+        {
+          "id": "anabel-schunke",
+          "kind": "person",
+          "name": "Anabel Schunke",
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kultur",
+          "label": "Migration und Kultur"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "albert-breininger",
+          "title": "Geteilter Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-02",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only",
+          "id": "filing-p353-b345-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Diese Länder sehen aus wie sie aussehen, weil diese Menschen so sind wie sie sind. Ihre Kultur, ihre Religion, ihre Werte, ihre Sozialisation. Und wir holen alles hier her und denken, dass das nichts mit unseren Gesellschaften macht. Das ist so maximal dumm. Und das Schlimmste ist: Solche Bilder sind erst der Anfang.",
+      "claim_in_filing": "„Diese Länder sehen aus“ bis „erst der Anfang.“ ist der Kommentar zum von Breininger geteilten Schunke-Video, keine ausgewiesene Eigenrede Breiningers.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. „Diese Länder sehen aus“ bis „erst der Anfang.“ ist der Kommentar zum von Breininger geteilten Schunke-Video, keine ausgewiesene Eigenrede Breiningers."
+    },
+    {
+      "id": "rene-dierkes-fr-montage-2024-05-01",
+      "page_refs": [
+        357
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "202",
+          "viewer_page": 357
+        }
+      ],
+      "actors": [
+        {
+          "id": "frankfurter-rundschau",
+          "name": "Frankfurter Rundschau",
+          "kind": "organization",
+          "role": "publisher"
+        },
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "rene-dierkes-fr-montage-2024-05-01",
+          "type": "press",
+          "platform": "www.fr.de",
+          "publisher_actor_id": "frankfurter-rundschau",
+          "title": "AfD-Abgeordneter Dierkes richtet Post an CDU - und erntet harsche Kritik",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-01",
+          "accessed_on": "2026-04-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Einladung zur Veranstaltung. DR. FUKKEN MANN. Listenplatz 1",
+      "claim_in_filing": "Der Schriftsatz gibt die Aufschrift einer von Dierkes auf X veröffentlichten Montage unter Verweis auf die Frankfurter Rundschau wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "rene-dierkes-freilich-2024-05-02",
+      "page_refs": [
+        357
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "202",
+          "viewer_page": 357
+        }
+      ],
+      "actors": [
+        {
+          "id": "freilich",
+          "name": "FREILICH",
+          "kind": "organization",
+          "role": "publisher"
+        },
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "rene-dierkes-freilich-2024-05-02",
+          "type": "press",
+          "platform": "www.freilichmagazin.com",
+          "publisher_actor_id": "freilich",
+          "title": "Rene Dierkes (AfD) über Social Media: ‚Ich finde das lustig und angebracht!‘",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-02",
+          "accessed_on": "2026-04-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich habe vor einigen Tagen bei Roger Beckamp das Bild des arabischen CDU-Plakats gesehen. Ich habe es zuerst für einen Scherz gehalten, bis dann die BILD-Zeitung darüber berichtete. Da dies durch Humor kaum zu überbieten ist, habe ich mich kurzerhand beschlossen, das alte Meme des ‚Fukkenmann‘ auf die CDU-Liste zu setzen. Eine ‚konservative‘ Partei, die auf der einen Seite Abschiebungen und Sicherheit fordert und auf der anderen Seite durch arabischsprachige Plakatierungen den Clan-Filz und Parallelgesellschaften aktiv fördert, muss sich auch gefallen lassen, dass ich mich darüber lustig mache.",
+      "claim_in_filing": "Der Schriftsatz zitiert Dierkes zur Rechtfertigung der Montage gegenüber FREILICH.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p359-b379",
+      "page_refs": [
+        359
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "379",
+          "viewer_page": 359
+        }
+      ],
+      "actors": [
+        {
+          "id": "christoph-grimm",
+          "kind": "person",
+          "name": "Christoph Grimm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-sozialleistungen",
+          "label": "Migration und Sozialleistungen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p359-b379",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "christoph-grimm",
+          "title": "Facebook-Eintrag von Christoph Grimm vom 10.03.2026 laut Schriftsatz",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-10",
+          "accessed_on": "2026-04-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ja, wenn wir nicht tausende Invasoren aus der Dritten Welt mit Unterkünften, Essen, Taschengeld, einer Gute-Nacht-Geschichte und einem Kuss auf die Stirn versorgen würden, könnte man das einfach aus Steuermitteln nehmen [Clown-Emoji]",
+      "claim_in_filing": "Der Schriftsatz gibt den Wortlaut wieder (Facebook-Eintrag von Christoph Grimm vom 10.03.2026, Materialsammlung 21.05.2026, Beleg Nr. 379).",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p360-b357-stern",
+      "page_refs": [
+        359,
+        360
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "357*",
+          "viewer_page": 360
+        }
+      ],
+      "actors": [
+        {
+          "id": "daniel-halemba",
+          "kind": "person",
+          "name": "Daniel Halemba",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "daniel-halemba",
+          "title": "Instagram-Story",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-28",
+          "accessed_on": "2026-01-29",
+          "verification": "filing_only",
+          "id": "filing-p360-b357-stern-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "ENTSCHEIDE DICH!",
+      "claim_in_filing": "Halembas Instagram-Story zeigt „ENTSCHEIDE DICH!“ auf S. 359; Beleg auf S. 360 ausdrücklich 357* mit Stern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Halembas Instagram-Story zeigt „ENTSCHEIDE DICH!“ auf S. 359; Beleg auf S. 360 ausdrücklich 357* mit Stern."
+    },
+    {
+      "id": "carina-schiessl-x-2026-01-13",
+      "page_refs": [
+        374
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "351",
+          "viewer_page": 374
+        }
+      ],
+      "actors": [
+        {
+          "id": "carina-schiessl",
+          "name": "Carina Schießl",
+          "kind": "person",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "carina-schiessl-x-2026-01-13",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "carina-schiessl",
+          "title": "Tweet",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-13",
+          "accessed_on": "2026-01-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "KEIN EINTRITT!",
+      "claim_in_filing": "Der Schriftsatz zeigt dieses Schild in der Begleitgrafik zu Carina Schießls Beitrag über den Zugang zu Badeanlagen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung R2",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Aufschrift der Grafik, nicht der Begleittext."
+    },
+    {
+      "id": "martina-boeswald-facebook-2025-12-09-weihnachtsmaerkte",
+      "page_refs": [
+        384,
+        385
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "217",
+          "viewer_page": 385
+        }
+      ],
+      "actors": [
+        {
+          "id": "martina-boeswald",
+          "name": "Martina Böswald",
+          "kind": "person",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "martina-boeswald-facebook-2025-12-09-weihnachtsmaerkte",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martina-boeswald",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-09",
+          "accessed_on": "2026-01-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Syrische Machtübernahme unserer Weihnachtsmärkte.\nIm November 2024 lebten 1,2 Millionen Syrer, davon 974.000 syrische Staatsangehörige in Deutschland, davon 685.000 im erwerbsfähigen Alter. 236.000 Syrer waren sozialversicherungspflichtig beschäftigt (also in normalen Jobs mit Renten-/KV-Beiträgen).\n250.000 potentielle Sicherheitsrisiken eingebürgert. Für die Statistik sind das morgen deutsche Straftäter.\nDer Rest parasitär, definiert als ohne Gegenleistung vom deutschen Steuerzahler. Ohne jeden Respekt als politische Demonstranten, Straftäter, im besten Falle Nichtstuer.\nEs geht um die systematische Entfernung aus unserem Lande und deren Rückführung nach Syrien als muttersprachliche Aufbauhelfer. Hilft auch dem Stadtbild.\nNachdem sich unsere Regierung mit der dortigen demokratischen Regierung trifft, ist es Zeit Syrien Menschen zu schenken. Ihre eigenen.\nAuf dem Bild und dem Link sehen Sie wie Syrer mit Begeisterung unseren Berliner Weihnachtsmarkt ‚bereichern‘, Deutsche hatten leider keinen Zutritt mehr.\nPersönliche Meinung: Ein Land mit Selbstachtung würde solche syrischen Festspiele auf deutschem Boden nicht dulden - und kein Aufenthaltsrecht für die Beteiligten aussprechen. Syrer oktroyieren den Weihnachtsmarkt am Alexanderplatz, und nutzen unsere Traditionen als Kulisse für ihre Machtspiele. Was ist bloß aus diesem Land geworden? Und keiner kann sich rausreden.\nKeiner. Berlin ist überall. Aufwachen!\nBis dahin Verbot politischer Betätigung für alle ‚Schutzsuchenden‘ und Asylanten.\nSofortige Aufhebung des § 47 Abs. 1. Satz 1 AufenthG:\n‚Ausländer dürfen sich im Rahmen der allgemeinen Rechtsvorschriften politisch betätigen.‘\nDie sind hier angeblich wegen ihres individuellen Schutzes, nicht für Krawall.\n§ 47 Abs. 1 Satz 1 AufenthG (neu):\n‚Ausländer dürfen sich politisch nicht betätigen. Insbesondere ist die Teilnahme an Demonstrationen verboten‘",
+      "claim_in_filing": "Der Schriftsatz gibt einen von Martina Böswald geteilten Facebook-Eintrag wieder, ohne ihr dessen Urheberschaft zuzuschreiben.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "gabrielle-mailbeck-instagram-2026-03-18",
+      "page_refs": [
+        393
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "384",
+          "viewer_page": 393
+        }
+      ],
+      "actors": [
+        {
+          "id": "gabrielle-mailbeck",
+          "name": "Gabrielle Mailbeck",
+          "kind": "person",
+          "role": "publisher",
+          "aliases": []
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "gabrielle-mailbeck-instagram-2026-03-18",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "gabrielle-mailbeck",
+          "title": "Instagram-Story",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-18",
+          "accessed_on": "2026-03-19",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ausländer raus",
+      "claim_in_filing": "Laut Schriftsatz teilte Gabrielle Mailbeck in ihrer Instagram-Story ein Reel mit dieser Aufschrift.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung R2",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Wortlaut der Aufschrift, keine Zuschreibung der Urheberschaft an Mailbeck."
+    },
+    {
+      "id": "filing-p449-b469",
+      "page_refs": [
+        449
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "469",
+          "viewer_page": 449
+        }
+      ],
+      "actors": [
+        {
+          "id": "erhard-brucker",
+          "kind": "person",
+          "name": "Erhard Brucker",
+          "role": "publisher"
+        },
+        {
+          "id": "islam-invasion",
+          "name": "Islam Invasion",
+          "kind": "organization",
+          "aliases": [],
+          "role": "mentioned"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "erhard-brucker",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-30",
+          "accessed_on": null,
+          "verification": "filing_only",
+          "id": "filing-p449-b469-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‚infiltrieren, bevölkern, beherrschen und ein Kalifat errichten‘ Sie haben 54 muslimische Nationen, aber sie kommen nur in den Westen. Nur um uns zu überfallen. Wie Charlie Kirk Sagte Einwanderung ohne Integration ist eine Invasion!",
+      "claim_in_filing": "Deutscher Block von „‚infiltrieren“ bis „eine Invasion!“ bei Brucker, englischer Link zu Islam Invasion. Abruf 04.12.2025 vor Post 30.12.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Deutscher Block von „‚infiltrieren“ bis „eine Invasion!“ bei Brucker, englischer Link zu Islam Invasion. Abruf 04.12.2025 vor Post 30.12.2025."
+    },
+    {
+      "id": "filing-p514-b616",
+      "page_refs": [
+        514
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "616",
+          "viewer_page": 514
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-reichardt",
+          "kind": "person",
+          "name": "Martin Reichardt",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien",
+          "label": "Parteien"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "martin-reichardt",
+          "title": "Tweet",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-30",
+          "accessed_on": "2025-03-31",
+          "verification": "filing_only",
+          "id": "filing-p514-b616-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die vier Fratzen der Lüge und des Hasses auf Deutschland [Anm.: dargestellt als Flagge]! Ihre Politik ist der Niedergang unserer Heimat: @_FriedrichMerz @Markus_Soeder @larsklingbeil @EskenSaskia!",
+      "claim_in_filing": "Reichardts Tweet vom 30.03.2025 von „Die vier Fratzen“ bis „@EskenSaskia!“ mit Flaggenanmerkung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Reichardts Tweet vom 30.03.2025 von „Die vier Fratzen“ bis „@EskenSaskia!“ mit Flaggenanmerkung."
+    },
+    {
+      "id": "filing-p545-b669-jf",
+      "page_refs": [
+        545
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "669",
+          "viewer_page": 545
+        }
+      ],
+      "actors": [
+        {
+          "id": "sebastian-muenzenmaier",
+          "kind": "person",
+          "name": "Sebastian Münzenmaier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medienkritik",
+          "label": "Medienkritik"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "sebastian-muenzenmaier",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-21",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only",
+          "id": "filing-p545-b669-jf-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Hat die ARD den Lärm beim Weidel-Interview absichtlich nicht gedrosselt?",
+      "claim_in_filing": "Die von Sebastian Münzenmaier verbreitete Grafik zeigt eine mit JF gekennzeichnete Frage.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Münzenmaiers Facebook-Grafik vom 21.07.2025 zeigt separat die JF-Frage zum Weidel-Interview und „Mal sehen, wer dahinter steckt...“ über den Parteikürzeln."
+    },
+    {
+      "id": "filing-p545-b669-grafik",
+      "page_refs": [
+        545
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "669",
+          "viewer_page": 545
+        }
+      ],
+      "actors": [
+        {
+          "id": "sebastian-muenzenmaier",
+          "kind": "person",
+          "name": "Sebastian Münzenmaier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medienkritik",
+          "label": "Medienkritik"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "sebastian-muenzenmaier",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-21",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only",
+          "id": "filing-p545-b669-grafik-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Mal sehen, wer dahinter steckt...",
+      "claim_in_filing": "Die von Sebastian Münzenmaier verbreitete Grafik zeigt diesen Text zwischen dem ARD-Logo und den Beschriftungen CDU, SPD, Grüne und Linke.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Münzenmaiers Facebook-Grafik vom 21.07.2025 zeigt separat die JF-Frage zum Weidel-Interview und „Mal sehen, wer dahinter steckt...“ über den Parteikürzeln."
+    },
+    {
+      "id": "jan-bollinger-facebook-2023-04-19-text",
+      "page_refs": [
+        546
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "248",
+          "viewer_page": 546
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-bollinger",
+          "kind": "person",
+          "name": "Jan Bollinger",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jan-bollinger-facebook-2023-04-19-text",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-bollinger",
+          "title": "Kein Verdienstorden für Merkel! Tribunal statt Orden!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-04-19",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kein Verdienstorden für Merkel! Tribunal statt Orden!\nUnglaublich: Angela Merkel hat das „Großkreuz des Verdienstordens der Bundesrepublik Deutschland in besonderer Ausführung“ erhalten. Der Orden wurde ihr für die besondere politische, wirtschaftlich-soziale und geistige Leistungen verliehen. Das kann nur ein sehr schlechter Witz sein!\nAtomausstieg, Massenzuwanderung, Corona-Wahn und EU-Schulden-Krise wurden durch Merkel erst ermöglicht. Seit wann wird man für Versagen belohnt?\nMerkel hat ihren Amtseid mit Füßen getreten, den Nutzen des deutschen Volkes zu mehren und Schaden von ihm abzuwenden!\nAls AfD fordern wir, dass Politiker sich für vorsätzliche und grob fahrlässige Verletzung ihrer Amtspflichten zum Schaden der Bürger juristisch verantworten müssen!\nMerkel hat nicht die höchste Auszeichnung, sondern ein knallhartes Tribunal verdient!",
+      "claim_in_filing": "Der Schriftsatz zeigt Jan Bollingers Facebook-Beitrag zu Merkel. Wiedergegeben ist der Beitragstext vor den Hashtags.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "jan-bollinger-facebook-2023-04-19-grafik",
+      "page_refs": [
+        546
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "248",
+          "viewer_page": 546
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-bollinger",
+          "kind": "person",
+          "name": "Jan Bollinger",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jan-bollinger-facebook-2023-04-19-grafik",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-bollinger",
+          "title": "Kein Verdienstorden für Merkel! Tribunal statt Orden!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-04-19",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kein Verdienstorden für Merkel! Tribunal statt Orden!",
+      "claim_in_filing": "Der Schriftsatz zeigt Jan Bollingers Facebook-Beitrag zu Merkel. Wiedergegeben ist der Schriftzug der Fotomontage.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "jan-bollinger-facebook-2025-07-04-1",
+      "page_refs": [
+        547
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "663",
+          "viewer_page": 547
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-bollinger",
+          "name": "Jan Bollinger",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jan-bollinger-facebook-2025-07-04",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-bollinger",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-04",
+          "accessed_on": "2026-03-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "selbsternannte Demokraten",
+      "claim_in_filing": "Laut Schriftsatz bezeichnete Jan Bollinger die SPD mit diesem Ausdruck.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung R2",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Eine von zwei getrennt abgedruckten Bezeichnungen, nicht der gesamte Beitrag."
+    },
+    {
+      "id": "jan-bollinger-facebook-2025-07-04-2",
+      "page_refs": [
+        547
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "663",
+          "viewer_page": 547
+        }
+      ],
+      "actors": [
+        {
+          "id": "jan-bollinger",
+          "name": "Jan Bollinger",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jan-bollinger-facebook-2025-07-04",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "jan-bollinger",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-04",
+          "accessed_on": "2026-03-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Demokratiebekämpfer",
+      "claim_in_filing": "Laut Schriftsatz bezeichnete Jan Bollinger die SPD mit diesem Ausdruck.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung R2",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Eine von zwei getrennt abgedruckten Bezeichnungen, nicht der gesamte Beitrag."
+    },
+    {
+      "id": "filing-p548-b581",
+      "page_refs": [
+        547,
+        548
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "581",
+          "viewer_page": 548
+        }
+      ],
+      "actors": [
+        {
+          "id": "nicole-hoechst",
+          "kind": "person",
+          "name": "Nicole Höchst",
+          "role": "attributed_author"
+        },
+        {
+          "id": "journalistenwatch",
+          "name": "Journalistenwatch",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "nicole-hoechst",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-06",
+          "accessed_on": "2026-04-26",
+          "verification": "filing_only",
+          "id": "filing-p548-b581-s1"
+        },
+        {
+          "type": "press",
+          "platform": "www.journalistenwatch.com",
+          "publisher_actor_id": "journalistenwatch",
+          "title": "Höchst brisant: Musk und die Götterdämmerung des globalistischen Machtkartells",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-05",
+          "accessed_on": "2025-04-26",
+          "verification": "filing_only",
+          "id": "filing-p548-b581-s2"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die demokratische Maske in Deutschland fällt jeden Tag ein Stückchen mehr. […] Das herrschende Politmedienkartell der besten Demokratie aller Zeiten echauffiert sich, weil ein Milliardär aus den USA es sich wagt, eine Wahlempfehlung für die AfD abzugeben. […] Willkommen in der Wirklichkeit der gelenkten Demokratur? […] dieser von außen gelenkten Konsensdemokratie der Kartellparteien empfindlich stört. Diese Repräsentanten in Exekutive und Legislative lassen sich bewußt oder unwissentlich als willige Vollstrecker der steuernden Instanzen instrumentalisieren. […] Hingegen haben permanente übergriffige und selbstherrliche Entscheidungen zu Lasten des eigenen Volkes, der eigenen Nation, die nicht vom Souverän getragen sind wie derzeit und mit angeblich höheren Zwecken oder ‚Alternativlosigkeit‘ im Zuge eines permanenten Ausnahmezustands begründet werden, mit Demokratie rein gar nichts mehr zu tun. Umso mehr hingegen mit dem schrankenlosen Machtbedürfnis der Vollstrecker, die offensichtlich fremden Interessen dienen. Es soll an dieser Stelle primär darum gehen, inwieweit nichtgewählte Strippenzieher die Gewählten ideologisch (und vielleicht auch sonst noch irgendwie) weltweit im Sack haben, um ihre Vision von ‚Zukunft‘ zu verwirklichen und den ‚Reset‘ stattfinden zu lassen. Darum geht es bei den Plutokraten mit Gottkomplex und alternden Philanthropen mit ihren Milliardärsstiftungen: […] Noch bis zur Inauguration von Donald Trump sind die USA in den Händen derselben globalistischen Hinterzimmerbündnisse, wie viele andere westliche Staaten. Und ich hoffe und bete jeden Tag dafür, dass Präsident Trump seine Inauguration wirklich er- und überlebt, und er nicht auf dem Weg dahin doch noch ‚gekennedyt‘ wird. Denn ihn hasst das WEF Establishment genauso wie Elon Musk, vor allem, seit beide ein Zweckbündnis eingegangen sind, welches nur folgerichtig war und ist: Beide stehen nämlich gegen den ‚Deep State‘, einen ‚tiefen Staat‘, was nichts anderes meint als die Tatsache, dass auch in den USA Marionetten der genannten Interessengruppen das Zepter der Macht in den Händen halten. […] Da die AfD in Deutschland die einzige Partei ist, die nicht am WEF-Klüngel beteiligt ist, mit dem auch Gates und Soros assoziiert sind, sind wir – als nicht nur namentlich, sondern wörtliche Alternative für Deutschland – die natürlichen Verbündeten für eine ‚MAGA‘ Bewegung der USA im Kampf für echte (!) Demokratie, Frieden und Freiheit. Und nicht nur das: Das Kartell hat ja selbst keine Gelegenheit ausgelassen, den zukünftigen Präsidenten der Vereinigten Staaten zu diffamieren, herabzuwürdigen und unmöglich zu machen.",
+      "claim_in_filing": "Höchsts Block von „Die demokratische Maske“ bis „unmöglich zu machen.“ über den Seitenwechsel; Facebook 06.01. und Journalistenwatch 05.01.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Höchsts Block von „Die demokratische Maske“ bis „unmöglich zu machen.“ über den Seitenwechsel; Facebook 06.01. und Journalistenwatch 05.01.2025."
+    },
+    {
+      "id": "filing-p548-b586",
+      "page_refs": [
+        548
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "586",
+          "viewer_page": 548
+        }
+      ],
+      "actors": [
+        {
+          "id": "nicole-hoechst",
+          "kind": "person",
+          "name": "Nicole Höchst",
+          "role": "attributed_author"
+        },
+        {
+          "id": "journalistenwatch",
+          "name": "Journalistenwatch",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "nicole-hoechst",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-19",
+          "accessed_on": "2026-04-26",
+          "verification": "filing_only",
+          "id": "filing-p548-b586-s1"
+        },
+        {
+          "type": "press",
+          "platform": "www.journalistenwatch.com",
+          "publisher_actor_id": "journalistenwatch",
+          "title": "Höchst brisant: Faschismus Reloaded",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-19",
+          "accessed_on": "2025-04-26",
+          "verification": "filing_only",
+          "id": "filing-p548-b586-s2"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Politische Säuberungen, totalitäre Maßnahmen Faesers, Bruch mit dem Grundgesetz: Eigentlich ist es ein Treppenwitz der Geschichte – doch der Faschismus kehrt schleichend zurück durch jene, die ihn panisch bekämpfen wollen. […] Die Gefahr ist durchaus real, dass wir derzeit Zeuge werden, wie erneut ein Faschismus in Deutschland die Oberhand gewinnt – und alle, die dabei auf die Alternative für Deutschland zeigen, schauen absichtlich oder falsch in formiert in die falsche Richtung. […] Faschistische Regime nutzen intensive Propaganda, um ihre Ideologie zu verbreiten, die Bevölkerung zu mobilisieren und die öffentliche Meinung zu manipulieren. Medien werden kontrolliert, um eine einheitliche Botschaft zu verbreiten… Ich sag mal dazu nur: GEZ, ÖRR, Mehrheitsbeteiligungen der SPD an den gängigsten Printmedien! […] Zensur: Kritische Stimmen und oppositionelle Meinungen werden unterdrückt. Die Kontrolle über Zeitungen, Radio und später auch Fernsehen ist ein wichtiges Mittel, um Informationen zu steuern. Okay, auch hier GEZ, ÖRR, Medienmonopol der SPD. […] Faschistische Regime setzen oft paramilitärische Gruppen oder die Polizei ein, um politische Gegner zu bedrohen, zu verfolgen oder zu eliminieren. Gewalt wird als legitimes Mittel zur Durchsetzung der eigenen Ziele angesehen. Niemand, der die Bilder aus Riesa gesehen hat, braucht eine Erklärung hierzu. Als ‚paramilitärische Einheit‘ muss hier die steuergeldfinanzierte sogenannte Zivilgesellschaft gesehen werden, die die bürgerliche Fassade darstellen soll für den tatsächlich gewaltbereiten autonomen Block der Antifa. SPD, Grüne und Linke, die hässliche kleinen Schwestern der SPD, sie alle teilen dieses Gedankengut und bringen die antidemokratischen Tendenzen in die Parlamente, wo mit halbseidenen Taschenspielertricks der AfD immer noch der Bundestagsvizepräsident, sowie Ausschussvorsitzende und Teilnahme an wichtig Gremien verwehrt wird. Das hat mit ‚Demokratierettung‘ nix zu tun, aber mit dem aufkeimenden Faschismus womöglich jede Menge.",
+      "claim_in_filing": "Höchsts Block „Politische Säuberungen“ bis „womöglich jede Menge.“; Facebook und Journalistenwatch vom 19.01.2025.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Höchsts Block „Politische Säuberungen“ bis „womöglich jede Menge.“; Facebook und Journalistenwatch vom 19.01.2025."
+    },
+    {
+      "id": "filing-p564-b770",
+      "page_refs": [
+        564
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "770",
+          "viewer_page": 564
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "auf1",
+          "name": "AUF1",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "diktatur",
+          "label": "Diktatur"
+        }
+      ],
+      "sources": [
+        {
+          "type": "interview",
+          "platform": "AUF1",
+          "publisher_actor_id": "auf1",
+          "title": "Thüringens AfD-Chef Höcke: ‚Die BRD ist eine Diktatur neuen Typs‘",
+          "identifier": null,
+          "url": "https://auf1.tv",
+          "archive_url": null,
+          "published_on": "2026-01-16",
+          "accessed_on": "2026-01-19",
+          "verification": "filing_only",
+          "id": "filing-p564-b770-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Bundesrepublik Deutschland ist für mich heute kein funktionierender Rechtsstaat mehr. […] Die Bundesrepublik Deutschland ist heute, Stand 2026, eine Diktatur neuen Typs. Eine Diktatur mit ganz sanften Repressionsmaßnahmen, wenn man es nicht sieht. Ja, so ein bisschen soziale Ächtung, berufliche Vernichtung. Ja, man braucht kein Stasi-Knast mehr, man braucht auch keine Lager mehr. Das braucht man alles nicht. Das macht man heute ganz anders. Mit den Möglichkeiten der digitalen Intervention, der Zensurmaßnahmen wird die Opposition kleingemacht. Der Verfassungsschutz, den es so in keiner anderen westlichen Demokratie gibt […]. Der Öffentliche Rundfunk mit seiner minderwertigen Arbeit hat einen klaren links-grünen Drall. Also wir wissen, dieses ganze Geflecht, das hier zusammengezogen wird, führt am Ende dazu, dass freie Meinungsäußerung nicht mehr möglich ist und dass auch das Wirken der Opposition, so wie es die Väter und Mütter des Grundgesetzes vorgesehen haben, nämlich unter der Überschrift Chancengleichheit, Chancengleichheit für alle zugelassenen Parteien, nicht mehr möglich ist. Wir kämpfen wirklich hier einen Kampf, nicht nur um das Überleben der einzigen Opposition, sei sie parteiorganisiert oder auch im Vorfeld organisiert, sondern wir kämpfen hier einen Kampf um das Überleben der deutschen Demokratie. Das muss man ganz deutlich so sagen und sie ist schon stark beschädigt, diese deutsche Demokratie. Und einer der Schädlinge, man muss es auch sehr deutlich sagen, der Demokratie ist Georg Maier.",
+      "claim_in_filing": "Höckes AUF1-Interview von „Die Bundesrepublik Deutschland ist für mich“ bis „Georg Maier.“; Einleitung 06.01.2026, Belegzeile 16.01.2026.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Höckes AUF1-Interview von „Die Bundesrepublik Deutschland ist für mich“ bis „Georg Maier.“; Einleitung 06.01.2026, Belegzeile 16.01.2026."
+    },
+    {
+      "id": "christina-baum-rede-2025-05-25-injektion",
+      "page_refs": [
+        570
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "168",
+          "viewer_page": 570
+        }
+      ],
+      "actors": [
+        {
+          "id": "christina-baum",
+          "kind": "person",
+          "name": "Christina Baum",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "state-hostility",
+          "label": "Staatsfeindliche Rhetorik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "christina-baum-rede-2025-05-25-injektion",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "christina-baum",
+          "title": "Redebeitrag vom 25.05.2025, Kanal: „Dr. Christina Baum AfD“",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-24",
+          "accessed_on": "2025-05-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-25",
+      "occurred_end": "2025-05-25",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich schrieb auf einem Facebook-Post im Dezember 2021, Zitat: ‚Generalstabsmäßig wird das deutsche Volk mit einer mehr als zweifelhaften, oft unwirksamen, dafür häufig schädlichen Injektion vergewaltigt. Diese Regierung samt Schein-Opposition führt eine Art Krieg der unheimlichen Art gegen das eigene Volk.‘ Zitat Ende. Und ich sage euch, ich nehme keine einzige dieser Aussagen zurück, denn es ist die Wahrheit und die Wahrheit muss ans Licht.",
+      "claim_in_filing": "Der Schriftsatz zitiert Christina Baum mit einem Selbstzitat aus einem Facebook-Post vom Dezember 2021.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung H1",
+      "notes": "Wortlaut und Belegzeile am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Die gedruckte Veröffentlichung liegt einen Tag vor dem angegebenen Rededatum."
+    },
+    {
+      "id": "filing-p583-b601",
+      "page_refs": [
+        583
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "601",
+          "viewer_page": 583
+        }
+      ],
+      "actors": [
+        {
+          "id": "ralf-kelch",
+          "kind": "person",
+          "name": "Ralf Kelch",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "diktatur",
+          "label": "Diktatur"
+        }
+      ],
+      "sources": [
+        {
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Videobeitrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-04",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only",
+          "id": "filing-p583-b601-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In diesem Video schauen wir uns an, wie Adolf Hitler in nur wenigen Monaten eine Diktatur in Deutschland errichtet.",
+      "claim_in_filing": "Vollständiger Satz „In diesem Video“ bis „errichtet.“ aus dem von Kelch geteilten Video, kein ausgewiesener eigener Redebeitrag Kelchs.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Vollständiger Satz „In diesem Video“ bis „errichtet.“ aus dem von Kelch geteilten Video, kein ausgewiesener eigener Redebeitrag Kelchs."
+    },
+    {
+      "id": "filing-p583-b710",
+      "page_refs": [
+        583
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "710",
+          "viewer_page": 583
+        }
+      ],
+      "actors": [
+        {
+          "id": "ralf-kelch",
+          "kind": "person",
+          "name": "Ralf Kelch",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-08",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only",
+          "id": "filing-p583-b710-s1"
+        },
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-10",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only",
+          "id": "filing-p583-b710-s2"
+        },
+        {
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ralf-kelch",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-21",
+          "accessed_on": "2026-04-22",
+          "verification": "filing_only",
+          "id": "filing-p583-b710-s3"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kartellparteien",
+      "claim_in_filing": "„Kartellparteien“ steht allein unter (2); Nr. 710 nennt drei Facebook-Einträge Kelchs zu einem Druckzitat.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. „Kartellparteien“ steht allein unter (2); Nr. 710 nennt drei Facebook-Einträge Kelchs zu einem Druckzitat."
+    },
+    {
+      "id": "filing-p585-b614",
+      "page_refs": [
+        585
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "614",
+          "viewer_page": 585
+        }
+      ],
+      "actors": [
+        {
+          "id": "ruediger-klos",
+          "name": "Rüdiger Klos",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "kartellparteien",
+          "label": "Kartellparteien und demokratische Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p585-b614",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ruediger-klos",
+          "title": "Facebook-Eintrag vom 07.05.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-07",
+          "accessed_on": "2025-09-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "+++ Merz geht über die Leichen der Mauertoten an die Macht“ +++ Kartellparteien ohne jede Moral!",
+      "claim_in_filing": "Der Schriftsatz ordnet den Facebook-Eintrag unter 37) (2) Rüdiger Klos zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokaler Bildabgleich",
+      "notes": "Die Überschrift steht auf Seite 584. Beleg 614 wird dort für einen anderen Eintrag vom 27.03.2025 verwendet. Das zusätzliche Schlusszeichen nach Macht entspricht dem Druck. Wortlaut und Belegzeile auf Seite 585 bildgeprüft. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "euronews-baudet-2021-12-16",
+      "page_refs": [
+        672
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "351",
+          "viewer_page": 672
+        }
+      ],
+      "actors": [
+        {
+          "id": "thierry-baudet",
+          "name": "Thierry Baudet",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "euronews",
+          "name": "Euronews",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "euronews-baudet-2021-12-16",
+          "type": "press",
+          "platform": "www.euronews.com",
+          "publisher_actor_id": "euronews",
+          "title": "‘Ungeimpfte sind die neuen Juden‘: Niederländischer Politiker muss Tweets löschen",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2021-12-16",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Ungeimpften sind die neuen Juden, die Weggucker sind die neuen Nazis.",
+      "claim_in_filing": "Der Schriftsatz schreibt Thierry Baudet diesen Vergleich zu und verweist auf Euronews.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Agentenprüfung: lokale Bildprüfung R2",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Deutscher Wortlaut im Schriftsatz. Das Datum betrifft den Pressebericht."
+    },
+    {
+      "id": "filing-p673-b353",
+      "page_refs": [
+        673
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "353",
+          "viewer_page": 673
+        }
+      ],
+      "actors": [
+        {
+          "id": "svoboda-a-prima-demokracie",
+          "name": "Svoboda a přímá demokracie",
+          "kind": "organization",
+          "aliases": [],
+          "role": "attributed_author"
+        },
+        {
+          "id": "idnes",
+          "name": "iDNES",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "platform": "www.idnes.cz",
+          "publisher_actor_id": "idnes",
+          "title": "Migrant s nožem? Kampaň SPD se podobá nacistické propagandě, uvedl sound",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-31",
+          "accessed_on": "2026-11-05",
+          "verification": "filing_only",
+          "id": "filing-p673-b353-s1"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Import-Chirurgen sind nicht die Lösung für die Missstände im Gesundheitswesen",
+      "claim_in_filing": "Eigenständiger Plakattext „Import-Chirurgen sind nicht die Lösung für die Missstände im Gesundheitswesen“ der tschechischen SPD, ausdrücklich deutsche Übersetzung der Beklagten; iDNES als Berichtsquelle.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Eigenständiger Plakattext „Import-Chirurgen sind nicht die Lösung für die Missstände im Gesundheitswesen“ der tschechischen SPD, ausdrücklich deutsche Übersetzung der Beklagten; iDNES als Berichtsquelle."
     }
   ]
 }
