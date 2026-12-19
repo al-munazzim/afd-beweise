@@ -1,0 +1,69 @@
+{
+  "bands": 930,
+  "benchmark": {
+    "hidden": {
+      "found": 89,
+      "queue_hits": 89,
+      "shortlist": 63,
+      "top100": 19,
+      "total": 100
+    },
+    "long": {
+      "found": 75,
+      "queue_hits": 75,
+      "shortlist": 62,
+      "top100": 18,
+      "total": 84
+    },
+    "multiple_page_refs": {
+      "found": 16,
+      "queue_hits": 16,
+      "shortlist": 6,
+      "top100": 3,
+      "total": 18
+    },
+    "screen_proxy_separate": {
+      "found": 5,
+      "queue_hits": 5,
+      "shortlist": 2,
+      "top100": 2,
+      "total": 8
+    },
+    "short": {
+      "found": 14,
+      "queue_hits": 14,
+      "shortlist": 1,
+      "top100": 1,
+      "total": 16
+    },
+    "unnumbered": {
+      "found": 7,
+      "queue_hits": 7,
+      "shortlist": 5,
+      "top100": 1,
+      "total": 7
+    }
+  },
+  "blocks": 4359,
+  "buckets": {
+    "likely_known": 611,
+    "overlap": 542,
+    "review": 3206
+  },
+  "evidence": 831,
+  "evidence_sha256": "040a8cda090d6da82cac0409a36073c32173a2bdf06d2e7b549b195c62cb6709",
+  "full_pages": 1,
+  "images": 11,
+  "kinds": {
+    "paragraph": 385,
+    "quote": 3974
+  },
+  "novel_bands": 12,
+  "ocr_sha256": "ccac9a14537629db41faa3777d202631d04be97cee28424b90bee5ddfbc62107",
+  "packets": 10,
+  "pages": 682,
+  "retried": 12,
+  "shortlist": 282,
+  "shortlist_pages": 237,
+  "shortlist_review": 282
+}
