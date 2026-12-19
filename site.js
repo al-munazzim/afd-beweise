@@ -415,10 +415,15 @@
     const detected = hasProgress ? query('SELECT COALESCE(SUM(ocr_anchor_count),0) AS n FROM page_progress')[0].n : 0;
     if (hasCandidates && indexed !== decided + (counts.ocr_unverified || 0)) throw Error('OCR-Statuszahlen widersprüchlich');
     if (hasProgress && hasCandidates && detected < indexed) throw Error('OCR-Inventar widersprüchlich');
+    const hints = indexed - (counts.image_reviewed || 0) - (counts.rejected || 0);
+    setStat('stat-search-total', checked + hints);
+    setStat('stat-search-hints', hints);
     setStat('stat-pages-total', totalPages);
     setStat('stat-evidence-total', checked);
+    setStat('stat-search-quotes', checked);
     setStat('stat-evidence-image-discovery', query('SELECT COUNT(*) AS n FROM page_discovery_evidence')[0].n);
-    setStat('stat-pages-with-evidence', query('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages')[0].n);
+    const pagesWithEvidence = query('SELECT COUNT(DISTINCT page) AS n FROM evidence_pages')[0].n;
+    setStat('stat-pages-with-evidence', pagesWithEvidence);
     // Disjoint sighting lanes; neither is full-page completion or quote approval.
     const qcSighted = query('SELECT COUNT(*) AS n FROM page_discovery_scans')[0].n;
     const singleSighted = query('SELECT COUNT(*) AS n FROM page_single_read_sightings')[0].n;
@@ -439,7 +444,7 @@
       const progress = query(`SELECT COUNT(*) AS documented, COUNT(CASE WHEN full_review_status='complete' THEN 1 END) AS fully,
         COALESCE(SUM(ocr_anchor_count),0) AS anchors, COALESCE(SUM(indexed_ocr_count),0) AS indexed,
         COALESCE(SUM(image_checked_count),0) AS checked FROM page_progress`)[0];
-      $('coverage-status').textContent = `Seitenindex: ${totalPages} Dokumentseiten · ${progress.fully} vollständig geprüft. Ein einzelner Fundstellen- oder Ankerbezug schließt keine Seite ab.`;
+      $('coverage-status').textContent = `${pagesWithEvidence} von ${totalPages} Seiten haben mindestens eine Fundstelle. Für ${progress.fully} Seiten ist eine vollständige Prüfung dokumentiert.`;
       const pagesWithAnchors = query('SELECT COUNT(*) AS n FROM page_progress WHERE ocr_anchor_count > 0')[0].n;
       if (progress.documented !== totalPages || progress.anchors !== detected || pagesWithAnchors > totalPages) throw Error('Seiteninventar widersprüchlich');
       setStat('stat-pages-with-anchors', pagesWithAnchors);

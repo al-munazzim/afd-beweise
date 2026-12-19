@@ -28,6 +28,9 @@
     .work-stats summary { cursor: pointer; font-weight: 700; color: var(--accent); }
     .work-stats summary:focus-visible, .stat-help summary:focus-visible { outline: 3px solid #a36920; outline-offset: 3px; }
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem 1.5rem; margin-top: 1rem; }
+    .stats-grid { overflow-wrap: anywhere; font-size: .95rem; }
+    .stats-grid dl > div:first-child { font-weight: 700; }
+    .work-stats > summary { padding-block: .35rem; }
     .stats-grid h3 { font: 700 1rem ui-sans-serif, system-ui, sans-serif; margin: 0 0 .6rem; }
     .stats-grid > section { border: 1px solid var(--line); padding: 1rem; min-width: 0; }
     .stat-help { margin-top: .8rem; font-size: .9rem; }
@@ -82,48 +85,52 @@
 </head>
 <body>
   <header>
-    <p class="eyebrow">Quellenindex · Arbeitsstand</p>
+    <p class="eyebrow">Quellenindex</p>
     <h1>AfD-Beweise</h1>
     <p>Quellenindex zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25).</p>
   </header>
   <main>
-    <p class="note"><strong>Prüfstatus:</strong> Dies ist keine amtliche Veröffentlichung und keine eigene Feststellung über die AfD oder genannte Personen. Bildabgeglichene Fundstellen belegen nur den Wortlaut im Schriftsatz, nicht die ursprüngliche Zuschreibung oder Primärquelle. OCR-Hinweise sind keine verifizierten Zitate oder Tatsachen: Einige Belegzeilen wurden am Bild gesehen, ohne dass daraus ein eigenständiges Zitat folgt; andere Zuordnungen sind offen. Die Links führen zu externen Seitenbildern des <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewers</a>; Bild-Hashes sichern nur die Identität indexierter Dateien. Die ursprünglichen Posts und Videos wurden nicht unabhängig geprüft.</p>
+    <p class="note"><strong>Was die Zitate belegen:</strong> Der Wortlaut wurde mit den Seitenbildern des Schriftsatzes abgeglichen. Suchhinweise sind keine geprüften Zitate. Die Originalquellen und die Zuschreibung an einzelne Personen wurden nicht unabhängig geprüft. Dieser Index ist keine amtliche Veröffentlichung.</p>
     <section aria-labelledby="entries-title">
       <p class="eyebrow">01 / Überblick und Suche</p>
-      <h2 id="entries-title">Fundstellen und OCR-Suchhinweise</h2>
-      <p class="lede muted">Drei verschiedene Einheiten: Eine Fundstelle ist ein am Bild geprüftes Zitat, ein OCR-Anker ein erkannter Belegverweis, eine Seite ein Blatt des Schriftsatzes. Ein Anker kann zu einer Fundstelle führen; eine Seite kann mehrere Anker und Fundstellen enthalten. Deshalb diese Zahlen nicht addieren.</p>
-      <p class="lede muted">Fehler gefunden? Jede Trefferkarte hat einen Link zur vorausgefüllten GitHub-Meldung (GitHub-Konto erforderlich). Eine Meldung ist noch keine bestätigte Korrektur; wir prüfen sie am Seitenbild, bevor sich der Index ändert.</p>
-      <details id="work-stats" class="work-stats" open>
-        <summary>Bestand und Bearbeitungsstand: drei getrennte Zählungen</summary>
+      <h2 id="entries-title">Fundstellen und Suchhinweise</h2>
+      <details id="work-stats" class="work-stats">
+        <summary>Was ist geprüft? <span id="stat-evidence-total">–</span> Fundstellen auf <span id="stat-pages-with-evidence">–</span> von <span id="stat-pages-total">–</span> Seiten</summary>
+        <p><strong>Die letzte Suchrunde ist abgeschlossen.</strong> Alle 293 Vorschläge wurden gesichtet. Daraus entstanden 211 neue Fundstellen, die bereits in der Gesamtzahl enthalten sind. Das war keine Vollprüfung des Schriftsatzes.</p>
         <div class="stats-grid">
-          <section aria-label="Fundstellen"><h3>Fundstellen (Zitate)</h3><dl>
-            <div><dt>Veröffentlicht, am Bild geprüft</dt><dd id="stat-evidence-total">–</dd></div>
-            <div><dt>davon durch Seitenbildsuche erschlossen</dt><dd id="stat-evidence-image-discovery">–</dd></div>
-          </dl><details class="stat-help"><summary>Was zählt das?</summary><p>Ein Datensatz enthält einen dem Beleg zugeordneten Zitatblock laut Schriftsatz. Mehrere Blöcke können zum selben Beleg gehören. Die Originalposts und -videos wurden nicht unabhängig geprüft. Ein Teil der OCR-Anker führte zu diesen Fundstellen – nicht zusätzlich addieren.</p></details></section>
-          <section aria-label="OCR-Anker"><h3>OCR-Anker (Belegverweise)</h3><dl>
-            <div><dt>In allen Seitentexten erkannt</dt><dd id="stat-anchors-total">–</dd></div>
-            <div><dt>Davon im öffentlichen Ledger</dt><dd id="stat-anchors-indexed">–</dd></div>
-            <div><dt>Davon noch nicht im Ledger</dt><dd id="stat-anchors-not-indexed">–</dd></div>
-            <div><dt>Im Ledger: einzeln am Bild beurteilt</dt><dd id="stat-anchors-reviewed">–</dd></div>
-            <div><dt>Im Ledger: noch ungeprüft</dt><dd id="stat-anchors-pending">–</dd></div>
-            <div><dt>↳ Als Fundstelle übernommen</dt><dd id="stat-anchors-promoted">–</dd></div>
-            <div><dt>↳ Nur Belegzeile geprüft</dt><dd id="stat-anchors-citation">–</dd></div>
-            <div><dt>↳ Zuordnung offen</dt><dd id="stat-anchors-open">–</dd></div>
-            <div><dt>↳ OCR-Anker verworfen</dt><dd id="stat-anchors-rejected">–</dd></div>
-          </dl><details class="stat-help"><summary>Wie hängen die Zahlen zusammen?</summary><p>Erkannt = im Ledger + noch nicht im Ledger. Im Ledger = am Bild beurteilt + noch ungeprüft. Am Bild beurteilt = übernommen + nur Belegzeile + Zuordnung offen + verworfen. „Offen“ bezeichnet eine gesehene, aber ungeklärte Zuordnung. Ein OCR-Treffer ist weder ein eindeutiger Beleg noch ein geprüftes Zitat; OCR kann Treffer übersehen.</p></details></section>
-          <section aria-label="Dokumentseiten"><h3>Dokumentseiten</h3><dl>
-            <div><dt>Insgesamt</dt><dd id="stat-pages-total">–</dd></div>
-            <div><dt>Mit erkanntem OCR-Anker</dt><dd id="stat-pages-with-anchors">–</dd></div>
-            <div><dt>Ohne erkannten OCR-Anker</dt><dd id="stat-pages-without-anchors">–</dd></div>
-            <div><dt>Mit einzeln geprüftem Anker</dt><dd id="stat-pages-anchor-reviewed">–</dd></div>
-            <div><dt>Mit bildgeprüfter Fundstelle</dt><dd id="stat-pages-with-evidence">–</dd></div>
-            <div><dt>Zur Ankersuche am Bild gesichtet (gesamt)</dt><dd id="stat-pages-discovery-sighted">–</dd></div>
-            <div><dt>Historisch unabhängig QC-geprüfte Sichtungen</dt><dd id="stat-pages-discovery-qc">–</dd></div>
-            <div><dt>Neue einmalige Bildsichtungen (Single-Read)</dt><dd id="stat-pages-discovery-single">–</dd></div>
+          <section><h3>Suche ohne Filter</h3><dl>
+            <div><dt>Treffer insgesamt</dt><dd id="stat-search-total">–</dd></div>
+            <div><dt>Fundstellen (Zitate)</dt><dd id="stat-search-quotes">–</dd></div>
+            <div><dt>Weitere Suchhinweise</dt><dd id="stat-search-hints">–</dd></div>
+          </dl><p>Die Hinweise sind keine zusätzlichen Zitate. Sie zeigen Belegzeilen ohne eigenes Zitat und offene Zuordnungen.</p>
+          <details class="stat-help"><summary>Wie zählen wir Zitate?</summary><p>Jeder eigenständige Zitatblock zählt einmal. Ein Beleg kann mehrere Zitate enthalten. Auch Zitate ohne Belegnummer zählen, etwa aus Sitzungsprotokollen.</p><dl>
+            <div><dt>Davon aus dem Seitenbild-Pilotprojekt</dt><dd id="stat-evidence-image-discovery">–</dd></div>
+          </dl></details></section>
+          <section><h3>Automatisch erkannte Belegverweise</h3><dl>
+            <div><dt>Im Index</dt><dd id="stat-anchors-indexed">–</dd></div>
+            <div><dt>Mit Fundstelle verknüpft</dt><dd id="stat-anchors-promoted">–</dd></div>
+            <div><dt>Ohne eigenes Zitat</dt><dd id="stat-anchors-citation">–</dd></div>
+            <div><dt>Zuordnung offen</dt><dd id="stat-anchors-open">–</dd></div>
+            <div><dt>Verworfen, nicht suchbar</dt><dd id="stat-anchors-rejected">–</dd></div>
+            <div><dt>Noch ungeprüft</dt><dd id="stat-anchors-pending">–</dd></div>
+          </dl><details class="stat-help"><summary>Was erkennt die Texterkennung?</summary><p>Die Texterkennung (OCR) sucht nach Belegnummern. Sie kann Verweise übersehen oder falsch erkennen. Eine offene Zuordnung wurde am Bild geprüft, ließ sich aber nicht klären.</p><dl>
+            <div><dt>Insgesamt erkannt</dt><dd id="stat-anchors-total">–</dd></div>
+            <div><dt>Davon nicht im Index</dt><dd id="stat-anchors-not-indexed">–</dd></div>
+            <div><dt>Im Index am Bild geprüft</dt><dd id="stat-anchors-reviewed">–</dd></div>
+          </dl></details></section>
+          <section><h3>Dokumentseiten</h3><dl>
+            <div><dt>Mit erkanntem Belegverweis</dt><dd id="stat-pages-with-anchors">–</dd></div>
+            <div><dt>Ohne erkannten Belegverweis</dt><dd id="stat-pages-without-anchors">–</dd></div>
             <div><dt>Vollständig geprüft</dt><dd id="stat-pages-complete">–</dd></div>
-          </dl><details class="stat-help"><summary>Wann ist eine Seite fertig?</summary><p>Mit/ohne OCR-Anker teilt alle Seiten auf. Die 50 historischen QC-Sichtungen und 40 Single-Reads sind disjunkte Teilmengen der 90 Sichtungen; 16 Single-Reads vom 2026-12-18 umfassen acht Seiten mit und acht ohne OCR-Anker. Ankerprüfung und Fundstellen können sich mit Sichtungen überschneiden: diese Gruppen nicht addieren. Für die neuen Single-Reads liegt keine unabhängige Zweitprüfung vor. Eine Sichtung ist keine vollständige Seitenprüfung und keine Zitatfreigabe. Erst eine datierte Vollseitenprüfung zählt als vollständig geprüft – auch Seiten ohne OCR-Treffer brauchen eine Bildsicht.</p></details></section>
+          </dl><p>Geprüft wurden einzelne Textstellen. Eine Seite zählt erst dann als vollständig geprüft, wenn die Prüfung der ganzen Seite dokumentiert ist.</p>
+          <details class="stat-help"><summary>Wie wurden Seiten gesichtet?</summary><dl>
+            <div><dt>Mit geprüftem Belegverweis</dt><dd id="stat-pages-anchor-reviewed">–</dd></div>
+            <div><dt>Für die Belegsuche gesichtet</dt><dd id="stat-pages-discovery-sighted">–</dd></div>
+            <div><dt>Davon mit unabhängiger Zweitprüfung</dt><dd id="stat-pages-discovery-qc">–</dd></div>
+            <div><dt>Davon einmal gesichtet</dt><dd id="stat-pages-discovery-single">–</dd></div>
+          </dl><p>Eine Sichtung ist keine vollständige Seitenprüfung und keine Zitatfreigabe. Seiten mit geprüften Verweisen können auch gesichtet worden sein. Diese Gruppen bitte nicht addieren.</p></details></section>
         </div>
-        <p class="stats-note muted">Die Zählungen kommen aus der veröffentlichten SQLite-Datei. <a href="docs/process-model.md">Methodik und Status im Detail</a>.</p>
+        <p class="stats-note muted">Diese Zahlen gelten für den gesamten Index. Die Trefferzahl unter den Filtern bezieht sich auf Ihre Suche. <a href="https://github.com/al-munazzim/afd-beweise/blob/main/docs/local-discovery.md">Bilanz der Suchrunde</a> · <a href="https://github.com/al-munazzim/afd-beweise/blob/main/docs/process-model.md">Methodik</a></p>
       </details>
       <div class="controls">
         <div><label for="search">Freitext / Belegnummer / OCR / Viewer-Seite</label><input id="search" type="search" placeholder="z. B. Weidel, Beleg 74 oder 53"></div>
@@ -148,13 +155,13 @@
       <p id="entry-status" role="status">Lade Belege …</p>
       <ul id="entries"></ul>
       <nav class="result-pages" aria-label="Trefferseiten"><button id="entry-prev" type="button">Vorige Treffer</button><span id="entry-page-status" role="status">Seite 1</span><button id="entry-next" type="button">Weitere Treffer</button></nav>
-      <p class="muted">Ein geprüfter OCR-Belegverweis ist noch keine geprüfte Aussage oder Primärquelle. <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
+      <p class="muted">Fehler gefunden? Über die Trefferkarte können Sie eine Korrektur melden (GitHub-Konto erforderlich). <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
     </section>
     <section aria-labelledby="pages-title">
       <p class="eyebrow">02 / Seitenindex</p>
       <h2 id="pages-title">Dokumentseiten</h2>
       <p id="coverage-status" class="summary" role="status">Lade Seitenabdeckung …</p>
-      <p class="muted">Seitenfortschritt zählt OCR-Anker, weiterhin indexierte OCR-Hinweise und Bezüge bildgeprüfter Fundstellen zu Seiten getrennt. „Vollständig geprüft“ gilt nur bei ausdrücklich dokumentierter vollständiger Seitenprüfung; eine einzelne geprüfte Fundstelle reicht dafür nicht. Seiten öffnen im internen Bildbrowser mit Vor-/Zurück-Navigation; gedruckte Seitenzahlen können abweichen. Bilder werden nicht auf dieser Seite gespeichert. <a href="data/afd.sqlite?v=9b00131c3439" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
+      <p class="muted">Die Seitenbilder stammen aus dem externen <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewer</a>. Die gedruckten Seitenzahlen können abweichen. <a href="data/afd.sqlite?v=9b00131c3439" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -181,6 +188,6 @@
   </dialog>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=283d00abaeb5" defer></script>
+  <script src="site.js?v=1e90ee11df43" defer></script>
 </body>
 </html>

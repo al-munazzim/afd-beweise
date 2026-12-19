@@ -11,7 +11,7 @@ class SiteTests(unittest.TestCase):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         js = (ROOT / 'site.js').read_text(encoding='utf-8')
         self.assertIn('id="stat-evidence-image-discovery"', html)
-        self.assertIn('davon durch Seitenbildsuche erschlossen', html)
+        self.assertIn('Davon aus dem Seitenbild-Pilotprojekt', html)
         self.assertIn("setStat('stat-evidence-image-discovery', query('SELECT COUNT(*) AS n FROM page_discovery_evidence')[0].n)", js)
         self.assertIn(r'(\d+[a-z*]?)', js)
 
@@ -37,9 +37,14 @@ class SiteTests(unittest.TestCase):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         js = (ROOT / 'site.js').read_text(encoding='utf-8')
         self.assertLess(html.index('<details id="work-stats"'), html.index('<label for="search">'))
-        self.assertIn('<details id="work-stats" class="work-stats" open>', html)
-        self.assertIn('Bestand und Bearbeitungsstand: drei getrennte Zählungen', html)
-        for heading in ('Fundstellen (Zitate)', 'OCR-Anker (Belegverweise)', 'Dokumentseiten'):
+        self.assertIn('<details id="work-stats" class="work-stats">', html)
+        self.assertIn('Was ist geprüft?', html)
+        self.assertIn('Alle 293 Vorschläge', html)
+        self.assertIn('keine Vollprüfung', html)
+        self.assertNotIn('Ledger', html)
+        self.assertIn('stat-search-total', html)
+        self.assertIn('stat-search-total', js)
+        for heading in ('Fundstellen (Zitate)', 'Automatisch erkannte Belegverweise', 'Dokumentseiten'):
             self.assertIn(heading, html)
         self.assertEqual(html.count('<details class="stat-help">'), 3)
         self.assertLess(html.index('id="work-stats"'), html.index('id="database-summary"'))
@@ -66,7 +71,7 @@ class SiteTests(unittest.TestCase):
     def test_page_discovery_statistic_is_nonadditive_and_not_a_release(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         js = (ROOT / 'site.js').read_text(encoding='utf-8')
-        self.assertIn('Zur Ankersuche am Bild gesichtet', html)
+        self.assertIn('Für die Belegsuche gesichtet', html)
         self.assertIn('id="stat-pages-discovery-sighted"', html)
         self.assertIn("setStat('stat-pages-discovery-sighted', qcSighted + singleSighted)", js)
         self.assertIn('FROM page_single_read_sightings', js)
