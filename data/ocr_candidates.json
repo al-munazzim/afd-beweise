@@ -9395,6 +9395,60 @@
       "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 20: Baum, Christina: 2. 2025; veröffentlicht in: www.youtube.com am 24.05.2025, Kanal: „Björn Banane“, abgerufen am 26.05.2025 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-196-ref-79-03",
+      "viewer_page": 196,
+      "beleg_number": "79",
+      "image_sha256": "010702f4314b3f87559c2ca4b9b404335acce151ae49921aa3e4c29fd6896e8f",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 79: Benninghaus, Thomas: Face- book-Eintrag vom 26.07.2025, abgerufen am 13.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-205-ref-16-04",
+      "viewer_page": 205,
+      "beleg_number": "16",
+      "image_sha256": "18af83cb54ff29653523b82f5ce61c98f74429381a3185f2fb73f30108745c8a",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 16 : Grimm, Christoph: Facebook- Eintrag vom 29.07.2025, abgerufen am 09.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-212-ref-340-02",
+      "viewer_page": 212,
+      "beleg_number": "340",
+      "image_sha256": "812eb60a646df54fa4dda1c669d541bb006253b7b07194fb9676452586cc6a07",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 340: Moosdorf, Matthias: Tweet vom 22.12.2025, abgerufen am 06.01.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-224-ref-11-01",
+      "viewer_page": 224,
+      "beleg_number": "11",
+      "image_sha256": "16a81dc2c8af28c2c26b9ab655622ff9a6cf26346ca431c136447e422cced7c2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 11: AfD-Kreisverband Aichach- Friedberg: Facebook-Eintrag vom 19.05.2023, abgerufen am 14.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-243-ref-150-03",
+      "viewer_page": 243,
+      "beleg_number": "150",
+      "image_sha256": "fc74af92a82964b477bf40a01385367ae4a955e181ca1a614a8c5798876caf0d",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 150: Jean-Pascal Hohm: „Neue AfD-Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung“, veröffent- licht in www.youtube.com am 29.11.2025, Kanal: „RBB24“, abgerufen am 22.01.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-249-ref-162-03",
+      "viewer_page": 249,
+      "beleg_number": "162",
+      "image_sha256": "a2b8e650d59c7dfc9278c9fc0ce768d6db04154b13575549864941a822b4d2b5",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 162: Youtube-Kanal AfD TV, Li- vestream: „Gründung der AfD-Jugendorganisation live aus Gießen! — AfD TV“, in: www.youtube.com vom 29.11.2025, abgerufen am 01.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }

@@ -73,7 +73,13 @@ Basis: `46d0ee6`, Rangfolge aus `short01` wie oben. [Freigabeprotokoll](../data/
 
 43 neue Fundstellen, davon 17 ohne Belegnummer. 23 bisher nicht indexierte Rohanker wurden nachgetragen; Beleg 394b auf S. 303 hat keinen Rohanker. In der Belegzeile 426 auf S. 121 steht ein anderes Datum als in der Einleitung; die Anmerkung nennt beide. Die Originalquellen wurden nicht geprüft. Keine Vollseitenfreigabe.
 
-Fortsetzung: `local/reviews/wave02/in4.json` bis `in11.json` (Ränge 71–293, sieben Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+### Block 71–100
+
+16 Fundstellen aus 15 Rängen (Fotoaufschrift und Begleittext bei Rang 91 getrennt), sechs nachgetragene OCR-Anker. Fünf Treffer bereits abgedeckt, sechs ohne eigenständiges Zitat. Bei Rang 77 zählt der gedruckte Beleg 33; der verworfene OCR-Treffer 2 bleibt unverändert. Nur der Schriftsatz wurde geprüft.
+
+Vier Fälle zurückgestellt: Für 71 und 86 fehlt ein Nachweistyp für Verwaltungsvorgänge. Bei 75 vor einer Zusammenführung S. 199–200 gegen S. 355 abgleichen (überlappender Redebeitrag). Bei 78 widersprechen sich die Quellenangaben; der bestehende offene Hinweis bleibt bestehen. Das Freigabeprotokoll zählt kumulativ seit `46d0ee6`.
+
+Fortsetzung: `local/reviews/wave02/in5.json` bis `in11.json` (Ränge 101–293, sechs Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
 
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 

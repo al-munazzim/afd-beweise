@@ -45941,6 +45941,882 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Interview vom 23.05.2025, Veröffentlichung am Folgetag."
+    },
+    {
+      "id": "filing-p196-b79",
+      "page_refs": [
+        196
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "79",
+          "viewer_page": 196
+        }
+      ],
+      "actors": [
+        {
+          "id": "donald-trump",
+          "name": "Donald Trump",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "thomas-benninghaus",
+          "kind": "person",
+          "name": "Thomas Benninghaus",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p196-b79",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-benninghaus",
+          "title": "Geteilter Beitrag des Deutschland-Kuriers (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-26",
+          "accessed_on": "2025-08-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ihr müsst die schreckliche Invasion eurer Länder stoppen! Sonst wird es Europa bald nicht mehr geben. Ihr müsst endlich handeln. Die Einwanderung zerstört Europa!",
+      "claim_in_filing": "Der laut Schriftsatz von Benninghaus geteilte Deutschland-Kurier-Beitrag schreibt Donald Trump einen Aufruf zum Stopp der Einwanderung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Schriftsatz bezeichnet die Trump zugeschriebene Äußerung als vermeintlich. Benninghaus verbreitete den Beitrag des Deutschland-Kuriers weiter. Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p201-unnumbered-rene-dierkes-19-13",
+      "page_refs": [
+        201
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p201-unnumbered-rene-dierkes-19-13",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/13",
+          "identifier": "19/13",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-03-13",
+      "occurred_end": "2024-03-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Zum Schluss möchte ich noch einen Vorschlag machen, wie Sie Ihre Zeit sinnvoll nutzen können, statt sie in solch sinnlose Anträge zu investieren: Gehen Sie doch einmal auf die Internetseite des Antaios-Verlages und bestellen sich das neue Buch ‚Remigration‘ von Martin Sellner. [...] Darin enthalten ist ein Musterbeispiel für gelungene politische Ansätze.",
+      "claim_in_filing": "Dierkes empfiehlt Martin Sellners Buch über Remigration als politisches Beispiel.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 201,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 19/13 vom 13.03.2024, S. 825"
+        }
+      ]
+    },
+    {
+      "id": "filing-p201-b33",
+      "page_refs": [
+        201
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "33",
+          "viewer_page": 201
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-dierkes",
+          "kind": "person",
+          "name": "Rene Dierkes",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p201-b33",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-dierkes",
+          "title": "Beitrag zum Thema Bevölkerungsaustausch (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-04",
+          "accessed_on": "2025-07-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Was ist falsch am konstatierten ‚Bevölkerungsaustausch‘ oder an der (schrittweisen) ‚Abschaffung des deutschen Volkes‘? [...] ‚Im Jahr 2023 hatten nach Erstergebnissen des Mikrozensus 24,9 Millionen der insgesamt 83,9 Millionen Einwohner in Deutschland einen Migrationshintergrund (Zugewanderte und ihre Nachkommen) – das entspricht einem Anteil von 29,7 Prozent an der Gesamtbevölkerung. In Westdeutschland hatte im Jahr 2023 jede dritte Person einen Migrationshintergrund. 2023 hatten 43,1 Prozent aller Kinder unter fünf Jahren einen Migrationshintergrund‘ (Bundeszentrale für politische Bildung, bpb, 24.4.2024).‘. [...] Frau Aigner soll uns bitte die Frage beantworten, warum man Migranten mit diesen nackten Tatsachen angeblich ihre Würde abspricht!",
+      "claim_in_filing": "Dierkes verteidigt den Ausdruck Bevölkerungsaustausch unter Verweis auf Zahlen zum Migrationshintergrund.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p205-b16",
+      "page_refs": [
+        205
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "16",
+          "viewer_page": 205
+        }
+      ],
+      "actors": [
+        {
+          "id": "christoph-grimm",
+          "kind": "person",
+          "name": "Christoph Grimm",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p205-b16",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "christoph-grimm",
+          "title": "Beitrag zum Thema Bevölkerungsaustausch (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-29",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wo denn die Deutschen alle hin sind? Na, da muss die Frau doch bestimmt irren! Ersetzungsmigration ist eine rechte Verschwörungstheorie...oder doch nicht?",
+      "claim_in_filing": "Grimm stellt die Einordnung von Ersetzungsmigration als Verschwörungstheorie infrage.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p207-unnumbered-uli-henkel-18-128",
+      "page_refs": [
+        206,
+        207
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "uli-henkel",
+          "kind": "person",
+          "name": "Uli Henkel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p207-unnumbered-uli-henkel-18-128",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/128",
+          "identifier": "18/128",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-12-01",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-12-01",
+      "occurred_end": "2022-12-01",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Auch Hardcore-Kriminelle können nach einer Einbürgerung künftig in keinem Fall mehr abgeschoben werden. Die Zahl angeblich deutscher Täter wird in der Kriminalstatistik und in den Gefängnissen drastisch nach oben schnellen. Antisemitische Taten von Menschen aus israel-feindlichen Ländern können dann künftig endlich allen Deutschen in der Bevölkerung angelastet werden.",
+      "claim_in_filing": "Henkel spricht über Folgen von Einbürgerungen für Abschiebungen und die Zuordnung von Straftaten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 207,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/128 vom 01.12.2022, S. 17912"
+        }
+      ]
+    },
+    {
+      "id": "filing-p209-unnumbered-florian-koehler-19-63",
+      "page_refs": [
+        209
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "florian-koehler",
+          "kind": "person",
+          "name": "Florian Köhler",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p209-unnumbered-florian-koehler-19-63",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/63",
+          "identifier": "19/63",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-13",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-13",
+      "occurred_end": "2025-11-13",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "[...] oder man verbietet Wörter wie ‚Bevölkerungsaustausch‘. Sie wollen die Wahrheit unter Strafe stellen.",
+      "claim_in_filing": "Köhler kritisiert ein von ihm angesprochenes Verbot von Wörtern wie Bevölkerungsaustausch.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 209,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 19/63 vom 13.11.2025, S. 7507"
+        }
+      ]
+    },
+    {
+      "id": "filing-p212-b340",
+      "page_refs": [
+        212
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "340",
+          "viewer_page": 212
+        }
+      ],
+      "actors": [
+        {
+          "id": "matthias-moosdorf",
+          "kind": "person",
+          "name": "Matthias Moosdorf",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p212-b340",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "matthias-moosdorf",
+          "title": "Beitrag zum Thema Migration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-22",
+          "accessed_on": "2026-01-06",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Europa importiert Millionen von Menschen aus Zivilisationen mit grundlegend unvereinbaren Werten, weigert sich, die Integration durchzusetzen, und gibt sich dann schockiert, wenn Synagogen bewaffnete Wachen und Weihnachtsmärkte Betonbarrieren benötigen. [...] Wenn man Hunderttausende aus Regionen holt, in denen Juden als legitime Ziele gelten, wird irgendwann jemand dieser Prägung folgen. Australien erlebt gerade, was Europa auf die harte Tour lernen musste: Man kann nicht Millionen von Menschen aus Ehrenkulturen des 7. Jahrhunderts in säkulare Demokratien des 21. Jahrhunderts integrieren und erwarten, dass das gesellschaftliche Gefüge hält. [...] es sind Bevölkerungsgruppen, die den von Eliten aufgezwungenen demografischen Wandel ablehnen. [...] Brüssel kann diese Frage nicht ehrlich beantworten, ohne zuzugeben, dass ihr gesamtes Projekt – ein grenzenloses, postnationales, demografisch transformiertes Europa – mit dem Bündnis unvereinbar ist",
+      "claim_in_filing": "Moosdorf bezweifelt die Vereinbarkeit unterschiedlicher Wertvorstellungen und kritisiert den demografischen Wandel in Europa.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p217-unnumbered-martin-sichert-21-19",
+      "page_refs": [
+        217
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p217-unnumbered-martin-sichert-21-19",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/19",
+          "identifier": "21/19",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-11",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-11",
+      "occurred_end": "2025-07-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Kroaten, Bosnier und Serben hatten schon direkt nach dem Zerfall Jugoslawiens mit gegenseitigen ethnischen Säuberungen begonnen. Wo der Staat als ordnende Macht fehlt, wird Multikulti zum Schlachtfeld der verschiedenen Gruppen gegeneinander. Was im Großen im Jugoslawien-Krieg zu sehen ist, kann man im Kleinen heutzutage auf nahezu jedem Schulhof in Deutschland erleben. [...] Dabei ist Multikulti nur ein nettes Wort für gesellschaftliche Spaltung, die letztlich in Massakern endet. [...] Wir sind mit der gesellschaftlichen Spaltung im Land inzwischen schon so weit, dass auf den Straßen offen das Kalifat ausgerufen wird. Der Krieg gegen die ethnisch deutsche Bevölkerung ist in vollem Gange, sei es durch zahllose Terroranschläge und Messerattacken oder durch einen Geburten-Dschihad. Bei Afghanen, bei Irakern, bei Syrern ist die Wahrscheinlichkeit, Straftäter zu werden, mehr als viermal so hoch wie bei Deutschen [...] Wir bewegen uns so in Richtung eines Bürgerkriegs wie in Jugoslawien, weil die Leitkultur fehlt und das Land durch die Regierung obendrein ganz bewusst gespalten wird. [...] Ehren wir die Opfer, indem wir aus Massakern, aus dem Jugoslawien-Krieg und aus den Ursachen lernen, die nämlich eine gesellschaftliche Spaltung war! Seien wir schlauer als die Menschen in Jugoslawien! Überwinden wir Multikulti und die gesellschaftliche Spaltung!",
+      "claim_in_filing": "Sichert vergleicht gesellschaftliche Konflikte in Deutschland mit dem Zerfall Jugoslawiens und warnt vor einem Bürgerkrieg.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 217,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/19 vom 11.07.2025, S. 1879 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p218-unnumbered-ramona-storm-19-55",
+      "page_refs": [
+        218
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "ramona-storm",
+          "kind": "person",
+          "name": "Ramona Storm",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p218-unnumbered-ramona-storm-19-55",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/55",
+          "identifier": "19/55",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-10",
+      "occurred_end": "2025-07-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ja, wir fordern harte Strafen, Freibadverbot für Täter und Remigration; denn die Täter sind überwiegend Migranten mit oder ohne deutschen Pass.",
+      "claim_in_filing": "Storm fordert harte Strafen, Freibadverbot und Remigration und spricht von Tätern mit oder ohne deutschen Pass.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 218,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 19/55 vom 10.07.2025, S. 6408"
+        }
+      ]
+    },
+    {
+      "id": "filing-p222-unnumbered-wirth-protocol",
+      "page_refs": [
+        221,
+        222
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "christian-wirth",
+          "name": "Christian Wirth",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p222-unnumbered-wirth-protocol",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/10",
+          "identifier": "21/10",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-05",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-05",
+      "occurred_end": "2025-06-05",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland und Europa werden zu reinen Siedlungsgebieten einer identitätslosen Masse von Menschen, denen man vorschreiben kann, wie sie leben, wie sie sprechen, wie sie denken, was sie essen und trinken. […] Milliarden um Milliarden werden den Steuerzahlern entwendet und fließen in die Asyl- und Einwanderungsindustrie. Hat der Kolonialismus des 19. Jahrhunderts noch Kolonialwaren gehandelt, handelt der Kolonialismus des 21. Jahrhunderts wieder mit Menschen, mit vermeintlichen Arbeitskräften. […] Asylrecht ist als Individualrecht für Einzelfälle angelegt. Wir leben jedoch in einer Zeit der Bevölkerungsexplosion in Asien und Afrika, der Armutsmigration und der zunehmenden Islamisierung und der damit verbundenen hybriden Kriegsführung gegen alles, was europäisch, westlich und weiß ist. […] Daher muss eine Grenzschließung auf eine juristisch saubere Grundlage gestellt werden. Rechtsgrundlage ist die im Grundgesetz festgelegte souveräne demokratische Staatlichkeit Deutschlands. Weder darf diese Eingriffen der EU zugänglich sein, noch darf unsere Souveränität vom EuGH überprüft werden. […] Noch haben wir die Entscheidung in der Hand, ob wir den Weg der Aufklärung, den Weg der europäischen und deutschen Kultur gehen und unsere freiheitlich-demokratischen Werte bewahren wollen oder uns fremden Kulturen unterwerfen. Die AfD jedenfalls steht ein für unsere Kinder, für unsere Enkel, für unsere Kultur, für unser Vaterland.",
+      "claim_in_filing": "Der Schriftsatz zitiert Christian Wirth zu Migration, Asylrecht und der Forderung nach einer Grenzschließung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Rede auf S. 221–222 mit Protokollverweis auf S. 222. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 222,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/10 vom 05.06.2025, S. 790 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p223-unnumbered-zaum-protocol",
+      "page_refs": [
+        223
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "christian-zaum",
+          "name": "Christian Zaum",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p223-unnumbered-zaum-protocol",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/31",
+          "identifier": "21/31",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-09",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-09",
+      "occurred_end": "2025-10-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "‘Entwurf eines Gesetzes über die Einführung einer bundeseinheitlichen Pflegeassistenzausbildung‘ – ein Wortungetüm, das die meisten Kursteilnehmer in diesem Bildungsgang aufgrund ihrer internationalen Familiengeschichte vermutlich gar nicht richtig werden aussprechen können. […] In meiner Heimatregion, im Kreis Siegen- Wittgenstein, gibt es sogar schon eine internationale Pflegeschule, die dazu dient, asiatische junge Frauen nach Siegen-Wittgenstein zu locken, die dann dort die Senioren oder schlimmstenfalls sogar noch mich am Ende pflegen. (Beifall bei der AfD – […]) Aber gehen Sie mal in ein deutsches Krankenhaus! Dann stellen Sie fest: So deutsch ist es in einem deutschen Krankenhaus gar nicht mehr; es ist eine multikulturelle Parallelwelt. Dort haben Sie Flüchtlinge in der Pflege, möglicherweise den Orthopäden aus Russland, der dann Sie pflegen muss, und Sie müssen es ertragen. (Heiterkeit bei Abgeordneten der AfD – […]) Oder Sie haben eben den ägyptischen Gefäßchirurgen. […] Insofern: Eine gute Sache! Der Ausbildungsinhalt ‚Kommunikation mit Patienten und Angehörigen‘ ist super; denn Arztbriefe lesen sich heutzutage teilweise wie unverständliches Kauderwelsch. Und dann können Sie erahnen, wie die Kommunikation zwischen der Pflegekraft, -fachkraft – wie auch immer –, und den Patienten – der Seniorin mit internationaler Familiengeschichte, aber vielleicht aus einem anderen Land – funktioniert oder auch nicht. [… ] Eben noch mit dem Schlauchboot übers Meer, und dann beginnt die steile politische oder medizinische Karriere: von der Fachassistentin zur Pflegefachkraft, zum Bachelor, zum Master und am Ende dann zum ärztlichen Direktor – so läuft es in der Regel nicht. […] Fachkräfte machen wir am besten selber.",
+      "claim_in_filing": "Der Schriftsatz zitiert Christian Zaum zur Pflegeassistenzausbildung und zur Kommunikation im Krankenhaus.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Redeblock mit eingeklammerten Protokollvermerken und unnummerierter Fundstelle. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 223,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/31 vom 09.10.2025, S. 3302 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p224-b11-foto",
+      "page_refs": [
+        224
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "11",
+          "viewer_page": 224
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-aichach-friedberg",
+          "name": "AfD-Kreisverband Aichach-Friedberg",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p224-b11-foto",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-aichach-friedberg",
+          "title": "Foto von Klingelschildern mit Begleittext (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-05-19",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Meier, halte durch!!!",
+      "claim_in_filing": "Der Schriftsatz gibt den Schriftzug auf dem vom Kreisverband Aichach-Friedberg veröffentlichten Foto wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Fotoschriftzug und Begleittext zu Beleg 11 getrennt; Urheberschaft des Fotos nicht angegeben. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p224-b11-text",
+      "page_refs": [
+        224
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "11",
+          "viewer_page": 224
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-aichach-friedberg",
+          "name": "AfD-Kreisverband Aichach-Friedberg",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p224-b11-text",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreisverband-aichach-friedberg",
+          "title": "Foto von Klingelschildern mit Begleittext (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-05-19",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Schlaglicht auf die Situation in Deutschland: da kann man nur sagen: Meier, halte durch! Freunde, haltet durch! Wir werden uns nicht weiter in unserem eigenen Land verdrängen lassen, wir werden Widerstand leisten.",
+      "claim_in_filing": "Der Schriftsatz zitiert den Aufruf des Kreisverbands Aichach-Friedberg zum Widerstand gegen eine behauptete Verdrängung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Fotoschriftzug und Begleittext zu Beleg 11 getrennt; Urheberschaft des Fotos nicht angegeben. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p243-b150",
+      "page_refs": [
+        243
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "150",
+          "viewer_page": 243
+        }
+      ],
+      "actors": [
+        {
+          "id": "jean-pascal-hohm",
+          "name": "Jean-Pascal Hohm",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "rbb24",
+          "name": "RBB24",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "identitaere-bewegung",
+          "label": "Identitäre Bewegung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p243-b150",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "rbb24",
+          "title": "Neue AfD-Jugend Generation Deutschland: Proteste und Polizeieinsätze bei Gründung",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-29",
+          "accessed_on": "2026-01-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Auch bei der Identitären Bewegung teile ich die Einschätzung des Verfassungsschutzes nicht. Die Identitäre Bewegung ist für mich nicht rechtsextrem",
+      "claim_in_filing": "Der Schriftsatz zitiert Jean-Pascal Hohms Einschätzung der Identitären Bewegung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiges RBB24-Interviewzitat ab Min. 5:28 zu Beleg 150, nicht zum vorangehenden Transkript. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p249-b162",
+      "page_refs": [
+        249
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "162",
+          "viewer_page": 249
+        }
+      ],
+      "actors": [
+        {
+          "id": "reinhild-goes",
+          "name": "Reinhild Goes",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-tv",
+          "name": "AfD TV",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p249-b162",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-tv",
+          "title": "Gründung der AfD-Jugendorganisation live aus Gießen! – AfD TV",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-29",
+          "accessed_on": "2025-12-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-29",
+      "occurred_end": "2025-11-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland ist meine Heimat, es ist das Land meiner Vorfahren, der Ort, an dem ich geboren bin. Hier bin ich aufgewachsen, hier gehöre ich hin. Und genau deshalb möchte ich Verantwortung tragen für unsere Generation und für die, die nach uns kommt. Für die Generation Deutschland. Wir alle wissen, die demografische Entwicklung in unserem Land ist eine Katastrophe und eine Bedrohung für unsere Zukunft. Besonders als junge Frau spüre ich, wie sehr sich unsere Gesellschaft verändert, wie Massenzuwanderung und Überfremdung unsere innere Sicherheit und unsere kulturelle Identität zerstört. Deutschland schafft sich ab.",
+      "claim_in_filing": "Der Schriftsatz zitiert Reinhild Goes zu Heimat, demografischer Entwicklung und Zuwanderung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Rede von Goes auf dem Gründungskongress, Livestream von AfD TV, Beleg 162. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p257-b175-heimat",
+      "page_refs": [
+        255,
+        256,
+        257
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "175",
+          "viewer_page": 257
+        }
+      ],
+      "actors": [
+        {
+          "id": "helmut-strauf",
+          "name": "Helmut Strauf",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "realtalk-media",
+          "name": "REALTALK MEDIA",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p257-b175-heimat",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "realtalk-media",
+          "title": "AfD Jugend vs. BSW Jugend – Das politische Duell, das viele verhindern wollten",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-15",
+          "accessed_on": "2026-05-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-05-15",
+      "occurred_end": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich bin der Auffassung, dass es wesentlich grundsätzlichere Punkte gibt, und zwar hinsichtlich dessen, was ich schon gesagt habe. Wir werden zu Fremden im eigenen Land und unser Volk steht eben vor diesem existenziellen Problem. Und das ist wirklich die, die, das, die absolute Grundlage für sämtliche politische Diskussionen, zu sagen, man will Deutschland und das deutsche Volk an sich, so wie es existiert, so wie es sein Wesen ist, erhalten. Und das ist ein sehr großes Alleinstellungsmerkmal unserer Partei, dass sie wirklich darauf hinwirkt, dass das eben, dass das eben, dass, dass unser Volk halt eben überlebt und eben nicht zur Minderheit im eigenen Land wird. […]. Das Ding bei der AfD ist, ja, wir haben eine sehr lebendige Debattenkultur, aber wir haben auch einen sehr, sehr wichtigen kleinsten gemeinsamen Nenner und das ist, dass wir Deutschland als Heimat der Deutschen erhalten wollen und wir sind immer gerne bereit auf Basis dieses kleinsten gemeinsamen Nenners auch Debatten um andere Themen zu führen und genau das ist halt einfach das Alleinstellungsmerkmal unserer Partei.",
+      "claim_in_filing": "Der Schriftsatz zitiert Helmut Strauf zum Erhalt Deutschlands als Heimat der Deutschen als gemeinsamem Ziel seiner Partei.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Zuordnung und Gesprächsdatum auf S. 255; letzter eigenständiger Zitatblock auf S. 257 zu Beleg 175, getrennt vom vorherigen Beitrag. Originalquelle nicht unabhängig geprüft."
     }
   ]
 }
