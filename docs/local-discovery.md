@@ -53,7 +53,21 @@ Referenzlauf `local-v2` am 19.12.2026 auf Datenstand `5d3d8ed`, Tesseract 5.5.0,
 - Kurz: 14/16 erkannt, aber nur 1 in der Auswahl. Lang: 75/84 erkannt, 62 in der Auswahl. Mehrere Seitenverweise: 16/18 erkannt, 6 in der Auswahl (kein Beweis für einen Seitenumbruch). Ohne Belegnummer: 7/7 erkannt, 5 in der Auswahl. Gruppen überschneiden sich.
 - `screens.json`: separater Test mit allen acht durch Notizen oder `filing_screenshot` erkennbaren Fällen, fünf erkannt, zwei in der Auswahl. Kein vollständiges Screenshot-Inventar. 930 Bildstreifen, 12 erneut gelesen, alle 12 mit abweichenden Textstücken. Die Zusatz-OCR geht nicht in die Wiederfindungsrate ein.
 
-## Nächster Schritt – nur nach Entscheidung über das Budget
+## Kurzitat-Pilot nach dem Referenzlauf
+
+Wiederholen mit `.venv/bin/python -m scripts.benchmark_discovery --work ~/downloads/afd-gutachten-2026 --run short-repeat --offset 100 --retry 0 --crops 10`. Offset 100 überspringt die ersten 100 IDs in derselben Hash-Reihenfolge. Zum Vergleich `benchmark(..., selected=ordered[100:200])` auf Basis `be86c5f` mit denselben Eingaben verwenden. Der obige Bericht beschreibt den alten Stand.
+
+Eigenständige Zitate unter 60 normalisierten Zeichen mit unmittelbar folgender Quellenmarke erhalten im Bereich `review` 30 Zusatzpunkte. Bei weniger als 30 Zeichen gilt ein enthaltener Wortlaut auf derselben Seite als Überschneidung, nicht automatisch als Dublette. Vergleich auf denselben 100 anderen Einträgen: 94 erkannt in beiden Varianten, Vorauswahl 68 → 72, erste 100 Ränge 19 → 23. Unter 15 kurzen Zitaten: 14 erkannt, davon 1 → 5 in der Vorauswahl und ebenso unter den ersten 100. Mit vollständigem Bestand: 293 Vorschläge auf 245 Seiten, davon 13 mit Bonus.
+
+Bildpilot `short01`: Die ersten zehn Vorschläge waren alle aus der Bonusgruppe. Sieben bislang nicht als Zitat erfasste Passagen, zwei gesonderte Grafiktexte unter bekannten Belegen, ein bereits erfasster Videoauszug. Kein Zufallsstichprobenergebnis; nicht auf die übrigen 283 hochrechnen. Private Zuordnung: `local/reviews/short01.json`. Vor Übernahme Grafiktexte getrennt erfassen, bei Wiederholung nur den weiteren Beleg verknüpfen. Keine Freigabe und keine externe Quellenprüfung im Pilot.
+
+## Freigabe und zweite Stichprobe
+
+[Zuordnung des Piloten](../data/short_pilot.json): 9 neue Fundstellen und ein weiterer Seitenverweis auf eine bestehende Fundstelle. Zwei Grafiktexte teilen bereits indexierte Belege. Acht Rohanker wurden mit ursprünglicher ID nachgetragen, sieben davon waren bereits in älteren privaten Prüfentwürfen vorhanden. Neu im öffentlichen Bestand bedeutet nicht zwingend erstmals entdeckt.
+
+Für die zweite Sichtung die Rangfolge **vor** der Freigabe festhalten: gleicher Code und gleiche OCR wie beim Kurzitat-Pilot, `data/evidence.json` aus `be86c5f`, `--offset 100 --crops 40 --retry 0`, Ränge 11–40 einschließlich. Bildausschnitte und erforderliche Seitenwechsel prüfen, mit 840 Fundstellen abgleichen. Nur Sichtung, keine Übernahme aus dieser Gruppe: 20 aussichtsreiche Kandidaten, 4 Zuordnungsprobleme, 6 außerhalb des Ziels (eingebettete Begriffe, Gerichtstext, Literaturtitel). Private Entscheidungen: `local/reviews/short02.json`. Vor Freigabe Wortlaut und Sprecher im Detail übertragen, insbesondere bei Weiterverbreitungen. Mit der eingefrorenen Liste bleiben 253 weitere Blöcke; beim erneuten Ranking IDs statt Rangnummern abgleichen. Keine Hochrechnung und keine Prüfung externer Quellen.
+
+## Historische Budgetplanung vor dem Kurzitat-Pilot
 
 Der Referenzlauf liegt im Arbeitsverzeichnis `~/work/afd-beweise-discovery/local/discovery/local-v2/`. Zehn Kandidaten sind als elf Bilder vorbereitet, darunter eine Ganzseite. Kein Bild wurde für diesen Lauf an ein Sprachmodell übergeben. Zur Budgetplanung z. B. 800–2.500 Eingabe- und Ausgabetokens **pro Kandidat als Annahme**, nicht als Abrechnung: 8.000–25.000 für zehn, 225.600–705.000 für alle 282, ohne zusätzlichen Agentenkontext, Nachbarseiten oder Wiederholungen. Tatsächlicher Verbrauch hängt von Bildencoder, Auflösung und Antwortlänge ab. Vor Skalierung den realen Verbrauch und die Ausbeute eines kleinen Pakets messen.
 

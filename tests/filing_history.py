@@ -1,4 +1,4 @@
-"""Reverse only filing_recheck_271 field changes for audits at 770b8e7."""
+"""Restore historical snapshots for filing audits."""
 import json
 from pathlib import Path
 
@@ -10,8 +10,28 @@ _SHORT_NO_QUOTE = {'page-098-ref-96-01', 'page-175-ref-136-01', 'page-307-ref-36
                    'page-617-ref-535-03', 'page-173-ref-50-02', 'page-230-ref-46-03'}
 
 
+PILOT_ROWS = json.loads(_RELEASE.with_name('short_pilot.json').read_text())['entries']
+PILOT_ANCHORS = {r['candidate_id'] for r in PILOT_ROWS if r['new_anchor']}
+PILOT_FINDINGS = {r['evidence_id'] for r in PILOT_ROWS if r['new_finding']}
+
+
+def before_pilot_candidates(rows):
+    return [dict(row) for row in rows if row['id'] not in PILOT_ANCHORS]
+
+
+def before_pilot_evidence(rows):
+    restored = [dict(row) for row in rows if row['id'] not in PILOT_FINDINGS]
+    # The repeated citation on S. 508 extended an existing finding at be86c5f.
+    for row in restored:
+        if row['id'] == 'filing-p289-b103':
+            row['page_refs'] = [289]
+            row['filing_citations'] = row['filing_citations'][:-1]
+            row['notes'] = row['notes'].partition(' S. 508 druckt')[0]
+    return restored
+
+
 def before_recheck_candidates(rows):
-    restored = [dict(row) for row in rows]
+    restored = before_pilot_candidates(rows)
     for row in restored:
         cid = row['id']
         if cid not in _PREVIOUS:
@@ -57,7 +77,7 @@ _EXTENSIONS = {
 
 
 def before_recheck_evidence(rows):
-    restored = [dict(row) for row in rows]
+    restored = before_pilot_evidence(rows)
     for row in restored:
         eid = row['id']
         if eid not in _EXTENSIONS:

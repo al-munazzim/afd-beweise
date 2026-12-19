@@ -9116,6 +9116,78 @@
       "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 355: iROZHLAS vom 05.11.2025: „Romský holokaust, venčení prasat u mešit, Ukrajinci, co berou práci. Připomeňte si Okamurovy kontroverze“, in: www.irozhlas.cz, abgerufen am 05.11.2026 …",
       "status": "image_reviewed",
       "batch_id": "ocr-recovered-p674-b355-20261218"
+    },
+    {
+      "id": "page-160-ref-41-03",
+      "viewer_page": 160,
+      "beleg_number": "41",
+      "image_sha256": "e8c726ac22ec2ad9132e48419f032aebe20bc768ebe0bde2110357399c60d36f",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 41: Seli-Zacharias, Enxhi: Insta- gram-Story vom 19.11.2025, abgerufen am 20.11.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-434-ref-419-01",
+      "viewer_page": 434,
+      "beleg_number": "419",
+      "image_sha256": "781173f1220de025bf214f35942db8c1e6f95352237dd26569848aae87e701f3",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 419: Behrendt, Vanessa: Tweet vom 02.03.2025, abgerufen am 03.03.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-218-ref-173-04",
+      "viewer_page": 218,
+      "beleg_number": "173",
+      "image_sha256": "6b7f36ed940f99f2f02337ee3b5827a70b6902f9c5144a1c5872bc1ce1995c92",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 173: Teich, Tobias: „Tobias, Teich, MdB“ vom 27.04.2026, in: www.tobiasteich.com …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-229-ref-53-02",
+      "viewer_page": 229,
+      "beleg_number": "53",
+      "image_sha256": "32c21cdf20e457a5ce67f60395bd13caf45249c49823ca5c64b492c01b89b87e",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 53: AfD-Kreistagsfraktion Groß Gerau: Facebook-Eintrag vom 16.04.2025, abgerufen am 05.06.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-459-ref-447-03",
+      "viewer_page": 459,
+      "beleg_number": "447",
+      "image_sha256": "cd4e0e36898e9651e0907766689edfe72170a8c752db1a338ed994b95b252fba",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 447: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 01.10.2025, abgerufen am 02.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-508-ref-103-02",
+      "viewer_page": 508,
+      "beleg_number": "103",
+      "image_sha256": "e9469dfc3d0e0e1528cdfc255f73aa23d1abf67b8b7a3da86aa3c95580e46380",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 103 = 232: Gottschalk, Kay: Vide- obeitrag; veröffentlicht in: Facebook-Eintrag vom 27.10.2025, Kanal: „Kay Gottschalk“, abgerufen am 27.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-615-ref-747-05",
+      "viewer_page": 615,
+      "beleg_number": "747",
+      "image_sha256": "cb3d74530fd046356bba7d9ae30afb230e6d0621678460968c8ae394c6528805",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 747: Küble, Fabian: Tweet vom 02.12.2025, abgerufen am 03.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
+    },
+    {
+      "id": "page-618-ref-623-03",
+      "viewer_page": 618,
+      "beleg_number": "623",
+      "image_sha256": "ee219f55d499064b0f6da3b428b3b0bf37a44539bf5912d6c253b5823fcbdcfa",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 623: Michalzik, Kevin: Tweet vom 10.04.2025, abgerufen am 10.04.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "short-pilot-20261219"
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "baseline": "be86c5fff480392cf96f79af2e2f7918121b71be",
+  "entries": [
+    {
+      "candidate_id": "page-160-ref-41-03",
+      "raw_ordinal": 191,
+      "new_anchor": true,
+      "evidence_id": "filing-p160-b41",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-434-ref-419-01",
+      "raw_ordinal": 670,
+      "new_anchor": true,
+      "evidence_id": "filing-p434-b419",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-218-ref-173-04",
+      "raw_ordinal": 308,
+      "new_anchor": true,
+      "evidence_id": "filing-p218-b173",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-229-ref-53-02",
+      "raw_ordinal": 337,
+      "new_anchor": true,
+      "evidence_id": "filing-p229-b53",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-430-ref-141-03",
+      "raw_ordinal": 664,
+      "new_anchor": false,
+      "evidence_id": "filing-p430-b141-graphic",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-459-ref-447-03",
+      "raw_ordinal": 719,
+      "new_anchor": true,
+      "evidence_id": "filing-p459-b447",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-496-ref-238-01",
+      "raw_ordinal": 734,
+      "new_anchor": false,
+      "evidence_id": "filing-p496-b238-graphic",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-508-ref-103-02",
+      "raw_ordinal": 747,
+      "new_anchor": true,
+      "evidence_id": "filing-p289-b103",
+      "new_finding": false
+    },
+    {
+      "candidate_id": "page-615-ref-747-05",
+      "raw_ordinal": 980,
+      "new_anchor": true,
+      "evidence_id": "filing-p615-b747",
+      "new_finding": true
+    },
+    {
+      "candidate_id": "page-618-ref-623-03",
+      "raw_ordinal": 991,
+      "new_anchor": true,
+      "evidence_id": "filing-p618-b623",
+      "new_finding": true
+    }
+  ]
+}

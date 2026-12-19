@@ -66,6 +66,37 @@ class Discovery(unittest.TestCase):
         self.assertEqual(rank(rows, [e])[0]['bucket'], 'overlap')
         self.assertEqual(rank(rows, [e, entry('x2', 1, q)])[0]['bucket'], 'overlap')
 
+    def test_short_lane_prioritizes_direct_source_not_prose(self):
+        rows = blocks({1: '„Wort“\n\nBeleg Nr. 4: A',
+                       2: 'Mit „Wort“ bezeichnet er etwas.\n\nBeleg Nr. 5: B'})
+        direct, embedded = rank(rows, [])
+        self.assertGreaterEqual(direct['priority'], 95)
+        self.assertLess(embedded['priority'], 95)
+        self.assertEqual(direct['pages'], [1])
+
+    def test_short_lane_does_not_promote_known_fragment(self):
+        rows = blocks({1: '„Beispiel“\n\nBeleg Nr. 4: A'})
+        known = entry('x', 1, 'Ein Beispiel für einen längeren Satz')
+        self.assertEqual(rank(rows, [known])[0]['bucket'], 'overlap')
+
+    def test_short_fragment_rejects_vorrat_same_page(self):
+        rows = blocks({1: '„Rat“\n\nBeleg Nr. 4: A'})
+        result = rank(rows, [entry('x', 1, 'Der Vorrat reicht.')])[0]
+        self.assertEqual(result['bucket'], 'review')
+        self.assertTrue(result['short_direct'])
+
+    def test_short_fragment_whole_word_same_page(self):
+        rows = blocks({1: '„Rat“\n\nBeleg Nr. 4: A'})
+        result = rank(rows, [entry('x', 1, 'Der RAT tagt.')])[0]
+        self.assertEqual(result['bucket'], 'overlap')
+        self.assertFalse(result['short_direct'])
+
+    def test_short_fragment_whole_word_different_page(self):
+        rows = blocks({1: '„Rat“\n\nBeleg Nr. 4: A'})
+        result = rank(rows, [entry('x', 2, 'Der RAT tagt.')])[0]
+        self.assertEqual(result['bucket'], 'review')
+        self.assertTrue(result['short_direct'])
+
     def test_localize_or_fall_back(self):
         words = [('Falscher', 12, 30), ('Ein', 250, 278), ('Beispiel', 300, 324)]
         self.assertEqual(locate(words, 'Ein Beispiel'), (250, 324))

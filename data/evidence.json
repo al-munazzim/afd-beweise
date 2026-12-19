@@ -6388,7 +6388,8 @@
     {
       "id": "filing-p289-b103",
       "page_refs": [
-        289
+        289,
+        508
       ],
       "filing_citations": [
         {
@@ -6396,6 +6397,12 @@
           "collection_date": "2026-02-13",
           "beleg_number": "103",
           "viewer_page": 289
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "103",
+          "viewer_page": 508
         }
       ],
       "actors": [
@@ -6431,7 +6438,7 @@
       "editorial_assessment": null,
       "verification_status": "reviewed",
       "reviewer": "Hermes OCR-Batch-004 part-10, image review",
-      "notes": "Originalvideo nicht unabhängig geprüft; LAG-Kommentar ist keine Videoaussage. Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz; erneut am Seitenbild gelesen und unabhängig bildgeprüft."
+      "notes": "Originalvideo nicht unabhängig geprüft; LAG-Kommentar ist keine Videoaussage. Vollständiger diesem Beleg zugeordneter Zitatblock laut Schriftsatz; erneut am Seitenbild gelesen und unabhängig bildgeprüft. S. 508 druckt nur „Diese Regierung hasst dich“ aus dem längeren Zitat auf S. 289; gedruckte Gleichsetzung: Beleg Nr. 103 = 232."
     },
     {
       "id": "filing-p291-b804",
@@ -43110,6 +43117,487 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Wortlaut und Beleg am Seitenbild geprüft; Originalquelle nicht unabhängig geprüft. Eigenständiger Plakattext „Import-Chirurgen sind nicht die Lösung für die Missstände im Gesundheitswesen“ der tschechischen SPD, ausdrücklich deutsche Übersetzung der Beklagten; iDNES als Berichtsquelle."
+    },
+    {
+      "id": "filing-p160-b41",
+      "page_refs": [
+        160
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "41",
+          "viewer_page": 160
+        }
+      ],
+      "actors": [
+        {
+          "id": "enxhi-seli-zacharias",
+          "kind": "person",
+          "name": "Enxhi Seli-Zacharias",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p160-b41",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "enxhi-seli-zacharias",
+          "title": "Instagram-Story aus Gelsenkirchen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-19",
+          "accessed_on": "2025-11-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sehr beliebtes Spiel in Gelsenkirchen: ‚Such den Deutschen!‘",
+      "claim_in_filing": "Der Schriftsatz nennt die Bildunterschrift einer Instagram-Story mit dem Bild einer schwarzen Frau ironisch gemeint.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p434-b419",
+      "page_refs": [
+        434
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "419",
+          "viewer_page": 434
+        }
+      ],
+      "actors": [
+        {
+          "id": "vanessa-behrendt",
+          "kind": "person",
+          "name": "Vanessa Behrendt",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p434-b419",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "vanessa-behrendt",
+          "title": "Tweet zur Ramadan-Beleuchtung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-02",
+          "accessed_on": "2025-03-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Welche Ramadan-Beleuchtung findet ihr besser?",
+      "claim_in_filing": "Der Schriftsatz zitiert die Frage zu einer abgebildeten beleuchteten Flughafenlandebahn. Die anschließende Deutung ist nicht Teil des Tweets.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p218-b173",
+      "page_refs": [
+        218
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "173",
+          "viewer_page": 218
+        }
+      ],
+      "actors": [
+        {
+          "id": "tobias-teich",
+          "kind": "person",
+          "name": "Tobias Teich",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p218-b173",
+          "type": "other",
+          "platform": "www.tobiasteich.com",
+          "publisher_actor_id": "tobias-teich",
+          "title": "Tobias, Teich, MdB",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Stopp der Ersetzungsmigration",
+      "claim_in_filing": "Unterpunkt (4) gibt diese Formulierung von der Website von Tobias Teich wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p229-b53",
+      "page_refs": [
+        229
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "53",
+          "viewer_page": 229
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreistagsfraktion-gross-gerau",
+          "kind": "organization",
+          "name": "AfD-Kreistagsfraktion Groß-Gerau",
+          "aliases": [],
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p229-b53",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kreistagsfraktion-gross-gerau",
+          "title": "Kommentar zu einem Medienbericht über Wiener Schulen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-16",
+          "accessed_on": "2025-06-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir werden ausgetauscht",
+      "claim_in_filing": "Laut Schriftsatz ein Facebook-Kommentar der Kreistagsfraktion zu einem Medienbericht über Wiener Schulen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p430-b141-graphic",
+      "page_refs": [
+        430
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "141",
+          "viewer_page": 430
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-wolf",
+          "kind": "person",
+          "name": "Alexander Wolf",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-alexander-wolf-facebook-2025-09-30",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "alexander-wolf",
+          "title": "Facebook-Eintrag von Alexander Wolf (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-30",
+          "accessed_on": "2026-02-09",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "ENTSCHIEDEN GEGEN EINE ISLAMISIERUNG",
+      "claim_in_filing": "Aufschrift des Bildbeitrags unter dem Facebook-Kommentar von Alexander Wolf, nicht Teil des Fließtexts.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p459-b447",
+      "page_refs": [
+        459
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "447",
+          "viewer_page": 459
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p459-b447",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag des AfD-Stadtverbands Bitterfeld-Wolfen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-01",
+          "accessed_on": "2025-10-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "islamistische Invasion seit 2015",
+      "claim_in_filing": "Der Schriftsatz zitiert unter (3) einen eigenen Facebook-Eintrag des Stadtverbands.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p496-b238-graphic",
+      "page_refs": [
+        496
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "238",
+          "viewer_page": 496
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bundesverband",
+          "kind": "organization",
+          "name": "AfD-Bundesverband",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p496-b238-afd-facebook",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-bundesverband",
+          "title": "Facebook-Eintrag der AfD vom 28.04.2026 zu Untersuchungsausschüssen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-28",
+          "accessed_on": "2026-08-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "CDU, SPD und Grüne schlagen der Demokratie den letzten Sargnagel ein",
+      "claim_in_filing": "Gesondert wiedergegebene Grafikaufschrift zum Facebook-Eintrag der AfD, nicht der Begleittext.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p615-b747",
+      "page_refs": [
+        615
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "747",
+          "viewer_page": 615
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p615-b747",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet zu „DS-BRD“ (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-02",
+          "accessed_on": "2025-12-03",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "DS-BRD // Demokratie-Simulation-Bundesrepublik-Deutschland?",
+      "claim_in_filing": "Der Schriftsatz gibt unter (4) die Frage aus einem Tweet von Fabian Küble wieder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p618-b623",
+      "page_refs": [
+        618
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "623",
+          "viewer_page": 618
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-michalzik",
+          "kind": "person",
+          "name": "Kevin Michalzik",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p618-b623",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "kevin-michalzik",
+          "title": "Tweet zum DDR-Vergleich (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-10",
+          "accessed_on": "2025-04-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die DDR in ihren letzten Tagen, zweite Aufführung!",
+      "claim_in_filing": "Unter (2) separat zitierter Tweet von Kevin Michalzik; der vorhergehende Absatz gehört nicht zum Wortlaut.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
     }
   ]
 }

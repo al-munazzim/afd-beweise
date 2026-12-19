@@ -87,6 +87,7 @@ def main():
     ap.add_argument('--work', type=Path, required=True, help='local input root with pages/ and ocr/')
     ap.add_argument('--run', required=True, help='new private subdirectory name under local/discovery/')
     ap.add_argument('--holdout', type=int, default=100)
+    ap.add_argument('--offset', type=int, default=0, help='skip this many IDs in the deterministic holdout order')
     ap.add_argument('--retry', type=int, default=12, help='max image bands to re-OCR; zero skips visual lane')
     ap.add_argument('--crops', type=int, default=10, help='max text candidates to crop')
     args = ap.parse_args()
@@ -107,7 +108,10 @@ def main():
         raise ValueError('Block ID collision')
     evidence_text = Path('data/evidence.json').read_text(encoding='utf8')
     evidence = json.loads(evidence_text)['entries']
-    metrics, hits = benchmark(rows, evidence, args.holdout)
+    if args.offset < 0 or args.offset + args.holdout > len(evidence):
+        ap.error('Holdout outside evidence range')
+    ordered = sorted(evidence, key=lambda e: digest('blind-v1:' + e['id']))
+    metrics, hits = benchmark(rows, evidence, args.holdout, selected=ordered[args.offset:args.offset+args.holdout])
     ranked = rank(rows, evidence)
     queue = [r for r in ranked if r['bucket'] != 'likely_known']
     shortlist = [r for r in queue if r['priority'] >= SHORTLIST]
@@ -125,6 +129,7 @@ def main():
     packets = crops(shortlist[:args.crops], work, hashes, folder)
     save(folder/'crops.json', packets)
     summary = dict(pages=len(pages), evidence=len(evidence), evidence_sha256=digest(evidence_text),
+                   offset=args.offset, short_direct=sum(r['short_direct'] for r in ranked),
                    ocr_sha256=digest(json.dumps(pages, sort_keys=True)), blocks=len(rows),
                    kinds=dict(Counter(r['kind'] for r in rows)), buckets=dict(Counter(r['bucket'] for r in ranked)),
                    shortlist=len(shortlist), shortlist_pages=len({p for r in shortlist for p in r['pages']}),
