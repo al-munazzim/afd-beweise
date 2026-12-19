@@ -83,7 +83,7 @@ class HoldRescueReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{ROOT / "data/afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 840)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 883)
             for cid, eid in IDS.items():
                 self.assertEqual(db.execute('SELECT status,review_note,reviewed_on FROM ocr_candidates WHERE id=?',
                                             (cid,)).fetchone(), ('image_reviewed', None, None))

@@ -10,17 +10,20 @@ _SHORT_NO_QUOTE = {'page-098-ref-96-01', 'page-175-ref-136-01', 'page-307-ref-36
                    'page-617-ref-535-03', 'page-173-ref-50-02', 'page-230-ref-46-03'}
 
 
+DISCOVERY = json.loads(_RELEASE.with_name('discovery_release.json').read_text())
+DISCOVERY_ANCHORS = set(DISCOVERY['new_anchors'])
+DISCOVERY_FINDINGS = {r['entry_id'] for r in DISCOVERY['entries']}
 PILOT_ROWS = json.loads(_RELEASE.with_name('short_pilot.json').read_text())['entries']
 PILOT_ANCHORS = {r['candidate_id'] for r in PILOT_ROWS if r['new_anchor']}
 PILOT_FINDINGS = {r['evidence_id'] for r in PILOT_ROWS if r['new_finding']}
 
 
 def before_pilot_candidates(rows):
-    return [dict(row) for row in rows if row['id'] not in PILOT_ANCHORS]
+    return [dict(row) for row in rows if row['id'] not in (PILOT_ANCHORS | DISCOVERY_ANCHORS)]
 
 
 def before_pilot_evidence(rows):
-    restored = [dict(row) for row in rows if row['id'] not in PILOT_FINDINGS]
+    restored = [dict(row) for row in rows if row['id'] not in (PILOT_FINDINGS | DISCOVERY_FINDINGS)]
     # The repeated citation on S. 508 extended an existing finding at be86c5f.
     for row in restored:
         if row['id'] == 'filing-p289-b103':

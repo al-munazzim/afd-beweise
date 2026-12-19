@@ -67,6 +67,14 @@ Bildpilot `short01`: Die ersten zehn Vorschläge waren alle aus der Bonusgruppe.
 
 Für die zweite Sichtung die Rangfolge **vor** der Freigabe festhalten: gleicher Code und gleiche OCR wie beim Kurzitat-Pilot, `data/evidence.json` aus `be86c5f`, `--offset 100 --crops 40 --retry 0`, Ränge 11–40 einschließlich. Bildausschnitte und erforderliche Seitenwechsel prüfen, mit 840 Fundstellen abgleichen. Nur Sichtung, keine Übernahme aus dieser Gruppe: 20 aussichtsreiche Kandidaten, 4 Zuordnungsprobleme, 6 außerhalb des Ziels (eingebettete Begriffe, Gerichtstext, Literaturtitel). Private Entscheidungen: `local/reviews/short02.json`. Vor Freigabe Wortlaut und Sprecher im Detail übertragen, insbesondere bei Weiterverbreitungen. Mit der eingefrorenen Liste bleiben 253 weitere Blöcke; beim erneuten Ranking IDs statt Rangnummern abgleichen. Keine Hochrechnung und keine Prüfung externer Quellen.
 
+## Freigabe nach der zweiten Sichtung und Block 41–70
+
+Basis: `46d0ee6`, Rangfolge aus `short01` wie oben. [Freigabeprotokoll](../data/discovery_release.json) mit Rang, Fundstellen-ID und vorhandenen OCR-IDs. Die 20 zurückgelegten Kandidaten aus der zweiten Sichtung lieferten 21 Einträge (Bildtext und Kommentar getrennt). Die folgenden 30 Ränge lieferten 22 weitere Einträge; ein Abdruck war bereits erfasst, sieben Treffer waren Titel oder Gerichtstext. Die vier unklaren Zuordnungen aus der zweiten Sichtung bleiben separat zurückgestellt.
+
+43 neue Fundstellen, davon 17 ohne Belegnummer. 23 bisher nicht indexierte Rohanker wurden nachgetragen; Beleg 394b auf S. 303 hat keinen Rohanker. In der Belegzeile 426 auf S. 121 steht ein anderes Datum als in der Einleitung; die Anmerkung nennt beide. Die Originalquellen wurden nicht geprüft. Keine Vollseitenfreigabe.
+
+Fortsetzung: `local/reviews/wave02/in4.json` bis `in11.json` (Ränge 71–293, sieben Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 
 Der Referenzlauf liegt im Arbeitsverzeichnis `~/work/afd-beweise-discovery/local/discovery/local-v2/`. Zehn Kandidaten sind als elf Bilder vorbereitet, darunter eine Ganzseite. Kein Bild wurde für diesen Lauf an ein Sprachmodell übergeben. Zur Budgetplanung z. B. 800–2.500 Eingabe- und Ausgabetokens **pro Kandidat als Annahme**, nicht als Abrechnung: 8.000–25.000 für zehn, 225.600–705.000 für alle 282, ohne zusätzlichen Agentenkontext, Nachbarseiten oder Wiederholungen. Tatsächlicher Verbrauch hängt von Bildencoder, Auflösung und Antwortlänge ab. Vor Skalierung den realen Verbrauch und die Ausbeute eines kleinen Pakets messen.

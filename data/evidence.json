@@ -43598,6 +43598,2349 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Eigenständiger Wortlaut und Beleg am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p137-unnumbered-rene-springer-21-29",
+      "page_refs": [
+        137
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 137,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/29 vom 26.09.2025, S. 3054 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-springer",
+          "name": "René Springer",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-sozialleistungen",
+          "label": "Migration und Sozialleistungen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p137-unnumbered-rene-springer-21-29",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/29",
+          "identifier": "21/29",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-26",
+      "occurred_end": "2025-09-26",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Kosten für Bürgergeld explodieren: 53 Milliarden Euro letztes Jahr. Die Hälfte der Bürgergeldempfänger hat keinen deutschen Pass. Bei Familien mit drei und mehr Kindern liegt der Ausländeranteil bei 71 Prozent. Sie wissen inzwischen: Unter den häufigsten Vornamen von Bürgergeldempfängern steht ‚Mohammed‘ an erster Stelle. […] Bezahlen muss das alles der hart arbeitende Familienvater, der sich morgens um 05:30 Uhr hochquält und zur Baustelle fährt, während sich Bürgergeld-Mohammed im Bett noch mal umdreht und ausschlafen kann. […] Sie haben Deutschland zum Beuteland für Sozialtouristen gemacht. Das war kein Betriebsunfall. Das ist politisch genau so gewollt von Ihnen. […] Unser Sozialstaat darf keine Beute für Fremde sein; denn er gehört denen, die ihn mit ihrer Arbeit tragen.",
+      "claim_in_filing": "Springer spricht über Bürgergeldkosten und stellt Erwerbstätigen einen als „Bürgergeld-Mohammed“ bezeichneten Leistungsempfänger gegenüber.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p140-unnumbered-hans-christoph-berndt-8-32",
+      "page_refs": [
+        140
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 140,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/32 vom 22.04.2026, S. 8, 10"
+        }
+      ],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "name": "Hans-Christoph Berndt",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p140-unnumbered-hans-christoph-berndt-8-32",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/32",
+          "identifier": "8/32",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-04-22",
+      "occurred_end": "2026-04-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Voraussetzungen für einen freiheitlichen Staat und ein freies Zusammenleben von uns als Bürgern sind die sittliche Substanz und die Homogenität der Staatsbürger. Genau diese Voraussetzungen zerstören Sie zielgerichtet durch die Politik der Masseneinwanderung und durch die Multikulturalisierung unseres Landes. Den Preis dafür – ich sage es noch einmal – zahlen die Schwachen, die Kinder, die Frauen, auch die beiden minderjährigen Mädchen, die in Fürstenwalde von einer Gruppe Jugendlicher missbraucht wurden.\n\nMenschen werden nicht durch Messer oder Smartphones radikalisiert, sondern durch eine Politik, die massenhafte Migration zulässt und fördert und die Folgen ignoriert. Um die Schwachen zu schützen, brauchen wir kein Verbot sozialer Medien, sondern wir brauchen kurzfristig mehr Polizei, konsequente Strafen bei Gewalt- und Sexualdelikten und eine Wende in der Migrationspolitik. Langfristig brauchen wir die Wiedergewinnung unserer Selbstachtung und unsere nationale Selbstbehauptung in einem Deutschland, das kein internationales Konflikt- und Siedlungsgebiet sein will, sondern eine Heimat für alle Deutschen und für die Ausländer, die mit uns zusammenleben wollen.",
+      "claim_in_filing": "Berndt nennt die Homogenität der Staatsbürger als Voraussetzung eines freiheitlichen Staates und fordert eine Änderung der Migrationspolitik.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p329-unnumbered-afd-landtagsfraktion-nordrhein-westfalen-18-14548",
+      "page_refs": [
+        329
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 329,
+          "reference_kind": "parliamentary_document",
+          "reference_text": "Landtag Nordrhein-Westfalen, Drucksache 18/14548, S. 1 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-landtagsfraktion-nordrhein-westfalen",
+          "name": "AfD-Landtagsfraktion Nordrhein-Westfalen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p329-unnumbered-afd-landtagsfraktion-nordrhein-westfalen-18-14548",
+          "type": "party-document",
+          "platform": "Landtag Nordrhein-Westfalen",
+          "publisher_actor_id": null,
+          "title": "Antrag „Dramatische Zahlen – Gruppenvergewaltigung: Auch eine Folge der ‚bunten Vielfalt‘“",
+          "identifier": "18/14548",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-01",
+      "occurred_end": "2025-07-01",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Von den 155 ermittelten Tatverdächtigen sind 84 (54 Prozent) amtlich Ausländer, haben also keinen deutschen Pass. Damit sind ausländische Tatverdächtige, gemessen am Anteil von 15 Prozent Ausländer in der Bevölkerung, deutlich überrepräsentiert.",
+      "claim_in_filing": "Die Fraktion vergleicht in einem Antrag zu Gruppenvergewaltigungen den Anteil ausländischer Tatverdächtiger mit dem Ausländeranteil in der Bevölkerung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der 01.07.2025 bezeichnet die Einbringung des Antrags."
+    },
+    {
+      "id": "filing-p520-unnumbered-christoph-maier-18-115",
+      "page_refs": [
+        520
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 520,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/115 vom 19.05.2022, S. 15964"
+        }
+      ],
+      "actors": [
+        {
+          "id": "christoph-maier",
+          "name": "Christoph Maier",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "meinungsfreiheit",
+          "label": "Meinungsfreiheit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p520-unnumbered-christoph-maier-18-115",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/115",
+          "identifier": "18/115",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-05-19",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-05-19",
+      "occurred_end": "2022-05-19",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Weder in der gesellschaftlichen Debatte noch im Parlament werden wir es zulassen, dass uns das Parteienkartell und die Systemmedien mit Diskursverboten belegen.",
+      "claim_in_filing": "Maier wendet sich gegen Diskursverbote, die er einem „Parteienkartell“ und „Systemmedien“ zuschreibt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p539-unnumbered-martin-renner-21-58",
+      "page_refs": [
+        539,
+        540
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 540,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/58 vom 25.02.2026, S. 6958 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-renner",
+          "name": "Martin Renner",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medienkritik",
+          "label": "Medienkritik"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p539-unnumbered-martin-renner-21-58",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/58",
+          "identifier": "21/58",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-25",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-02-25",
+      "occurred_end": "2026-02-25",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "[…] Agitprop-Spezialisten des öffentlich-rechtlichen Rundfunks […] Der öffentlich-rechtliche Rundfunk wird nicht gezwungen, seinen gesetzlichen Auftrag zu missbrauchen; er missachtet ihn zumeist selbst. Er berichtet nicht, sondern er beurteilt und verurteilt, aber kaum die Regierung, sondern zumeist den Bürger. So ist der öffentlich-rechtliche Rundfunk nicht mehr der Kontrolleur der politischen Macht, sondern der Herold der politisch Mächtigen. Stalin, Mao und Pol Pot lassen grüßen.",
+      "claim_in_filing": "Renner wirft dem öffentlich-rechtlichen Rundfunk vor, die politisch Mächtigen zu unterstützen, statt sie zu kontrollieren.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Das Zitat beginnt auf Seite 539 und endet auf Seite 540."
+    },
+    {
+      "id": "filing-p584-unnumbered-stefan-keuter-21-43",
+      "page_refs": [
+        584
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 584,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/43 vom 26.11.2025, S. 5014 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "stefan-keuter",
+          "name": "Stefan Keuter",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "democracy",
+          "label": "Demokratie und Institutionen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p584-unnumbered-stefan-keuter-21-43",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/43",
+          "identifier": "21/43",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-26",
+      "occurred_end": "2025-11-26",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie stehlen für die Vertuschung Ihrer Versäumnisse und für die Durchsetzung Ihrer ideologischen Projekte. Sie plündern die Bürger nach sozialistischer Manier aus und finanzieren mit ungedeckten Schecks ihre Staatsausgaben. Das ist vergleichbar mit der DDR in der Endphase oder mit Bananenrepubliken, nicht aber mit verantwortungsvollen Demokratien wie dieser unseren.",
+      "claim_in_filing": "Keuter vergleicht die Finanzierung der Staatsausgaben in der Haushaltsdebatte mit der DDR in ihrer Endphase und mit „Bananenrepubliken“.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p539-unnumbered-martin-renner-21-17",
+      "page_refs": [
+        539
+      ],
+      "filing_citations": [],
+      "unnumbered_citations": [
+        {
+          "viewer_page": 539,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/17 vom 09.07.2025, S. 1610 f."
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-renner",
+          "name": "Martin Renner",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p539-unnumbered-martin-renner-21-17",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/17",
+          "identifier": "21/17",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-09",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-09",
+      "occurred_end": "2025-07-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Neue Sozialistische Einheitspartei Deutschlands, NSED, nennt das ‚unsere Demokratie‘. Nein, ich nenne das ‚ideologische Dressur‘. […] Die Bürger sollen zum Untertan, die Kritiker zum Schönredner und die Leistungsträger zum Bürgergeldempfänger werden. ‚Eure Demokratie‘ soll also immer sozialistischer werden. Man kann auch maoistischer, vielleicht sogar ‚pol-potistischer‘ sagen.",
+      "claim_in_filing": "Renner verwendet die Bezeichnung „NSED“ und stellt der Wendung „unsere Demokratie“ den Ausdruck „ideologische Dressur“ gegenüber.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenverweis am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Nach „sagen.“ ist kein äußeres Schlusszeichen gedruckt."
+    },
+    {
+      "id": "filing-p153-b42",
+      "page_refs": [
+        153
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "42",
+          "viewer_page": 153
+        }
+      ],
+      "actors": [
+        {
+          "id": "nikolaus-kramer",
+          "kind": "person",
+          "name": "Nikolaus Kramer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnic-identity",
+          "label": "Ethnische Zugehörigkeit"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p153-b42",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "nikolaus-kramer",
+          "title": "Tweet zu ethnischen Bezugsgruppen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-19",
+          "accessed_on": "2026-03-20",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Multiethnische Gesellschaften versprechen nicht Buntheit und Vielfalt. Die latente Ringen um die gesellschaftlich-kulturelle Vormachtstellung rückversichert sich am Ende dann doch wieder über die eigene ethnische Bezugsgruppe. Das gilt es anzuerkennen und daraus können wir als Deutsche auch endlich wieder eine gesunde und selbstbewusste Beziehung zu unserer eigenen Identität aufbauen.",
+      "claim_in_filing": "Kramer beschreibt die Rolle ethnischer Bezugsgruppen in multiethnischen Gesellschaften und spricht sich für ein selbstbewusstes Verhältnis zur eigenen deutschen Identität aus.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 153 am Schriftsatzbild geprüft. Kramers Tweet ist von der anschließenden Einordnung getrennt. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p209-b1",
+      "page_refs": [
+        209
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "1",
+          "viewer_page": 209
+        }
+      ],
+      "actors": [
+        {
+          "id": "miguel-klauss",
+          "kind": "person",
+          "name": "Miguel Klauß",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p209-b1",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "miguel-klauss",
+          "title": "Facebook-Eintrag zu Neujahrsbabys (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-04",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Neujahrsbabys möchte ich euch auch nicht vorenthalten in Hessen und Esslingen. #2025 #bevölkerungsaustausch",
+      "claim_in_filing": "Klauß verbindet den Hinweis auf Neujahrsbabys in Hessen und Esslingen mit dem Hashtag #bevölkerungsaustausch.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 209 am Schriftsatzbild geprüft. Beide Hashtags gehören zum Facebook-Eintrag von Klauß. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p258-b179",
+      "page_refs": [
+        258
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "179",
+          "viewer_page": 258
+        }
+      ],
+      "actors": [
+        {
+          "id": "felix-niedermeyer",
+          "name": "Felix Niedermeyer",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "gd-brandenburg",
+          "name": "Generation Deutschland Brandenburg",
+          "kind": "organization",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p258-b179",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "gd-brandenburg",
+          "title": "Instagram-Eintrag mit einem Zitat von Felix Niedermeyer (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-13",
+          "accessed_on": "2026-02-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Remigration ist das unumstößliche politische Ziel unserer Zeit. Nur dann können wir als Volk bestehen und uns den anderen Herausforderungen der Moderne entsprechend annehmen.",
+      "claim_in_filing": "Generation Deutschland Brandenburg zitiert Felix Niedermeyer, der Remigration als Voraussetzung für den Fortbestand des Volkes bezeichnet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 258 am Schriftsatzbild geprüft. Niedermeyer ist der zitierte Sprecher, der Landesverband veröffentlicht das Zitat. Belegkonvolut vom 27.11.2026 laut Druck. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p263-b388",
+      "page_refs": [
+        263
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "388",
+          "viewer_page": 263
+        }
+      ],
+      "actors": [
+        {
+          "id": "gd-nordrhein-westfalen",
+          "name": "GD Nordrhein-Westfalen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p263-b388",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "gd-nordrhein-westfalen",
+          "title": "Instagram-Eintrag zur Walrettung und Migration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-29",
+          "accessed_on": "2026-03-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Staat, der nicht in der Lage ist, ein Tier in akuter Not an seiner eigenen Küste zu retten – und dabei sogar Fachleute abweist -, zugleich jedoch Millionen an Steuermittel für illegale Migration aufwendet, setzt seine Prioritäten offenkundig falsch. Schickt sie Heim. Sowohl die illegalen Migranten, als auch den Wal.",
+      "claim_in_filing": "GD Nordrhein-Westfalen kritisiert im Begleitkommentar die staatlichen Prioritäten bei der Rettung eines Wals und bei Ausgaben für Migration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 263 am Schriftsatzbild geprüft. Bildaufschrift und Begleitkommentar sind getrennt wiedergegeben und teilen Beleg 388. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p263-b388-bild",
+      "page_refs": [
+        263
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "388",
+          "viewer_page": 263
+        }
+      ],
+      "actors": [
+        {
+          "id": "gd-nordrhein-westfalen",
+          "name": "GD Nordrhein-Westfalen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p263-b388",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "gd-nordrhein-westfalen",
+          "title": "Instagram-Eintrag zur Walrettung und Migration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-03-29",
+          "accessed_on": "2026-03-30",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Rettet Wale, nicht illegale Migranten",
+      "claim_in_filing": "Der Schriftsatz gibt die Aufschrift eines von GD Nordrhein-Westfalen veröffentlichten Walbildes wieder, die zur Rettung von Walen statt illegaler Migranten aufruft.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 263 am Schriftsatzbild geprüft. Bildaufschrift und Begleitkommentar sind getrennt wiedergegeben und teilen Beleg 388. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p301-b230",
+      "page_refs": [
+        301
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "230",
+          "viewer_page": 301
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-baden-wuerttemberg",
+          "kind": "organization",
+          "name": "AfD Baden-Württemberg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p301-b230",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "afd-baden-wuerttemberg",
+          "title": "Instagram-Eintrag zum Grenzschutz (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-21",
+          "accessed_on": "2026-04-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Grenzschutz ist Bürgerschutz! Keine Willkommenskultur für Messermänner!",
+      "claim_in_filing": "Die AfD Baden-Württemberg bezeichnet Grenzschutz als Bürgerschutz und lehnt eine Willkommenskultur für „Messermänner“ ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 301 am Schriftsatzbild geprüft. Der Schriftsatz beschreibt das zugehörige Bild, ohne einen weiteren Wortlaut abzudrucken. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p303-b394b",
+      "page_refs": [
+        303
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "394b",
+          "viewer_page": 303
+        }
+      ],
+      "actors": [
+        {
+          "id": "lars-haise",
+          "kind": "person",
+          "name": "Lars Haise",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p303-b394b",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "lars-haise",
+          "title": "Tweet zu Gewalt an Schulen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-04-11",
+          "accessed_on": "2026-04-15",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Gewalt an unseren Schulen dürfte ebenfalls der seit 2015 stattfindenen illegalen Massenmigration u.a. aus Steinzeitkulturen zu verdanken sein. Oder?",
+      "claim_in_filing": "Haise stellt einen Zusammenhang zwischen Gewalt an Schulen und illegaler Migration seit 2015 her.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 303 am Schriftsatzbild geprüft. Der Tweet unter (2) hat den eigenen Beleg 394b; das Plenarprotokoll gehört zu (1). Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p327-b211",
+      "page_refs": [
+        327
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "211",
+          "viewer_page": 327
+        }
+      ],
+      "actors": [
+        {
+          "id": "klaus-wichmann",
+          "name": "Klaus Wichmann",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "filing-p327-b211",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "klaus-wichmann",
+          "title": "Facebook-Eintrag zu Messerverboten und Einbürgerungen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-13",
+          "accessed_on": "2024-09-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich habe es schonmal gesagt und sage es wieder. Man kann Messer verbieten, wie man auch Weihnachtsmärkte einzäunen kann. An der Gefahr durch Messerstecher oder islamistische Attentäter ändert sich dadurch nichts. Die AfD wird den mutwilligen Import der Messerkultur aus Ländern wie Afghanistan und Syrien stoppen, ausländische Täter konsequent abschieben und Einbürgerungen mit sinnvollen Hürden erschweren statt erleichtern. Denn ein Blick in die Besteckschublade genügt, um dem Naivsten klarzumachen: Nicht Messer sind das Problem, sondern die, die zustechen!",
+      "claim_in_filing": "Wichmann bezweifelt die Wirkung von Messerverboten und kündigt Abschiebungen ausländischer Täter sowie höhere Hürden für Einbürgerungen an.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Belegzeile auf Seite 327 am Schriftsatzbild geprüft. Der Facebook-Eintrag endet vor Beleg 211 und der anschließenden Bewertung. Der Originalbeitrag wurde nicht geprüft."
+    },
+    {
+      "id": "filing-p329-b212",
+      "page_refs": [
+        329
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "212",
+          "viewer_page": 329
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-landtagsfraktion-nordrhein-westfalen",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Nordrhein-Westfalen",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-kv-wolfsburg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wolfsburg",
+          "role": "publisher"
+        },
+        {
+          "id": "markus-wagner",
+          "name": "Markus Wagner",
+          "role": "speaker",
+          "kind": "person"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p329-b212",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-wolfsburg",
+          "title": "Geteilter Facebook-Eintrag zu Messergewalt in Nordrhein-Westfalen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-27",
+          "accessed_on": "2025-05-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ganz NRW ist Messerland, doch wo ist es am schlimmsten? Markus Wagner (AfD-Fraktion NRW) hat vom Innenministerium die gefährlichsten Straßen und Plätze in 2023 eingefordert. […] Auf die 13 gefährlichsten Orte verteilen sich 118 Tatverdächtige, von denen 84 Ausländer sind, am häufigsten Syrer und Algerier. Wertet man die Vornamen der deutschen Tatverdächtigen aus, hat fast jeder zweite einen Vornamen wie ‚Ammar‘, ‚Dogukan‘ oder ‚Yasin‘. Fast neun von zehn Tatverdächtige dürften somit einen Migrationshintergrund haben!\n\nWagner: ‚Ich sage erneut: Die ungeregelte Massenmigration führt auch zu Messermigration‘",
+      "claim_in_filing": "Die AfD-Landtagsfraktion Nordrhein-Westfalen schließt aus Staatsangehörigkeiten und Vornamen auf den Migrationshintergrund von Tatverdächtigen und zitiert Markus Wagner zu Migration und Messergewalt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Kreisverband Wolfsburg verbreitete den Fraktionsbeitrag weiter. Nur das Binnenzitat am Schluss ist Markus Wagner zugeschrieben. Zitat und Belegzeile am Schriftsatzbild geprüft; Originalquelle nicht geprüft."
+    },
+    {
+      "id": "filing-p341-b245",
+      "page_refs": [
+        341
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "245",
+          "viewer_page": 341
+        }
+      ],
+      "actors": [
+        {
+          "id": "juliane-waehler",
+          "kind": "person",
+          "name": "Juliane Waehler",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p341-b245",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "juliane-waehler",
+          "title": "Instagram-Eintrag zu einem Zeitungsartikel über Messergewalt (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-14",
+          "accessed_on": "2025-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‚Verdammte Messer‘ titelt die Bild-Zeitung… Offensichtlich ist den Journalisten dort nicht klar, dass das Messer die Taten nicht selbst verübt, sondern der ‚Nutzer‘ das #problem ist! Messergewalt ist kein typisches deutsches Phänomen - es ist ein importiertes Problem und wird von Menschen verübt, deren religiöse Ausrichtungen und Gewaltbereitschaft nicht annähernd unseren westlichen Ausrichtungen ähneln.",
+      "claim_in_filing": "Juliane Waehler bezeichnet Messergewalt als importiertes Problem und bringt sie mit der religiösen Ausrichtung der Täter in Verbindung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die zitierte Zeitungsüberschrift gehört zu Waehlers Instagram-Eintrag unter Beleg 245. Zitat und Belegzeile am Schriftsatzbild geprüft; Originalquelle nicht geprüft."
+    },
+    {
+      "id": "filing-p383-b272",
+      "page_refs": [
+        383
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "272",
+          "viewer_page": 383
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p383-b272",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag zur Integration nach einer Schlägerei in Solingen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-30",
+          "accessed_on": "2025-07-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die erfolgreiche #Integration der arabischen Goldstücke ist bundesweit zu beobachten.",
+      "claim_in_filing": "Der AfD-Stadtverband Bitterfeld-Wolfen kommentiert die Integration arabischer Migranten anlässlich einer Schlägerei in Solingen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Einzelsatz gehört zu Beleg 272. Den Bezug zu Solingen nennt die Einleitung des Schriftsatzes. Zitat und Belegzeile am Schriftsatzbild geprüft; Originalquelle nicht geprüft."
+    },
+    {
+      "id": "filing-p427-b479",
+      "page_refs": [
+        427
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "479",
+          "viewer_page": 427
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-bayern",
+          "kind": "organization",
+          "name": "AfD Bayern",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-bildung",
+          "label": "Islam und Bildungseinrichtungen"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p427-b479",
+          "type": "party-document",
+          "platform": "afdbayern.de",
+          "publisher_actor_id": "afd-bayern",
+          "title": "Migrationskrise",
+          "identifier": null,
+          "url": "https://afdbayern.de",
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": "2026-02-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Islam gehört nicht zu Deutschland\n\n[…]\n\nDie islamtheologischen Lehrstühle an deutschen Universitäten sind abzuschaffen und die Stellen der bekenntnisneutralen Islamwissenschaft zu übertragen.",
+      "claim_in_filing": "Die AfD Bayern fordert, islamtheologische Lehrstühle abzuschaffen und die Stellen der bekenntnisneutralen Islamwissenschaft zu übertragen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beleg 479 nennt „Migrationskrise“ und nur ein Abrufdatum. Die Passage zu Lehrstühlen ist im Zitat zu Beleg 478 nicht enthalten. Zitat und Belegzeile am Schriftsatzbild geprüft; Originalquelle nicht geprüft."
+    },
+    {
+      "id": "filing-p461-b456",
+      "page_refs": [
+        461
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "456",
+          "viewer_page": 461
+        }
+      ],
+      "actors": [
+        {
+          "id": "markus-meixner",
+          "kind": "person",
+          "name": "Markus Meixner",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p461-b456",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "markus-meixner",
+          "title": "Facebook-Eintrag zu Islam und Frauenrechten (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-08",
+          "accessed_on": "2026-03-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Überfremdung unserer Heimat führt zur Verdrängung unserer Kultur – das ist genau das Ziel der Eroberer. Alles deutsche wird Schritt für Schritt verdrängt. Dann wird Deutschland genau so ein islamischer failed state sein wie all die anderen Länder, in denen der Islam herrscht. Für Frauen wird es dann keine Rechte mehr geben. Umso erstaunlicher, dass sich gerade junge, linke Frauen für die Islamisierung aussprechen. Sie werden alles verlieren.",
+      "claim_in_filing": "Markus Meixner sagt für Deutschland eine Verdrängung der deutschen Kultur und den Verlust von Frauenrechten durch eine Islamisierung voraus.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beleg 456 datiert Meixners Facebook-Eintrag auf den 8. November 2025. Danach beginnt ein neuer Abschnitt zum Kreisverband Mainz. Zitat und Belegzeile am Schriftsatzbild geprüft; Originalquelle nicht geprüft."
+    },
+    {
+      "id": "filing-p521-522-b687",
+      "page_refs": [
+        521,
+        522
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "687",
+          "viewer_page": 522
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-sell",
+          "kind": "person",
+          "name": "Alexander Sell",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "demokratie",
+          "label": "Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p521-522-b687",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "alexander-sell",
+          "title": "Tweet zur Besetzung von Verfassungsrichterstellen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-22",
+          "accessed_on": "2025-10-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deutschland immer weiter auf dem Weg in eine autokratische Republik. Mit Gewaltenteilung hat die parteipolitische Besetzung des Verfassungsgerichts jedenfalls nichts zu tun. #SPD-Wähler sollten sich in Zukunft mit Kritik an Orban, Trump oder Kim Jong-Un besser zurückhalten!",
+      "claim_in_filing": "Alexander Sell kritisiert die Besetzung des Verfassungsgerichts als parteipolitisch und sieht Deutschland auf dem Weg zur Autokratie.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Sells Tweet beginnt auf Seite 521 und endet auf Seite 522 unmittelbar vor Beleg 687. Zitat und Belegzeile am Schriftsatzbild geprüft; Originalquelle nicht geprüft."
+    },
+    {
+      "id": "filing-p044-unnumbered-afd-parallelgesellschaften",
+      "page_refs": [
+        44
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "afd",
+          "kind": "organization",
+          "name": "AfD",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-schule",
+          "label": "Islam und Schule"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p044-unnumbered-afd-parallelgesellschaften",
+          "type": "party-document",
+          "platform": null,
+          "publisher_actor_id": "afd",
+          "title": "Wahlprogramm der AfD (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Nur so können wir der Herausbildung von Parallelgesellschaften entgegenwirken",
+      "claim_in_filing": "Der Schriftsatz zitiert die Begründung der AfD für die Ablehnung von Islamunterricht.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Ausgabe des Wahlprogramms ist an dieser Stelle nicht bezeichnet. Der Schlusspunkt steht außerhalb der Anführungszeichen. Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 44,
+          "reference_kind": "party_program",
+          "reference_text": "Wahlprogramm (S. 162)"
+        }
+      ]
+    },
+    {
+      "id": "filing-p059-unnumbered-helferich-20-172",
+      "page_refs": [
+        59
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "matthias-helferich",
+          "kind": "person",
+          "name": "Matthias Helferich",
+          "aliases": [],
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p059-unnumbered-helferich-20-172",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/172",
+          "identifier": "20/172",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-06",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-06",
+      "occurred_end": "2024-06-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Seid stolz! Wählt rechts! Die beste Extremismusprävention ist Remigration, millionenfach.",
+      "claim_in_filing": "Der Schriftsatz zitiert Matthias Helferich zur Remigration als Extremismusprävention.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 59,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/172 vom 06.06.2024, S. 22173 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p063-b80",
+      "page_refs": [
+        62,
+        63
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "80",
+          "viewer_page": 63
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p063-b80",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet zur Remigrationsperspektive (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-03",
+          "accessed_on": "2026-04-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie kommt man auf Millionen von Ausländern mit Remigrationsperspektive? Man nehme alle Migranten die von Sozialleistungen, insbesondere Bürgergeld leben, man nehme alle diejenigen die kriminell geworden sind, man nehme all diejenigen die nach längerem Aufenthalt noch immer nicht vernünftig integriert sind und deutsch sprechen. Die Zahl der AKTUELL Ausreisepflichtigen ist dabei gänzlich irrelevant. Diese lächerlich geringe Zahl spiegelt ja nur die AKTUELLE Gesetzeslage bzw. den genutzten Ermessensspielraum der aktuell Regierenden wieder. Selbstverständlich werden Gesetze wie das Aufenthaltsrecht, durch eine neue deutsche Regierung grundsätzlich überarbeitet und abgeändert. Dann kommt man sehr schnell auf die Millionen, die uns nichts bringen, die uns schaden, die nicht hier sein sollten und daher wieder gehen müssen.",
+      "claim_in_filing": "Der Schriftsatz zitiert Fabian Kübles Erläuterung, welche Gruppen er für eine Remigration in Millionenhöhe berücksichtigt.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Das Zitat beginnt auf Seite 62 und endet auf Seite 63. Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p076-b17-maerkl",
+      "page_refs": [
+        75,
+        76
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "17",
+          "viewer_page": 76
+        }
+      ],
+      "actors": [
+        {
+          "id": "maximilian-maerkl",
+          "name": "Maximilian Märkl",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p076-b17",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "lena-kotre",
+          "title": "X-Beitrag mit Gespräch zwischen Kotré und Märkl (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-31",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Exakt. Und dementsprechend kämpfen wir natürlich für Remigration. Und es war dann heute auch ein Tag, der uns allen sehr viel Hoffnung gemacht hat, zu sehen, dass alle also dieses Problembewusstsein, das ja wirklich bei jedem vorhanden ist, einfach nur ein Riesentatendrang liegt in der Luft.",
+      "claim_in_filing": "Der Schriftsatz zitiert Maximilian Märkl zu seinem Einsatz für Remigration und seiner Einschätzung der Stimmung vor Ort.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Seite 75 nennt Lena Kotré als Veröffentlichende auf X. Auf Seite 76 ist diese Antwort Maximilian Märkl zugeordnet. Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p102-b109",
+      "page_refs": [
+        102
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "109",
+          "viewer_page": 102
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-claus",
+          "kind": "person",
+          "name": "Alexander Claus",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-tv",
+          "kind": "organization",
+          "name": "AfD TV",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "generation-deutschland",
+          "label": "Generation Deutschland"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p249-b162",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-tv",
+          "title": "Gründung der AfD-Jugendorganisation live aus Gießen! – AfD TV",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-29",
+          "accessed_on": "2025-12-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-29",
+      "occurred_end": "2025-11-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Deshalb bewerbe ich mich für dieses Amt. Weil ich helfen möchte, diese Brücke zu bauen und weil ich daran glaube, dass wir eine leistungsstarke, vertrauenswürdige Jugendorganisation aufbauen können, die die besten Eigenschaften der alten JA mit der Professionalität einer verankerten Parteijugend verbindet. Eine Jugend, die vorangeht als die Generation Deutschland.",
+      "claim_in_filing": "Der Schriftsatz zitiert Alexander Claus zum Verhältnis der Generation Deutschland zur früheren Jungen Alternative.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p117-unnumbered-weidel-21-3",
+      "page_refs": [
+        117
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker",
+          "aliases": [
+            "Weidel"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p117-unnumbered-weidel-21-3",
+          "type": "speech",
+          "platform": "Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/3",
+          "identifier": "21/3",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-14",
+      "occurred_end": "2025-05-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein ethnischer Volksbegriff ist nicht grundgesetzwidrig; denn das Grundgesetz selbst legt ihn zugrunde.",
+      "claim_in_filing": "Der Schriftsatz zitiert Alice Weidel zum Verhältnis eines ethnischen Volksbegriffs zum Grundgesetz.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 117,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/3 vom 14.05.2025, S. 90"
+        }
+      ]
+    },
+    {
+      "id": "filing-p119-unnumbered-hohloch-8-27",
+      "page_refs": [
+        119
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "dennis-hohloch",
+          "kind": "person",
+          "name": "Dennis Hohloch",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p119-unnumbered-hohloch-8-27",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/27",
+          "identifier": "8/27",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-29",
+      "occurred_end": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Außerdem spricht das Grundgesetz selbst von biologischen Abstammungen: Auslandsdeutsche, die keine deutsche Staatsbürgerschaft besitzen, werden ausdrücklich zu den Deutschen gezählt, zum Volk, obwohl sie nicht die deutsche Staatsbürgerschaft besitzen. Da ist das Grundgesetz sehr konkret.",
+      "claim_in_filing": "Der Schriftsatz zitiert Dennis Hohloch zu Abstammung und Staatsbürgerschaft am Beispiel von Auslandsdeutschen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 119,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/27 vom 29.01.2026, S. 24"
+        }
+      ]
+    },
+    {
+      "id": "filing-p121-b426",
+      "page_refs": [
+        121
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "426",
+          "viewer_page": 121
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-jungbluth",
+          "kind": "person",
+          "name": "Alexander Jungbluth",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p121-b426",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "alexander-jungbluth",
+          "title": "Facebook-Eintrag zu Einbürgerungen (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-16",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die AfD stemmt sich mit aller Macht gegen diesen Ausverkauf unseres Landes. Wir fordern daher einen umgehenden Stopp sämtlicher Einbürgerungen! Damit Deutschland Deutsch bleibt!",
+      "claim_in_filing": "Der Schriftsatz zitiert Alexander Jungbluth mit der Forderung, sämtliche Einbürgerungen zu stoppen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Einleitung nennt den 16.04.2025, die Belegzeile für den Facebook-Eintrag den 16.06.2025. Das Veröffentlichungsdatum folgt der Belegzeile; ein gesondertes Ereignisdatum bleibt offen. Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p133-unnumbered-maier-18-117",
+      "page_refs": [
+        133
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "christoph-maier",
+          "kind": "person",
+          "name": "Christoph Maier",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "bevoelkerungsaustausch",
+          "label": "Bevölkerungsaustausch"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p133-unnumbered-maier-18-117",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/117",
+          "identifier": "18/117",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-06-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-06-22",
+      "occurred_end": "2022-06-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Ausländeranteil, also der Anteil von Personen ohne deutsche Staatsbürgerschaft, in bayerischen Gefängnissen betrug im Jahr 2021 44 %. Inklusive der Personen mit doppelter Staatsangehörigkeit lag der Anteil bei über 46 %. Zwischen 2015 und 2021 ist der Anteil deutscher Insassen in bayerischen Gefängnissen von circa 70 % auf 56 % gesunken. Wie Sie sehen, sehr geehrte Damen und Herren, vollzieht sich der Bevölkerungsaustausch in den Haftanstalten noch schneller als in der Gesellschaft; auch dagegen werden wir als AfD-Fraktion vorgehen.",
+      "claim_in_filing": "Der Schriftsatz zitiert Christoph Maier zur Zusammensetzung der Gefängnisbevölkerung in Bayern und seiner Deutung als Bevölkerungsaustausch.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 133,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/117 vom 22.06.2022, S. 16201"
+        }
+      ]
+    },
+    {
+      "id": "filing-p134-b18",
+      "page_refs": [
+        134
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "18",
+          "viewer_page": 134
+        }
+      ],
+      "actors": [
+        {
+          "id": "franz-schmid",
+          "name": "Franz Schmid",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p134-b18",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "franz-schmid",
+          "title": "Tweet zu einem Fußballspiel gegen die Türkei (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-11-19",
+          "accessed_on": "2026-04-14",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Integration ist gescheitert – Der Bevölkerungsaustausch ist real: Beim gestrigen Spiel Wokeland gegen die Türkei wurden wieder einmal zwei Theorien des rechten Lagers bewiesen. Integration ist gescheitert: 3. Generation- türken mit Deutschen Pass identifizieren sich nicht mit Deutschland sondern mit ihrer Heimat. Der Bevölkerungsaustausch ist real: Türken haben in Berlin Heimspiel, dominieren das Stadion und die Strassen. Die Deutschen sind in ihrer Hauptstadt in der Minderheit. Die einzige Lösung für diese Probleme ist Remigration!",
+      "claim_in_filing": "Schmid deutet ein Fußballspiel als Zeichen gescheiterter Integration und fordert Remigration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p137-b98",
+      "page_refs": [
+        137
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "98",
+          "viewer_page": 137
+        }
+      ],
+      "actors": [
+        {
+          "id": "rene-springer",
+          "kind": "person",
+          "name": "René Springer",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p137-b98",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "rene-springer",
+          "title": "Tweet zur Staatsbürgerschaft (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-08",
+          "accessed_on": "2025-10-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn sich unter dem Rechtstitel des bundesdeutschen Staatsbürgers bald die unterschiedlichsten Nationalitäten versammeln dürfen, verliert dieser Rechtstitel letztlich seine gesellschaftlich-soziale Bindungskraft. Kein Gemeinwesen funktioniert allein aufgrund beschriebener Dokumente",
+      "claim_in_filing": "Springer stellt die gesellschaftliche Bindungskraft der Staatsbürgerschaft bei unterschiedlichen Nationalitäten infrage.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p140-unnumbered-hans-christoph-berndt-8-27",
+      "page_refs": [
+        139,
+        140
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "hans-christoph-berndt",
+          "kind": "person",
+          "name": "Hans-Christoph Berndt",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p140-unnumbered-hans-christoph-berndt-8-27",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/27",
+          "identifier": "8/27",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-29",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-29",
+      "occurred_end": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Was bleibt von der Demokratie, wenn das Volk verschwindet? Martin Sellner wird mit der gleichen Begründung zur Unperson gemacht, […] mit der ein AfD-Verbot gefordert wird, auch von Teilen der CDU, nämlich mit dem Festhalten am ethnisch-kulturellen Volksbegriff. Ich frage Sie: Haben Sie sich einmal überlegt, wie demokratiefeindlich das ist? – Deutschland kann den Rest der Welt nicht retten; aber der Rest der Welt kann dazu beitragen, dass Deutschland verschwindet. […] Was sollte also falsch daran sein, zu sagen: ‚Deutschland soll das Land der Deutschen bleiben‘? Um daraus einen Angriff auf die Menschenwürde von Ausländern oder eingewanderten Staatsbürgern abzuleiten, muss man böswillig oder völlig ahnungslos oder beides sein. (Beifall AfD) Denn in Wirklichkeit sind in diesem Deutschland die ethnischen Deutschen weit häufiger Opfer von Diskriminierung und Migrantengewalt als umgekehrt. Die Statistiken sind eindeutig. […] Der liberale Rechtsstaat lebt von Voraussetzungen, die er selbst nicht garantieren kann, sagt Ernst-Wolfgang Böckenförde. Diese Voraussetzungen, von denen er, ein ehemaliger Verfassungsrichter, spricht, sind die moralische Substanz und die Homogenität der Staatsbürger. Das sind die Voraussetzungen für eine funktionierende Demokratie. […] Mit dem Volk, sehr geehrte Damen und Herren, geht dann eben auch die Demokratie verloren. Wer das Volk abschafft, schafft die Demokratie gleich mit ab. […] Dann sage ich Ihnen noch einen Satz zur Menschenwürde. Im 19. Jahrhundert wusste man noch: Völker sind die Gedanken Gottes. Es kann nicht schlecht sein, für die Bewahrung der Vielfalt der Völker einzustehen. Das kann kein Verstoß gegen die Menschenwürde sein, sondern das ist Ausdruck unserer Würde als Deutsche hier in diesem Land.",
+      "claim_in_filing": "Berndt verteidigt einen ethnisch-kulturellen Volksbegriff und bezeichnet Homogenität als Voraussetzung der Demokratie.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 140,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/27 vom 29.01.2026, S. 8 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p142-unnumbered-afd-landtagsfraktion-brandenburg-7-9494",
+      "page_refs": [
+        142
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "afd-landtagsfraktion-brandenburg",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Brandenburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "volksbegriff",
+          "label": "Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p142-unnumbered-afd-landtagsfraktion-brandenburg-7-9494",
+          "type": "party-document",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": "afd-landtagsfraktion-brandenburg",
+          "title": "Begründung des Entwurfs für ein Brandenburger Gesetz zur Förderung von Familien",
+          "identifier": "7/9494",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-09",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-04-09",
+      "occurred_end": "2024-04-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das Land Brandenburg steht vor einer demografischen Katastrophe. Im Jahre 2030 wird jeder dritte Brandenburger über 65 Jahre alt sein. Diese Entwicklung stellt letztendlich die Existenzfrage für unser Volk, unsere Art zu leben und unsere Versorgungspraktiken für die älteren Generationen. […] Eine niedrige Geburtenziffer Einheimischer treibt außerdem die kulturelle und vor allem identitätsbezogene Spaltung der Gesellschaft weiter voran, da durch immer weniger Einheimische der Anpassungsdruck für Neuankömmlinge sinkt. Spaltet sich die Gesellschaft immer tiefer in kulturell stark verschiedene Großblöcke, werden Sachfragen zunehmend an den Rand gedrängt und der Demokratie wird schlussendlich ihre Grundlage entzogen. Die Erhöhung der Fertilitätsrate muss deshalb eine konsensuale Bestrebung der gesamten deutschen und märkischen Politik sein.",
+      "claim_in_filing": "Die Fraktion verknüpft die Geburtenrate Einheimischer mit dem gesellschaftlichen Zusammenhalt und fordert eine höhere Fertilitätsrate.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Das Datum bezeichnet die Einbringung des Entwurfs.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 142,
+          "reference_kind": "parliamentary_document",
+          "reference_text": "Landtag Brandenburg, Drucksache 7/9494, Begründung S. 1"
+        }
+      ]
+    },
+    {
+      "id": "filing-p145-unnumbered-afd-landtagsfraktion-brandenburg-8-1748",
+      "page_refs": [
+        145
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "afd-landtagsfraktion-brandenburg",
+          "kind": "organization",
+          "name": "AfD-Landtagsfraktion Brandenburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-bildung",
+          "label": "Migration und Bildung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p145-unnumbered-afd-landtagsfraktion-brandenburg-8-1748",
+          "type": "party-document",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": "afd-landtagsfraktion-brandenburg",
+          "title": "Einführung einer Migrationsobergrenze an Schulen – ‚Deutsch vor Regelbeschulung‘ (Begründung)",
+          "identifier": "8/1748",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-16",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-16",
+      "occurred_end": "2025-09-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Dies bedeutet, dass die erfolgreiche Integration und Bildung eines Großteils der ausländischen Schüler sowie jener mit Migrationshintergrund ohne oder mit defizitären Deutschkenntnissen trotz Bereitstellung bedeutender finanzieller und personeller Ressourcen nicht gelangen und unter den derzeitigen Rahmenbedingungen auch nicht gelingen können. Auf den Zusammenhang zwischen dem steigenden Anteil von Schülern mit Migrationshintergrund und den gleichzeitig sinkenden Schülerleistungen wurde bereits im Jahr 2023 von Heinz-Peter Meidinger, dem damaligen Präsidenten des Deutschen Lehrerverbandes, hingewiesen: Demnach nehmen die Leistungen aller Schüler ab einem Migrationsanteil von 35 Prozent pro Klasse ‚überproportional‘ ab.",
+      "claim_in_filing": "Die Fraktion stellt einen Zusammenhang zwischen sinkenden Schülerleistungen und einem steigenden Anteil von Schülern mit Migrationshintergrund her.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Zitiert wird die Begründung, nicht der Beschlusstext.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 145,
+          "reference_kind": "parliamentary_document",
+          "reference_text": "Landtag Brandenburg, Drucksache 8/1748, S. 2"
+        }
+      ]
+    },
+    {
+      "id": "filing-p147-unnumbered-lena-kotre-8-19",
+      "page_refs": [
+        146,
+        147
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "lena-kotre",
+          "kind": "person",
+          "name": "Lena Kotré",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p147-unnumbered-lena-kotre-8-19",
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 8/19",
+          "identifier": "8/19",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-24",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-24",
+      "occurred_end": "2025-09-24",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Einige vermuten angesichts dieser Zahlen, dass der Bevölkerungsaustausch keine bloße Theorie, sondern politisch gewollte demografische Manipulation ist. […] Die Bundesregierung hat mit dem Gesetz zur Modernisierung des Staatsangehörigkeitsrechts die Türen weit geöffnet: verkürzte Aufenthaltszeiten, Doppelstaatlichkeit als Regelfall, niedrigere Sprachhürden – alles mit dem Ziel, möglichst viele Menschen in diesem Land einzubürgern und uns, die Deutschen, so zu einer Minderheit im eigenen Land zu machen. […] Anstatt Politik für das eigene Volk zu machen, werden neue Wähler importiert. […]\n\nErsetzungsmigration, wie sie seit Jahren in diesem Land stattfindet, muss konsequent abgewendet werden, damit dieses Land auch das Land unserer Kinder bleibt, damit Deutsche nicht schon bald eine Minderheit im eigenen Land sind.",
+      "claim_in_filing": "Kotré schreibt der Bundesregierung das Ziel zu, Deutsche durch Einbürgerungen zur Minderheit zu machen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 147,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 8/19 vom 24.09.2025, S. 18 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p149-b87",
+      "page_refs": [
+        148,
+        149
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "87",
+          "viewer_page": 149
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-fraktion-hamburg",
+          "kind": "organization",
+          "name": "AfD-Fraktion Hamburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p149-b87",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "afd-fraktion-hamburg",
+          "title": "Tweet zur Hamburger Bevölkerung (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-26",
+          "accessed_on": "2026-04-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Über 40 Prozent der in Hamburg lebenden Personen haben einen Migrationshintergrund - Tendenz steigend! […] Am höchsten ist der Anteil im Stadtteil Billbrook, wo Personen mit Migrationshintergrund 89,1 Prozent der Bevölkerung ausmachen. Das bedeutet: Nur knapp eine von zehn Personen hat dort keine ausländischen Vorfahren. Bei den minderjährigen Personen ist die Lage sogar noch extremer: 57,7 Prozent - also deutlich über die Hälfte - der unter 18-jährigen Bewohner Hamburgs haben einen Migrationshintergrund. Es zeigt sich, dass die Verdrängung der autochthonen Bevölkerung in der Hansestadt immer weiter voranschreitet. Ein trauriger Trend, der in immer größeren Teilen der Bundesrepublik zu beobachten ist. Als AfD-Fraktion Hamburg positionieren wir uns in aller Deutlichkeit gegen diese Entwicklung. Eine relative ethnische und kulturelle Homogenität ist die Grundlage für eine funktionierende Gesellschaft und ein harmonisches Zusammenleben.",
+      "claim_in_filing": "Die Fraktion deutet Hamburger Bevölkerungszahlen als Verdrängung und befürwortet relative ethnische und kulturelle Homogenität.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p172-b36",
+      "page_refs": [
+        171,
+        172
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "36",
+          "viewer_page": 172
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-dorow",
+          "kind": "person",
+          "name": "Kevin Dorow",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p172-b36",
+          "type": "video",
+          "platform": "TikTok",
+          "publisher_actor_id": "kevin-dorow",
+          "title": "Videobeitrag zu Herkunft und Remigration (beschreibender Titel)",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-11",
+          "accessed_on": "2025-07-28",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Herkunft, die liegt nicht im Pass. Sie liegt in der Seele. Sie liegt im Herzen. Millionenfache Remigration ist nicht nur legitim, es ist staatspolitische Notwendigkeit. Wenn Menschen sich weigern, sich in einem Land anpassen zu wollen, sich zu integrieren oder vielleicht sogar zu assimilieren, dann sind diese Menschen für das Gemeinwesen auf Dauer untragbar. Und es kann keine rechte Lösung sein, bereits bestehende Parallelgesellschaften auch noch weiter aktiv forcieren zu wollen. Und das als eine politische Lösung darzustellen. Staatsangehörigkeit ist nicht das gleiche wie Zugehörigkeit. Man kann Teil des deutschen Staatsvolkes sein, einen deutschen Pass haben, aber sich trotzdem weder in ethnischer Sicht noch aus kultureller Sicht als Deutscher verstehen. Ein sehr gutes Beispiel hierfür sind Millionen Türken, Syrer, Araber, die sich in Deutschland befinden, und trotzdem wenn man sie dann fragt, als was sie sich identifizieren, sie ganz klar sagen, ‚Ich bin Türke‘, ‚Ich bin Syrer‘, ‚Ich bin kein Deutscher‘. […] Und auch hier in Deutschland war – und das mögen viele vergessen – diese Grundeinstellung gegenüber der Trennung von Staatsvolk, gegenüber ethnischer Zugehörigkeit, noch vollkommen normal und geltende Rechtsprechung. Die Völker dieser Welt haben sich einen gesunden Instinkt bewahrt. Sie sind sich sicher, wer sie sind und was sie sind und woher sie kommen. Nur wir Deutschen, wir lassen uns erklären, dass wir nicht mehr sind als ein verfassungsrechtlicher Vertrag. Wer das Eigene nicht mehr erkennt, der kann es auch nicht retten. Remigration ist notwendig. Remigration ist rechtens und Remigration ist auch umsetzbar. Und Anbiederung an den politischen Gegner wird unser Land und unser Volk ganz sicher nicht retten.",
+      "claim_in_filing": "Dorow unterscheidet Staatsangehörigkeit von ethnischer und kultureller Zugehörigkeit und fordert millionenfache Remigration.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Kanal: kevin.dorow.sh. Die spätere Weiterverbreitung ist nicht Teil dieses Belegs."
+    },
+    {
+      "id": "filing-p173-b38-umdenken",
+      "page_refs": [
+        172,
+        173
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "38",
+          "viewer_page": 173
+        }
+      ],
+      "actors": [
+        {
+          "id": "kevin-dorow",
+          "kind": "person",
+          "name": "Kevin Dorow",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-schleswig-holstein",
+          "kind": "organization",
+          "name": "AfD Schleswig-Holstein",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p173-b38-umdenken",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-schleswig-holstein",
+          "title": "Auf Position",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-14",
+          "accessed_on": "2025-12-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ja gut, das ist ja in jedem gesellschaftlichen Sektor, aber dafür muss halt ein Umdenken stattfinden. Also bei den Alt-68ern war es halt systematisch, das jetzt systematisch nochmal zu machen. Ich meine, der Gang durch die Institutionen hat ja Jahrzehnte angedauert. Die Zeit, die haben wir nicht mehr, das muss man nun mal einfach anerkennen, weil es in 50, 60 Jahren gar kein mehrheitlich autochthon deutsches Volk überhaupt mehr gibt, für das wir überhaupt Politik machen.",
+      "claim_in_filing": "Dorow fordert ein Umdenken und erwartet in 50 bis 60 Jahren keine autochthon deutsche Mehrheit mehr.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Zweiter Zitatblock des Podcasts auf Seite 172."
+    },
+    {
+      "id": "filing-p179-b24",
+      "page_refs": [
+        179
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "24",
+          "viewer_page": 179
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "kind": "person",
+          "name": "Björn Höcke",
+          "role": "speaker"
+        },
+        {
+          "id": "auf1",
+          "name": "AUF1",
+          "kind": "organization",
+          "aliases": [],
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p179-b24",
+          "type": "interview",
+          "platform": "AUF1",
+          "publisher_actor_id": "auf1",
+          "title": "Interview mit AUF1",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-04",
+          "accessed_on": "2025-09-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und das ist eine aktive Politik zur Abschaffung, zur Zerstörung Deutschlands. In meinen Augen ist das, was die Kartellparteien machen, egal in welcher Konstellation sie regieren, ein Mordkomplott am deutschen Volk. Nun kann man natürlich darauf verweisen, dass dieser Mordkomplott ja nicht nur am deutschen Volk exekutiert wird, sondern an allen europäischen Völkern jedenfalls langfristig so exekutiert werden wird. Wenn die Europäer nicht langsam wach werden, in Osteuropa ist die Situation noch ein bisschen besser. Aber in Westeuropa haben wir die fatalen Auswirkungen einer irrationalen Migrationspolitik ja in demselben Maße wie in Deutschland auch. […] Ja, die Bundesrepublik ist mittlerweile in weiten Teilen, gerade in den städtischen Ballungsgebieten, eine bunte Republik. […] Das ist eine Konfrontationssituation, die wir haben. Es geht um Sein oder Nichtsein. Und ich glaube, es ist, wie ich das vorhin schon ausgeführt habe, ein wirklicher Kampf ums Überleben, den wir kämpfen müssen, als Deutsche, als Europäer. Es geht um unsere Kultur und um die Frage, die Beantwortung der Frage, was bleibt von uns in wenigen Jahrzehnten noch übrig. […] Vielleicht brauchen wir ja diese Konfrontation mit dem Fremden, das nicht zu uns passt und das auch nicht unsere Art zu leben ist, um uns nochmal auf uns selbst zu konzentrieren, nochmal selbst zu werden und vor allen Dingen als Deutsche den Prozess der Selbstbefreundung endlich einzuschlagen. Wir brauchen eine große Debatte darüber, was wir Deutschen sind und was wir Deutschen in Zukunft sein wollen. Und das bedeutet, wir müssen unsere Identität regenerieren. Wir müssen wieder deutsch werden.",
+      "claim_in_filing": "Höcke wirft den von ihm als Kartellparteien bezeichneten Parteien ein Mordkomplott vor und fordert eine Debatte über deutsche Identität.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p190-unnumbered-oskar-atzinger-18-137",
+      "page_refs": [
+        189,
+        190
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "oskar-atzinger",
+          "kind": "person",
+          "name": "Oskar Atzinger",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p190-unnumbered-oskar-atzinger-18-137",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/137",
+          "identifier": "18/137",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-03-02",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-03-02",
+      "occurred_end": "2023-03-02",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bis vor nicht allzu langer Zeit bekamen auch die deutschen Familien genügend Kinder, um den Fortbestand des Volkes zu gewährleisten. Seit einigen Jahrzehnten aber ist dies nicht mehr der Fall. (Unruhe) Stattdessen importiert man hierzulande inzwischen Menschen und überlässt das Kinderkriegen lieber den Migranten.",
+      "claim_in_filing": "Atzinger stellt die Kinderzahl deutscher Familien der Zuwanderung und den Geburten bei Migranten gegenüber.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 190,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/137 vom 02.03.2023, S. 19100"
+        }
+      ]
+    },
+    {
+      "id": "filing-p191-b1",
+      "page_refs": [
+        191
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "1",
+          "viewer_page": 191
+        }
+      ],
+      "actors": [
+        {
+          "id": "carolin-bachmann",
+          "kind": "person",
+          "name": "Carolin Bachmann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "umvolkung",
+          "label": "Umvolkung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p191-b1",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "carolin-bachmann",
+          "title": "Erschreckend!! Silvester-Migranten-Chaos in Freiberg, nicht nur in Frankfurt und Berlin",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-01",
+          "accessed_on": "2025-05-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Seit Merkels Grenzöffnung 2015 und eigentlich auch schon eher […] kannte ich das Verhalten der orientalischen Freunde. Aber seit Merkels Grenzöffnung hat sie unser Land der Migration und der Umvolkung preisgegeben. […] Wir Deutschen, wir Einheimischen, wir wollen unser Land zurück, wir wollen unser Deutschland zurück, wir wollen unsere deutschen Werte zurück, wir wollen unsere europäische Identität wieder zurück, wir wollen Frieden im Land.",
+      "claim_in_filing": "Bachmann verbindet Merkels Grenzpolitik mit dem Begriff Umvolkung und fordert die Rückkehr zu deutschen Werten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p193-b20",
+      "page_refs": [
+        192,
+        193
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "20",
+          "viewer_page": 193
+        }
+      ],
+      "actors": [
+        {
+          "id": "christina-baum",
+          "kind": "person",
+          "name": "Christina Baum",
+          "role": "speaker"
+        },
+        {
+          "id": "bjoern-banane",
+          "kind": "organization",
+          "name": "Björn Banane",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "ethnischer-volksbegriff",
+          "label": "Ethnischer Volksbegriff"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p193-b20",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "bjoern-banane",
+          "title": "Interview vom 23.05.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-24",
+          "accessed_on": "2025-05-26",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-05-23",
+      "occurred_end": "2025-05-23",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und was man mir ja auch unterstellt, ich würde also, ich spreche auch oft vom ethnisch-deutschen Volk, weil das immer bestritten wird, dass es das gibt. Aber das ist reine Biologie. Ja, nach Abstammung. Natürlich gibt es die deutsche, also das deutsche Volk, genauso wie es ein türkisches gibt oder ein syrisches. Das ist eben so. Das ist in unserer DNA. Das ist Biologie. […] Das, was ich nie gesagt habe, aber was man mir unterstellt, dass ich eben die Vertreter des deutschen Volkes, also ich gehöre jedenfalls dazu, meine Vorfahren, die sind seit Jahrhunderten lebend die hier in Deutschland, dass ich die höherwertig ansetze, also gegenüber den anderen. Das ist nicht der Fall. Das habe ich nie gemacht. Und jeder, das sage ich deswegen deutlich noch mal, jeder, der die deutsche Staatsbürgerschaft hat, hat die gleichen Rechte wie ich, die ich eben hier oder meine Familie schon seit Jahrhunderten erlebt. Das ist klar. Aber die Vergabe der deutschen Staatsbürgerschaft, das ist ja das Problem, die wird ja jetzt wie Ramschware vergeben. Menschen, die drei Jahre hier gelebt haben, können jetzt – bei guter Führung – können jetzt Deutsche werden, also die deutsche Staatsbürgerschaft haben. […] Und deshalb muss in diesem Land, das ist mein Bestreben, weshalb ich politisch aktiv geworden bin, sollen die Deutschen, die eben schon immer hier gelebt haben, einfach in der Mehrheit bleiben. Es ist überhaupt nicht zu sagen, dass ein gewisser Anteil jetzt von anderen Menschen da ist. Es kann tatsächlich, wenn sie gewillt sind, sich hier einzubringen, hier zu leben, eine gewisse Bereicherung sein. Aber es darf nicht dazu kommen, das sind auch Zitate, die wir jetzt nicht hier vorliegen haben, aber die mir zur Last gelegt werden, wenn ich von einer Vermischung der Völker spreche. Und das ist letzten Endes, was gerade im Gang ist. Und das lehne ich komplett ab. Denn jedes Volk ist einzigartig für sich. Jedes Volk hat seine Kultur, seine Sprache, seine Lebensgewohnheiten, seine Tradition. Und das ist wahre Vielfalt. Und das sollten wir erhalten. Und nicht irgend so einen Mischmasch machen, wo keiner mehr eine Identität hat, wo dann auch natürlich der soziale Frieden gestört ist. Das ist meine Hauptsorge, dass diese Massenmigration letzten Endes zur Zerstörung unseres sozialen Friedens führen wird. Das muss zwangsläufig so sein, kann gar nicht anders sein. […] Es gab ja dieses Foto von der Fußball-, der deutschen Fußballmannschaft und da sind ja nur noch wenige Weiße, von außen sichtbar erkennbare Deutsche oder Europäer dabei. Und die sprachen, also eine Zeit lang hatten die sich umbenannt in Fußballmannschaft. Und dann haben sie wieder rückbenannt in Fußballnationalmannschaft, weil es irgendwie nicht so gut angekommen ist bei den Fans. Und da habe ich gesagt, Fußballmannschaft kann ich akzeptieren, aber Fußballnationalmannschaft, das bezieht sich auf den Begriff der Nation. Und eine Nation ist also definitiv auch gekennzeichnet durch Abstammung. Und wenn man dieses Foto gesehen hat, dann hätte man sagen können, das kann auch eine französische, eine englische oder eine spanische Mannschaft gewesen sein. Also man kann, gut, das kann man bei Weißen natürlich auch sagen, das ist schon richtig, wenn sie jetzt alle weiß wären, wüsste man auch nicht, ist eine französische. Aber ich hatte das Gefühl, als ich das gesehen habe, es ist eine afrikanische Mannschaft. Und das ist irgendwie wieder das, was ich gesagt habe, diese Vermischung der Kulturen",
+      "claim_in_filing": "Baum definiert Volkszugehörigkeit über Abstammung, betont gleiche Rechte für Staatsbürger und kritisiert die Einbürgerungspraxis.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Interview vom 23.05.2025, Veröffentlichung am Folgetag."
     }
   ]
 }
