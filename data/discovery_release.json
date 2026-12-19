@@ -140,13 +140,43 @@
     157,
     158,
     159,
-    160
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190
   ],
   "outcomes": {
-    "ready": 107,
-    "outside": 23,
-    "already_covered": 6,
-    "hold": 4
+    "ready": 128,
+    "outside": 30,
+    "already_covered": 7,
+    "hold": 5
   },
   "new_anchors": [
     "page-153-ref-42-02",
@@ -196,7 +226,19 @@
     "page-377-ref-284-01",
     "page-387-ref-313-03",
     "page-393-ref-949-01",
-    "page-397-ref-224-02"
+    "page-397-ref-224-02",
+    "page-402-ref-222-03",
+    "page-437-ref-151-01",
+    "page-439-ref-459-02",
+    "page-440-ref-468-01",
+    "page-442-ref-475-01",
+    "page-444-ref-431-02",
+    "page-445-ref-143-01",
+    "page-448-ref-150-03",
+    "page-455-ref-465-01",
+    "page-457-ref-411-02",
+    "page-462-ref-235-02",
+    "page-464-ref-111-01"
   ],
   "entries": [
     {
@@ -846,6 +888,135 @@
       "entry_id": "filing-p397-b224",
       "candidate_ids": [
         "page-397-ref-224-02"
+      ]
+    },
+    {
+      "rank": 162,
+      "entry_id": "filing-p402-b222",
+      "candidate_ids": [
+        "page-402-ref-222-03"
+      ]
+    },
+    {
+      "rank": 166,
+      "entry_id": "filing-p417-unnumbered-beatrix-von-storch-20-191",
+      "candidate_ids": []
+    },
+    {
+      "rank": 167,
+      "entry_id": "filing-p418-unnumbered-bernd-baumann-20-191",
+      "candidate_ids": []
+    },
+    {
+      "rank": 169,
+      "entry_id": "filing-p421-unnumbered-alice-weidel-21-17",
+      "candidate_ids": []
+    },
+    {
+      "rank": 170,
+      "entry_id": "filing-p422-unnumbered-dennis-hohloch-7-107",
+      "candidate_ids": []
+    },
+    {
+      "rank": 172,
+      "entry_id": "filing-p437-b151",
+      "candidate_ids": [
+        "page-437-ref-151-01"
+      ]
+    },
+    {
+      "rank": 173,
+      "entry_id": "filing-p439-b459",
+      "candidate_ids": [
+        "page-439-ref-459-02"
+      ]
+    },
+    {
+      "rank": 174,
+      "entry_id": "filing-p440-b468",
+      "candidate_ids": [
+        "page-440-ref-468-01"
+      ]
+    },
+    {
+      "rank": 175,
+      "entry_id": "filing-p442-b475",
+      "candidate_ids": [
+        "page-442-ref-475-01"
+      ]
+    },
+    {
+      "rank": 176,
+      "entry_id": "filing-p443-unnumbered-oskar-atzinger-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 177,
+      "entry_id": "filing-p444-b431",
+      "candidate_ids": [
+        "page-444-ref-431-02"
+      ]
+    },
+    {
+      "rank": 178,
+      "entry_id": "filing-p445-b143",
+      "candidate_ids": [
+        "page-445-ref-143-01"
+      ]
+    },
+    {
+      "rank": 179,
+      "entry_id": "filing-p447-b138-video29",
+      "candidate_ids": []
+    },
+    {
+      "rank": 180,
+      "entry_id": "filing-p448-b150",
+      "candidate_ids": [
+        "page-448-ref-150-03"
+      ]
+    },
+    {
+      "rank": 181,
+      "entry_id": "filing-p450-unnumbered-richard-graupner-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 182,
+      "entry_id": "filing-p455-b465",
+      "candidate_ids": [
+        "page-455-ref-465-01"
+      ]
+    },
+    {
+      "rank": 183,
+      "entry_id": "filing-p454-unnumbered-kerstin-przygodda-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 184,
+      "entry_id": "filing-p457-unnumbered-martin-sichert-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 185,
+      "entry_id": "filing-p457-b411",
+      "candidate_ids": [
+        "page-457-ref-411-02"
+      ]
+    },
+    {
+      "rank": 186,
+      "entry_id": "filing-p462-b235",
+      "candidate_ids": [
+        "page-462-ref-235-02"
+      ]
+    },
+    {
+      "rank": 187,
+      "entry_id": "filing-p464-b111",
+      "candidate_ids": [
+        "page-464-ref-111-01"
       ]
     }
   ]

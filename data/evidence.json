@@ -49538,6 +49538,1158 @@
       "verification_status": "reviewed",
       "reviewer": "Bildprüfung am Schriftsatz",
       "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p402-b222",
+      "page_refs": [
+        402
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 402,
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "222"
+        }
+      ],
+      "actors": [
+        {
+          "id": "felix-hermann-hampe",
+          "kind": "person",
+          "name": "Felix Hermann Hampe",
+          "role": "speaker"
+        },
+        {
+          "id": "realtalk-media",
+          "kind": "organization",
+          "name": "REALTALK MEDIA",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-p257-b175",
+          "type": "interview",
+          "platform": "YouTube",
+          "publisher_actor_id": "realtalk-media",
+          "title": "AfD Jugend vs. BSW Jugend – Das politische Duell, das viele verhindern wollten",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-05-15",
+          "accessed_on": "2026-05-18",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-05-15",
+      "occurred_end": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir bauen eine Festung Europa, also hermetisch abgeriegelte Grenzen mit Grenzüberwachung, Grenzzäunen. Vor allem, da muss Europa dann auch mal vereint stehen und sich gemeinsam auch dagegen wenden, weil es ja letztendlich auch ein Angriff auf die gesamte europäische Zivilisation ist. Und, was ich auch noch dazu sagen wollte, ist, dass Migration ja auch vielleicht als Waffe einfach verwendet worden ist.",
+      "claim_in_filing": "Hampe fordert eine Abriegelung der europäischen Grenzen und spricht über Migration als mögliche Waffe.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p417-unnumbered-beatrix-von-storch-20-191",
+      "page_refs": [
+        417
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "beatrix-von-storch",
+          "kind": "person",
+          "name": "Beatrix von Storch",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p417-unnumbered-beatrix-von-storch-20-191",
+          "identifier": "20/191",
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": null,
+          "publisher_actor_id": null,
+          "type": "speech",
+          "platform": "Bundestag",
+          "title": "Rede im Plenarprotokoll 20/191",
+          "published_on": "2024-10-10"
+        }
+      ],
+      "occurred_start": "2024-10-10",
+      "occurred_end": "2024-10-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Der Weg der Vertreibung ist klar: 1948 gab es 900 000 Juden in arabischen Ländern; heute sind es noch etwa 27 000. Die anderen sind geflohen vor Entrechtung, Folter und Pogromen. Von den Juden in Nordafrika ist genauso wenig übrig wie von den Christen in der Türkei, die zu Millionen ermordet und vertrieben wurden. Dazu schweigt die Welt. Aber genau das ereignet sich jetzt auch im Westen: Verfolgung und Vertreibung. Es beginnt mit den Juden. Die Zahl der Angriffe seit dem 7. Oktober stieg in Großbritannien um 200 Prozent, in Frankreich um 300 Prozent, in Belgien um 400 Prozent. […] Europa brennt, meine Damen und Herren, und Sie alle hier haben bei uns das Feuer gelegt mit Ihrer Einwanderungspolitik. […] Und während sich die Muslime in ihrem Opferstatus suhlen und von Muslimfeindlichkeit schwadronieren, zählt Open Doors 340 Millionen verfolgte Christen in der Welt, die meisten in muslimischen Ländern. Alle sprechen von Gaza, aber wer spricht von Bergkarabach? Alle Christen vertrieben, ethnische Säuberung abgeschlossen zu 100 Prozent – Schweigen. Der politische Islam kennt im Umgang mit Ungläubigen nur Unterwerfung, Vertreibung oder Ermordung. […] Der 7. Oktober ist ein Vorzeichen dessen, was uns erwartet, wenn der Islam in Westeuropa die Macht übernimmt. Erst werden die Synagogen brennen und dann die Kirchen – sie brennen schon –, dann kommen die Kippaträger dran und werden geschlagen – und am Ende alle, die sich nicht unterwerfen. Houellebecq beschreibt in ‚Unterwerfung‘ die dekadente Elite aus Politikern und Akademikern, die sich dem Islam unterwirft, um ihre Pfründe zu sichern. Damit sind Sie gemeint, die Faesers und Baerbocks, die Steinmeiers und Roths, die Wüsts und die Günthers. Das unterscheidet uns von Ihnen. Wenn Sie längst mit wehenden Fahnen zum islamischen Mob übergelaufen sind, um noch einen Posten im Kalifat zu ergattern, werden wir Synagogen und Kirchen verteidigen. Wir werden uns nie unterwerfen!",
+      "claim_in_filing": "Von Storch spricht über die Verfolgung von Juden und Christen und kritisiert die Einwanderungspolitik.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 417,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/191 vom 10.10.2024, S. 24793 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p418-unnumbered-bernd-baumann-20-191",
+      "page_refs": [
+        418
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "bernd-baumann",
+          "kind": "person",
+          "name": "Bernd Baumann",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p418-unnumbered-bernd-baumann-20-191",
+          "identifier": "20/191",
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": null,
+          "publisher_actor_id": null,
+          "type": "speech",
+          "platform": "Bundestag",
+          "title": "Rede im Plenarprotokoll 20/191",
+          "published_on": "2024-10-10"
+        }
+      ],
+      "occurred_start": "2024-10-10",
+      "occurred_end": "2024-10-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und hier bei uns zu Hause – das ist das Entscheidende – bejubelten Zehntausende muslimische Männer dieses Vorgehen, sie feierten diese schmutzigen Videos auf unseren Straßen – wie ekelerregend! […] Etliche Migranten, auch aus muslimischen Ländern, schaffen es ja, sich zu integrieren. Aber allzu viele leben hier Hintergrundmuster fremder Kulturen aus, mit ganz anderen Frauen- und Männerbildern, allzu hoher Gewaltbereitschaft, alltäglichen sexuellen Belästigungen in Bussen, Bahnen, Schulen, in Freibädern, auf Volksfesten, überall. Weit über 50 000 Vergewaltigungen gab es hierzulande durch muslimische Flüchtlinge, überall herrscht bei unseren Frauen und Mädchen Angst.",
+      "claim_in_filing": "Baumann spricht über Reaktionen auf Gewalttaten und schreibt muslimischen Flüchtlingen zahlreiche Vergewaltigungen zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 418,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/191 vom 10.10.2024, S. 24788 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p421-unnumbered-alice-weidel-21-17",
+      "page_refs": [
+        421
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "alice-weidel",
+          "kind": "person",
+          "name": "Alice Weidel",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-schule",
+          "label": "Islam und Schule"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p421-unnumbered-alice-weidel-21-17",
+          "identifier": "21/17",
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": null,
+          "publisher_actor_id": null,
+          "type": "speech",
+          "platform": "Bundestag",
+          "title": "Rede im Plenarprotokoll 21/17",
+          "published_on": "2025-07-09"
+        }
+      ],
+      "occurred_start": "2025-07-09",
+      "occurred_end": "2025-07-09",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Islamisierung schreitet rasend und aggressiv voran. An den Schulen terrorisieren fanatisierte Jungmuslime ihre ‚ungläubigen‘ Altersgenossen und Lehrer. Islamisten verbreiten vor den geschlossenen Augen der Behörden ihre Propaganda an Hochschulen und Universitäten.",
+      "claim_in_filing": "Weidel spricht über eine aus ihrer Sicht zunehmende Islamisierung an Schulen und Hochschulen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 421,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/17 vom 09.07.2025, S. 1576 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p422-unnumbered-dennis-hohloch-7-107",
+      "page_refs": [
+        422
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "dennis-hohloch",
+          "kind": "person",
+          "name": "Dennis Hohloch",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-migration",
+          "label": "Islam und Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p422-unnumbered-dennis-hohloch-7-107",
+          "identifier": "7/107",
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": null,
+          "publisher_actor_id": null,
+          "type": "speech",
+          "platform": "Landtag Brandenburg",
+          "title": "Rede im Plenarprotokoll 7/107",
+          "published_on": null
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wenn wir uns diesen wirklich jämmerlichen Schwachsinn von Ihnen anhören müssen, die AfD würde das Frauenwahlrecht abschaffen, dann muss ich Ihnen sagen, Sie lassen doch jedes Jahr Hunderttausende von Muslimen ins Land. (Beifall AfD) Dann brauchen wir uns über das Frauenwahlrecht in 50 Jahren in Deutschland nicht mehr zu unterhalten, weil Sie alle dann wahrscheinlich gar nicht mehr ohne Schleier herausgehen dürfen.",
+      "claim_in_filing": "Hohloch stellt einen Zusammenhang zwischen der Zuwanderung von Muslimen und der Zukunft des Frauenwahlrechts her.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Das Protokoll nennt zwei Sitzungstage; der einzelne Redetag bleibt offen. Der Beifallsvermerk steht im Zitat.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 422,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Brandenburg, Plenarprotokoll 7/107 vom 18./19.06.2024, S. 104"
+        }
+      ]
+    },
+    {
+      "id": "filing-p437-b151",
+      "page_refs": [
+        437
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 437,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "151"
+        }
+      ],
+      "actors": [
+        {
+          "id": "enxhi-seli-zacharias",
+          "kind": "person",
+          "name": "Enxhi Seli-Zacharias",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p437-b151",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": "2026-01-16",
+          "publisher_actor_id": "enxhi-seli-zacharias",
+          "type": "social-post",
+          "platform": "Instagram",
+          "title": "Instagram-Story von Enxhi Seli-Zacharias vom 16.01.2026",
+          "published_on": "2026-01-16"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich würde ihm gerne die Allah-Bestrafung geben. Wie machen die das? Hände abschlagen? Dann auspeitschen und dann in der Wüste aussetzen? Okay. Machen wir so.",
+      "claim_in_filing": "Seli-Zacharias nennt in ihrem Kommentar zu einem Prozessbericht mehrere körperliche Strafen und das Aussetzen in der Wüste.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Wiedergegeben ist der Story-Kommentar, nicht die eingeblendete Schlagzeile."
+    },
+    {
+      "id": "filing-p439-b459",
+      "page_refs": [
+        439
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 439,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "459"
+        }
+      ],
+      "actors": [
+        {
+          "id": "joerg-urban",
+          "kind": "person",
+          "name": "Jörg Urban",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p439-b459",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": "2026-01-29",
+          "publisher_actor_id": "joerg-urban",
+          "type": "social-post",
+          "platform": "Facebook",
+          "title": "Facebook-Eintrag von Jörg Urban vom 15.11.2025",
+          "published_on": "2025-11-15"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Liebe Freunde, liebe Leser, der arabische Ausspruch ‚Allahu akbar‘ heißt übersetzt ‚Gott ist am größten‘. Wenn Islamisten diesen Ausspruch nutzen, sagen sie also: Wir interessieren uns nicht für eure Gesetze. Die Scharia steht über dem Grundgesetz. […] Fast zeitgleich mit dem Syrer wurde auf der Autobahn A17 in der Sächsischen Schweiz ein libanesisches Hamas-Mitglied festgenommen. Der Mann soll Waffen für Mordanschläge auf jüdische Einrichtungen beschafft haben, berichtet der MDR. […] Fast zeitgleich zu den Festnahmen des Syrers in Dresden und des Libanesen in der Sächsischen Schweiz fanden bei vier Islamisten in Sachsen Hausdurchsuchungen statt. Es soll sich bei diesen Personen aus Freital, Dresden, Grimma und Taucha um Anhänger der Terrororganisation des ‚Islamischen Staates‘ handeln. Nun heißt es oft von den Freunden des Islams, man dürfe islamistische Terroristen nicht mit den friedliebenden Muslimen in einen Topf werfen. Natürlich gibt es friedliche Muslime. Fakt ist aber auch, dass zwei Drittel der muslimischen Schüler in Deutschland sagen, der Koran sei ihnen wichtiger als deutsche Gesetze. 46 Prozent fordern sogar ganz offen einen islamischen Gottesstaat anstelle der freiheitlich-demokratischen Grundordnung. […] Auf die Religionsfreiheit berufen kann sich logischerweise nur ein säkularisierter Islam, der sich gesetzestreu verhält. Muslime hingegen, die den Koran und die Scharia über das Grundgesetz stellen, wollen unsere Freiheit abschaffen. Sie dann noch Moscheen bauen zu lassen, halte ich für einen großen Fehler. […] Unsere Kultur ist christlich geprägt und so soll es auch bleiben. Ich stehe für Nächstenliebe und stelle mich all jenen in den Weg, die ‚Tod den Ungläubigen‘ fordern. Deshalb sagt die AfD Nein zur Islamisierung. Der Islam gehört nicht zu Deutschland, weil er unsere kulturellen Traditionen ablehnt und überall auf der Welt bekämpft. Freiheit, Demokratie, Menschenrechte und Nächstenliebe sind untrennbar mit der europäischen Aufklärung und dem Christentum verbunden. Diesem Erbe fühlen wir uns verpflichtet und dieses Erbe wollen wir auch im gesamten 21. Jahrhundert hochhalten!",
+      "claim_in_filing": "Urban spricht über islamistischen Terrorismus, Religionsfreiheit und Moscheebau und stellt den Islam christlichen Traditionen gegenüber.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p440-b468",
+      "page_refs": [
+        440
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 440,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "468"
+        }
+      ],
+      "actors": [
+        {
+          "id": "joerg-urban",
+          "kind": "person",
+          "name": "Jörg Urban",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p440-b468",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "verification": "filing_only",
+          "accessed_on": "2026-01-29",
+          "publisher_actor_id": "joerg-urban",
+          "type": "social-post",
+          "platform": "Facebook",
+          "title": "Facebook-Eintrag von Jörg Urban vom 17.12.2025",
+          "published_on": "2025-12-17"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Politik und Medien versuchen, zwischen dem Islam als Religion und dem islamistischen Terror zu unterscheiden als hätte das eine mit dem anderen nichts zu tun. […] Der islamistische Terror kommt direkt aus dem Islam.",
+      "claim_in_filing": "Urban führt islamistischen Terror unmittelbar auf den Islam zurück.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p442-b475",
+      "page_refs": [
+        441,
+        442
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "475",
+          "viewer_page": 442
+        }
+      ],
+      "actors": [
+        {
+          "id": "alexander-claus",
+          "kind": "person",
+          "name": "Alexander Claus",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-thueringen",
+          "kind": "organization",
+          "name": "AfD Thüringen",
+          "role": "publisher"
+        },
+        {
+          "id": "afd-erfurt",
+          "kind": "organization",
+          "name": "AfD Erfurt",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p442-b475",
+          "type": "video",
+          "platform": "Instagram",
+          "publisher_actor_id": null,
+          "title": "Gemeinsames Instagram-Video zum Moscheebau in Erfurt",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-23",
+          "accessed_on": "2026-02-24",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Hier hinter mir steht der erste Moschee-Neubau Ostdeutschlands außerhalb von Berlin, mit Kuppel und Minarett, vor kurzem feierlich eröffnet. Fast zehn Jahre lang hat die AfD gemeinsam mit den Einwohnern aus Erfurt-Marbach gegen diesen Moscheebau gekämpft. [Einspielen eines Auszugs einer Rede von Björn Höcke mit der Aussage: ‚AfD – Nein zur Moschee!‘] Währenddessen wurde die Ahmadiyya-Gemeinde von allen anderen Parteien und der sogenannten Zivilgesellschaft hofiert. [...] Und CDU-Ministerpräsident Mario Voigt sprach von einem Tag großer Freude. In seiner Videobotschaft rief er den Ahmadiyyas zu: ‚Thüringen ist auch Ihre Heimat‘. Wenn es gegen die Interessen der Einheimischen geht und für die Verdrängung der deutschen Kultur, stehen sie alle Gewehr bei Fuß. Selbstverständlich respektieren wir die Religionsfreiheit, aber Religion kann privat ausgeübt werden. Kuppelbauten und weithin sichtbare Minarette sind mehr als bloße Gotteshäuser. Sie sind sichtbare Macht- und Eroberungssymbole im öffentlichen Raum. Sie stehen für einen politischen Anspruch eines Islams, der nicht Teil unserer gewachsenen Kulturlandschaft ist. Wir als AfD lehnen das ab. Deutschland ist kulturell christlich geprägt. Wir wollen diesen Charakter bewahren. Deshalb fordern wir ein Verbot von Moscheebauten mit Kuppeln und Minaretten sowie ein konsequentes Vorgehen gegen den politischen Islam, der sich gegen unsere Lebensart und unser Staatsverständnis richtet. Am Ende ist diese Moschee nur ein sichtbares Symptom eines größeren, tieferliegenden Problems der millionenfachen, kulturfremden Zuwanderung. Einen Stopp dieser Entwicklung und der Ausbreitung eines eroberungswilligen Islams wird es nur mit der AfD geben.",
+      "claim_in_filing": "Claus fordert ein Verbot von Moscheebauten mit Kuppeln und Minaretten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Gemeinsames Video von Claus, AfD Thüringen und AfD Erfurt; der Höcke-Einspieler gehört zum wiedergegebenen Block, nicht zu Beleg 474. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p443-unnumbered-oskar-atzinger-protocol",
+      "page_refs": [
+        442,
+        443
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "oskar-atzinger",
+          "kind": "person",
+          "name": "Oskar Atzinger",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p443-unnumbered-oskar-atzinger-protocol",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/147",
+          "identifier": "18/147",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-06-14",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-06-14",
+      "occurred_end": "2023-06-14",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich bin Sozialpatriot und sehe mich als ‚fidei defensor‘, Verteidiger des Glaubens, des christlichen Glaubens gegen die Islamisierung des Abendlandes. Weiterer Zuzug muss gestoppt werden [...]",
+      "claim_in_filing": "Atzinger bezeichnet sich als Verteidiger des christlichen Glaubens und fordert einen Zuzugsstopp.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 443,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/147 vom 14.06.2023, S. 20924"
+        }
+      ]
+    },
+    {
+      "id": "filing-p444-b431",
+      "page_refs": [
+        444
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "431",
+          "viewer_page": 444
+        }
+      ],
+      "actors": [
+        {
+          "id": "thomas-benninghaus",
+          "kind": "person",
+          "name": "Thomas Benninghaus",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p444-b431",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "thomas-benninghaus",
+          "title": "Facebook-Eintrag vom 29.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-29",
+          "accessed_on": "2025-08-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "+ + + In Deutschland hat die Machtergreifung der Islamisten die Ziellinie erreicht+ + + Islamisierung: Gelsenkirchener Schulen befolgen islamische Halal-Speisevorschriften",
+      "claim_in_filing": "Benninghaus kommentiert Halal-Speisevorschriften an Gelsenkirchener Schulen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Block enthält den Begleittext und anschließend die Aufschrift der geteilten Bildkachel des Deutschland-Kuriers. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p445-b143",
+      "page_refs": [
+        445
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "143",
+          "viewer_page": 445
+        }
+      ],
+      "actors": [
+        {
+          "id": "gereon-bollmann",
+          "kind": "person",
+          "name": "Gereon Bollmann",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p445-b143",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "gereon-bollmann",
+          "title": "Facebook-Eintrag vom 02.10.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-02",
+          "accessed_on": "2025-10-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Schleichende Islamisierung Deutschlands: Landesregierung will Islamfeiertage in Schleswig-Holstein einführen Aus dem schwarz-grün regierten Schleswig-Holstein wird jetzt das nächste Zugeständnis an den Islam gemeldet. Das Land hat mit dem Landesverband der Islamischen Kulturzentren Norddeutschland e. V. eine Vereinbarung unterzeichnet. Diese ermöglicht es muslimischen Bediensteten und Schülern künftig, an den beiden höchsten islamischen Feiertagen frei zu nehmen. Wie das zuständige Ministerium mitteilte, können Beamte, Angestellte und Schüler ‚an diesen Tagen freigestellt werden‘ – konkret am ersten Tag des Ramadanfestes und am ersten Tag des Opferfestes. Der schleswig-holsteinische AfD-Bundestagsabgeordnete Gereon Bollmann kritisiert: ‚Die schleichende Islamisierung Deutschlands gilt als ‚Verschwörungstheorie‘. Das ist sie aber nicht. [...] Darüber hinaus muss die kritische Frage erlaubt sein, warum es für muslimische Schüler eine ‚Extra-Wurst' geben soll. Denn denkt man den Vorstoß der schleswig-holsteinischen Landesregierung zu Ende, bedeutet dies doch in der Praxis, dass muslimischen Schülern zwei Feiertage pro Schuljahr mehr zustehen. Ist dies nicht auch eine Form der Diskriminierung christlicher Schüler? Es muss hier auch daran erinnert werden, dass selbst katholischen Schülern im protestantisch geprägten Schleswig-Holstein ja nicht die in weiten Teilen Süddeutschlands geltenden katholischen Feiertage zugestanden werden. Der Islam erhielte mit der Gewährung zweier Schulfeiertage eine Bevorzugung gegenüber der in Deutschland über Jahrhunderte gewachsenen christlichen Religion und Kultur. Deshalb gilt bei aller Rücksichtnahme auf die grundgesetzlich verbriefte Religionsfreiheit: Deutschland hat christliche Wurzeln, die zentraler Bestandteil unserer Geschichte, Kultur und Identität sind – und diese gilt es zu respektieren und zu wahren!‘",
+      "claim_in_filing": "Bollmann kritisiert Freistellungen an islamischen Feiertagen als Bevorzugung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Eintrag enthält eine Überschrift, einen Bericht und ein darin ausgewiesenes Zitat Bollmanns. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p447-b138-video29",
+      "page_refs": [
+        447
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "138",
+          "viewer_page": 447
+        },
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "29",
+          "viewer_page": 447
+        }
+      ],
+      "actors": [
+        {
+          "id": "erhard-brucker",
+          "kind": "person",
+          "name": "Erhard Brucker",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p447-b138-video29",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": null,
+          "title": "Redebeitrag in Regensburg, Kanal „Augen auf!“",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-17",
+          "accessed_on": "2025-10-16",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-17",
+      "occurred_end": "2025-09-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sure 8 Vers 17: ‚Nicht ihr habt sie getötet, sondern Allah hat sie getötet. Und nicht du hast geworfen, als du geworfen hast, sondern Allah hat geworfen, und damit Er die Gläubigen einer schönen Prüfung von Ihm unterziehe. Gewiss, Allah ist Allhörend und Allwissend.‘ Meine Damen und Herren, was da zwischen den Zeilen drin steht, ist nichts anderes als Folgendes: Jemand begeht einen Mord, eine Vergewaltigung, einer haut mit der Axt in irgendwelchen Zügen rum oder wie auch immer. Er sagt danach: ‚Es ist mir von oben eingeflößt worden, Allah hat es mir gesagt‘. Klar, dann ist der Mann natürlich unzurechnungsfähig. Wie übrigens der Prophet selbst eigentlich auch. Denn dem ist ja auch der Erzengel Gabriel erschienen und hat ihm gesagt: ‚Ja, mach bitte eine neue Religion auf, verbreite das Ganze und alle, die da nicht mitmachen wollen, die kannst du dann auch gerne beseitigen‘. [...] Wenn allerdings das Ganze ein Phänomen ist, dass mehrere Milliarden Leute mittlerweile auf diesem Planeten genau an diesen Kokolores glauben, dann ist es auf einmal wieder okay. Ich finde das nicht okay, zumindest nicht in unserem Kulturkreis. Deswegen sind die ganzen Einrichtungen, also psychiatrische Einrichtungen, voll eben mit Tätern, die genau eben aus diesem Kulturkreis kommen und sich auf die Tat auf ihren vermeintlichen Gott berufen",
+      "claim_in_filing": "Brucker verbindet seine Auslegung einer Koranstelle mit Aussagen über Gewalttaten und psychiatrische Einrichtungen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Beleg Nr. 138 und Videobeleg Nr. 29 [ab min 13:50] beziehen sich auf dieselbe Rede. Kanal: „Augen auf!“. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p448-b150",
+      "page_refs": [
+        448
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "150",
+          "viewer_page": 448
+        }
+      ],
+      "actors": [
+        {
+          "id": "erhard-brucker",
+          "kind": "person",
+          "name": "Erhard Brucker",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p448-b150",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "erhard-brucker",
+          "title": "Weihnachtsansprache auf Telegram",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-20",
+          "accessed_on": "2025-12-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Letztendlich geht es eigentlich um eine einzige quintessenzielle Frage, nämlich das Fortbestehen. Und wir leben in dieser Zeitenwende. Seid euch darüber im Klaren, ob das deutsche Volk noch fortbesteht. [...] Dem deutschen Volke und nicht den dahergelaufenen muslimischen Glücksrittern aus allen Ecken der Welt. Und wer sich Allah-hörig verhält, wird niemals ein Deutscher aus meiner Sicht sein können.",
+      "claim_in_filing": "Brucker verbindet die Zugehörigkeit zum deutschen Volk mit dem Verhältnis zu Allah.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Kanal: „Erhard Brucker MdB, – aufrecht und grad raus!“. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p450-unnumbered-richard-graupner-protocol",
+      "page_refs": [
+        450
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "richard-graupner",
+          "name": "Richard Graupner",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p450-unnumbered-richard-graupner-protocol",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/68",
+          "identifier": "19/68",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-01-28",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2026-01-28",
+      "occurred_end": "2026-01-28",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bei den Abschiebungen ist nach wie vor viel Luft nach oben. Aber dafür haben wir deutschlandweit fast 300.000 Menschen eingebürgert – Spitzenreiter mit großem Abstand sind Syrien und Afghanistan, also genau jene Länder, die in der Kriminalitätsstatistik überproportional auftauchen und die auch ein hohes islamistisches Potenzial aufweisen. In Bayern sehen wir parallele Entwicklungen. Im Eiltempo drücken Sie massenhaft Menschen aus dem islamistischen Kulturkreis den deutschen Pass in die Hand. Diese Leute erhalten das Wahlrecht und uneingeschränkten Zugang zu allen Ämtern, und viele bringen Ideologien und Wertvorstellungen mit, die mit unserer freiheitlichen Ordnung unvereinbar sind. Natürlich kann man nicht jeden Einbürgerungswilligen unter Generalverdacht stellen. Aber seien wir doch einmal ehrlich: Die Ausländerbehörden sind mit der Flut von Antragstellern vielfach heillos überlastet. Wo es einem einfach gemacht wird, mit Zertifikatsfälschungen den deutschen Pass zu erschleichen, kann man auch problemlos eine vermeintlich demokratische Gesinnung vortäuschen. Folgerichtig besaßen bereits Anfang 2024 von den rund 500 in Deutschland erfassten islamistischen Gefährdern über 340 die deutsche oder eine doppelte Staatsangehörigkeit.",
+      "claim_in_filing": "Graupner kritisiert die Einbürgerungspraxis und spricht über islamistische Gefährder.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 450,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 19/68 vom 28.01.2026, S. 8306 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p455-b465",
+      "page_refs": [
+        454,
+        455
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "465",
+          "viewer_page": 455
+        }
+      ],
+      "actors": [
+        {
+          "id": "carina-schiessl",
+          "name": "Carina Schießl",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "afd-recklinghausen",
+          "kind": "organization",
+          "name": "AfD Recklinghausen",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p455-b465",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-recklinghausen",
+          "title": "Facebook-Eintrag vom 14.12.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-14",
+          "accessed_on": "2025-12-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Unfassbar! In einer deutschen Kirche, einem heiligen Ort des christlichen Glaubens, schallen ‚Allahu Akbar‘ Rufe. Das ist ein Angriff auf unseren Glauben, unsere Traditionen und unsere Kultur. Als gläubige Christin bin ich zutiefst empört und frage mich, wie weit die Unterwerfung unter den Islam noch gehen soll? Sowohl die katholische als auch die evangelische Kirche und ihre Vertreter ideologisieren zunehmend unseren Glauben. Die Kapitulation vor dem Islam und dem woken Regenbogentheater hat den Zenit schon lange überschritten. Das hat nichts mit Toleranz oder Nächstenliebe zu tun, das ist Selbstaufgabe und letztlich Selbstzerstörung. Der Kulturkampf eskaliert und bedroht unser christliches Erbe. Wir Christen müssen endlich diesen Respektlosigkeiten gegenüber unserem Glauben entgegentreten und für unsere Werte einstehen!",
+      "claim_in_filing": "Schießl bewertet Rufe in einer Kirche als Angriff auf den christlichen Glauben.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Schriftsatz schreibt die Äußerung Schießl zu und nennt die AfD Recklinghausen als weiterverbreitende Stelle. Das Datum betrifft den geteilten Beitrag. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p454-unnumbered-kerstin-przygodda-protocol",
+      "page_refs": [
+        454
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "kerstin-przygodda",
+          "kind": "person",
+          "name": "Kerstin Przygodda",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p454-unnumbered-kerstin-przygodda-protocol",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/47",
+          "identifier": "21/47",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-04",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-12-04",
+      "occurred_end": "2025-12-04",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Grünen haben Hunderttausende Männer ins Land gelassen, für die Frauen nichts, aber auch gar nichts wert sind. Frauen und Mädchen sind dadurch Freiwild in Deutschland geworden.",
+      "claim_in_filing": "Przygodda macht die Grünen für eine Gefährdung von Frauen und Mädchen durch zugewanderte Männer verantwortlich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 454,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/47 vom 04.12.2025, S. 5545 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p457-unnumbered-martin-sichert-protocol",
+      "page_refs": [
+        457
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p457-unnumbered-martin-sichert-protocol",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/185",
+          "identifier": "20/185",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-12",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-09-12",
+      "occurred_end": "2024-09-12",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Bezug auf die Täter habe ich einen heißen Tipp für Sie: Statistisch gesehen, ist die Wahrscheinlichkeit extrem gering, dass jemand, der Schweinefleisch isst, einen Terroranschlag begeht.",
+      "claim_in_filing": "Sichert bringt den Verzehr von Schweinefleisch mit einer geringeren Wahrscheinlichkeit für Terroranschläge in Verbindung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 457,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/185 vom 12.09.2024, S. 24027"
+        }
+      ]
+    },
+    {
+      "id": "filing-p457-b411",
+      "page_refs": [
+        457
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "411",
+          "viewer_page": 457
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p457-b411",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Eintrag vom 14.03.2024",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-14",
+          "accessed_on": "2025-01-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wer hätte gedacht, dass der Import von Millionen homophoben Muslimen dazu führen würde, dass die Schwulenszene die einzige Partei wählt, die sich um ihre Sicherheit und Interessen kümmert?",
+      "claim_in_filing": "Sichert stellt einen Zusammenhang zwischen muslimischer Zuwanderung und dem Wahlverhalten homosexueller Männer her.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Eigenständiger Facebook-Eintrag, nicht der folgende Redebeitrag. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p462-b235",
+      "page_refs": [
+        462
+      ],
+      "filing_citations": [
+        {
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27",
+          "beleg_number": "235",
+          "viewer_page": 462
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kreisverband-muenster",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Münster",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p462-b235",
+          "type": "party-document",
+          "platform": "Website",
+          "publisher_actor_id": "afd-kreisverband-muenster",
+          "title": "REMIGRATION - Abschieben schafft Wohnraum!",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-06",
+          "accessed_on": "2026-04-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Deutschland und in Münster sollen Männer, Frauen und Kinder wieder unbesorgt durch Straßen oder zur Schule gehen können. Das Ausrufen von Messerverbotszonen und Kameras an Bahnhöfen sind Augenwischerei und gehen das Problem nicht an der Wurzel an. Daher bekennen wir uns klar zur Remigration. Zur Umsetzung setzen wir uns für eine Migrationswende ein. Eine komplette Streichung der Unterstützung für illegale oder straffällige Einwanderer. Keine weitere Einwanderung! Keine Flüchtlingsunterkünfte mehr. Die Rückführung bisheriger Migranten muss geprüft, gegebenenfalls umgesetzt und mit Anreizstrukturen verstärkt werden. Dadurch ergeben sich weitere Vorteile für diejenigen, die ihre Heimat schätzen und gerne in ihr leben: 1) Geringere Kosten für den Staat, Land und Kommunen. 2) Der Islam verschwindet wieder aus unserer Heimat. Eine Eindämmung fanatischer Gotteskrieger und Messermänner löst sich durch ihre Ausweisung automatisch. Refokussierung auf eine deutsche Leitkultur. Unbeschränktes und rechtlich bindendes Bekenntnis zu Deutschland und seiner Kultur. Gottesdienste nur auf Deutsch. Verbot von Kopftuch und Verschleierung im öffentlichen Raum und in öffentlichen Einrichtungen. Maximale Einschränkung des Familiennachzugs. 3) Mieten und Immobilien wieder frei und erschwinglich machen. Wir sagen klar: Abschieben schafft Wohnraum!",
+      "claim_in_filing": "Der Kreisverband fordert Rückführungen und nennt das Verschwinden des Islams als Vorteil.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Zusammenhängender Auszug aus dem Positionspapier einschließlich der drei nummerierten Punkte. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p464-b111",
+      "page_refs": [
+        464
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "111",
+          "viewer_page": 464
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sellner",
+          "kind": "person",
+          "name": "Martin Sellner",
+          "role": "attributed_author"
+        },
+        {
+          "id": "manuel-schneider",
+          "kind": "person",
+          "name": "Manuel Schneider",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "islam-muslime",
+          "label": "Islam und Muslime"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p464-b111",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "manuel-schneider",
+          "title": "Retweet von Manuel Schneider zum Beitrag von Martin Sellner",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-05",
+          "accessed_on": "2025-12-19",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Es geht weiter: Islamterror in Frankreich, Île d’Oléron. Remigration & Deislamisierung – JETZT!",
+      "claim_in_filing": "Sellner fordert nach einem Vorfall in Frankreich Remigration und Deislamisierung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Schriftsatz nennt Sellner als Verfasser und Manuel Schneider als Weiterverbreiter des Tweets. Wortlaut und Zuordnung am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
     }
   ]
 }

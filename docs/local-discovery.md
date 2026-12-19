@@ -87,7 +87,11 @@ Vier Fälle zurückgestellt: Für 71 und 86 fehlt ein Nachweistyp für Verwaltun
 
 25 neue Fundstellen, davon 14 ohne Belegnummer; elf OCR-Anker nachgetragen. Die übrigen fünf Treffer sind Artikeltitel. Auf S. 333 kam nur der erste der beiden Höchst-Blöcke hinzu. Auf S. 360 bleibt `357*` der bereits erfassten Grafik zugeordnet. Auf S. 377 stehen vier eigenständige Zitate. Keine neuen Rückstellungen, keine Prüfung der Originalquellen.
 
-Fortsetzung: `local/reviews/wave02/in7.json` bis `in11.json` (Ränge 161–293, vier Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+### Block 161–190
+
+21 neue Fundstellen, davon acht ohne Belegnummer; zwölf OCR-Anker nachgetragen. Sieben Treffer ohne eigenes Zitat und ein bereits erfasster Quellentitel. Rang 161 bleibt zurückgestellt: Auf S. 399 lässt sich Beleg 198 wegen widersprüchlicher Quellenangaben nicht eindeutig zuordnen. Teilzitate auf S. 441–442 wurden nicht doppelt gezählt. Keine externe Quellenprüfung.
+
+Fortsetzung: `local/reviews/wave02/in8.json` bis `in11.json` (Ränge 191–293, drei Blöcke zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
 
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 

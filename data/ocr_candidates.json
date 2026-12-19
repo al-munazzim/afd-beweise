@@ -9620,6 +9620,114 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 224: AfD Osterholz-Verden: Face- book-Eintrag vom 05.02.2025, abgerufen am 13.06.2025 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-402-ref-222-03",
+      "viewer_page": 402,
+      "beleg_number": "222",
+      "image_sha256": "fcf4128f9263b1b97bd3c54e6987481e0bdab977fe254c636fdf02f82088b678",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 222: Youtube-Kanal REALTALK ME- DIA, Video: “AfD Jugend vs. BSW Jugend - Das politische Duell, das viele verhindern wollten“, in: www.youtube.com vom 15.05.2026, abgerufen am 18.05.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-437-ref-151-01",
+      "viewer_page": 437,
+      "beleg_number": "151",
+      "image_sha256": "0ecb75a6897020a2f31a7a153515b7ed41d566dbcc5e6e1dfb5ca8076842f55f",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 151: Seli-Zacharias, Enxhi: Insta- gram-Story vom 16.01.2026, abgerufen am 16.01.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-439-ref-459-02",
+      "viewer_page": 439,
+      "beleg_number": "459",
+      "image_sha256": "dd37c3aa940326549906d41e358c12eea2c0e34266a61098a6c6db0ab2506a88",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 459: Urban, Jörg: Facebook-Ein- trag vom 15.11.2025, abgerufen am 29.01.2026.",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-440-ref-468-01",
+      "viewer_page": 440,
+      "beleg_number": "468",
+      "image_sha256": "ea7fda054446ed1dc2a86d319ea2203e63b6a5ee5341d636d473af73fe993038",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 468: Urban, Jörg: Facebook-Eintrag vom 17.12.2025, abgerufen am 29.01.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-442-ref-475-01",
+      "viewer_page": 442,
+      "beleg_number": "475",
+      "image_sha256": "0c742a28aa8989010994f9919b7f3d52c5bdeb793b233da20e6506cfb09b793b",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 475: Claus, Alexander/ AfD Thü- ringen/ AfD Erfurt: Instagram-Eintrag vom 23.02.2026, abgerufen am 24.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-444-ref-431-02",
+      "viewer_page": 444,
+      "beleg_number": "431",
+      "image_sha256": "e2e821e2394cdce81a94438c617b437991d9cbb55045d8b4461c0ade5273922d",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 431: Benninghaus, Thomas: Face- book-Eintrag vom 29.07.2025, abgerufen am 13.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-445-ref-143-01",
+      "viewer_page": 445,
+      "beleg_number": "143",
+      "image_sha256": "fa83f87de9638bd37538c05a76ef6510a703d8c04ed0b90617fb0a38303aaffc",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 143: Bollmann, Gereon: Facebook- Eintrag vom 02.10.2025, abgerufen am 08.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-448-ref-150-03",
+      "viewer_page": 448,
+      "beleg_number": "150",
+      "image_sha256": "dcb131b2453240be7f78229cf1d58d55418c4169dcf7f336a8779057d36de821",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 150: Brucker, Erhard: Weihnachts- ansprache; veröffentlicht in: Telegram-Beitrag vom 20.12.2025, Kanal: „Er- hard Brucker MdB, — aufrecht und grad raus!“, abgerufen am 22.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-455-ref-465-01",
+      "viewer_page": 455,
+      "beleg_number": "465",
+      "image_sha256": "f2e3e5948f280e4bc21c4d599548b08104270e1cf110ec81b6ed6aae28521df8",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 465: AfD Recklinghausen: Face- book-Eintrag vom 14.12.2025, abgerufen am 17.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-457-ref-411-02",
+      "viewer_page": 457,
+      "beleg_number": "411",
+      "image_sha256": "2e3b538c0a47ebc63b8aa7465d51d2c58fbc2cbb0cb3e8dc246e05ede8b33336",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 411: Sichert, Martin: Facebook- Eintrag vom 14.03.2024, abgerufen am 07.01.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-462-ref-235-02",
+      "viewer_page": 462,
+      "beleg_number": "235",
+      "image_sha256": "79d67aa8cbc75afeeb49c087e3d8542d399beab4aca2e34bdfaa65a539dc0408",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 235: AfD-Kreisverband Münster: „RE- MIGRATION - Abschieben schafft Wohnraum!“ vom 06.07.2025, in: www.afd-muenster.de, abgerufen am 17.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-464-ref-111-01",
+      "viewer_page": 464,
+      "beleg_number": "111",
+      "image_sha256": "001c5bee89e25e974f3a7f30ffc119f179a7caf585f5ec4541e33762d7975553",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 111: Schneider, Manuel: Retweet eines Tweets vom 05.11.2025, abgerufen am 19.12.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }
