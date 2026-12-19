@@ -23,6 +23,48 @@
   showContext.addEventListener('click', () => displayContext(true, true));
   closeContext.addEventListener('click', () => displayContext(false, true));
 
+  const info = $('date-info');
+  const help = $('date-help');
+  const tip = info.parentElement;
+  function showHelp() {
+    help.hidden = false;
+    help.style.transform = '';
+    const below = tip.getBoundingClientRect().top < help.offsetHeight + 8;
+    help.style.top = below ? '100%' : 'auto';
+    help.style.bottom = below ? 'auto' : '100%';
+    const rect = help.getBoundingClientRect();
+    const shift = Math.min(0, document.documentElement.clientWidth - 8 - rect.right);
+    help.style.transform = `translateX(${Math.max(8 - rect.left, shift)}px)`;
+  }
+  function hideHelp() { help.hidden = true; }
+  let hovering = false;
+  let keyboardFocus = false;
+  tip.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    hovering = true;
+    showHelp();
+  });
+  tip.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'mouse') return;
+    hovering = false;
+    if (!keyboardFocus) hideHelp();
+  });
+  info.addEventListener('focus', () => {
+    keyboardFocus = info.matches(':focus-visible');
+    if (keyboardFocus) showHelp();
+  });
+  info.addEventListener('blur', () => {
+    keyboardFocus = false;
+    if (!hovering) hideHelp();
+  });
+  info.addEventListener('click', event => {
+    if (event.detail && !help.hidden && !matchMedia('(hover: hover)').matches) hideHelp();
+    else showHelp();
+  });
+  document.addEventListener('pointerdown', event => { if (!tip.contains(event.target)) hideHelp(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') hideHelp(); });
+  window.addEventListener('resize', hideHelp);
+
   let db = null;
   let totalPages = 0;
   let offset = 0;
@@ -373,7 +415,7 @@
     }
     const displayed = rows.length + candidates.length;
     $('entry-status').textContent = total
-      ? `Suchtreffer: ${total} · Anzeige ${entryOffset + 1}–${entryOffset + displayed} · ${summary.join(' · ')}.`
+      ? `${total.toLocaleString('de-DE')} Treffer${total > displayed ? ` · ${entryOffset + 1}–${entryOffset + displayed}` : ''}`
       : 'Keine Fundstellen zu dieser Suche.';
     $('entry-page-status').textContent = total ? `Seite ${Math.floor(entryOffset / entryBatch) + 1} von ${Math.ceil(total / entryBatch)}` : 'Keine Treffer';
     $('entry-prev').disabled = entryOffset === 0;

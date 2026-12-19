@@ -33,6 +33,16 @@ class SiteTests(unittest.TestCase):
                         html.index('<section aria-labelledby="pages-title">'))
         self.assertLess(html.index('id="timeline-section"'), html.index('id="entries"'))
 
+    def test_search_explanations_are_optional(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('<details id="timeline-section">', html)
+        details = html.split('<details id="timeline-section">')[1].split('</details>')[0]
+        for field in ('database-summary', 'timeline-description', 'timeline'):
+            self.assertIn(f'id="{field}"', details)
+        self.assertIn('aria-describedby="date-help"', html)
+        self.assertLess(html.index('id="date-help"'), html.index('id="to-year"'))
+        self.assertNotIn('Suchtreffer:', (ROOT / 'site.js').read_text())
+
     def test_result_pagination_and_actor_scope_are_explicit(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         js = (ROOT / 'site.js').read_text(encoding='utf-8')
