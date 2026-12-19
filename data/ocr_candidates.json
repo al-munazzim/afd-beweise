@@ -9926,6 +9926,105 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 582: Ebenberger, Tobias: Bewer- bungsrede; veröffentlicht in: www.youtube.com am 09.01.2025, Kanal: „AfD Landesverband NRW“, abgerufen am 03.02.2025 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-584-ref-614-04",
+      "viewer_page": 584,
+      "beleg_number": "614",
+      "image_sha256": "cc8aeb3d0d06974971cf1c3d7fe28a27f7b5f4b739a7af1dceab83b3ac14603c",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 614: Klos, Rüdiger: Facebook- Eintrag vom 27.03.2025, abgerufen am 27.03.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-592-ref-742-01",
+      "viewer_page": 592,
+      "beleg_number": "742",
+      "image_sha256": "bcc72859dd66238f2673c5e0a7f74d29e5eff8aa9a1fc84c0f91e4abad1db476",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 742: Marxen, Johannes: geteilter Facebook-Eintrag vom 23.11.2025, abgerufen am 02.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-597-ref-164-04",
+      "viewer_page": 597,
+      "beleg_number": "164",
+      "image_sha256": "fc1eada437461dcaf6f4111523a94b6bd97c159094a297a51095b9ab8bd1486c",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 164: Schielke-Ziesing, Ulrike: Fa- cebook-Eintrag vom 21.05.2025, abgerufen am 09.02.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-600-ref-549-04",
+      "viewer_page": 600,
+      "beleg_number": "549",
+      "image_sha256": "3382572c132c8504c3b9fffcc54f027c26c3f57afc50552c2d3c12e470778c88",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 549: Sichert, Martin: Facebook- Eintrag vom 12.03.2024, abgerufen am 07.09.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-602-ref-619-02",
+      "viewer_page": 602,
+      "beleg_number": "619",
+      "image_sha256": "8eaf3b44b3818608795577a3f3b81b4914864c244211e5a4bd7e0f0537f7c122",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 619: Sichert, Martin: Facebook- Eintrag vom 02.04.2025, abgerufen am 07.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-606-ref-554-03",
+      "viewer_page": 606,
+      "beleg_number": "554",
+      "image_sha256": "fb53ddd7da280374f4a31b5625635a6b835b21fa1d65ac5cf29ad6a766ed03a9",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 554: Weiß, Thorsten: Tweet vom 17.05.2024, abgerufen am 21.05.2024 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-609-ref-529-02",
+      "viewer_page": 609,
+      "beleg_number": "529",
+      "image_sha256": "9de2e5a46be51295a4a7aded0a39f3f3671e4c3725ff383a92c99734d6a251f2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 529: AfD Berlin Mitte: Retweet eines Tweets vom 26.02.2023, abgerufen am 27.02.2023 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-612-ref-729-01",
+      "viewer_page": 612,
+      "beleg_number": "729",
+      "image_sha256": "daecfd2e58fbff66a38db638d6a5506d06747233cb7f7398805e3a569a801399",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 729: AfD-Stadtverband Bitterfeld- Wolfen: Facebook-Eintrag vom 09.11.2025, abgerufen am 10.11.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-623-ref-551-01",
+      "viewer_page": 623,
+      "beleg_number": "551",
+      "image_sha256": "6f04ba44b5d94aa294080f13f388bd91b48d6661dc1c58c9c58d2f8625ccd6f1",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 551: AfD Rotenburg/Wiimme: Fa- cebook-Eintrag vom 26.03.2024, abgerufen am 10.04.2024 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-626-ref-547-01",
+      "viewer_page": 626,
+      "beleg_number": "547",
+      "image_sha256": "911a40b8d6b13800e500feb4c7d2af412a4995ff0eb3a89188f39886ec1e83c0",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 547: AfD-Kreisverband Wolfs- burg: Facebook-Eintrag vom 13.02.2024, abgerufen am 07.07.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-638-ref-276-02",
+      "viewer_page": 638,
+      "beleg_number": "276",
+      "image_sha256": "17ae1e7f5030675ebd91ec0901427fb08864ee6d756070e7b818a4e93f6e75db",
+      "ocr_excerpt": "Belegkonvolut 27.11.2026 Beleg Nr. 276: Höcke, Björn: „Wehrpflichtdebatte: die Zukunft der Thüringer Jugend muss der Frieden, nicht der Krieg sein“ vom 03.12.2025, veröffentlicht in: www.youtube.com, Kanal: „AfD-Fraktion Thürin- gen“ , abgerufen am …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }

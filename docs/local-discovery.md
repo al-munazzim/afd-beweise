@@ -99,7 +99,11 @@ Vier Fälle zurückgestellt: Für 71 und 86 fehlt ein Nachweistyp für Verwaltun
 
 26 neue Fundstellen, davon zehn ohne Belegnummer; 16 OCR-Anker nachgetragen. Zwei Überschriften wurden ausgeschlossen. Rang 246 enthält einen bereits auf S. 359 erfassten Redeschluss; die abweichende Anrede vor der Auslassung ist bei einem späteren Abgleich der Abdrucke zu beachten. Rang 244 bleibt zurückgestellt: Für die unnummerierte Materialsammlung fehlt ein passender Nachweistyp. Keine externe Quellenprüfung.
 
-Fortsetzung: `local/reviews/wave02/in10.json` und `in11.json` (Ränge 251–293, ein Block zu 30 und ein Rest mit 13). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
+### Block 251–280
+
+20 neue Fundstellen, davon neun ohne Belegnummer; elf OCR-Anker nachgetragen. Vier Treffer waren bereits erfasst, vier lieferten kein eigenständiges Zitat. Zwei Zuordnungen bleiben offen: Auf S. 590 stimmen bei Beleg 621 die Plattformangaben nicht überein (Facebook/Telegram); auf S. 603–604 weicht der Vorname bei Beleg 602 ab (Udo/Uwe Stein). Keine externe Quellenprüfung.
+
+Fortsetzung: `local/reviews/wave02/in11.json` (Ränge 281–293, 13 Vorschläge). Vor jeder Übernahme die IDs mit dem aktuellen Bestand abgleichen; die gespeicherten Zuordnungen im Input sind Momentaufnahmen. Nur vollständige, am Bild gelesene Blöcke mit eindeutiger Zuordnung übernehmen. Private Eingaben und Einzelnotizen nicht veröffentlichen.
 
 ## Historische Budgetplanung vor dem Kurzitat-Pilot
 

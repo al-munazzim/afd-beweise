@@ -12,7 +12,7 @@ class ParliamentaryWave2Tests(unittest.TestCase):
     def test_nine_separate_quotes_with_unprinted_references(self):
         rows = load('data/unnumbered_parliamentary_wave2.json')['entries']
         entries = load('data/evidence.json')['entries']
-        self.assertEqual(len(entries), 1019)
+        self.assertEqual(len(entries), 1039)
         self.assertEqual(len(rows), 9)
         self.assertEqual([x['entry_id'] for x in rows], [x['id'] for x in entries[771:780]])
         self.assertEqual(len({x['quote'] for x in entries[771:780]}), 9)
@@ -37,8 +37,8 @@ class ParliamentaryWave2Tests(unittest.TestCase):
         with sqlite3.connect(ROOT / 'data/afd.sqlite') as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1019)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 122)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 1032)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1039)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 131)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 1043)
             self.assertEqual(db.execute("SELECT viewer_page FROM unnumbered_citations WHERE evidence_id='filing-p351-unnumbered-beckamp-20-183'").fetchone(), (352,))
             self.assertEqual(db.execute("SELECT COUNT(*) FROM filing_citations WHERE evidence_id LIKE 'filing-p587-unnumbered-%'").fetchone()[0], 0)

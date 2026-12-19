@@ -53193,6 +53193,1031 @@
           "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/181 vom 04.07.2024, S. 23556"
         }
       ]
+    },
+    {
+      "id": "filing-p583-unnumbered-michael-kaufmann-20-208",
+      "page_refs": [
+        583
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "michael-kaufmann",
+          "name": "Michael Kaufmann",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p583-unnumbered-michael-kaufmann-20-208",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/208",
+          "identifier": "20/208",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-20",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-12-20",
+      "occurred_end": "2024-12-20",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir stehen heute vor einem Abgrund – einem Skandal, der unsere freiheitlich-demokratische Grundordnung bis ins Mark erschüttert. Der Verfassungsschutz in Thüringen wird missbraucht. Es geht hier nicht um bloße Fehlentwicklungen oder Einzelfälle. Nein, es geht um Verrat; Verrat an den Grundprinzipien unserer Demokratie. Ich spreche hier nicht als Außenseiter, sondern als jemand, der in der DDR erlebt hat, was es bedeutet, von einem Geheimdienst überwacht zu werden. Damals wurde ich als aktives Mitglied der evangelischen Studentengemeinde von der Stasi ausspioniert – ein perfides System, das selbst Engagement für andere Menschen als Bedrohung ansah. Und heute? Heute erlebe ich ein Déjà-vu. Meine Kommunikation wird vermutlich überwacht, meine Umgebung von inoffiziellen Mitarbeitern infiltriert. In Ostdeutschland hat der Verfassungsschutz einen fatalen Beigeschmack. Er wird als Nachfolger der Stasi wahrgenommen, als ein Instrument der politischen Unterdrückung, ein Werkzeug, um Kritiker zu diffamieren und mundtot zu machen. Solche Methoden haben keinen Platz in einer Demokratie, die auf Meinungsfreiheit und Pluralität basiert. [...] Er ist kein Hüter der Verfassung, sondern ein Parteisoldat mit politischem Auftrag. [...] Alle anderen Parteien haben ein Kartell geschlossen, um einen Wahlverlierer ins Amt des Ministerpräsidenten zu hieven. Der Verfassungsschutz dient dabei als Schild und Schwert dieses Kartells der Machtverlierer.",
+      "claim_in_filing": "Kaufmann vergleicht den Thüringer Verfassungsschutz mit der Stasi und wirft anderen Parteien vor, ihn für politische Zwecke einzusetzen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 583,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/208 vom 20.12.2024, S. 27008 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p584-b614",
+      "page_refs": [
+        584
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "614",
+          "viewer_page": 584
+        }
+      ],
+      "actors": [
+        {
+          "id": "ruediger-klos",
+          "name": "Rüdiger Klos",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p584-b614",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ruediger-klos",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-03-27",
+          "accessed_on": "2025-03-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Kartellparteien reden oft vom so genannten ‚Hohen Haus‘. Tatsache ist, dass die gleichzeitig alles unternehmen um den Landtag die verbliebene Restwürde zu nehmen.",
+      "claim_in_filing": "Klos wirft anderen Parteien vor, dem Landtag seine Würde zu nehmen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Wortlaut „den Landtag“ folgt dem Druck. Beleg 614 auf Seite 585 betrifft einen anderen Beitrag vom 07.05.2025."
+    },
+    {
+      "id": "filing-p588-unnumbered-steffen-kotre-21-35",
+      "page_refs": [
+        588
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "steffen-kotre",
+          "name": "Steffen Kotré",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p588-unnumbered-steffen-kotre-21-35",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/35",
+          "identifier": "21/35",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-17",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-17",
+      "occurred_end": "2025-10-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Drei der vier untersuchten Politikfelder sind diejenigen, in denen die Deutschlandabschaffer die Substanz unserer Gesellschaft weiter angreifen wollen. Das sind nämlich Migration, Klima, Verteidigung. [...] Aber gerade die Ostdeutschen haben eine Antenne dafür, wie sie manipuliert werden sollen. Die Bundesregierung will uns vieles einreden: [...] Die DDR lässt grüßen. Agitprop ist zurückgekehrt.",
+      "claim_in_filing": "Kotré kritisiert die Bundesregierung und vergleicht ihre Kommunikation mit der politischen Propaganda der DDR.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 588,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/35 vom 17.10.2025, S. 3892"
+        }
+      ]
+    },
+    {
+      "id": "filing-p592-b742",
+      "page_refs": [
+        591,
+        592
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "742",
+          "viewer_page": 592
+        }
+      ],
+      "actors": [
+        {
+          "id": "klaus-herrmann",
+          "name": "Klaus Herrmann",
+          "kind": "person",
+          "role": "attributed_author"
+        },
+        {
+          "id": "johannes-marxen",
+          "name": "Johannes Marxen",
+          "kind": "person",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p592-b742",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "johannes-marxen",
+          "title": "Geteilter Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-23",
+          "accessed_on": "2026-02-02",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Er nicht zum Untertan, der zu pseudodemokratischen Kartellparteien mutierten Altparteien, wird. Wir wollen, das unsere Bürger das Recht haben, vom Parlament beschlossene Gesetze zu ändern oder abzulehnen und über Grundgesetzänderungen und wichtige völkerrechtliche Verträge zu entscheiden. [...] Die CDU setzt alles daran, kritische Stimmen wie uns mundtot zu machen und die Meinungsfreiheit immer weiter einzuschränken. Die AfD wird dabei immer mehr zur Zielscheibe und mit einem Verbotsverfahren bedroht. Die CDU spricht uns de facto das Existenzrecht ab, weil wir unbequeme Wahrheiten aussprechen. Doch jeder sieht es: Die sogenannte ‚Brandmauer‘ ist gescheitert und die Bürger fallen nicht auf die durchsichtigen Methoden der CDU herein. Einschüchterung und Diffamierung dürfen nicht länger das Debattenklima bestimmen. Die AfD steht konsequent für Deine Freiheit ein – für echte Meinungsvielfalt und einen offenen Meinungsaustausch.",
+      "claim_in_filing": "Herrmann fordert direkte Abstimmungen über Gesetze und Verträge und wirft der CDU vor, die Meinungsfreiheit einzuschränken. Marxen teilte den Beitrag.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der ungewöhnliche Satzanfang und „das unsere Bürger“ folgen dem Druck. Das Zitat läuft von Seite 591 auf 592. Datum und Beleg beziehen sich auf die Weiterverbreitung durch Johannes Marxen, nicht auf die Erstveröffentlichung."
+    },
+    {
+      "id": "filing-p594-unnumbered-omid-najafi-19-27",
+      "page_refs": [
+        594
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "omid-najafi",
+          "name": "Omid Najafi",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p594-unnumbered-omid-najafi-19-27",
+          "type": "speech",
+          "platform": "Niedersächsischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/27",
+          "identifier": "19/27",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-12-11",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-12-11",
+      "occurred_end": "2023-12-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Erst mal gucken, dann mal sehen - das scheint die neue Politik der Blockparteien im 21. Jahrhundert zu sein.",
+      "claim_in_filing": "Najafi bezeichnet die von ihm als abwartend beschriebene Politik als Politik der Blockparteien.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 594,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Niedersächsischer Landtag, Plenarprotokoll 19/27 vom 11.12.2023, S. 2009"
+        }
+      ]
+    },
+    {
+      "id": "filing-p595-unnumbered-andreas-paul-instagram",
+      "page_refs": [
+        595
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "andreas-paul",
+          "name": "Andreas Paul",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p595-unnumbered-andreas-paul-instagram",
+          "type": "social-post",
+          "platform": "Instagram",
+          "publisher_actor_id": "andreas-paul",
+          "title": "Instagram-Story",
+          "identifier": "3910492756923584322",
+          "url": null,
+          "archive_url": null,
+          "published_on": null,
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Einer der Hauptgründe: Systematische Regierungskritik. In anderen Ländern nennt man das Opposition.",
+      "claim_in_filing": "Paul kommentiert die Hochstufung des niedersächsischen AfD-Landesverbands und bezeichnet systematische Regierungskritik als Opposition.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Wortlaut des gesetzten Zitats. Im Story-Bild steht „Hauptgründe, systematische“ statt „Hauptgründe: Systematische“ und kein Schlusspunkt. Die eingeblendete Nachrichtengrafik gehört nicht zum Kommentar. Die Aufnahmezeit belegt kein Veröffentlichungsdatum.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 595,
+          "reference_kind": "filing_screenshot",
+          "reference_text": "Instagram-Story andreaspauloldenburg, 3910492756923584322, Captured at: 03/06/2026 08:45"
+        }
+      ]
+    },
+    {
+      "id": "filing-p596-unnumbered-tobias-matthias-peterka-21-32",
+      "page_refs": [
+        596
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "tobias-matthias-peterka",
+          "name": "Tobias Matthias Peterka",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p596-unnumbered-tobias-matthias-peterka-21-32",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/32",
+          "identifier": "21/32",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-10",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-10",
+      "occurred_end": "2025-10-10",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Demokratur der Altparteien [...] Gib jemandem Macht, und man erkennt sein wahres Wesen. Bei diesem Test sind alle Regierungen seit Merkel krachend durchgefallen, und eben auch sehr viele Staatsanwaltschaften bzw. Ermittlungsrichter, die da über den Gang mitwirken.",
+      "claim_in_filing": "Peterka kritisiert den Umgang der Regierungen seit Merkel sowie zahlreicher Staatsanwaltschaften und Ermittlungsrichter mit Macht.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 596,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/32 vom 10.10.2025, S. 3457"
+        }
+      ]
+    },
+    {
+      "id": "filing-p597-b164",
+      "page_refs": [
+        597
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "164",
+          "viewer_page": 597
+        }
+      ],
+      "actors": [
+        {
+          "id": "ulrike-schielke-ziesing",
+          "name": "Ulrike Schielke-Ziesing",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p597-b164",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "ulrike-schielke-ziesing",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-05-21",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die hässliche Fratze der politischen Willkür zeigt sich immer offener: Sechs mal haben die Parteien, die man im Parlament nicht mehr Kartellparteien nennen darf, die Demokratie verraten. Sechs mal sich den Vorsitz der Ausschüsse zugekungelt.",
+      "claim_in_filing": "Schielke-Ziesing wirft anderen Parteien vor, die Ausschussvorsitze untereinander abgesprochen zu haben.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der gedruckte Abruf am 09.02.2025 liegt vor dem angegebenen Veröffentlichungsdatum 21.05.2025 und wurde daher nicht als Abrufdatum übernommen."
+    },
+    {
+      "id": "filing-p599-unnumbered-georg-schroeter-21-29",
+      "page_refs": [
+        599
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "georg-schroeter",
+          "name": "Georg Schroeter",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "parteien-demokratie",
+          "label": "Parteien und Demokratie"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p599-unnumbered-georg-schroeter-21-29",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/29",
+          "identifier": "21/29",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-09-26",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-09-26",
+      "occurred_end": "2025-09-26",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Seit Einführung der Leibeigenschaft hat man keine so sozial regressive Politik mehr gesehen, seit Stalins erstem Fünfjahresplan keinen Versuch, die Wirtschaft in einem solchen Maße zu drangsalieren, und seit der Hexenverfolgung keinen so schädlichen Wahn. Die Rede ist vom Einzelplan des Ministeriums für Wirtschaft und Energie. Die Bundesregierung, ja das ganze Land ist seit geraumer Zeit in die Fänge einer Weltuntergangssekte geraten.",
+      "claim_in_filing": "Schroeter kritisiert den Haushalt des Wirtschaftsministeriums mit Vergleichen zur Leibeigenschaft, zu Stalins erstem Fünfjahresplan und zur Hexenverfolgung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 599,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/29 vom 26.09.2025, S. 3084 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p600-b549",
+      "page_refs": [
+        600
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "549",
+          "viewer_page": 600
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "name": "Martin Sichert",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "medien",
+          "label": "Medien"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p600-b549",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-12",
+          "accessed_on": "2025-09-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Heute veröffentlichte die Tagesschau einen Hetz-Artikel gegen die Mitarbeiter der AfD im Bundestag und versucht so, sie dem linken, gewalttätigen Mob zum Fraß vorzuwerfen. Die ARD spielt dabei die Rolle des Propaganda-Kanals einer Diktatur: Es ist nicht das erste Mal, dass sie scharf gegen Regierungskritiker vorgeht.",
+      "claim_in_filing": "Sichert kritisiert einen Tagesschau-Bericht über AfD-Mitarbeiter im Bundestag und vergleicht die ARD mit einem Propagandakanal einer Diktatur.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p601-unnumbered-martin-sichert-20-185",
+      "page_refs": [
+        601
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p601-unnumbered-martin-sichert-20-185",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/185",
+          "identifier": "20/185",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-09-12",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-09-12",
+      "occurred_end": "2024-09-12",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie haben im Gesundheitswesen und bei der Bundeswehr Hunderttausende gesunde Menschen zur Spritze genötigt. Das, meine Damen und Herren, war nicht nur ein brutaler Angriff auf das Grundrecht der körperlichen Unversehrtheit, sondern es war auch ein Verstoß gegen den Nürnberger Kodex und die Menschenrechte. Es wird höchste Zeit, dass die Verantwortlichen, allen voran Minister Lauterbach und Kanzler Scholz, dafür vor Gericht gestellt werden. Ich verspreche Ihnen: Viele Menschen, die Sie mit 2 G und 3 G genötigt haben, denen Sie versucht haben gegen ihren Willen einen unausgegorenen Impfstoff zu spritzen, werden nicht eher ruhen, bis die Verantwortlichen vor Gericht stehen. Wir vergessen nicht.",
+      "claim_in_filing": "Sichert kritisiert den Druck zur Impfung und fordert Gerichtsverfahren gegen Verantwortliche.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 601,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/185 vom 12.09.2024, S. 24027"
+        }
+      ]
+    },
+    {
+      "id": "filing-p602-unnumbered-martin-sichert-20-203",
+      "page_refs": [
+        601,
+        602
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p602-unnumbered-martin-sichert-20-203",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/203",
+          "identifier": "20/203",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-12-05",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-12-05",
+      "occurred_end": "2024-12-05",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Und dann gibt es die Perspektive, dass der Körper des Einzelnen nicht dem Individuum, sondern der Gesellschaft gehört. Das ist die sozialistische, kommunistische Perspektive, die den Körper als Allgemeingut aller sieht. Es ist die Perspektive des Volkskörpers, der über dem Individuum steht. Es ist die Perspektive der Antragsteller, unter denen unter anderem der Bundeskanzler Olaf Scholz zu finden ist. Das letzte Mal, als wir einen Kanzler hatten, der vom Volkskörper geträumt hat, waren danach 60 Millionen Menschen tot. Es ist schon frappierend, wie sehr Scholz Hitlers Politik nacheifert. Beide haben zu Beginn ihrer Amtszeit mit Notstandsgesetzen die Grundrechte angegriffen. Beide träumten davon, den Donbass mit Panzern einzunehmen. Und nun vertritt Scholz auch noch bei der Organspende die Perspektive des Volkskörpers.",
+      "claim_in_filing": "Sichert vergleicht Scholz mit Hitler und kritisiert dessen Haltung zur Organspende.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Zitatblock beginnt auf S. 601 und endet auf S. 602.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 602,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/203 vom 05.12.2024, S. 26258"
+        }
+      ]
+    },
+    {
+      "id": "filing-p602-b619",
+      "page_refs": [
+        602
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 602,
+          "beleg_number": "619",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "martin-sichert",
+          "kind": "person",
+          "name": "Martin Sichert",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p602-b619",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "martin-sichert",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-02",
+          "accessed_on": "2025-08-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "CDU, CSU, SPD, Grüne, Linke, BSW und FDP […] Fakt ist jedoch, dass genau diese Parteien einen Kartellparteienblock bilden. […] Die AfD ist die einzige Alternative zu diesem Kartell. Ohne AfD würde Deutschland praktisch aufhören, eine Demokratie zu sein, weil man keine Wahl mehr hat.",
+      "claim_in_filing": "Sichert bezeichnet mehrere Parteien als Kartell und die AfD als einzige Alternative.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p605-unnumbered-marc-vallendar-19-59",
+      "page_refs": [
+        605
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "marc-vallendar",
+          "kind": "person",
+          "name": "Marc Vallendar",
+          "role": "speaker"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p605-unnumbered-marc-vallendar-19-59",
+          "type": "speech",
+          "platform": "Abgeordnetenhaus von Berlin",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/59",
+          "identifier": "19/59",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-16",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-16",
+      "occurred_end": "2025-01-16",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sogar im Kaiserreich war es leichter, Wilhelm II. zu kritisieren als heute einen Minister, denn wer das heutzutage im Netz tut, der muss bei übereifrigen Staatsanwälten damit rechnen, eine Hausdurchsuchung über sich ergehen zu lassen. Nur mit guten Anwälten wird es ihm gelingen, sich angemessen gegen diese Willkürmaßnahmen zu verteidigen. Es ist eine moderne Form der flächendeckenden Einschüchterung. [Beifall bei der AfD] Dies geschieht alles im Namen des Kampfes gegen den Hass im Netz. Hass ist kein schönes Gefühl. Hass ist aber auch kein Verbrechen, denn Hass ist kein Straftatbestand. […] In einer freien Gesellschaft steht es dem Bürger völlig frei, zu lieben und zu hassen, wen er will. Doch die selbstherrliche linksgrüne Elite in diesem Land will das nicht mehr wahrhaben. Sie will die Erziehungsdiktatur. Ihre Vertreter betrachten sich nicht mehr als Diener des Volkes, sondern als Majestäten, denen das Volk zu dienen und die es zu lieben hat. Und wenn das Volk aufmuckt, dann kriegt es eben die Polizei nach Hause geschickt.",
+      "claim_in_filing": "Vallendar kritisiert Hausdurchsuchungen wegen Äußerungen im Netz und spricht von Einschüchterung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Die eckigen Klammern enthalten einen Beifallsvermerk und eine Auslassung.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 605,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Abgeordnetenhaus von Berlin, Plenarprotokoll 19/59 vom 16.01.2025, S. 5799"
+        }
+      ]
+    },
+    {
+      "id": "filing-p606-b554",
+      "page_refs": [
+        606
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 606,
+          "beleg_number": "554",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "thorsten-weiss",
+          "kind": "person",
+          "name": "Thorsten Weiß",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p606-b554",
+          "type": "social-post",
+          "platform": "Twitter",
+          "publisher_actor_id": "thorsten-weiss",
+          "title": "Tweet",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-05-17",
+          "accessed_on": "2024-05-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Staatlich finanzierter Kampf gegen die Opposition, Denunzination und Ausgrenzung von pol. Andersdenkenden, gleichgeschaltete Medien und Institutionen, sowie politisierte Kirchen und Gerichte. Willkür und Totalitarismus kehren zurück. Deshalb #AfD wählen! Bevor es zu spät ist.",
+      "claim_in_filing": "Weiß wirft staatlichen Stellen einen Kampf gegen die Opposition vor und ruft zur Wahl der AfD auf.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Schreibweise „Denunzination“ wie gedruckt."
+    },
+    {
+      "id": "filing-p609-b529",
+      "page_refs": [
+        609
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 609,
+          "beleg_number": "529",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-berlin-mitte",
+          "kind": "organization",
+          "name": "AfD Berlin-Mitte",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p609-b529",
+          "type": "social-post",
+          "platform": "Twitter",
+          "publisher_actor_id": "afd-berlin-mitte",
+          "title": "Retweet eines Tweets vom 26.02.2023",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-02-26",
+          "accessed_on": "2023-02-27",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Selbst wenn das deutsche Volk nicht arbeiten müßte und seine ganze Kraft auf Beleidigung, Haß und Hetze konzentrierte, wäre es ihm völlig unmöglich, gegenüber der derzeitigen Politkkaste auch nur die Hälfte der Verachtung auszudrücken, die diese dem deutschen Volk entgegenbringt.",
+      "claim_in_filing": "AfD Berlin-Mitte teilte einen Tweet, der der politischen Führung Verachtung für das deutsche Volk vorwirft.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Nur die Weiterverbreitung ist AfD Berlin-Mitte zugeordnet. Das Datum bezeichnet den geteilten Tweet; Verfasser und Retweet-Datum sind nicht gesondert angegeben."
+    },
+    {
+      "id": "filing-p612-b729",
+      "page_refs": [
+        612
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 612,
+          "beleg_number": "729",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-stadtverband-bitterfeld-wolfen",
+          "name": "AfD-Stadtverband Bitterfeld-Wolfen",
+          "kind": "organization",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p612-b729",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-stadtverband-bitterfeld-wolfen",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-09",
+          "accessed_on": "2025-11-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die offen zur Schau gestellte totalitäre Gesinnung des Bundespräsidenten aller Deutschen.",
+      "claim_in_filing": "Der Stadtverband schreibt dem Bundespräsidenten eine totalitäre Gesinnung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p623-b551",
+      "page_refs": [
+        623
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 623,
+          "beleg_number": "551",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-rotenburg-wuemme",
+          "kind": "organization",
+          "name": "AfD Rotenburg/Wümme",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p623-b551",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-rotenburg-wuemme",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-03-26",
+          "accessed_on": "2024-04-10",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "In der DDR hatte man auch die Möglichkeit etwas anderes zu wählen, wenn man nicht nur den Zettel für die SED falten wollte. Auch da gab es die CDU, die LDPD, die NDP, aber letztlich waren sie auch nur Marionetten des sozialistischen Systems. Damals wie heute, Blockparteien wählt man nicht!",
+      "claim_in_filing": "Der Beitrag zieht einen Vergleich mit den DDR-Blockparteien und rät von ihrer Wahl ab.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p626-b547",
+      "page_refs": [
+        625,
+        626
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 626,
+          "beleg_number": "547",
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-kv-wolfsburg",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Wolfsburg",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p626-b547",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-kv-wolfsburg",
+          "title": "Facebook-Eintrag",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-02-13",
+          "accessed_on": "2025-07-07",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Unfassbar! Wir leben in einem totalitären Staat und nicht mehr in einer funktionierenden Demokratie! Man muss Angst vor solch einer Entwicklung haben! Wo soll diese Gleichschaltung enden? Das sind faschistische Handlungsweisen! Die Verfolger von Oppositionellen zu einer der dunkelsten Zeit unserer Geschichte hätten es wohl nicht anders gemacht! Das sind Zersetzungsmaßnahmen, wie sie auch die Stasi in der DDR gegen Abweichler angewandt hat! Sowas muss Konsequenzen haben! Die angeblichen Verteidiger der Demokratie sind inzwischen viel gefährlicher geworden, als es die AfD jemals war oder werden würde! Wer heute gegen faschistische Strukturen auf die Straße gehen will und wer die Demokratie stärken möchte, der muss für und mit der AfD auf die Straße gehen!",
+      "claim_in_filing": "Der Kreisverband bezeichnet den Staat als totalitär, vergleicht den Umgang mit Oppositionellen mit Stasi-Methoden und ruft zu Demonstrationen mit der AfD auf.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Der Zitatblock beginnt auf S. 625 und endet auf S. 626."
+    },
+    {
+      "id": "filing-p638-b276",
+      "page_refs": [
+        638
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 638,
+          "beleg_number": "276",
+          "collection": "Belegkonvolut",
+          "collection_date": "2026-11-27"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bjoern-hoecke",
+          "name": "Björn Höcke",
+          "kind": "person",
+          "role": "speaker"
+        },
+        {
+          "id": "afd-fraktion-thueringen",
+          "kind": "organization",
+          "name": "AfD-Fraktion im Thüringer Landtag",
+          "role": "publisher"
+        }
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "id": "source-filing-p638-b276",
+          "type": "video",
+          "platform": "YouTube",
+          "publisher_actor_id": "afd-fraktion-thueringen",
+          "title": "Wehrpflichtdebatte: die Zukunft der Thüringer Jugend muss der Frieden, nicht der Krieg sein",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-12-03",
+          "accessed_on": "2026-11-05",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bevor auch nur ein einziger junger Mensch in diesem Land zwangsweise wieder in Uniform antreten soll, muss dieser Staat endlich wieder ein Staat für die Deutschen werden.",
+      "claim_in_filing": "Höcke fordert vor einer Rückkehr zur Wehrpflicht einen Staat für die Deutschen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Als Kanal nennt der Schriftsatz „AfD-Fraktion Thüringen“."
     }
   ]
 }

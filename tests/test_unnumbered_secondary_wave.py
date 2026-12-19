@@ -18,7 +18,7 @@ class SecondaryWaveTests(unittest.TestCase):
         wave = data('data/unnumbered_secondary_wave.json')
         entries = data('data/evidence.json')['entries']
         rows = wave['entries']
-        self.assertEqual(len(entries), 1019)
+        self.assertEqual(len(entries), 1039)
         self.assertEqual(len(rows), 6)
         self.assertEqual(wave['holds'], [])
         self.assertEqual(len({r['entry_id'] for r in rows}), 6)
@@ -43,7 +43,7 @@ class SecondaryWaveTests(unittest.TestCase):
         self.assertEqual(entries[770]['actors'][0]['id'], 'afd-kreisverband-cloppenburg-vechta')
         self.assertNotIn('peter-borbe', [a['id'] for a in entries[770]['actors']])
         self.assertEqual(entries[770]['page_refs'], [614])
-        self.assertEqual(data('data/ocr_triage_closeout.json')['current_public_inventory']['findings'], 1019)
+        self.assertEqual(data('data/ocr_triage_closeout.json')['current_public_inventory']['findings'], 1039)
         self.assertEqual(data('data/ocr_triage_closeout.json')['original_455']['concrete_blocked_cases'], 44)
 
     def test_enum_and_sql_constraint(self):
@@ -56,9 +56,9 @@ class SecondaryWaveTests(unittest.TestCase):
         with sqlite3.connect(ROOT / 'data/afd.sqlite') as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1019)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 122)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 1032)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 1039)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM unnumbered_citations').fetchone()[0], 131)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 1043)
             self.assertEqual(db.execute('SELECT COUNT(*) FROM page_single_read_sightings').fetchone()[0], 40)
             with self.assertRaises(sqlite3.IntegrityError):
                 db.execute("UPDATE unnumbered_citations SET reference_kind='made_up' WHERE evidence_id=?",
