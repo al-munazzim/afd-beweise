@@ -10,21 +10,38 @@
     * { box-sizing: border-box; }
     body { margin: 0; color: var(--ink); background: var(--wash); }
     header, main, footer { max-width: 1100px; margin: auto; padding: 1.5rem clamp(1rem, 4vw, 3rem); }
-    header { padding-top: 3.5rem; border-bottom: 1px solid var(--line); }
+    header { padding-top: 1.5rem; border-bottom: 1px solid var(--line); }
     .eyebrow { text-transform: uppercase; letter-spacing: .13em; color: var(--accent); font-size: .75rem; font-weight: 750; margin: 0 0 .6rem; }
     h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.2; font-weight: 500; }
     h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); margin: 0 0 .7rem; }
     h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); margin: 0 0 .7rem; }
     h3 { font-size: 1.3rem; }
-    header p:last-child { max-width: 58ch; margin: 0; color: var(--muted); }
+    header p:last-child { max-width: 85ch; margin: 0; color: var(--muted); }
     main > section { margin: 2.5rem 0 4rem; }
     a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
     a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #a36920; outline-offset: 2px; }
-    .note { background: #e9f0ee; border-left: 4px solid var(--accent); padding: 1.15rem 1.4rem; margin: 1rem 0 2rem; max-width: 85ch; }
+    .note { color: var(--muted); font-size: .92rem; margin: .5rem 0; }
+    #context { background: #e9f0ee; border-left: 4px solid var(--accent); padding: .8rem clamp(.8rem, 3vw, 1.5rem) 1rem; }
+    .context-heading, .context-links { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+    .context-heading h2 { font-size: 1.5rem; margin: 0; }
+    #context-close { font-size: 1.6rem; line-height: 1; padding: 0; width: 44px; height: 44px; flex: none; background: transparent; border: 0; }
+    #context-close:hover { background: var(--paper); }
+    #context p { margin: .45rem 0; max-width: 85ch; hyphens: auto; }
+    .context-links { flex-wrap: wrap; font-size: .95rem; margin-top: .9rem; }
+    .context-links > a { font-weight: 700; }
+    #context-show { font-size: .95rem; }
+    #context + section { margin-top: 1.25rem; }
+    @media (max-width: 600px) {
+      header, main { padding-block: .75rem; }
+      header p, #context, .context-links, .note { font-size: .9rem; line-height: 1.4; }
+      #context + section { margin-top: .8rem; }
+      #entries-title { font-size: 1.4rem; }
+      .work-stats { font-size: .9rem; }
+    }
     .muted { color: var(--muted); }
     .lede { max-width: 76ch; }
     .summary { border-block: 1px solid var(--line); padding: 1rem 0; font-size: 1.15rem; font-weight: 650; font-variant-numeric: tabular-nums; }
-    .work-stats { margin: 1.5rem 0; padding: 1rem 1.25rem; border: 1px solid var(--line); background: var(--paper); }
+    .work-stats { margin: 1rem 0; padding: .55rem .85rem; border: 1px solid var(--line); background: var(--paper); }
     .work-stats summary { cursor: pointer; font-weight: 700; color: var(--accent); }
     .work-stats summary:focus-visible, .stat-help summary:focus-visible { outline: 3px solid #a36920; outline-offset: 3px; }
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem 1.5rem; margin-top: 1rem; }
@@ -85,15 +102,26 @@
 </head>
 <body>
   <header>
-    <p class="eyebrow">Quellenindex</p>
     <h1>AfD-Beweise</h1>
-    <p>Quellenindex zur Klageerwiderung vom 4. Dezember 2026 im Verfahren vor dem VG Köln (13 K 3895/25).</p>
+    <p>Quellenindex zur Klageerwiderung des Verfassungsschutzes · VG Köln, 13 K 3895/25</p>
   </header>
   <main>
-    <p class="note"><strong>Was die Zitate belegen:</strong> Der Wortlaut wurde mit den Seitenbildern des Schriftsatzes abgeglichen. Suchhinweise sind keine geprüften Zitate. Die Originalquellen und die Zuschreibung an einzelne Personen wurden nicht unabhängig geprüft. Dieser Index ist keine amtliche Veröffentlichung.</p>
+    <button id="context-show" type="button" aria-controls="context" hidden>Hintergrund &amp; Medien anzeigen</button>
+    <aside id="context" aria-labelledby="context-title">
+      <div class="context-heading">
+        <h2 id="context-title">Worum geht es hier?</h2>
+        <button id="context-close" type="button" aria-label="Hintergrund schließen" hidden>×</button>
+      </div>
+      <p>Welche Zitate führt der Verfassungsschutz für die Einstufung der AfD als „gesichert rechtsextremistisch“ an? Die AfD klagt gegen diese Einstufung.</p>
+      <p>Durchsuchbar sind Auszüge aus der <strong>ergänzenden Klageerwiderung vom 4. Dezember 2026</strong> mit Links zu den Seitenbildern – nicht das ursprüngliche Gutachten oder die Klageschrift der AfD.</p>
+      <div class="context-links">
+        <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS: Schriftsatz nachlesen</a>
+        <span>Berichte: <a href="https://nius.de/politik/700-seiten-afd-verfassungsschutz-gutachten">NIUS</a> · <a href="https://www.tichyseinblick.de/daili-es-sentials/verfassungsschutz-afd-gutachten-dokumentation-demokratieprinzip/">Tichys Einblick</a> · <a href="https://apollo-news.net/die-letzte-schlacht-um-die-afd-einstufung-das-dnne-fundament-einer-682-seiten-dicken-anklageschrift/">Apollo News</a></span>
+      </div>
+    </aside>
     <section aria-labelledby="entries-title">
-      <p class="eyebrow">01 / Überblick und Suche</p>
       <h2 id="entries-title">Fundstellen und Suchhinweise</h2>
+      <p class="note">Nicht amtlich. Zitate wurden am Schriftsatz geprüft, nicht an den Originalquellen. Suchhinweise sind keine geprüften Zitate.</p>
       <details id="work-stats" class="work-stats">
         <summary>Was ist geprüft? <span id="stat-evidence-total">–</span> Fundstellen auf <span id="stat-pages-with-evidence">–</span> von <span id="stat-pages-total">–</span> Seiten</summary>
         <p><strong>Die letzte Suchrunde ist abgeschlossen.</strong> Alle 293 Vorschläge wurden gesichtet. Daraus entstanden 211 neue Fundstellen, die bereits in der Gesamtzahl enthalten sind. Das war keine Vollprüfung des Schriftsatzes.</p>
@@ -144,9 +172,9 @@
         <div><label for="from-year">Ab Jahr (inkl.)</label><input id="from-year" type="number" min="1900" max="2100" placeholder="Nach 2023 → 2024"></div>
         <div><label for="to-year">Bis Jahr (inkl.)</label><input id="to-year" type="number" min="1900" max="2100" placeholder="Optional"></div>
       </div>
-      <p class="muted">Zeitfilter verwenden standardmäßig das Veröffentlichungsdatum der Quelle laut Schriftsatz; alternativ das angegebene Vorgangsdatum. Das Abruf- und das Schriftsatzdatum sind getrennt. Undatierte Einträge werden bei gesetztem Zeitraum ausgeschlossen.</p>
+      <p class="muted">Mit Zeitfilter entfallen undatierte Treffer. Maßgeblich ist je nach Auswahl das Veröffentlichungs- oder Vorgangsdatum.</p>
       <p id="database-summary" class="summary" role="status">Lade Suchergebnisse …</p>
-      <p class="muted">Suchtreffer sind Fundstellen plus OCR-Hinweise ohne freigegebenes Zitat. Bereits zu Fundstellen übernommene Anker werden hier nicht noch einmal angezeigt; verworfene Anker sind nicht durchsuchbar. Die Zahl ändert sich mit den Suchfiltern.</p>
+
       <section id="timeline-section" aria-labelledby="timeline-title">
         <h3 id="timeline-title">Zeitstrahl der Suchergebnisse</h3>
         <p id="timeline-description" class="muted">Jahresverteilung wird geladen …</p>
@@ -155,13 +183,13 @@
       <p id="entry-status" role="status">Lade Belege …</p>
       <ul id="entries"></ul>
       <nav class="result-pages" aria-label="Trefferseiten"><button id="entry-prev" type="button">Vorige Treffer</button><span id="entry-page-status" role="status">Seite 1</span><button id="entry-next" type="button">Weitere Treffer</button></nav>
-      <p class="muted">Fehler gefunden? Über die Trefferkarte können Sie eine Korrektur melden (GitHub-Konto erforderlich). <a href="https://github.com/al-munazzim/afd-beweise">Methodik, Daten und Korrekturen auf GitHub</a>.</p>
+      <p class="muted">Fehler über die Trefferkarte melden (GitHub-Konto erforderlich).</p>
     </section>
     <section aria-labelledby="pages-title">
-      <p class="eyebrow">02 / Seitenindex</p>
+
       <h2 id="pages-title">Dokumentseiten</h2>
       <p id="coverage-status" class="summary" role="status">Lade Seitenabdeckung …</p>
-      <p class="muted">Die Seitenbilder stammen aus dem externen <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewer</a>. Die gedruckten Seitenzahlen können abweichen. <a href="data/afd.sqlite?v=9b00131c3439" download="afd-beweise.sqlite">Öffentliche SQLite-Datenbank herunterladen</a> (enthält Seitenindex und die angezeigten Fundstellen und OCR-Kandidaten).</p>
+      <p class="muted">Die Seitenbilder lädt der <a href="https://can-puvg-dfssae-ddlrt.lovable.app/embed/afd">NIUS-Viewer</a>. Gedruckte Seitenzahlen können abweichen. <a href="data/afd.sqlite?v=9b00131c3439" download="afd-beweise.sqlite">SQLite-Datenbank herunterladen</a>.</p>
       <div class="controls">
         <div><label for="page">Seite (1–682)</label><input id="page" type="number" min="1" max="682" placeholder="z. B. 200"></div>
         <button id="open" type="button">Quellseite öffnen</button>
@@ -188,6 +216,6 @@
   </dialog>
   <footer><p>Quelle: <a href="https://nius.de/politik/verfassungsschutzgutachten-volltext-afd-gesichert-rechtsextrem">NIUS-Dokumentansicht</a> · <a href="https://github.com/al-munazzim/afd-beweise">Repository</a></p></footer>
   <script src="vendor/sql.js/sql-wasm.js" defer></script>
-  <script src="site.js?v=1e90ee11df43" defer></script>
+  <script src="site.js?v=19adda8aae86" defer></script>
 </body>
 </html>

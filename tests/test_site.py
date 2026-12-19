@@ -15,6 +15,18 @@ class SiteTests(unittest.TestCase):
         self.assertIn("setStat('stat-evidence-image-discovery', query('SELECT COUNT(*) AS n FROM page_discovery_evidence')[0].n)", js)
         self.assertIn(r'(\d+[a-z*]?)', js)
 
+    def test_context_precedes_search_and_links_to_reporting(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        banner = html.split('<aside id="context"', 1)[-1].split('</aside>', 1)[0]
+        self.assertIn('id="context"', html)
+        self.assertLess(html.index('id="context"'), html.index('id="search"'))
+        self.assertIn('Klageerwiderung', banner)
+        self.assertIn('nicht das ursprüngliche Gutachten', banner)
+        self.assertIn('aria-controls="context"', html)
+        self.assertIn('id="context-close"', banner)
+        self.assertEqual(re.findall(r'href="https://(?:www\.)?([^/]+)/', banner),
+                         ['nius.de', 'nius.de', 'tichyseinblick.de', 'apollo-news.net'])
+
     def test_result_section_precedes_document_pages(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         self.assertLess(html.index('<section aria-labelledby="entries-title">'),

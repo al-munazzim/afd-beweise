@@ -2,6 +2,27 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
+  const context = $('context');
+  const showContext = $('context-show');
+  const closeContext = $('context-close');
+  const contextKey = 'afd-beweise:context:v1';
+  function displayContext(visible, userAction = false) {
+    context.hidden = !visible;
+    showContext.hidden = visible;
+    closeContext.hidden = !visible;
+    if (!userAction) return;
+    (visible ? closeContext : showContext).focus();
+    try {
+      if (visible) localStorage.removeItem(contextKey);
+      else localStorage.setItem(contextKey, 'closed');
+    } catch { /* Without storage the choice lasts until reload. */ }
+  }
+  let dismissed = false;
+  try { dismissed = localStorage.getItem(contextKey) === 'closed'; } catch { /* Show by default. */ }
+  displayContext(!dismissed);
+  showContext.addEventListener('click', () => displayContext(true, true));
+  closeContext.addEventListener('click', () => displayContext(false, true));
+
   let db = null;
   let totalPages = 0;
   let offset = 0;
