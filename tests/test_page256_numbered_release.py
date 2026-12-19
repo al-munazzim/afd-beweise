@@ -29,7 +29,7 @@ class Page256NumberedReleaseTests(unittest.TestCase):
                           row['beleg_number'], row['page_refs']),
                          (ENTRY_ID, CANDIDATE_ID, 257, '175', [256, 257]))
         evidence = load('evidence')['entries']
-        self.assertEqual(len(evidence), 924)
+        self.assertEqual(len(evidence), 949)
         self.assertEqual(evidence[745]['id'], ENTRY_ID)
         self.assertEqual(len({entry['id'] for entry in evidence}), len(evidence))
         entry = evidence[745]
@@ -45,7 +45,7 @@ class Page256NumberedReleaseTests(unittest.TestCase):
         self.assertEqual(row['image_sha256_by_page'],
                          {str(p): pages[p] for p in row['image_pages']})
         candidates = load('ocr_candidates')['entries']
-        self.assertEqual(len(candidates), 987)
+        self.assertEqual(len(candidates), 998)
         self.assertFalse(any(c['viewer_page'] == 256 for c in candidates))
         self.assertEqual([(c['id'], c['status']) for c in candidates
                           if c['viewer_page'] == 257 and c['beleg_number'] == '175'],
@@ -55,8 +55,8 @@ class Page256NumberedReleaseTests(unittest.TestCase):
         with sqlite3.connect(f'file:{DATA / "afd.sqlite"}?mode=ro', uri=True) as db:
             self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
             self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 924)
-            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 987)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM evidence').fetchone()[0], 949)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM ocr_candidates').fetchone()[0], 998)
             self.assertEqual(db.execute('SELECT status FROM ocr_candidates WHERE id=?',
                                         (CANDIDATE_ID,)).fetchone(), ('image_reviewed',))
             entry = next(item for item in load('evidence')['entries'] if item['id'] == ENTRY_ID)
@@ -64,7 +64,7 @@ class Page256NumberedReleaseTests(unittest.TestCase):
                                         (ENTRY_ID,)).fetchone(), (entry['quote'],))
             self.assertEqual(collections.Counter(dict(db.execute(
                 'SELECT status, COUNT(*) FROM ocr_candidates GROUP BY status'))),
-                collections.Counter({'image_reviewed': 770, 'citation_checked': 198,
+                collections.Counter({'image_reviewed': 781, 'citation_checked': 198,
                                      'needs_adjudication': 17, 'rejected': 2}))
 
 

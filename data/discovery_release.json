@@ -110,11 +110,41 @@
     127,
     128,
     129,
-    130
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
   ],
   "outcomes": {
-    "ready": 82,
-    "outside": 18,
+    "ready": 107,
+    "outside": 23,
     "already_covered": 6,
     "hold": 4
   },
@@ -155,7 +185,18 @@
     "page-304-ref-34-01",
     "page-308-ref-353-01",
     "page-313-ref-285-03",
-    "page-332-ref-378-04"
+    "page-332-ref-378-04",
+    "page-335-ref-92-02",
+    "page-347-ref-66-03",
+    "page-353-ref-369-04",
+    "page-367-ref-329-02",
+    "page-369-ref-77-02",
+    "page-371-ref-90-03",
+    "page-373-ref-318-02",
+    "page-377-ref-284-01",
+    "page-387-ref-313-03",
+    "page-393-ref-949-01",
+    "page-397-ref-224-02"
   ],
   "entries": [
     {
@@ -659,6 +700,153 @@
       "rank": 130,
       "entry_id": "filing-p333-unnumbered-nicole-hoechst-21-62",
       "candidate_ids": []
+    },
+    {
+      "rank": 131,
+      "entry_id": "filing-p333-unnumbered-nicole-hoechst-20-192",
+      "candidate_ids": []
+    },
+    {
+      "rank": 132,
+      "entry_id": "filing-p335-b92",
+      "candidate_ids": [
+        "page-335-ref-92-02"
+      ]
+    },
+    {
+      "rank": 134,
+      "entry_id": "filing-p347-b66",
+      "candidate_ids": [
+        "page-347-ref-66-03"
+      ]
+    },
+    {
+      "rank": 135,
+      "entry_id": "filing-p353-b369",
+      "candidate_ids": [
+        "page-353-ref-369-04"
+      ]
+    },
+    {
+      "rank": 136,
+      "entry_id": "filing-p354-unnumbered-gottfried-curio-20-172",
+      "candidate_ids": []
+    },
+    {
+      "rank": 140,
+      "entry_id": "filing-p359-unnumbered-ingo-hahn-21-16",
+      "candidate_ids": []
+    },
+    {
+      "rank": 141,
+      "entry_id": "filing-p360-unnumbered-matthias-helferich-20-172",
+      "candidate_ids": []
+    },
+    {
+      "rank": 142,
+      "entry_id": "filing-p360-unnumbered-uli-henkel-18-132",
+      "candidate_ids": []
+    },
+    {
+      "rank": 143,
+      "entry_id": "filing-p361-unnumbered-karsten-hilse-21-11",
+      "candidate_ids": []
+    },
+    {
+      "rank": 144,
+      "entry_id": "filing-p365-unnumbered-florian-koehler-19-40",
+      "candidate_ids": []
+    },
+    {
+      "rank": 145,
+      "entry_id": "filing-p365-unnumbered-norbert-kleinwaechter-20-174",
+      "candidate_ids": []
+    },
+    {
+      "rank": 146,
+      "entry_id": "filing-p367-b329",
+      "candidate_ids": [
+        "page-367-ref-329-02"
+      ]
+    },
+    {
+      "rank": 147,
+      "entry_id": "filing-p367-unnumbered-steffen-kotre-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 148,
+      "entry_id": "filing-p369-b77",
+      "candidate_ids": [
+        "page-369-ref-77-02"
+      ]
+    },
+    {
+      "rank": 149,
+      "entry_id": "filing-p369-unnumbered-daniel-lindenschmidt-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 150,
+      "entry_id": "filing-p371-b90",
+      "candidate_ids": [
+        "page-371-ref-90-03"
+      ]
+    },
+    {
+      "rank": 151,
+      "entry_id": "filing-p373-b318",
+      "candidate_ids": [
+        "page-373-ref-318-02"
+      ]
+    },
+    {
+      "rank": 153,
+      "entry_id": "filing-p377-unnumbered-bastian-treuheit-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 154,
+      "entry_id": "filing-p377-unnumbered-ralf-stadler-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 155,
+      "entry_id": "filing-p377-unnumbered-ulrich-singer-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 156,
+      "entry_id": "filing-p377-b284",
+      "candidate_ids": [
+        "page-377-ref-284-01"
+      ]
+    },
+    {
+      "rank": 157,
+      "entry_id": "filing-p381-unnumbered-daniel-zerbin-protocol",
+      "candidate_ids": []
+    },
+    {
+      "rank": 158,
+      "entry_id": "filing-p387-b313",
+      "candidate_ids": [
+        "page-387-ref-313-03"
+      ]
+    },
+    {
+      "rank": 159,
+      "entry_id": "filing-p392-393-b949",
+      "candidate_ids": [
+        "page-393-ref-949-01"
+      ]
+    },
+    {
+      "rank": 160,
+      "entry_id": "filing-p397-b224",
+      "candidate_ids": [
+        "page-397-ref-224-02"
+      ]
     }
   ]
 }

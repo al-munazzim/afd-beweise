@@ -19,11 +19,11 @@ class DiscoveryRelease(unittest.TestCase):
         anchors = {r['id']: r for r in load('ocr_candidates')['entries']}
         reviewed = release['reviewed_ranks']
         self.assertEqual(reviewed, [14, 15, 16, 17, 19, 20, 21, 22, 24, 25,
-                                    26, 27, 28, 29, 30, 31, 32, 33, 36, 37] + list(range(41, 131)))
-        self.assertEqual(release['outcomes'], dict(ready=82, outside=18, already_covered=6, hold=4))
-        self.assertEqual(len(release['entries']), 84)
-        self.assertEqual(len(release['new_anchors']), 37)
-        self.assertEqual(len(set(release['new_anchors'])), 37)
+                                    26, 27, 28, 29, 30, 31, 32, 33, 36, 37] + list(range(41, 161)))
+        self.assertEqual(release['outcomes'], dict(ready=107, outside=23, already_covered=6, hold=4))
+        self.assertEqual(len(release['entries']), 109)
+        self.assertEqual(len(release['new_anchors']), 48)
+        self.assertEqual(len(set(release['new_anchors'])), 48)
         self.assertFalse({71, 75, 78, 86} & {r['rank'] for r in release['entries']})
         self.assertEqual(sum(release['outcomes'].values()), len(reviewed))
         ranks, additions, links = set(), set(), set()

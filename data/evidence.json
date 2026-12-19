@@ -48203,6 +48203,1341 @@
           "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/62 vom 05.03.2026, S. 7433"
         }
       ]
+    },
+    {
+      "id": "filing-p333-unnumbered-nicole-hoechst-20-192",
+      "page_refs": [
+        333
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Nicole Höchst",
+          "id": "nicole-hoechst",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-bildung",
+          "label": "Migration und Bildung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p333-unnumbered-nicole-hoechst-20-192",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/192",
+          "identifier": "20/192",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-10-11",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-10-11",
+      "occurred_end": "2024-10-11",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Längst hat sich die bildungsferne Talahon-Zuwanderung in die von Ihnen gezüchteten Parallelgesellschaften integriert. Wozu also die deutsche Sprache lernen? Die Eroberersprache ist bereits erkennbar in Kindertagesstätten und Schulklassen zunächst Kanak, aber vielerorts bereits Arabisch und Türkisch. Viele verachten unsere Art, zu leben, unsere Gesetze, unser Volk. […] Wir wollen Ihre große Transformation nicht, die uns arm, woke und immer islamischer macht!",
+      "claim_in_filing": "Höchst spricht über Zuwanderung, Sprachgebrauch in Bildungseinrichtungen und gesellschaftlichen Wandel.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Erster Redeblock unter Höchst, getrennt vom zweiten Block zum Protokoll 21/62. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 333,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/192 vom 11.10.2024, S. 25064 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p335-b92",
+      "page_refs": [
+        335
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "92",
+          "viewer_page": 335
+        }
+      ],
+      "actors": [
+        {
+          "name": "Sebastian Wippel",
+          "id": "sebastian-wippel",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p335-b92",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "sebastian-wippel",
+          "title": "Facebook-Reel von Sebastian Wippel",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-08-06",
+          "accessed_on": "2025-09-04",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Bärbel Baas, die Arbeitsministerin von der SPD, hat gesagt, wir müssen aufpassen, dass wir die Fachkräfte in Zukunft für Deutschland nicht durch unsere Politik vergrauen. Sie tut ja gerade so, als ob Fachkräfte gekommen wären seit 2015. Ja, Fachkräfte für alles Mögliche, Fachkräfte für Fickificki, für Messer, Fachkräfte für Hartz IV und Bürgergeld.",
+      "claim_in_filing": "Wippel stellt die Bezeichnung von seit 2015 Zugewanderten als Fachkräfte infrage und verweist auf Messer und Sozialleistungen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Schreibweise „Bärbel Baas“ steht so im Reel-Zitat. Als Kanal ist „Sebastian Wippel“ genannt. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p347-b66",
+      "page_refs": [
+        347
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "66",
+          "viewer_page": 347
+        }
+      ],
+      "actors": [
+        {
+          "name": "René Aust",
+          "id": "rene-aust",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p347-b66",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "rene-aust",
+          "title": "Telegram-Beitrag von René Aust",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-04-14",
+          "accessed_on": "2025-04-22",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "‚Die Menschen‘ in unserem Land sind nicht verroht. Wir haben in den letzten Jahren hunderttausende junge Männer aus arabisch-afrikanisch geprägten Gewaltkulturen aufgenommen – mit anderen Wertvorstellungen, Konfliktmustern, Ehrbegriffen und Schwellen zur Gewaltanwendung",
+      "claim_in_filing": "Aust schreibt jungen Männern aus arabisch-afrikanisch geprägten Kulturen andere Schwellen zur Gewaltanwendung zu.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die innere Anführung um „Die Menschen“ folgt dem Druck. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p353-b369",
+      "page_refs": [
+        353
+      ],
+      "filing_citations": [
+        {
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "369",
+          "viewer_page": 353
+        }
+      ],
+      "actors": [
+        {
+          "name": "Albert Breininger",
+          "id": "albert-breininger",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p353-b369",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "albert-breininger",
+          "title": "Facebook-Eintrag von Albert Breininger",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-16",
+          "accessed_on": "2026-04-21",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wertebasierter Nahkampf im Regionalexpress: […] haben sie den Regionalzug in Rheinland-Pfalz zur interkulturellen Kampfzone befördert. […] Schließlich ist die Frage nach einem Ticket in manchen Kulturkreisen ein schwerer Verstoß gegen die Ehre - da schlägt man schon mal zu, bis der ‚Provokateur’ im Dienst verstirbt. • Die ‚Bereicherung’: Ein Hoch auf diese neue Freiheit! Wer an der Grenze nicht kontrolliert wird, darf im Zug natürlich auch nicht durch lästige Regeln belästigt werden. […] Wer unsere Schaffner totschlägt, braucht kein Deeskalationsgespräch, sondern ein One-Way-Ticket nach Hause. […] Wer […] das Abschlachten des eigenen Volkes für ‚soziokulturelle Herausforderung’ hält, hat den Verstand nicht nur verloren - er hat ihn wahrscheinlich gegen ein Abo für ‚kultursensible Grabreden’ getauscht",
+      "claim_in_filing": "Breininger verknüpft einen tödlichen Angriff auf einen Schaffner mit kulturellen Ehrvorstellungen und fordert die Ausreise von Tätern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Auslassungen und der Gliederungspunkt stehen im Zitatblock. Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p354-unnumbered-gottfried-curio-20-172",
+      "page_refs": [
+        354,
+        355
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Gottfried Curio",
+          "id": "gottfried-curio",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p354-unnumbered-gottfried-curio-20-172",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/172",
+          "identifier": "20/172",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-06",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-06",
+      "occurred_end": "2024-06-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir sollen vergessen, dass das menschengemachte Messerkriminalität ist – regierungsgemachte, Merkel-GroKo-gemachte, unionsgemachte, ampelgemachte. Wir sollen vergessen: Masseneinwanderung ist auch Messereinwanderung. 2023 war das messerreichste Jahr seit Beginn der Aufzeichnungen, und es wird nicht aufhören, wenn wir dem nicht ein Ende setzen.",
+      "claim_in_filing": "Curio macht die Einwanderungspolitik für Messerkriminalität verantwortlich.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Das Zitat endet auf S. 354, die Protokollangabe steht auf S. 355. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 355,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/172 vom 06.06.2024, S. 22159 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p359-unnumbered-ingo-hahn-21-16",
+      "page_refs": [
+        359
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Ingo Hahn",
+          "id": "ingo-hahn",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p359-unnumbered-ingo-hahn-21-16",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/16",
+          "identifier": "21/16",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-08",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-07-08",
+      "occurred_end": "2025-07-08",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ein Syrer in seinem Land beispielsweise hat einen CO₂-Ausstoß von einem Sechstel, ein Afghane von einem Vierzigstel dessen, was er hernach hier in Deutschland emittiert. Aus 0,2 Tonnen CO₂ pro Jahr pro Afghane werden dann hier in Deutschland 8 Tonnen CO₂-Emissionen dieses Neudeutschen. Die von Ihnen, werte Altparteien, seit 2015 durchgeführte und ermöglichte Masseneinwanderung aus Asien und Afrika hat die Emissionen des sogenannten Klimagases Kohlendioxid nämlich signifikant erhöht.",
+      "claim_in_filing": "Hahn vergleicht CO₂-Emissionen in verschiedenen Ländern und führt einen Anstieg auf Einwanderung zurück.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Protokollstelle steht unmittelbar unter Hahns Redeauszug. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 359,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/16 vom 08.07.2025, S. 1543 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p360-unnumbered-matthias-helferich-20-172",
+      "page_refs": [
+        360
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Matthias Helferich",
+          "id": "matthias-helferich",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p360-unnumbered-matthias-helferich-20-172",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/172",
+          "identifier": "20/172",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-06",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-06",
+      "occurred_end": "2024-06-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das gesamte Establishment hat Deutschland in den vergangenen Jahrzehnten zu einem Siedlungsgebiet für Millionen Fremde erklärt, unter ihnen auch Hunderttausende Kriminelle, unter ihnen auch Sulaiman A.",
+      "claim_in_filing": "Helferich spricht von Kriminellen unter Zugewanderten und nennt Sulaiman A.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Redeauszug endet mit dem abgekürzten Namen. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 360,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/172 vom 06.06.2024, S. 22173 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p360-unnumbered-uli-henkel-18-132",
+      "page_refs": [
+        360
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Uli Henkel",
+          "id": "uli-henkel",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p360-unnumbered-uli-henkel-18-132",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/132",
+          "identifier": "18/132",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2022-12-15",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2022-12-15",
+      "occurred_end": "2022-12-15",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Seit Jahren wird unser Land von als Fachkräften getarnten Goldstückchen regelrecht überrannt […",
+      "claim_in_filing": "Henkel stellt die Bezeichnung Zugewanderter als Fachkräfte infrage.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Der Abdruck endet mit einer geöffneten eckigen Klammer und drei Punkten ohne schließende Klammer. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 360,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 18/132 vom 15.12.2022, S. 18319"
+        }
+      ]
+    },
+    {
+      "id": "filing-p361-unnumbered-karsten-hilse-21-11",
+      "page_refs": [
+        361
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Karsten Hilse",
+          "id": "karsten-hilse",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p361-unnumbered-karsten-hilse-21-11",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/11",
+          "identifier": "21/11",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-06",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-06",
+      "occurred_end": "2025-06-06",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "massenhafte, unkontrollierte, in nicht wenigen Fällen tödliche Flutung Deutschlands mit Menschen aus fremden Kulturkreisen, die zu einem nicht unerheblichen Teil weder hier arbeiten noch sich integrieren wollen. Einhergehend mit dieser Flutung explodieren laut der Polizeilichen Kriminalstatistik die Zahlen bei Gewaltverbrechen, schwerer Körperverletzung, Totschlag und Mord sowie Straftaten gegen die sexuelle Selbstbestimmung bis hin zu Gruppenvergewaltigungen, einem Tatbestand, den es vor 2015 praktisch nicht gab.",
+      "claim_in_filing": "Hilse verknüpft Einwanderung mit einem Anstieg von Gewalt- und Sexualdelikten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Redeeinleitung steht auf S. 360, Zitat und Protokollstelle auf S. 361. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 361,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/11 vom 06.06.2025, S. 959"
+        }
+      ]
+    },
+    {
+      "id": "filing-p365-unnumbered-florian-koehler-19-40",
+      "page_refs": [
+        365
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Florian Köhler",
+          "id": "florian-koehler",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p365-unnumbered-florian-koehler-19-40",
+          "type": "speech",
+          "platform": "Bayerischer Landtag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 19/40",
+          "identifier": "19/40",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-01-30",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-01-30",
+      "occurred_end": "2025-01-30",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ich darf Sie daran erinnern, dass Sie für wahlberechtigte Deutsche, nicht für Geflüchtete im Landtag sitzen. (Beifall bei der AfD) Afghanische Messermörder, somalische Drogendealer und arabische Vergewaltiger dürfen nach dem Willen Ihres Antrags dennoch einreisen.",
+      "claim_in_filing": "Köhler verweist auf die Vertretung deutscher Wahlberechtigter und behauptet, der Antrag ermögliche Straftätern die Einreise.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Beifallsangabe ist ein Einschub im gedruckten Redeauszug. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 365,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Bayerischer Landtag, Plenarprotokoll 19/40 vom 30.01.2025, S. 4357"
+        }
+      ]
+    },
+    {
+      "id": "filing-p365-unnumbered-norbert-kleinwaechter-20-174",
+      "page_refs": [
+        365
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Norbert Kleinwächter",
+          "id": "norbert-kleinwaechter",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p365-unnumbered-norbert-kleinwaechter-20-174",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 20/174",
+          "identifier": "20/174",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-06-12",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-06-12",
+      "occurred_end": "2024-06-12",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Montag war ein ganz normaler Tag in Deutschland, nicht in Mannheim, sondern in Frankfurt am Main: Da sonnte sich eine Frau. Ein afghanischer Asylbewerber kam und rammte ihr ein Messer in den Hals. In Israel ist das schon als Messer-Dschihad bekannt. Ich teile Ihnen mit: Der Messer-Dschihad gehört jetzt zu Deutschland. Das ist auch kein Wunder aufgrund der absurden Zahlen von Menschen, die Sie in unser Land lassen.",
+      "claim_in_filing": "Kleinwächter verknüpft einen Messerangriff in Frankfurt am Main mit der Zahl der Einreisenden.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Die Einleitung datiert die Bundestagsdebatte auf den 12.06.2024. Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 365,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 20/174 vom 12.06.2024, S. 22504"
+        }
+      ]
+    },
+    {
+      "id": "filing-p367-b329",
+      "page_refs": [
+        367
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 367,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "329"
+        }
+      ],
+      "actors": [
+        {
+          "id": "steffen-kotre",
+          "kind": "person",
+          "name": "Steffen Kotré",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p367-b329",
+          "type": "video",
+          "platform": "X",
+          "publisher_actor_id": "steffen-kotre",
+          "title": "Videobeitrag im Tweet von Steffen Kotré",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-12",
+          "accessed_on": "2026-04-08",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Das heißt, weiter so in Sachen Multikulturalität, das heißt weiter so, dass hier fremde Menschen in Scharen zu uns kommen, die wir von unseren Steuergeldern noch bezahlen dürfen. Weiter so die Messereinwanderung und dann natürlich das ganz große Thema Klima.",
+      "claim_in_filing": "Kotré kritisiert Multikulturalität und die Finanzierung von Zuwanderung aus Steuermitteln.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p367-unnumbered-steffen-kotre-protocol",
+      "page_refs": [
+        367
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "steffen-kotre",
+          "kind": "person",
+          "name": "Steffen Kotré",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p367-unnumbered-steffen-kotre-protocol",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/35",
+          "identifier": "21/35",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-17",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-10-17",
+      "occurred_end": "2025-10-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "immer weiterer Zuzug von kulturfremden Menschen, deren Alimentierung zum Beispiel auskömmliche Renten verhindert, Messereinwanderung, die unsere Städte unsicherer macht",
+      "claim_in_filing": "Kotré verbindet Zuzug mit der Höhe der Renten und der Sicherheit in Städten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 367,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/35 vom 17.10.2025, S. 3892"
+        }
+      ]
+    },
+    {
+      "id": "filing-p369-b77",
+      "page_refs": [
+        369
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 369,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-02-13",
+          "beleg_number": "77"
+        }
+      ],
+      "actors": [
+        {
+          "name": "Elisabeth Mengel-Stähle",
+          "id": "elisabeth-mengel-staehle",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p369-b77",
+          "type": "video",
+          "platform": "Facebook",
+          "publisher_actor_id": "elisabeth-mengel-staehle",
+          "title": "Die Schockliste des bisherigen Sommers",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-10",
+          "accessed_on": "2026-01-12",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wie soll man denn als Deutscher im eigenen Heimatland überhaupt noch Lust bekommen, eine eigene Familie zu gründen und Kinder in die Welt zu setzen, solange bei uns gemessert, geschlagen, vergewaltigt und gemordet wird. Zur falschen Zeit am falschen Ort und dein Leben ist vorbei. […] Es herrscht Krieg in Deutschland. Krieg gegen die eigene Bevölkerung, die selbst keinen Schutz mehr findet vor den vermeintlichen Schutzsuchenden",
+      "claim_in_filing": "Mengel-Stähle spricht von Krieg gegen die Bevölkerung und stellt einen Zusammenhang mit Schutzsuchenden her.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p369-unnumbered-daniel-lindenschmidt-protocol",
+      "page_refs": [
+        368,
+        369
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Daniel Lindenschmidt",
+          "id": "daniel-lindenschmidt",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p369-unnumbered-daniel-lindenschmidt-protocol",
+          "type": "speech",
+          "platform": "Landtag Baden-Württemberg",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 17/92",
+          "identifier": "17/92",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2024-04-17",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2024-04-17",
+      "occurred_end": "2024-04-17",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die innere Sicherheit in Baden-Württemberg erodiert nicht nur, sie liegt in Trümmern. Es hilft nicht, dass es bundesweit ähnlich aussieht. […] Denn Sie haben nicht auf die AfD gehört und somit die Politik der offenen Grenzen mit zu verantworten, ebenso wie unter der CDU die Mafia in Baden-Württemberg erblüht ist. – Das wundert nicht; CDU-Minister hatten früher ja stets gute Kontakte. Corona dient Herrn Strobl nur als eine von vielen Ausreden für den aktuellen Anstieg auf ein Zehnjahreshoch bei vielen Delikten, besonders bei jenen mit besonderer Brutalität und Menschenverachtung. Beispielsweise erklimmt die weitestgehend importierte Messerkriminalität 2023 neue Höhen. […] Im Durchschnitt sind es zehn Menschen pro Tag, die in die Klinge eines Täters schauen. Hinter jedem blutigen Messerangriff stecken Opfer aus Fleisch und Blut und deren Angehörige, die für ihr ganzes restliches Leben schwer gezeichnet sind, wie die kleine Ece aus Illerkirchberg – zu Tode gemessert –, wie ein vierjähriges Mädchen aus Wangen, das kürzlich in einem Supermarkt von einem syrischen Täter brutal niedergestochen wurde. Dass dieser einen niederländischen Pass hatte, dass er angeblich psychisch krank ist – geschenkt. Wir alle wissen, wie und woher und über welche nicht existierenden Grenzen er gekommen ist: sehr oft über dieselben Grenzen wie die anderen 1 612 nicht deutschen Messertäter. Die Vornamen der angeblich 1 310 deutschen Täter lauten sehr häufig aber nicht Malte, Sören oder Günther, sondern gehören eilig eingebürgerten Tätern oder deren Nachkommen. […] Die weit, weit überproportionale Beteiligung von Ausländern und illegalen Zuwanderern an schweren Straftaten ist mittlerweile legendär. […] Sie versprachen den Menschen Fachkräfte, gekommen sind Rekordbelastungen für unsere Sozialsysteme und vor allem eine anhaltend hohe Kriminalität. […] Das Gebot der Stunde, um die innere Sicherheit wiederherzustellen, heißt Rückführung, Rückführung und Rückführung – und natürlich Abstellen des Zuwanderungsmagneten Sozialleistungen.",
+      "claim_in_filing": "Lindenschmidt führt Messerkriminalität auf Zuwanderung zurück und fordert Rückführungen.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Die Zuordnung steht auf Seite 368, Zitat und Protokollangabe auf Seite 369.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 369,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Baden-Württemberg, Plenarprotokoll 17/92 vom 17.04.2024, S. 5459 ff."
+        }
+      ]
+    },
+    {
+      "id": "filing-p371-b90",
+      "page_refs": [
+        371
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 371,
+          "collection": "Materialsammlung",
+          "collection_date": "2025-10-31",
+          "beleg_number": "90"
+        }
+      ],
+      "actors": [
+        {
+          "id": "benjamin-nolte",
+          "kind": "person",
+          "name": "Benjamin Nolte",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "remigration",
+          "label": "Remigration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p371-b90",
+          "type": "social-post",
+          "platform": "Telegram",
+          "publisher_actor_id": "benjamin-nolte",
+          "title": "Telegram-Beitrag vom 31.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-31",
+          "accessed_on": "2025-08-01",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Wir brauchen keine Asylsozialberatung, sondern Remigration, und zwar millionenfach!",
+      "claim_in_filing": "Nolte fordert millionenfache Remigration statt Asylsozialberatung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p373-b318",
+      "page_refs": [
+        373
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 373,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "318"
+        }
+      ],
+      "actors": [
+        {
+          "id": "carina-schiessl",
+          "name": "Carina Schießl",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kriminalitaet",
+          "label": "Migration und Kriminalität"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p373-b318",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "carina-schiessl",
+          "title": "Tweet vom 23.10.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-23",
+          "accessed_on": "2025-10-23",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Seit Merkels verantwortungsloser Grenzöffnung 2015 haben ‚Zuwanderer‘ 5,1 Millionen Straftaten begangen. Vor allem Gewalt- und Sexualverbrechen explodieren regelrecht. […] Unter Zuwanderer, summiert das Bundeskriminalamt Asylbewerber, Geduldete, Kontingentflüchtlinge oder Illegale. Migranten bzw. jene, denen man die deutsche Staatsbürgerschaft verscherbelt hat sind somit nicht erfasst. Das heißt, die Dunkelziffer ausländischer Gewalt dürfte noch viel höher sein. Diese Masseninvasion gepaart mit milden Strafen durch linke Richter, machen Deutschland zu einem Kriegsgebiet Täglich importierte brachiale Gewalt auf unseren Straßen.",
+      "claim_in_filing": "Schießl nennt eine Zahl von Straftaten und behauptet eine höhere Dunkelziffer bei Gewaltdelikten.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Das Zitat umfasst den Beitragstext ohne die nachfolgende Grafik."
+    },
+    {
+      "id": "filing-p377-unnumbered-bastian-treuheit-protocol",
+      "page_refs": [
+        377
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Bastian Treuheit",
+          "id": "bastian-treuheit",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p377-unnumbered-bastian-treuheit-protocol",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/44",
+          "identifier": "21/44",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-11-27",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-11-27",
+      "occurred_end": "2025-11-27",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die arabische Großfamilie bezieht sozialen Wohnungsbau, und die Deutschen müssen dafür bezahlen. Sobald wir regieren, heißt es: Jede deutsche Familie hat Vorrang bei der Vergabe von Wohnraum.",
+      "claim_in_filing": "Treuheit fordert Vorrang für deutsche Familien bei der Wohnraumvergabe.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 377,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/44 vom 27.11.2025, S. 5152"
+        }
+      ]
+    },
+    {
+      "id": "filing-p377-unnumbered-ralf-stadler-protocol",
+      "page_refs": [
+        377
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Ralf Stadler",
+          "id": "ralf-stadler",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-und-gewalt",
+          "label": "Migration und Gewalt"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p377-unnumbered-ralf-stadler-protocol",
+          "type": "speech",
+          "platform": "Landtag Bayern",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/148",
+          "identifier": "18/148",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-06-22",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-06-22",
+      "occurred_end": "2023-06-22",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Früher brauchte man zum Besuch eines Freibads eine Badehaube und eine Schwimmweste. Heute braucht man eher einen Helm, eine stichsichere Weste und Schwimmflügel. […] Wer ist denn dafür verantwortlich, dass diese gewaltbereiten Männer seit Jahren und Jahrzehnten aus allen ‚Shitholes‘ dieser Welt nach Deutschland gelassen und auf die friedliche eigene Bevölkerung losgelassen werden?",
+      "claim_in_filing": "Stadler verbindet die Sicherheit in Freibädern mit der Einreise von Männern, die er als gewaltbereit bezeichnet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 377,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Bayern, Plenarprotokoll 18/148 vom 22.06.2023, S. 21188 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p377-unnumbered-ulrich-singer-protocol",
+      "page_refs": [
+        377
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "name": "Ulrich Singer",
+          "id": "ulrich-singer",
+          "kind": "person",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p377-unnumbered-ulrich-singer-protocol",
+          "type": "speech",
+          "platform": "Landtag Bayern",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 18/142",
+          "identifier": "18/142",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2023-03-30",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2023-03-30",
+      "occurred_end": "2023-03-30",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "Sie siedeln massenhaft nicht integrierbare Menschen aus aller Herren Länder an und verspielen damit die Identität, aber auch die Sicherheit unseres Landes.",
+      "claim_in_filing": "Singer sieht Identität und Sicherheit des Landes durch Ansiedlung gefährdet.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 377,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Landtag Bayern, Plenarprotokoll 18/142 vom 30.03.2023, S. 19997"
+        }
+      ]
+    },
+    {
+      "id": "filing-p377-b284",
+      "page_refs": [
+        377
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 377,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "284"
+        }
+      ],
+      "actors": [
+        {
+          "name": "Martina Uhr",
+          "id": "martina-uhr",
+          "kind": "person",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p377-b284",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "martina-uhr",
+          "title": "Tweet vom 27.07.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-07-27",
+          "accessed_on": "2025-08-25",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Trump hat recht – rettet Europa: Er warnt vor der ‚schrecklichen Invasion‘ durch Migration! Die Regierung schweigt, nur wir handeln.",
+      "claim_in_filing": "Uhr stimmt Trumps Warnung vor Migration zu und kritisiert die Regierung.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p381-unnumbered-daniel-zerbin-protocol",
+      "page_refs": [
+        381
+      ],
+      "filing_citations": [],
+      "actors": [
+        {
+          "id": "daniel-zerbin",
+          "kind": "person",
+          "name": "Daniel Zerbin",
+          "role": "speaker"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration-kultur",
+          "label": "Migration und Kultur"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p381-unnumbered-daniel-zerbin-protocol",
+          "type": "speech",
+          "platform": "Deutscher Bundestag",
+          "publisher_actor_id": null,
+          "title": "Rede im Plenarprotokoll 21/13",
+          "identifier": "21/13",
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-06-25",
+          "accessed_on": null,
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": "2025-06-25",
+      "occurred_end": "2025-06-25",
+      "date_precision": "day",
+      "date_basis": "attributed_in_filing",
+      "quote": "In Bosnien wie auf dem gesamten Balkan herrschen seit Jahrhunderten Gewalt und Hass, verursacht durch Vermischung unterschiedlicher Ethnien mit unterschiedlichen Religionen. Die selbsternannten Demokraten hier, die seit Jahrzehnten die Verantwortung für unser Land tragen, eifern diesem Beispiel sogar noch nach und balkanisieren Deutschland, unsere Heimat, und das ist schändlich. Seit zehn Jahren öffnen Sie alle Scheunentore und fluten unsere Heimat mit gewaltbereiten Kulturen.",
+      "claim_in_filing": "Zerbin führt Gewalt auf dem Balkan auf ethnische und religiöse Vermischung zurück und zieht einen Vergleich mit Deutschland.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft.",
+      "unnumbered_citations": [
+        {
+          "viewer_page": 381,
+          "reference_kind": "parliamentary_record",
+          "reference_text": "Deutscher Bundestag, Plenarprotokoll 21/13 vom 25.06.2025, S. 1065 f."
+        }
+      ]
+    },
+    {
+      "id": "filing-p387-b313",
+      "page_refs": [
+        387
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 387,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "313"
+        }
+      ],
+      "actors": [
+        {
+          "id": "fabian-kueble",
+          "kind": "person",
+          "name": "Fabian Küble",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p387-b313",
+          "type": "social-post",
+          "platform": "X",
+          "publisher_actor_id": "fabian-kueble",
+          "title": "Tweet vom 11.10.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-10-11",
+          "accessed_on": "2025-10-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Hole Menschen aus unzivilisierten drittwelt Ländern, erlebe unzivilisierte drittwelt Dinge. Einwanderungsbesoffene Multikultifetischisten können einfach nicht aufhören zu gewinnen. Hoffe das Gefühl der vorgeblich guten Gesinnung war es wert.",
+      "claim_in_filing": "Küble kommentiert einen Zeitungsartikel mit einer Aussage über die Herkunft von Einwanderern.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
+    },
+    {
+      "id": "filing-p392-393-b949",
+      "page_refs": [
+        392,
+        393
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 393,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "949"
+        }
+      ],
+      "actors": [
+        {
+          "id": "gabrielle-mailbeck",
+          "name": "Gabrielle Mailbeck",
+          "kind": "person",
+          "role": "speaker",
+          "aliases": []
+        },
+        {
+          "id": "deutschland-kurier",
+          "kind": "organization",
+          "name": "Deutschland Kurier",
+          "role": "publisher"
+        }
+      ],
+      "topics": [
+        {
+          "id": "identitaere-bewegung",
+          "label": "Identitäre Bewegung"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p392-393-b949",
+          "type": "interview",
+          "platform": "Telegram",
+          "publisher_actor_id": "deutschland-kurier",
+          "title": "Interview mit Martin Sellner im Telegram-Kanal „DK Videos“",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2026-02-12",
+          "accessed_on": "2026-02-17",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Die Identitäre Bewegung ist ja eine gewaltlose Bewegung, die sich gegen die Massenmigration stellt und sich für den Erhalt unserer Vaterländer einsetzt",
+      "claim_in_filing": "Mailbeck bezeichnet die Identitäre Bewegung als gewaltlos und nennt deren Ziele.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft. Seite 392 nennt Deutschland Kurier als Herausgeber des Interviews; die Belegzeile auf Seite 393 nennt den Telegram-Kanal „DK Videos“."
+    },
+    {
+      "id": "filing-p397-b224",
+      "page_refs": [
+        397
+      ],
+      "filing_citations": [
+        {
+          "viewer_page": 397,
+          "collection": "Materialsammlung",
+          "collection_date": "2026-05-21",
+          "beleg_number": "224"
+        }
+      ],
+      "actors": [
+        {
+          "id": "afd-osterholz-verden",
+          "kind": "organization",
+          "name": "AfD-Kreisverband Osterholz-Verden",
+          "role": "attributed_author"
+        }
+      ],
+      "topics": [
+        {
+          "id": "migration",
+          "label": "Migration"
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-filing-p397-b224",
+          "type": "social-post",
+          "platform": "Facebook",
+          "publisher_actor_id": "afd-osterholz-verden",
+          "title": "Facebook-Eintrag vom 05.02.2025",
+          "identifier": null,
+          "url": null,
+          "archive_url": null,
+          "published_on": "2025-02-05",
+          "accessed_on": "2025-06-13",
+          "verification": "filing_only"
+        }
+      ],
+      "occurred_start": null,
+      "occurred_end": null,
+      "date_precision": "unknown",
+      "date_basis": "attributed_in_filing",
+      "quote": "Ihr importiert millionenfach intolerante Menschen aus patriarchalischen Ländern und zerstört damit selbst das tolerante Deutschland.",
+      "claim_in_filing": "Der Kreisverband stellt Zuwanderung aus patriarchalischen Ländern als Gefahr für Toleranz dar.",
+      "editorial_assessment": null,
+      "verification_status": "reviewed",
+      "reviewer": "Bildprüfung am Schriftsatz",
+      "notes": "Wortlaut, Zuordnung und Quellenangabe am Schriftsatzbild geprüft; Originalquelle nicht unabhängig geprüft."
     }
   ]
 }

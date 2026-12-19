@@ -9521,6 +9521,105 @@
       "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 378: Schattner, Bernd: Videobei- trag; veröffentlicht in: Facebook-Eintrag vom 09.03.2026, abgerufen am 24.04.2026 …",
       "status": "image_reviewed",
       "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-335-ref-92-02",
+      "viewer_page": 335,
+      "beleg_number": "92",
+      "image_sha256": "6004f3072c0803d0c64ab1bd5cd5ba6b844e566cb536a4af6e9121584f394ad6",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 92: Wippel, Sebastian: Facebook- Reel vom 06.08.2025, Kanal: „Sebastian Wippel“, abgerufen am 04.09.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-347-ref-66-03",
+      "viewer_page": 347,
+      "beleg_number": "66",
+      "image_sha256": "3395ae03b1d321000e6f711e85cb7a7b2576e45bbb6fd28373239549ccd04888",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 66: Aust, René: Telegram-Beitrag vom 14.04.2025, abgerufen am 22.04.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-353-ref-369-04",
+      "viewer_page": 353,
+      "beleg_number": "369",
+      "image_sha256": "ac05b2149972673c8008286fb188f7481c4ee0a91c346ede84f7e8417caf9e49",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 369: Breininger, Albert: Facebook- Eintrag vom 16.02.2026, abgerufen am 21.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-367-ref-329-02",
+      "viewer_page": 367,
+      "beleg_number": "329",
+      "image_sha256": "73425a8904d7cf51dad775530d63ac233ddf0fdd61e5de7a787507cae3a5adff",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 329: Kotré, Steffen: Videobeitrag; veröffentlicht in: Tweet vom 12.11.2025, Kanal: „Steffen Kotré“, abgerufen am 08.04.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-369-ref-77-02",
+      "viewer_page": 369,
+      "beleg_number": "77",
+      "image_sha256": "4d6717de29ef5816ed39b00f4d01a1b3991269f9906c423c5f07f0cde1121ef8",
+      "ocr_excerpt": "Materialsammlung 13.02.2026 Beleg Nr. 77: Mengel-Stähle, Elisabeth: Vi- deobeitrag; veröffentlicht in: Facebook-Eintrag vom 10.07.2025, Kanal: „Eli- sabeth Mengel-Stähle“, abgerufen am 12.01.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-371-ref-90-03",
+      "viewer_page": 371,
+      "beleg_number": "90",
+      "image_sha256": "7bfd9d833900e6fceea08fca221bcf420b3c84676e7b6b2cf8fd0134f3a39d1e",
+      "ocr_excerpt": "Materialsammlung 31.10.2025 Beleg Nr. 90: Nolte, Benjamin: Telegram- Beitrag vom 31.07.2025, abgerufen am 01.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-373-ref-318-02",
+      "viewer_page": 373,
+      "beleg_number": "318",
+      "image_sha256": "c3bafee098932472ba233a32b8e6a94cdafcb0fc8b001e69b24461b21065e028",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 318: Schießl, Carina: Tweet vom 23.10.2025, abgerufen am 23.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-377-ref-284-01",
+      "viewer_page": 377,
+      "beleg_number": "284",
+      "image_sha256": "221fefe23f4a7728cb4e0e1dd671f416d7c37f587959f42e8a0403745e8ac561",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 284: Uhr, Martina: Tweet vom 27.07.2025, abgerufen am 25.08.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-387-ref-313-03",
+      "viewer_page": 387,
+      "beleg_number": "313",
+      "image_sha256": "f560711f9027bbb775bab1e416c59c43e2d0d91482683530b6d1d0c6d595199d",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 313: Küble, Fabian: Tweet vom 11.10.2025, abgerufen am 13.10.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-393-ref-949-01",
+      "viewer_page": 393,
+      "beleg_number": "949",
+      "image_sha256": "45eaf11b9dbfd1e25c67036230fe4b2bb6354ea78712697b02be109ede120df9",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 949: Mailbeck, Gabrielle: in Tele- gram-Beitrag vom 12.02.2026, Kanal „DK Videos“, abgerufen am 17.02.2026 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
+    },
+    {
+      "id": "page-397-ref-224-02",
+      "viewer_page": 397,
+      "beleg_number": "224",
+      "image_sha256": "4c6b782e6e8649ba4da138394b25fdbd605291a8a07790d1cf3e78f0bcc9bfa2",
+      "ocr_excerpt": "Materialsammlung 21.05.2026 Beleg Nr. 224: AfD Osterholz-Verden: Face- book-Eintrag vom 05.02.2025, abgerufen am 13.06.2025 …",
+      "status": "image_reviewed",
+      "batch_id": "discovery-20261219"
     }
   ]
 }
